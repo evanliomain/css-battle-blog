@@ -1,0 +1,131 @@
+<figure class="anim t1129" data-duration="30" data-scene="t1129" data-wide="-120 -20 640 340" data-off-label="-116 300" style="--bg:#222730">
+<style>
+.t1129{--t1129-ol:#b1b34c;--t1129-dk:#222730;--t1129-h:#f59f00;--t1129-b:#e64980}
+.t1129 .t1129-lay{position:absolute;opacity:0;pointer-events:none}
+.t1129 .t1129-box{position:absolute;box-sizing:border-box;border:2px dashed rgb(255 255 255 / .7);opacity:0;pointer-events:none}
+.t1129 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1129 .t1129-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : un radial-gradient(1q,…) dessine, dans une tuile de 30vw = 120 px de large et 300 de haut, un disque olive de rayon 5vw = 20 avec un point sombre de 0,8 px au centre ; calée à 50 % et répétée sur html, la tuile met trois disques en x = 80, 200 et 320 ; le body reçoit le même fond, et zoom:25 multiplie ses marges (75 et 125) et les arrêts du dégradé : une boîte de 150 × 150 en (125, 75), olive, percée d'un trou de rayon 20 ; border-radius:50% 50% 0 arrondit trois coins à 75 ; rotate:45deg met le coin pointu en bas, à y = 256 : l'épingle{% else %}Animation: a radial-gradient(1q,…) draws, in a tile 30vw = 120px wide and 300 tall, an olive disk of radius 5vw = 20 with a 0.8px dark dot at its center; positioned at 50% and repeated on html, the tile puts three disks at x = 80, 200 and 320; the body gets the same background, and zoom:25 multiplies its margins (75 and 125) and the gradient stops: a 150 × 150 box at (125, 75), olive, with a hole of radius 20; border-radius:50% 50% 0 rounds three corners to 75; rotate:45deg puts the sharp corner at the bottom, at y = 256: the pin{% endif %}">
+<div class="scene">
+<div class="t1129-lay t1129-tile1"></div>
+<div class="t1129-lay t1129-html"></div>
+<div class="t1129-box t1129-tb t1129-tb0"></div>
+<div class="t1129-box t1129-tb t1129-tb1"></div>
+<div class="t1129-box t1129-tb t1129-tb2"></div>
+<div class="t1129-box t1129-tb t1129-tb3"></div>
+<div class="t1129-box t1129-tb t1129-tb4"></div>
+<div class="t1129-lay t1129-body"></div>
+<div class="t1129-box t1129-bb"></div>
+<span class="zlab t1129-l-a" style="left:4px;top:6px">{% if include.lang == "fr" %}tuile 30vw × auto = 120 × 300{% else %}tile 30vw × auto = 120 × 300{% endif %}</span>
+<span class="zlab t1129-l-b" style="left:4px;top:6px">{% if include.lang == "fr" %}50 % : x = 80 · 200 · 320{% else %}50%: x = 80 · 200 · 320{% endif %}</span>
+<span class="zlab t1129-l-c" style="left:4px;top:6px">{% if include.lang == "fr" %}body ×25 : 150 × 150 · trou r20{% else %}body ×25: 150 × 150 · hole r20{% endif %}</span>
+<span class="zlab t1129-l-d" style="left:4px;top:6px">{% if include.lang == "fr" %}rayons 75 · 75 · 0 · 75{% else %}radii 75 · 75 · 0 · 75{% endif %}</span>
+<span class="zlab t1129-l-e" style="left:4px;top:6px">{% if include.lang == "fr" %}45° : pointe à y = 256{% else %}45°: tip at y = 256{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1129-h)"></i>html</span><span><i style="--c:var(--t1129-b)"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 2" data-tone="2">*</span>{<span data-on="1 3">background:radial-gradient(1q,#222730.8px,#B1B34C 0 <span class="t1129-k t1129-k1">5</span>vw,#222730)</span><span data-on="2">50%/30vw</span>;<span data-on="3" data-tone="2">*</span>{<span data-on="4">border-radius:<span class="t1129-k t1129-k2">50</span>%<span class="t1129-k t1129-k2">50</span>%0</span>;<span data-on="3">zoom:<span class="t1129-k t1129-k3">25</span></span>;<span data-on="5">rotate:<span class="t1129-k t1129-k4">45</span>deg</span>;<span data-on="3">margin:3 5</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un disque"><h3>1. Un dégradé, un disque</h3><p><code>1q</code> donne au dégradé la forme d'un cercle. Les arrêts sont en longueurs : sombre jusqu'à 0,8px, olive jusqu'à <code>5vw</code> = 20px, puis sombre. Un disque olive de rayon 20, avec un point sombre minuscule au centre. <code>30vw</code> = 120 fixe la largeur de la tuile ; sa hauteur, <code>auto</code>, prend toute la zone : 300.</p></div>
+<div class="cap" data-t="5" data-step="Trois disques"><h3>2. Trois disques</h3><p>Le fond de <code>html</code> passe au canevas. <code>50%</code> centre une tuile en x = 140 à 260, et les autres se répètent à côté : disques en x = 80, 200 et 320, tous à y = 150. Les tuiles du bord ont leur disque hors du canevas, en −40 et 440. La tuile fait toute la hauteur : un seul rang.</p></div>
+<div class="cap" data-t="10" data-step="body : zoom:25"><h3>3. <code>body</code> : <code>zoom:25</code></h3><p>Le <code>*</code> imbriqué vise le <code>body</code>, qui reçoit aussi le fond. Avec <code>zoom:1</code>, il repeindrait les mêmes disques. <code>zoom:25</code> multiplie tout : marges 75 et 125, largeur 400 − 250 = 150, et le mode quirks lui donne 300 − 150 = 150 de haut. Les arrêts aussi : le point de 0,8px devient un trou de rayon 20, l'olive va jusqu'à 500 et couvre toute la boîte.</p></div>
+<div class="cap" data-t="15" data-step="Trois coins ronds"><h3>4. Trois coins ronds</h3><p><code>border-radius:50%50%0</code> : 75 en haut à gauche et en haut à droite, 0 en bas à droite, et le coin bas gauche reprend le haut droit, 75. Une goutte avec un seul coin pointu.</p></div>
+<div class="cap" data-t="20" data-step="rotate:45deg"><h3>5. <code>rotate:45deg</code></h3><p>La boîte tourne autour de son centre, (200, 150). Le coin pointu descend sous le centre, à 75 × √2 = 106 : la pointe est à y = 256. Le trou est rond, il ne bouge pas.</p></div>
+<div class="cap" data-t="25" data-step="Résultat" data-live="137 caractères · 100 % identique"><h3>6. Résultat : 137 caractères</h3><p>Un seul dégradé, lu à deux échelles : trois petits disques sur le canevas, et une épingle trouée sur le <code>body</code>, qui cache le disque du milieu.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One disk"><h3>1. One gradient, one disk</h3><p><code>1q</code> makes the gradient a circle. The stops are lengths: dark up to 0.8px, olive up to <code>5vw</code> = 20px, then dark. An olive disk of radius 20, with a tiny dark dot at its center. <code>30vw</code> = 120 sets the tile width; its height, <code>auto</code>, takes the whole area: 300.</p></div>
+<div class="cap" data-t="5" data-step="Three disks"><h3>2. Three disks</h3><p><code>html</code>'s background goes to the canvas. <code>50%</code> centers one tile from x = 140 to 260, and the others repeat beside it: disks at x = 80, 200 and 320, all at y = 150. The edge tiles have their disk off the canvas, at −40 and 440. The tile is as tall as the canvas: one row.</p></div>
+<div class="cap" data-t="10" data-step="body: zoom:25"><h3>3. <code>body</code>: <code>zoom:25</code></h3><p>The nested <code>*</code> matches the <code>body</code>, which gets the background too. With <code>zoom:1</code>, it would paint the same disks again. <code>zoom:25</code> multiplies everything: margins 75 and 125, width 400 − 250 = 150, and quirks mode makes it 300 − 150 = 150 tall. The stops too: the 0.8px dot becomes a hole of radius 20, and the olive goes up to 500, past every corner of the box.</p></div>
+<div class="cap" data-t="15" data-step="Three round corners"><h3>4. Three round corners</h3><p><code>border-radius:50%50%0</code>: 75 at the top left and top right, 0 at the bottom right, and the bottom left copies the top right, 75. A drop with one sharp corner.</p></div>
+<div class="cap" data-t="20" data-step="rotate:45deg"><h3>5. <code>rotate:45deg</code></h3><p>The box turns around its center, (200, 150). The sharp corner goes below the center, at 75 × √2 = 106: the tip is at y = 256. The hole is round, so it does not move.</p></div>
+<div class="cap" data-t="25" data-step="Result" data-live="137 characters · 100% match"><h3>6. Result: 137 characters</h3><p>One gradient, read at two scales: three small disks on the canvas, and a pin with a hole on the <code>body</code>, which hides the middle disk.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1129 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const TILE1 = $('.t1129-tile1'), HTML = $('.t1129-html'), BODY = $('.t1129-body'), BB = $('.t1129-bb');
+  const TB = [0, 1, 2, 3, 4].map((i) => $(`.t1129-tb${i}`));
+  const K = (n) => $$(`.t1129-k${n}`);
+  const L = (k) => $(`.t1129-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300):
+  // html 400 × 300, background-size 120px auto (tile 120 × 300), position 50% → tiles start at 140 + 120k: disks at 80, 200, 320 (and -40, 440 off canvas)
+  // stops: dark 0..0.8px, olive 0.8..5vw = 20px, dark after (the last stop, 100% of 1q, is pulled up to 20px: sharp edge)
+  // body: zoom 25, margin 3 5 → 75 125: 150 × 150 at (125, 75); its stops × 25: hole r20, olive to 500 (1vw instead of 5vw cuts the tip at 100)
+  // border-radius 50% 50% 0 → 75 75 0 75; rotate 45deg around (200, 150): tip at 150 + 75√2 = 256.07
+  const T = { d: [0.4, 3.4], h: [5.4, 8.4], z: [10.4, 13.9], r: [15.4, 18.4], o: [20.4, 23.4], fin: [25.2, 25.9] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.').replace('-', '−');
+  const c = fr ? ' :' : ':';
+  const grad = (hole, rad, ol) => `radial-gradient(circle at 50% 50%, var(--t1129-dk) ${hole}px, ${ol} ${hole}px ${rad}px, var(--t1129-dk) ${rad}px)`;
+  const pos = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const fin = t >= T.fin[0];
+    const tc = teach && !fin;
+    const olH = tc ? 'var(--t1129-h)' : 'var(--t1129-ol)';
+    const olB = tc ? 'var(--t1129-b)' : 'var(--t1129-ol)';
+    // 1. one tile (140..260 × 0..300), its disk grows to 5vw = 20
+    const gd = pr(t, T.d), r1 = 20 * gd;
+    pos(TILE1, 140, 0, 120, 300);
+    Object.assign(TILE1.style, { opacity: t < T.h[1] ? 1 : 0, background: grad(0.8 * gd, r1, olH) });
+    // 2. the tile repeats over html (shown on -120..520 so the wide view sees the edge tiles)
+    const gh = pr(t, T.h);
+    pos(HTML, -120, 0, 640, 300);
+    Object.assign(HTML.style, { opacity: gh, background: `${grad(0.8, 20, olH)} 20px 0 / 120px 300px` });
+    TB.forEach((el, i) => {
+      pos(el, -100 + 120 * i, 0, 120, 300);
+      el.style.opacity = t < T.z[0] ? (i === 2 ? 1 : gh) : 0;
+    });
+    // 3. body: zoom 1 → 25 (margins 3z 5z, size 400 − 10z × 300 − 6z, stops × z, tile 120z wide)
+    const gz = pr(t, T.z), z = 1 + 24 * gz;
+    const bx = 5 * z, by = 3 * z, bw = 400 - 10 * z, bh = 300 - 6 * z;
+    // 4. radius 0 → 50% (75 on a 150 box); 5. rotation 0 → 45deg
+    const gr = pr(t, T.r), gro = pr(t, T.o);
+    const rr = (bw / 2) * gr;
+    pos(BODY, bx, by, bw, bh);
+    pos(BB, bx, by, bw, bh);
+    const rad = `${rr}px ${rr}px 0 ${rr}px`;
+    Object.assign(BODY.style, {
+      opacity: t >= T.z[0] ? 1 : 0,
+      background: `${grad(0.8 * z, 20 * z, olB)} 50% 0 / ${120 * z}px 100%`,
+      borderRadius: rad, transform: `rotate(${45 * gro}deg)`,
+    });
+    Object.assign(BB.style, { opacity: t >= T.z[0] && !fin ? 1 : 0, borderRadius: rad, transform: `rotate(${45 * gro}deg)`, borderColor: tc ? 'var(--t1129-b)' : 'rgb(255 255 255 / .7)' });
+    // digits in the code
+    K(1).forEach((k) => (k.textContent = String(Math.round(5 * gd))));
+    K(3).forEach((k) => (k.textContent = String(Math.round(z))));
+    K(2).forEach((k) => (k.textContent = String(Math.round(50 * gr))));
+    K(4).forEach((k) => (k.textContent = String(Math.round(45 * gro))));
+    L('a').style.opacity = win(t, 0.3, T.h[0] - 0.3);
+    L('b').style.opacity = win(t, T.h[0], T.z[0] - 0.3);
+    L('c').style.opacity = win(t, T.z[0], T.r[0] - 0.3);
+    L('d').style.opacity = win(t, T.r[0], T.o[0] - 0.3);
+    L('e').style.opacity = win(t, T.o[0], T.fin[0]);
+    let txt = '';
+    if (step === 1) txt = `${fr ? 'disque' : 'disk'}${c} r ${num(r1, 0)} · ${fr ? 'point' : 'dot'} ${num(0.8 * gd, 1)}px`;
+    else if (step === 2) txt = `${fr ? 'tuiles' : 'tiles'}${c} 120 × 300 · ${fr ? 'disques' : 'disks'} 80 · 200 · 320`;
+    else if (step === 3) txt = `body${c} zoom ${num(z, 1)} · ${num(bw, 0)} × ${num(bh, 0)} · ${fr ? 'trou' : 'hole'} r ${num(0.8 * z, 1)}`;
+    else if (step === 4) txt = `${fr ? 'rayons' : 'radii'}${c} ${num(rr, 0)} · ${num(rr, 0)} · 0 · ${num(rr, 0)}`;
+    else if (step === 5) txt = `rotate${c} ${num(45 * gro, 0)}° · ${fr ? 'pointe' : 'tip'} y = ${num(150 + 75 * Math.SQRT2 * Math.sin((45 + 45 * gro) * Math.PI / 180), 0)}`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
