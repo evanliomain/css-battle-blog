@@ -1,0 +1,130 @@
+<figure class="anim t1202" data-duration="32" data-scene="t1202" data-wide="-20 -20 440 380" data-off-label="-16 344" style="--bg:#823d3d">
+<style>
+.t1202{--t1202-bg:#823d3d;--t1202-be:#c9b37b;--t1202-wh:#fcfcfc;--t1202-hb:#e0913a;--t1202-hw:#6fb7e8;--t1202-bb:#57b36b;--t1202-bw:#d4478e;--t1202-ink:#1b1f3a}
+.t1202 .t1202-b{opacity:0}
+.t1202 .t1202-b[data-b="hl"],.t1202 .t1202-b[data-b="hr"]{z-index:1}
+.t1202 .t1202-b[data-b="band"]{z-index:2}
+.t1202 .t1202-b[data-b="bl"],.t1202 .t1202-b[data-b="br"]{z-index:3}
+.t1202 .t1202-b[data-b="bc"]{z-index:4}
+.t1202 .t1202-g{box-sizing:border-box;border:2px dashed var(--t1202-ink);opacity:0;z-index:7}
+.t1202 .t1202-g[data-g="body"]{border-color:#fff}
+.t1202 .zlab{color:#14142a;background:rgb(255 255 255 / .92);padding:1px 5px;border-radius:3px;white-space:nowrap}
+.t1202 .t1202-l{left:104px;top:262px;opacity:0;z-index:8}
+.t1202 .t1202-l[data-l="1"]{top:14px;left:6px}
+.t1202 .t1202-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : la règle * touche html et body. html reçoit des bordures beiges de 75pt = 100 px à gauche et à droite et un fond bordeaux qui couvre tout le canevas ; html fait 340 px de haut. Son image image(#fcfcfc), en tuiles de 1 % × 50vw = 2 × 200 px avec space, donne une bande blanche de x = 100 à 300, placée à 36 % de 340 − 200, soit de y = 50,4 à 250,4. Le body, avec margin 90 -40 50, fait 280 × 160 de (60 ; 90) à (340 ; 250) ; ses bordures beiges de 100 px recouvrent la bande de chaque côté et ne laissent qu'une jambe blanche de 80 px, de x = 160 à 240 : un T blanc entre deux bandes bordeaux{% else %}Animation: the * rule hits html and body. html gets 75pt = 100px beige borders on the left and right and a maroon background that covers the whole canvas; html is 340px tall. Its image(#fcfcfc), in 1% × 50vw = 2 × 200px tiles with space, gives a white band from x = 100 to 300, placed at 36% of 340 − 200, so from y = 50.4 to 250.4. The body, with margin 90 -40 50, is 280 × 160 from (60, 90) to (340, 250); its 100px beige borders cover the band on both sides and leave only a white 80px stem, from x = 160 to 240: a white T between two maroon bands{% endif %}">
+<div class="scene">
+<div class="t1202-b" data-b="hl" style="left:0;top:0;width:100px;height:340px"></div>
+<div class="t1202-b" data-b="hr" style="left:300px;top:0;width:100px;height:340px"></div>
+<div class="t1202-b" data-b="band" style="left:100px;top:0;width:200px;height:200px"></div>
+<div class="t1202-b" data-b="bl"></div>
+<div class="t1202-b" data-b="br"></div>
+<div class="t1202-b" data-b="bc"></div>
+<div class="t1202-g" data-g="html" style="left:0;top:0;width:400px;height:340px"></div>
+<div class="t1202-g" data-g="body"></div>
+<span class="zlab t1202-l" data-l="1">html 400 × 340 · 75pt = 100px</span>
+<span class="zlab t1202-l" data-l="2">{% if include.lang == "fr" %}2 × 200 · 36 % × (340 − 200) = 50,4{% else %}2 × 200 · 36% × (340 − 200) = 50.4{% endif %}</span>
+<span class="zlab t1202-l" data-l="3">body{% if include.lang == "fr" %} : 280 × 160 · (60 ; 90){% else %}: 280 × 160 · (60, 90){% endif %}</span>
+<span class="zlab t1202-l" data-l="4">100 + 80 + 100</span>
+<span class="zlab t1202-l" data-l="5">{% if include.lang == "fr" %}contenu du body : 80 × 160{% else %}body content: 80 × 160{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1202-hb)"></i>{% if include.lang == "fr" %}bordures de html{% else %}html borders{% endif %}</span><span><i style="--c:var(--t1202-hw)"></i>{% if include.lang == "fr" %}bande de html{% else %}html band{% endif %}</span><span><i style="--c:var(--t1202-bb)"></i>{% if include.lang == "fr" %}bordures du body{% else %}body borders{% endif %}</span><span><i style="--c:var(--t1202-bw)"></i>{% if include.lang == "fr" %}fond du body{% else %}body background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:<span data-on="2 5">image(#FCFCFC)0%<span class="t1202-k" data-k="py">36</span>%/1%50vw space</span><span data-on="1" data-tone="2">#823D3D</span>;<span data-on="1 4">border-inline:solid 75pt#C9B37B</span>;<span data-on="3">*{margin:<span class="t1202-k" data-k="mt">90</span>-<span class="t1202-k" data-k="mx">40</span> <span class="t1202-k" data-k="mb">50</span></span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html : bords beiges"><h3>1. <code>html</code> : bords beiges</h3><p>La règle <code>*</code> touche tous les éléments, <code>html</code> compris. <code>border-inline:solid 75pt</code> lui met une bordure à gauche et une à droite : 75pt = 100px. Le fond de <code>html</code> couvre tout le canevas, et sa couleur est le bordeaux #823d3d. <code>html</code> fait 340px de haut : il dépasse sous le canevas.</p></div>
+<div class="cap" data-t="6" data-step="La bande blanche"><h3>2. La bande blanche</h3><p><code>image(#FCFCFC)</code> est un aplat blanc. Ses tuiles font 1 % × 50vw = 2 × 200px. Avec <code>space</code>, une tuile n'est jamais coupée : 100 tuiles remplissent juste les 200px entre les bordures, et une seule tient sur 340px de haut. Elle est placée à 36 % de 340 − 200 = 140 : y = 50,4. La bande va de y = 50,4 à 250,4.</p></div>
+<div class="cap" data-t="13" data-step="body : 280 × 160"><h3>3. <code>body</code> : 280 × 160</h3><p>Le <code>*</code> imbriqué ne touche que les descendants : <code>body</code>, pas <code>html</code>. <code>margin:90-40 50</code> : 90 en haut, −40 à gauche et à droite, 50 en bas. Le body déborde de 40px de chaque côté du contenu de <code>html</code> : 280 de large, de x = 60 à 340. En mode quirks, il est étiré sur la hauteur : 300 − 90 − 50 = 160, de y = 90 à 250.</p></div>
+<div class="cap" data-t="19" data-step="Le body cache les côtés"><h3>4. Le body cache les côtés</h3><p>Le body a lui aussi des bordures beiges de 100px. Elles couvrent la bande de x = 60 à 160 et de 240 à 340, de y = 90 à 250. Le blanc qui reste fait un T : la barre de 200 × 40 en haut, et une jambe de 80px de large, de x = 160 à 240.</p></div>
+<div class="cap" data-t="24" data-step="Le fond du body"><h3>5. Le fond du body</h3><p>Le body a aussi le fond de la règle <code>*</code>. Sous ses bordures, il est caché. Dans son contenu de 80 × 160, sa tuile blanche couvre tout : du blanc sur le blanc de la bande. Sans ce fond, le dessin est le même.</p></div>
+<div class="cap" data-t="28" data-step="Résultat" data-live="109 caractères · 100 % identique"><h3>6. Résultat : 109 caractères</h3><p>Une règle pour deux cadres. Le bordeaux reste en haut, de 0 à 50,4, et en bas, de 250 à 300 : le bas de la bande, de 250 à 250,4, est trop fin pour se voir.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html: beige sides"><h3>1. <code>html</code>: beige sides</h3><p>The <code>*</code> rule hits every element, <code>html</code> included. <code>border-inline:solid 75pt</code> gives it a border on the left and one on the right: 75pt = 100px. The background of <code>html</code> covers the whole canvas, and its color is the maroon #823d3d. <code>html</code> is 340px tall: it goes past the bottom of the canvas.</p></div>
+<div class="cap" data-t="6" data-step="The white band"><h3>2. The white band</h3><p><code>image(#FCFCFC)</code> is a flat white image. Its tiles are 1% × 50vw = 2 × 200px. With <code>space</code>, a tile is never cut: 100 tiles fill the 200px between the borders exactly, and only one fits in 340px of height. It is placed at 36% of 340 − 200 = 140: y = 50.4. The band goes from y = 50.4 to 250.4.</p></div>
+<div class="cap" data-t="13" data-step="body: 280 × 160"><h3>3. <code>body</code>: 280 × 160</h3><p>The nested <code>*</code> only hits descendants: <code>body</code>, not <code>html</code>. <code>margin:90-40 50</code>: 90 on top, −40 left and right, 50 at the bottom. The body sticks out 40px on each side of the content of <code>html</code>: 280 wide, from x = 60 to 340. In quirks mode it is stretched to the height: 300 − 90 − 50 = 160, from y = 90 to 250.</p></div>
+<div class="cap" data-t="19" data-step="The body hides the sides"><h3>4. The body hides the sides</h3><p>The body has the same 100px beige borders. They cover the band from x = 60 to 160 and from 240 to 340, from y = 90 to 250. The white that is left is a T: a 200 × 40 bar on top, and an 80px wide stem, from x = 160 to 240.</p></div>
+<div class="cap" data-t="24" data-step="The body's background"><h3>5. The body's background</h3><p>The body also gets the background of the <code>*</code> rule. Under its borders, it is hidden. In its 80 × 160 content, its white tile covers everything: white on the white of the band. Without it, the drawing is the same.</p></div>
+<div class="cap" data-t="28" data-step="Result" data-live="109 characters · 100% match"><h3>6. Result: 109 characters</h3><p>One rule, two frames. The maroon is left on top, from 0 to 50.4, and at the bottom, from 250 to 300: the end of the band, from 250 to 250.4, is too thin to show.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1202 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const B = (k) => $(`.t1202-b[data-b="${k}"]`);
+  const G = (k) => $(`.t1202-g[data-g="${k}"]`);
+  const L = (k) => $(`.t1202-l[data-l="${k}"]`);
+  const K = (k) => $(`.t1202-k[data-k="${k}"]`);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const box = (e, r) => { e.style.left = `${r[0]}px`; e.style.top = `${r[1]}px`; e.style.width = `${r[2]}px`; e.style.height = `${r[3]}px`; };
+  const r1 = (v) => Math.round(v * 10) / 10;
+  const num = (v) => (fr ? String(r1(v)).replace('.', ',') : String(r1(v)));
+  const c = fr ? ' :' : ':';
+  const sep = fr ? ' ;' : ',';
+  // Measured on the official code in Chrome (quirks mode, getBoundingClientRect, 4x renders, variants):
+  // html 400 × 340, borders 100px left and right, background color #823d3d on the whole canvas,
+  // band (html image) x 100..300, y 50.4..250.4 (36% of 340 - 200); body 280 × 160 at (60, 90),
+  // borders 100px, content x 160..240; removing the body background changes nothing.
+  const FIN = 28;
+  const P = [7.2, 10.6];   // band: 0% -> 36%
+  const M = [14, 17.4];    // body margins: 0 -> 90 / -40 / 50
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1' && t < FIN;
+    const col = (k, real) => `var(--t1202-${teach ? k : real})`;
+    // step 1: html borders
+    const ph = pr(t, [0.3, 1.3]);
+    B('hl').style.opacity = ph; B('hr').style.opacity = ph;
+    B('hl').style.background = col('hb', 'be'); B('hr').style.background = col('hb', 'be');
+    G('html').style.opacity = 0.9 * win(t, 0.3, 12.6);
+    // step 2: the band, moved from 0% to 36%
+    const pp = pr(t, P);
+    const by = 0.36 * pp * 140;
+    B('band').style.top = `${by}px`;
+    B('band').style.opacity = pr(t, [6.2, 6.8]);
+    B('band').style.background = col('hw', 'wh');
+    K('py').textContent = String(Math.round(36 * pp));
+    // step 3: the body box from the margins
+    const pm = pr(t, M);
+    const mt = 90 * pm, mx = 40 * pm, mb = 50 * pm;
+    const body = [100 - mx, mt, 200 + 2 * mx, 300 - mt - mb];
+    box(G('body'), body);
+    G('body').style.opacity = 0.95 * Math.max(win(t, 13.2, 18.6), t >= 18.6 && t < FIN ? 0.45 : 0);
+    K('mt').textContent = String(Math.round(mt));
+    K('mx').textContent = String(Math.round(mx));
+    K('mb').textContent = String(Math.round(mb));
+    // step 4: body borders
+    const pb = pr(t, [19.4, 20.6]);
+    box(B('bl'), [body[0], body[1], 100, body[3]]);
+    box(B('br'), [body[0] + body[2] - 100, body[1], 100, body[3]]);
+    B('bl').style.opacity = pb; B('br').style.opacity = pb;
+    B('bl').style.background = col('bb', 'be'); B('br').style.background = col('bb', 'be');
+    // step 5: body background in its content
+    box(B('bc'), [body[0] + 100, body[1], body[2] - 200, body[3]]);
+    B('bc').style.opacity = pr(t, [24.4, 25.4]);
+    B('bc').style.background = col('bw', 'wh');
+    [[0.2, 5.8], [6.2, 12.6], [13.2, 18.6], [19.2, 23.6], [24.2, 27.6]].forEach(([a, z], i) => (L(i + 1).style.opacity = win(t, a, z)));
+    let txt = '';
+    if (step === 0) txt = `html${c} 400 × 340 · ${fr ? 'bordures' : 'borders'} 0 → 100 ${fr ? 'et' : 'and'} 300 → 400`;
+    else if (step === 1) txt = `${fr ? 'bande' : 'band'}${c} y ${num(by)} → ${num(by + 200)}`;
+    else if (step === 2) txt = `body${c} ${num(body[2])} × ${num(body[3])} · (${num(body[0])}${sep} ${num(body[1])}) → (${num(body[0] + body[2])}${sep} ${num(body[1] + body[3])})`;
+    else if (step === 3) txt = fr ? 'T blanc : (100 ; 50,4) → (300 ; 90) + (160 ; 90) → (240 ; 250)' : 'white T: (100, 50.4) → (300, 90) + (160, 90) → (240, 250)';
+    else if (step === 4) txt = fr ? 'contenu du body : (160 ; 90) → (240 ; 250)' : 'body content: (160, 90) → (240, 250)';
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
