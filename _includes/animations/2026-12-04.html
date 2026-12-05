@@ -1,0 +1,136 @@
+<figure class="anim t1204" data-duration="36" data-scene="t1204" data-wide="-30 -150 460 600" style="--bg:#dfdca3">
+<style>
+.t1204{--t1204-rd:#c46161;--t1204-pl:#dfdca3;--t1204-dk:#474141;--t1204-tr:#e0913a;--t1204-tp:#7fb3d5;--t1204-td:#2f8f83;--t1204-ink:#1b1f3a}
+.t1204 .t1204-h{left:0;top:0;width:400px;height:300px;z-index:1}
+.t1204 .t1204-b{z-index:2;opacity:0}
+.t1204 .t1204-g{box-sizing:border-box;border:2px dashed var(--t1204-ink);opacity:0;z-index:4}
+.t1204 .t1204-e{box-sizing:border-box;border:2px dashed #c0392b;border-radius:50%;opacity:0;z-index:3}
+.t1204 .zlab{color:#14142a;background:rgb(255 255 255 / .92);padding:1px 5px;border-radius:3px;white-space:nowrap}
+.t1204 .t1204-l{opacity:0;z-index:8}
+.t1204 .t1204-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : la même règle de fond est lue sur html et sur body. Sur html (400 × 300), radial-gradient(6vh 6%) est un cercle de 18 × 18 : disque rouge jusqu'à 40px, bande pâle jusqu'à 85px, anneau sombre jusqu'à 115px, puis pâle. Le fond #658 est sous les couleurs translucides #ffac et #3319 : il les ramène sur le jaune pâle et le gris de la cible. Le body, avec margin -33% 37 et zoom 5, est une bande de 30 × 564 de (185 ; -132) à (215 ; 432). Sur lui, 6vh vaut 90 et 6% vaut 33,84 : le même dégradé devient une ellipse plate, rouge jusqu'à 75,2px au-dessus et au-dessous du centre, pâle au-delà. Dans la bande, le pâle coupe l'anneau et le rouge prolonge le disque en barre{% else %}Animation: the same background rule is read on html and on body. On html (400 × 300), radial-gradient(6vh 6%) is an 18 × 18 circle: red disc up to 40px, pale band up to 85px, dark ring up to 115px, then pale. The #658 background sits under the see-through colors #ffac and #3319: it brings them to the pale yellow and the gray of the target. The body, with margin -33% 37 and zoom 5, is a 30 × 564 strip from (185, -132) to (215, 432). On it, 6vh is 90 and 6% is 33.84: the same gradient becomes a flat ellipse, red up to 75.2px above and below the center, pale beyond. In the strip, the pale cuts the ring and the red stretches the disc into a bar{% endif %}">
+<div class="scene">
+<div class="t1204-h"></div>
+<div class="t1204-b"></div>
+<div class="t1204-e"></div>
+<div class="t1204-g"></div>
+<span class="zlab t1204-l" data-l="1" style="left:140px;top:6px">6vh 6% = 18 × 18</span>
+<span class="zlab t1204-l" data-l="2" style="left:6px;top:6px">#ffac {% if include.lang == "fr" %}sur{% else %}on{% endif %} #658 = #e0dda3</span>
+<span class="zlab t1204-l" data-l="7" style="left:6px;top:274px">#3319 {% if include.lang == "fr" %}sur{% else %}on{% endif %} #658 = #474040</span>
+<span class="zlab t1204-l" data-l="3" style="left:222px;top:6px">body{% if include.lang == "fr" %} : {% else %}: {% endif %}30 × 564</span>
+<span class="zlab t1204-l" data-l="4" style="left:222px;top:6px">6vh = 90</span>
+<span class="zlab t1204-l" data-l="8" style="left:222px;top:30px">{% if include.lang == "fr" %}6 % × 564 = 33,84{% else %}6% × 564 = 33.84{% endif %}</span>
+<span class="zlab t1204-l" data-l="5" style="left:222px;top:64px">y = 75</span>
+<span class="zlab t1204-l" data-l="6" style="left:222px;top:214px">y = 225</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1204-pl)"></i>{% if include.lang == "fr" %}html (canevas){% else %}html (canvas){% endif %}</span><span><i style="--c:var(--t1204-tr)"></i>body · #c46161</span><span><i style="--c:var(--t1204-tp)"></i>body · #ffac</span><span><i style="--c:var(--t1204-td)"></i>body · #3319</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{<span data-on="3">margin:-<span class="t1204-k" data-k="mt">33</span>%<span class="t1204-k" data-k="mx">37</span></span>;<span data-on="3 4">zoom:<span class="t1204-k" data-k="z">5</span></span>}background:<span data-on="2" data-tone="2">#658</span> <span data-on="1 4">radial-gradient(6vh 6%,#c46161 <span class="t1204-k" data-k="s1">5</span>ch,</span><span data-on="2" data-tone="2">#ffac</span><span data-on="1 4"> 0 <span class="t1204-k" data-k="s2">90</span>q,</span><span data-on="2" data-tone="2">#3319</span><span data-on="1 4"> 0 <span class="t1204-k" data-k="s3">639</span>%,</span><span data-on="2" data-tone="2">#ffac</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html : un cercle"><h3>1. <code>html</code> : un cercle</h3><p><code>*</code> vise <code>html</code>, qui reçoit le fond, peint sur tout le canevas. Sur <code>html</code> (400 × 300), <code>6vh 6%</code> donne une ellipse de 18 × 18 : un cercle. Les arrêts : rouge jusqu'à <code>5ch</code> = 40px, pâle jusqu'à <code>90q</code> = 85px, sombre jusqu'à <code>639%</code> de 18 = 115px, puis pâle. Le disque et l'anneau entier.</p></div>
+<div class="cap" data-t="6" data-step="Une couleur pivot : #658"><h3>2. Une couleur pivot : <code>#658</code></h3><p><code>#ffac</code> et <code>#3319</code> sont translucides (alpha 0,8 et 0,6). Sur du blanc, elles donnent un jaune et un kaki faux. Le <code>#658</code> écrit avant le dégradé est peint dessous : le mélange donne #e0dda3 et #474040, à 1 près de la cible sur chaque canal. Trois couleurs de 5 caractères au lieu de 7.</p></div>
+<div class="cap" data-t="12" data-step="body : une bande de 30 × 564"><h3>3. <code>body</code> : une bande de 30 × 564</h3><p>Le <code>*</code> imbriqué vise les éléments dans un autre, dont <code>body</code>. <code>zoom:5</code> multiplie ses longueurs : <code>37</code> devient 185 de chaque côté, il reste 30 de large. <code>-33%</code> se calcule sur la largeur du parent, sans zoom : −132 en haut et en bas. En mode quirks, <code>body</code> remplit <code>html</code> moins ses marges : 300 + 264 = 564 de haut.</p></div>
+<div class="cap" data-t="18" data-step="Le même dégradé, aplati"><h3>4. Le même dégradé, aplati</h3><p>Le <code>body</code> a le même fond, opaque grâce au <code>#658</code>. Sous <code>zoom:5</code>, <code>6vh</code> vaut 90 et les arrêts sont ×5 (200, 425, 575), mais <code>6%</code> est pris sur sa hauteur : 6 % de 564 = 33,84. L'ellipse est aplatie par 33,84 / 90 = 0,376 : le rouge s'arrête à 200 × 0,376 = 75,2px au-dessus et au-dessous du centre.</p></div>
+<div class="cap" data-t="24" data-step="La fente et la barre"><h3>5. La fente et la barre</h3><p>Le <code>body</code> est peint sur le canevas, de x = 185 à 215. Dans cette bande, il est rouge de y = 75 à 225 : la barre, qui prolonge le disque. Ailleurs il est pâle : la fente qui coupe l'anneau. Sur 30px de large, le bout de la barre ne bombe que de 0,2px. Sa bande sombre tombe hors du canevas.</p></div>
+<div class="cap" data-t="30" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>6. Résultat : 113 caractères</h3><p>Une seule déclaration de fond, lue sur deux boîtes : un cercle sur <code>html</code>, une ellipse plate sur <code>body</code>. Et un fond pivot qui raccourcit les trois couleurs.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html: a circle"><h3>1. <code>html</code>: a circle</h3><p><code>*</code> targets <code>html</code>, which gets the background, painted on the whole canvas. On <code>html</code> (400 × 300), <code>6vh 6%</code> gives an 18 × 18 ellipse: a circle. The stops: red up to <code>5ch</code> = 40px, pale up to <code>90q</code> = 85px, dark up to <code>639%</code> of 18 = 115px, then pale. The disc and the whole ring.</p></div>
+<div class="cap" data-t="6" data-step="A pivot color: #658"><h3>2. A pivot color: <code>#658</code></h3><p><code>#ffac</code> and <code>#3319</code> are see-through (alpha 0.8 and 0.6). On white, they give a wrong yellow and a wrong khaki. The <code>#658</code> written before the gradient is painted under it: the mix gives #e0dda3 and #474040, within 1 of the target on each channel. Three colors of 5 characters instead of 7.</p></div>
+<div class="cap" data-t="12" data-step="body: a 30 × 564 strip"><h3>3. <code>body</code>: a 30 × 564 strip</h3><p>The nested <code>*</code> targets elements inside another one, <code>body</code> included. <code>zoom:5</code> multiplies its lengths: <code>37</code> becomes 185 on each side, 30 of width are left. <code>-33%</code> is taken from the parent's width, with no zoom: −132 at the top and the bottom. In quirks mode, <code>body</code> fills <code>html</code> minus its margins: 300 + 264 = 564 tall.</p></div>
+<div class="cap" data-t="18" data-step="The same gradient, flattened"><h3>4. The same gradient, flattened</h3><p><code>body</code> has the same background, opaque thanks to <code>#658</code>. Under <code>zoom:5</code>, <code>6vh</code> is 90 and the stops are ×5 (200, 425, 575), but <code>6%</code> is taken from its height: 6% of 564 = 33.84. The ellipse is flattened by 33.84 / 90 = 0.376: the red stops at 200 × 0.376 = 75.2px above and below the center.</p></div>
+<div class="cap" data-t="24" data-step="The slit and the bar"><h3>5. The slit and the bar</h3><p><code>body</code> is painted over the canvas, from x = 185 to 215. In this strip, it is red from y = 75 to 225: the bar, which stretches the disc. Elsewhere it is pale: the slit that cuts the ring. On 30px of width, the end of the bar bulges by only 0.2px. Its dark band falls off the canvas.</p></div>
+<div class="cap" data-t="30" data-step="Result" data-live="113 characters · 100% match"><h3>6. Result: 113 characters</h3><p>One background declaration, read on two boxes: a circle on <code>html</code>, a flat ellipse on <code>body</code>. And a pivot background that makes the three colors shorter.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1204 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const H = $('.t1204-h'), B = $('.t1204-b'), E = $('.t1204-e'), G = $('.t1204-g');
+  const L = (k) => $(`.t1204-l[data-l="${k}"]`);
+  const K = (k) => $(`.t1204-k[data-k="${k}"]`);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const box = (e, r) => { e.style.left = `${r[0]}px`; e.style.top = `${r[1]}px`; e.style.width = `${r[2]}px`; e.style.height = `${r[3]}px`; };
+  const r2 = (v) => Math.round(v * 100) / 100;
+  const num = (v) => (fr ? String(r2(v)).replace('.', ',') : String(r2(v)));
+  const c = fr ? ' :' : ':';
+  const sep = fr ? ' ;' : ',';
+  // Measured on the official code in Chrome (getBoundingClientRect in a 400 × 300 frame, renders of variants):
+  // html 400 × 300, its gradient 18 × 18: red < 40, pale 40..85.03, dark 85.03..115.02, pale beyond (html alone: ring
+  // edges at x 85/115/285/315, disc 160..240). body 30 × 564 at (185, -132), zoom 5: 6vh = 90, 5ch = 200, 90q = 425.19,
+  // 6% of 564 = 33.84. Render: red at x = 200 from y = 75 to 224, pale elsewhere in the strip. Colors rendered:
+  // #ffac on #658 = (224, 221, 163), #3319 on #658 = (71, 64, 64); on white: (255, 255, 187) and (132, 132, 112).
+  const FIN = 30;
+  const mix = (fg, a, bg) => fg.map((v, i) => Math.round(a * v + (1 - a) * bg[i]));
+  const rgb = (a) => `rgb(${a[0]} ${a[1]} ${a[2]})`;
+  const PIV = [102, 85, 136], WH = [255, 255, 255];
+  const PA = [255, 255, 170], DA = [51, 51, 17];
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1' && t < FIN;
+    // step 1: html stops grow
+    const p1 = pr(t, [0.6, 4.6]);
+    const s1 = 40 * p1, s2 = 40 + 45.03 * p1, s3 = 85.03 + 29.99 * p1;
+    K('s1').textContent = String(Math.round(5 * p1));
+    K('s2').textContent = String(Math.round(90 * p1));
+    K('s3').textContent = String(Math.round(639 * p1));
+    // step 2: under the see-through colors, white first, then #658
+    const p2 = t < 6 ? 1 : pr(t, [8.4, 10.8]);
+    const under = WH.map((v, i) => v + (PIV[i] - v) * p2);
+    const pale = rgb(mix(PA, 0.8, under)), dark = rgb(mix(DA, 0.6, under)), red = 'var(--t1204-rd)';
+    H.style.background = `radial-gradient(18px 18px at 200px 150px, ${red} ${s1}px, ${pale} 0 ${s2}px, ${dark} 0 ${s3}px, ${pale} 0)`;
+    // step 3: body box, margins 0 -> -33% / 37 and zoom 1 -> 5
+    const p3 = pr(t, [12.6, 16.2]);
+    const z = 1 + 4 * p3, mx = 37 * p3, my = 132 * p3;
+    const bx = mx * z, by = -my, bw = 400 - 2 * bx, bh = 300 + 2 * my;
+    box(G, [bx, by, bw, bh]);
+    G.style.opacity = t >= 12.4 && t < FIN ? 0.9 * Math.min(pr(t, [12.4, 12.8]), t < 24 ? 1 : 0.6) : 0;
+    K('mt').textContent = t < 12 ? '33' : String(Math.round(33 * p3));
+    K('mx').textContent = t < 12 ? '37' : String(Math.round(37 * p3));
+    K('z').textContent = t < 12 ? '5' : String(Math.round(z));
+    // step 4: body gradient from the html circle (k = 1) to its own values (k = 5, ry = 33.84)
+    const p4 = pr(t, [18.8, 22.4]);
+    const k = 1 + 4 * p4, rx = 18 * k, ry = 18 + 15.84 * p4;
+    box(B, [185, -132, 30, 564]);
+    B.style.opacity = pr(t, [18.4, 18.8]);
+    const bred = teach ? 'var(--t1204-tr)' : red;
+    const bpale = teach ? 'var(--t1204-tp)' : rgb(mix(PA, 0.8, PIV));
+    const bdark = teach ? 'var(--t1204-td)' : rgb(mix(DA, 0.6, PIV));
+    B.style.background = `radial-gradient(${rx}px ${ry}px at 15px 282px, ${bred} ${40 * k}px, ${bpale} 0 ${85.03 * k}px, ${bdark} 0 ${115.02 * k}px, ${bpale} 0)`;
+    // dashed outline of the red stop: an ellipse of 40k × 40k·ry/rx around (200, 150)
+    const ex = 40 * k, ey = 40 * k * ry / rx;
+    box(E, [200 - ex, 150 - ey, 2 * ex, 2 * ey]);
+    E.style.opacity = 0.9 * win(t, 18.6, 29.6);
+    // labels
+    L(1).style.opacity = win(t, 0.4, 5.8);
+    L(2).style.opacity = win(t, 6.4, 11.8);
+    L(7).style.opacity = win(t, 6.4, 11.8);
+    L(3).style.opacity = win(t, 12.6, 17.8);
+    L(4).style.opacity = win(t, 18.6, 23.8);
+    L(8).style.opacity = win(t, 18.6, 23.8);
+    L(5).style.opacity = win(t, 24.6, 29.8);
+    L(6).style.opacity = win(t, 24.6, 29.8);
+    let txt = '';
+    if (step === 0) txt = fr ? `rouge → ${num(s1)} · pâle → ${num(s2)} · sombre → ${num(s3)}` : `red → ${num(s1)} · pale → ${num(s2)} · dark → ${num(s3)}`;
+    else if (step === 1) txt = fr ? `dessous${c} ${rgb(under.map(Math.round))} → pâle ${pale} · sombre ${dark}` : `under${c} ${rgb(under.map(Math.round))} → pale ${pale} · dark ${dark}`;
+    else if (step === 2) txt = `body${c} ${num(bw)} × ${num(bh)} · (${num(bx)}${sep} ${num(by)}) · zoom ${num(z)}`;
+    else if (step === 3) txt = fr ? `rx ${num(rx)} · ry ${num(ry)} · rouge jusqu'à ±${num(ey)}` : `rx ${num(rx)} · ry ${num(ry)} · red up to ±${num(ey)}`;
+    else if (step === 4) txt = fr ? `barre${c} y = 75 → 225 · fente${c} x = 185 → 215` : `bar${c} y = 75 → 225 · slit${c} x = 185 → 215`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
