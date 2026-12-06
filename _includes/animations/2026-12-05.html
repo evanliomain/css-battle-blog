@@ -1,0 +1,138 @@
+<figure class="anim t1205" data-duration="30" data-scene="t1205" data-wide="-50 -40 500 380" data-off-label="-46 306" style="--bg:#3a2568">
+<style>
+.t1205{--t1205-d:#3a2568;--t1205-l:#9d92c8;--t1205-h:#1c7ed6;--t1205-b:#e64980;--t1205-o:#f59f00;--t1205-g:#2f9e44}
+.t1205 .t1205-html,.t1205 .t1205-body{position:absolute;background-repeat:space;background-position:0 50%}
+.t1205 .t1205-html{left:0;top:0;width:400px;height:300px}
+.t1205 .t1205-c{position:absolute;opacity:0}
+.t1205 .t1205-box{position:absolute;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1205 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1205 .t1205-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html prend la couleur lavande, puis une tuile sombre de 3 × 2 répétée en space : 133 × 150 tuiles couvrent tout le canevas ; le body reçoit le même fond, mais zoom:50 multiplie ses longueurs par 50 : marge de 10, tuile de 150 × 100 ; dans sa boîte de 380 × 280, il n'en tient que 2 par axe, collées aux bords, et les 80 px qui restent au milieu montrent sa couleur : la croix ; border-image avec une tranche de 4 et une largeur de 0,8 × 50 = 40 ne dessine que les 4 coins : 4 carrés lavande de 40 × 40{% else %}Animation: html gets the lavender color, then a dark 3 × 2 tile repeated with space: 133 × 150 tiles cover the whole canvas; the body gets the same background, but zoom:50 multiplies its lengths by 50: a 10px margin and a 150 × 100 tile; in its 380 × 280 box only 2 fit on each axis, against the edges, and the 80px left in the middle show its color: the cross; border-image with a slice of 4 and a width of 0.8 × 50 = 40 draws only the 4 corners: 4 lavender squares of 40 × 40{% endif %}">
+<div class="scene">
+<div class="t1205-html"></div>
+<div class="t1205-body"></div>
+<div class="t1205-c t1205-c1"></div>
+<div class="t1205-c t1205-c2"></div>
+<div class="t1205-c t1205-c3"></div>
+<div class="t1205-c t1205-c4"></div>
+<div class="t1205-box"></div>
+<span class="zlab t1205-l-a" style="left:16px;top:14px">{% if include.lang == "fr" %}html : #9d92c8{% else %}html: #9d92c8{% endif %}</span>
+<span class="zlab t1205-l-b" style="left:16px;top:14px"></span>
+<span class="zlab t1205-l-c" style="left:16px;top:14px"></span>
+<span class="zlab t1205-l-d" style="left:122px;top:128px">380 = 150 + 80 + 150</span>
+<span class="zlab t1205-l-e" style="left:122px;top:150px">280 = 100 + 80 + 100</span>
+<span class="zlab t1205-l-f" style="left:122px;top:128px">{% if include.lang == "fr" %}coins 40 × 40{% else %}corners 40 × 40{% endif %}</span>
+<span class="zlab t1205-l-g" style="left:122px;top:150px">{% if include.lang == "fr" %}tranche 4 &gt; 7,6 / 2{% else %}slice 4 &gt; 7.6 / 2{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1205-h)"></i>{% if include.lang == "fr" %}tuiles de html{% else %}html tiles{% endif %}</span><span><i style="--c:var(--t1205-b)"></i>{% if include.lang == "fr" %}tuiles du body{% else %}body tiles{% endif %}</span><span><i style="--c:var(--t1205-o)"></i>{% if include.lang == "fr" %}couleur du body{% else %}body color{% endif %}</span><span><i style="--c:var(--t1205-g)"></i>border-image</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 2" data-tone="2">*</span>{<span data-on="2 3 4">background:image(#3a2568)0/<span class="t1205-k t1205-k1">3</span>px <span class="t1205-k t1205-k2">2</span>px space</span><span data-on="1 4">#9d92c8</span>;<span data-on="3 5" data-tone="2">*</span>{<span data-on="3">zoom:<span class="t1205-k t1205-k3">50</span></span>;<span data-on="3">margin:.2</span>;<span data-on="5">border-image:image(#9d92c8)4/<span class="t1205-k t1205-k4">.8</span>px</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une couleur pour html"><h3>1. Une couleur pour <code>html</code></h3><p>Une seule règle <code>*</code>, qui touche <code>html</code> et le <code>body</code>. Sur <code>html</code>, le fond se termine par la couleur <code>#9d92c8</code>, un lavande. Le fond de <code>html</code> couvre tout le canevas.</p></div>
+<div class="cap" data-t="5" data-step="Une tuile de 3 × 2"><h3>2. Une tuile de 3 × 2, partout</h3><p>Par-dessus, <code>image(#3a2568)</code> : une image unie violet foncé, de 3 × 2. <code>space</code> pose autant de tuiles entières que possible et répartit le reste entre elles. 133 tuiles en largeur (399px) : le pixel restant se partage en 132 trous de 0,0076px, invisibles. 150 en hauteur, pile. Tout le canevas est sombre.</p></div>
+<div class="cap" data-t="10" data-step="body : zoom 50"><h3>3. <code>body</code> : <code>zoom:50</code></h3><p>Le <code>body</code> reçoit le même fond. Mais <code>zoom:50</code> multiplie toutes ses longueurs par 50 : sa marge de 0,2 devient 10, et sa tuile de 3 × 2 devient 150 × 100. Le mode quirks étire le <code>body</code> sur la hauteur : une boîte de 380 × 280 en (10, 10).</p></div>
+<div class="cap" data-t="15" data-step="Deux tuiles par axe"><h3>4. Deux tuiles par axe</h3><p>Dans 380 de large, il ne tient que 2 tuiles de 150 ; dans 280 de haut, 2 tuiles de 100. <code>space</code> les colle aux bords, et il reste 80px au milieu dans les deux sens. Là, on voit la couleur du <code>body</code>, le même lavande : c'est la croix, de 160 à 240 et de 110 à 190.</p></div>
+<div class="cap" data-t="20" data-step="Les coins : border-image"><h3>5. Les coins : <code>border-image</code></h3><p><code>image(#9d92c8)</code> sert d'image de bordure, sans <code>border</code> : la largeur <code>.8px</code> × 50 = 40 suffit. La tranche <code>4</code> se compte en px du <code>body</code>, qui fait 7,6 × 5,6 avant le zoom. 4 + 4 dépasse les deux côtés : les bords et le milieu sont vides, il ne reste que 4 carrés de 40 × 40, sur les tuiles sombres.</p></div>
+<div class="cap" data-t="25" data-step="Résultat" data-live="110 caractères · 100 % identique"><h3>6. Résultat : 110 caractères</h3><p>Un seul fond, à deux échelles. Sur <code>html</code>, la tuile pave le canevas ; sur le <code>body</code>, 50 fois plus grande, elle ne tient que 2 fois par axe et laisse voir la croix. La <code>border-image</code> ajoute les coins.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A color for html"><h3>1. A color for <code>html</code></h3><p>One rule, <code>*</code>, for <code>html</code> and the <code>body</code>. On <code>html</code>, the background ends with the color <code>#9d92c8</code>, a lavender. <code>html</code>'s background covers the whole canvas.</p></div>
+<div class="cap" data-t="5" data-step="A 3 × 2 tile"><h3>2. A 3 × 2 tile, everywhere</h3><p>On top, <code>image(#3a2568)</code>: a plain dark purple image, 3 × 2. <code>space</code> lays as many whole tiles as fit, and spreads what is left between them. 133 tiles across (399px): the extra pixel is split into 132 gaps of 0.0076px, invisible. 150 down, exactly. The whole canvas is dark.</p></div>
+<div class="cap" data-t="10" data-step="body: zoom 50"><h3>3. <code>body</code>: <code>zoom:50</code></h3><p>The <code>body</code> gets the same background. But <code>zoom:50</code> multiplies all its lengths by 50: its 0.2 margin becomes 10, and its 3 × 2 tile becomes 150 × 100. Quirks mode stretches the <code>body</code> to the full height: a 380 × 280 box at (10, 10).</p></div>
+<div class="cap" data-t="15" data-step="Two tiles per axis"><h3>4. Two tiles per axis</h3><p>Only 2 tiles of 150 fit in 380, and 2 tiles of 100 in 280. <code>space</code> puts them against the edges, and 80px are left in the middle both ways. There, the <code>body</code>'s color shows, the same lavender: that is the cross, from 160 to 240 and from 110 to 190.</p></div>
+<div class="cap" data-t="20" data-step="Corners: border-image"><h3>5. Corners: <code>border-image</code></h3><p><code>image(#9d92c8)</code> is the border image, with no <code>border</code>: the <code>.8px</code> width × 50 = 40 is enough. The slice <code>4</code> is counted in the <code>body</code>'s own px, and the box is 7.6 × 5.6 before the zoom. 4 + 4 is more than both sides: the edges and the middle are empty, only 4 squares of 40 × 40 are left, over the dark tiles.</p></div>
+<div class="cap" data-t="25" data-step="Result" data-live="110 characters · 100% match"><h3>6. Result: 110 characters</h3><p>One background, at two scales. On <code>html</code>, the tile covers the canvas; on the <code>body</code>, 50 times bigger, it fits only twice per axis and lets the cross show. The <code>border-image</code> adds the corners.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1205 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const HTML = $('.t1205-html'), BODY = $('.t1205-body'), BOX = $('.t1205-box');
+  const C = [1, 2, 3, 4].map((i) => $(`.t1205-c${i}`));
+  const K = (n) => $$(`.t1205-k${n}`);
+  const L = (k) => $(`.t1205-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300):
+  // html 400 × 300, tile 3 × 2 in space: 133 × 150 tiles, gaps 1/132 = 0.0076px across, 0 down; its color never shows
+  // body zoom 50: margin .2 → 10, box 380 × 280 at (10, 10) (7.6 × 5.6 in its own px), tile 150 × 100
+  // body tiles at x 10..159 and 240..389, y 10..109 and 190..289; cross = body color, x 160..239, y 110..189
+  // border-image slice 4 (more than half of 7.6 and of 5.6), width .8px × 50 = 40: 4 corner squares 40 × 40 only
+  const T = { t: [5.4, 8.6], z: [10.4, 13.6], c: [20.4, 23.2], fin: [25.2, 25.9] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.');
+  const c = fr ? ' :' : ':';
+  const tiles = (W, w) => Math.max(1, Math.floor(W / w + 1e-9));
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const fin = t >= T.fin[0];
+    const tc = teach && !fin;
+    const DARK = 'var(--t1205-d)', LAV = 'var(--t1205-l)';
+    const grad = (col) => `linear-gradient(${col},${col})`;
+    // 2. html's tile: 150 × 100 shrinking to 3 × 2
+    const gt = pr(t, T.t), tw = 150 - 147 * gt, th = 100 - 98 * gt;
+    Object.assign(HTML.style, {
+      backgroundColor: LAV,
+      backgroundImage: t >= T.t[0] - 0.4 ? grad(tc ? 'var(--t1205-h)' : DARK) : 'none',
+      backgroundSize: `${tw}px ${th}px`,
+      opacity: 1,
+    });
+    // 3. body: zoom 1 → 50, margin .2 × zoom, tile 3 × 2 × zoom
+    const gz = pr(t, T.z), z = 1 + 49 * gz, m = 0.2 * z;
+    box(BODY, m, m, 400 - 2 * m, 300 - 2 * m);
+    Object.assign(BODY.style, {
+      opacity: t >= T.z[0] - 0.3 ? 1 : 0,
+      backgroundColor: tc ? 'var(--t1205-o)' : LAV,
+      backgroundImage: grad(tc ? 'var(--t1205-b)' : DARK),
+      backgroundSize: `${3 * z}px ${2 * z}px`,
+    });
+    box(BOX, m, m, 400 - 2 * m, 300 - 2 * m);
+    BOX.style.opacity = win(t, T.z[0], 19.6);
+    // 5. border-image corners: width 0 → .8px × 50 = 40
+    const gc = pr(t, T.c), s = 40 * gc;
+    [[10, 10], [390 - s, 10], [10, 290 - s], [390 - s, 290 - s]].forEach(([x, y], i) => {
+      box(C[i], x, y, s, s);
+      Object.assign(C[i].style, { opacity: t >= T.c[0] ? 1 : 0, background: tc ? 'var(--t1205-g)' : LAV });
+    });
+    // digits in the code
+    // digits: the real values, except while their own step animates them
+    const pre = (a) => t < a;
+    K(1).forEach((k) => (k.textContent = String(pre(T.t[0] - 0.4) ? 3 : Math.round(tw))));
+    K(2).forEach((k) => (k.textContent = String(pre(T.t[0] - 0.4) ? 2 : Math.round(th))));
+    K(3).forEach((k) => (k.textContent = String(pre(T.z[0] - 0.3) ? 50 : Math.round(z))));
+    K(4).forEach((k) => (k.textContent = `.${pre(T.c[0]) ? 8 : Math.round(8 * gc)}`));
+    const nx = tiles(400, tw), ny = tiles(300, th);
+    L('b').textContent = `${fr ? 'tuile' : 'tile'} ${num(tw, 0)} × ${num(th, 0)} · ${nx} × ${ny}`;
+    L('c').textContent = `zoom ${num(z, 0)} · margin ${num(m, 1)} · ${fr ? 'tuile' : 'tile'} ${num(3 * z, 0)} × ${num(2 * z, 0)}`;
+    L('a').style.opacity = win(t, 0.3, T.t[0] - 0.3);
+    L('b').style.opacity = win(t, T.t[0], T.z[0] - 0.3);
+    L('c').style.opacity = win(t, T.z[0], 15 - 0.3);
+    L('d').style.opacity = win(t, 15.2, 20 - 0.3);
+    L('e').style.opacity = win(t, 15.6, 20 - 0.3);
+    L('f').style.opacity = win(t, 20.2, T.fin[0]);
+    L('g').style.opacity = win(t, 20.6, T.fin[0]);
+    let txt = '';
+    if (step === 1) txt = `html${c} #9d92c8`;
+    else if (step === 2) txt = `html${c} ${nx} × ${ny} ${fr ? 'tuiles de' : 'tiles of'} ${num(tw, 0)} × ${num(th, 0)}`;
+    else if (step === 3) txt = `body${c} zoom ${num(z, 0)} · margin 0${fr ? ',' : '.'}2 × ${num(z, 0)} = ${num(m, 1)} · ${fr ? 'tuile' : 'tile'} ${num(3 * z, 0)} × ${num(2 * z, 0)}`;
+    else if (step === 4) txt = `body${c} 2 × 2 ${fr ? 'tuiles' : 'tiles'} · 80px ${fr ? 'au milieu' : 'in the middle'}`;
+    else if (step === 5) txt = `border-image${c} 0${fr ? ',' : '.'}${Math.round(8 * gc)} × 50 = ${num(s, 0)}`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
