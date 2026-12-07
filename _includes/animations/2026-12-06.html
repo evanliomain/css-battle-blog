@@ -1,0 +1,144 @@
+<figure class="anim t1206" data-duration="30" data-scene="t1206" data-wide="-50 -40 500 380" data-off-label="-46 306" style="--bg:#394257">
+<style>
+.t1206{--t1206-bg:#394257;--t1206-g:#668884;--t1206-r:#eed9d9;--t1206-h:#1c7ed6;--t1206-b:#e64980;--t1206-p:#f59f00}
+.t1206 .t1206-bar{position:absolute;opacity:0}
+.t1206 .t1206-box{position:absolute;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1206 .t1206-line{position:absolute;height:0;border-top:2px dashed #fff;opacity:0;pointer-events:none}
+.t1206 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1206 .t1206-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : la même marge de 100 en haut et en bas, 60 sur les côtés, sur html, body et p donne trois boîtes de 280, 160 et 40 de large ; body et p sont vides, leurs marges se replient en une seule de 100 : html fait 100 de haut, body et p sont à y = 200 avec une hauteur nulle ; border-image avec des largeurs 0 5ch peint une barre de 40 de chaque côté, seulement sur html ; l'outset 5ch 0 allonge chaque barre de 40 en haut et en bas : barres de html de 60 à 240, barres du body et du p de 160 à 240 ; la variable --a est verte partout, sauf sur le body, qui reçoit le rose par +*{% else %}Animation: the same margin, 100 at the top and bottom and 60 on the sides, on html, body and p gives three boxes 280, 160 and 40 wide; body and p are empty, so their margins collapse into one margin of 100: html is 100 high, body and p sit at y = 200 with zero height; border-image with widths 0 5ch paints a 40px bar on each side, only on html; the outset 5ch 0 makes each bar 40 longer at the top and the bottom: html's bars from 60 to 240, the body's and the p's from 160 to 240; the variable --a is green everywhere, except on the body, which gets the pink through +*{% endif %}">
+<div class="scene">
+<div class="t1206-bar t1206-hl"></div>
+<div class="t1206-bar t1206-hr"></div>
+<div class="t1206-bar t1206-bl"></div>
+<div class="t1206-bar t1206-br"></div>
+<div class="t1206-bar t1206-pl"></div>
+<div class="t1206-bar t1206-pr"></div>
+<div class="t1206-box t1206-xh"></div>
+<div class="t1206-line t1206-xb"></div>
+<div class="t1206-line t1206-xp"></div>
+<span class="zlab t1206-l-a" style="left:64px;top:76px">html · 280</span>
+<span class="zlab t1206-l-b" style="left:124px;top:208px">body · 160</span>
+<span class="zlab t1206-l-c" style="left:160px;top:232px">p · 40</span>
+<span class="zlab t1206-l-d" style="left:104px;top:140px"></span>
+<span class="zlab t1206-l-e" style="left:104px;top:140px">{% if include.lang == "fr" %}largeurs 0 5ch : côtés de 40{% else %}widths 0 5ch: 40px sides{% endif %}</span>
+<span class="zlab t1206-l-f" style="left:104px;top:120px"></span>
+<span class="zlab t1206-l-g" style="left:150px;top:256px">{% if include.lang == "fr" %}p : 40 + 40 &gt; 40 → 20 + 20{% else %}p: 40 + 40 &gt; 40 → 20 + 20{% endif %}</span>
+<span class="zlab t1206-l-h" style="left:104px;top:120px">{% if include.lang == "fr" %}+* = body : --a rose{% else %}+* = body: pink --a{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1206-h)"></i>html</span><span><i style="--c:var(--t1206-b)"></i>body</span><span><i style="--c:var(--t1206-p)"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 2">&lt;p></span>&lt;style>*{<span data-on="1 2">margin:100 60</span>;<span data-on="5">--a:#668884</span>;background:#394257;<span data-on="5" data-tone="2">+*{--a:#EED9D9}</span><span data-on="3">border-image:1/0 <span class="t1206-k t1206-k1">5</span>ch</span><span data-on="4">/<span class="t1206-k t1206-k2">5</span>ch 0</span> <span data-on="3 5">image(var(--a</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois boîtes, une marge"><h3>1. Trois boîtes, une seule marge</h3><p>Le <code>&lt;p></code> ajoute un troisième élément dans le <code>body</code>. La règle <code>*</code> donne à <code>html</code>, au <code>body</code> et au <code>&lt;p></code> la même marge : 100 en haut et en bas, 60 sur les côtés (sans unité, permis en mode quirks). Chaque boîte perd 120 en largeur : 280, puis 160, puis 40, toutes centrées.</p></div>
+<div class="cap" data-t="5" data-step="Des boîtes vides"><h3>2. Des boîtes vides</h3><p>Le <code>&lt;style></code>, dans le <code>&lt;p></code>, n'est pas affiché : le <code>body</code> et le <code>&lt;p></code> sont vides, d'une hauteur nulle. Leurs marges haute et basse se replient en une seule de 100. <code>html</code> fait donc 100 de haut (de 100 à 200), et le <code>body</code> et le <code>&lt;p></code> sont posés à y = 200.</p></div>
+<div class="cap" data-t="10" data-step="Deux côtés seulement"><h3>3. <code>border-image</code> : deux côtés seulement</h3><p><code>image(var(--a))</code> est une image unie. Les largeurs <code>0 5ch</code> mettent 0 en haut et en bas, 40px à gauche et à droite (<code>5ch</code> = 5 × 8px). Il n'y a pas de <code>border</code> : rien ne bouge dans la mise en page. Sur <code>html</code>, deux barres de 40 × 100. Sur le <code>body</code> et le <code>&lt;p></code>, hauts de 0, rien.</p></div>
+<div class="cap" data-t="15" data-step="L'outset"><h3>4. L'outset : 40 de plus en haut et en bas</h3><p><code>/5ch 0</code> est l'outset : la zone de la <code>border-image</code> dépasse de 40 en haut et en bas. Les barres de <code>html</code> vont de 60 à 240. Celles du <code>body</code> et du <code>&lt;p></code> passent de 0 à 80 de haut : de 160 à 240. Sur le <code>&lt;p></code>, large de 40, les deux côtés de 40 sont réduits à 20 : une seule barre de 40.</p></div>
+<div class="cap" data-t="20" data-step="Les couleurs"><h3>5. Une variable pour la couleur</h3><p><code>*</code> pose <code>--a:#668884</code>, un vert, sur chaque élément. La règle imbriquée <code>+*</code> veut dire <code>* + *</code> : un élément qui suit un frère. Seul le <code>body</code> est dans ce cas (il suit le <code>head</code>), et il reçoit le rose <code>#EED9D9</code>. Le <code>&lt;p></code> reprend le vert par <code>*</code>.</p></div>
+<div class="cap" data-t="25" data-step="Résultat" data-live="112 caractères · 100 % identique"><h3>6. Résultat : 112 caractères</h3><p>Trois boîtes emboîtées, une marge, une <code>border-image</code>. Chaque boîte donne une paire de barres, et l'outset leur donne la hauteur qu'elles n'ont pas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three boxes, one margin"><h3>1. Three boxes, one margin</h3><p>The <code>&lt;p></code> adds a third element inside the <code>body</code>. The <code>*</code> rule gives <code>html</code>, the <code>body</code> and the <code>&lt;p></code> the same margin: 100 at the top and bottom, 60 on the sides (no unit, fine in quirks mode). Each box loses 120 in width: 280, then 160, then 40, all centered.</p></div>
+<div class="cap" data-t="5" data-step="Empty boxes"><h3>2. Empty boxes</h3><p>The <code>&lt;style></code>, inside the <code>&lt;p></code>, is not displayed: the <code>body</code> and the <code>&lt;p></code> are empty, with zero height. Their top and bottom margins collapse into one margin of 100. So <code>html</code> is 100 high (from 100 to 200), and the <code>body</code> and the <code>&lt;p></code> sit at y = 200.</p></div>
+<div class="cap" data-t="10" data-step="Two sides only"><h3>3. <code>border-image</code>: two sides only</h3><p><code>image(var(--a))</code> is a plain color image. The widths <code>0 5ch</code> are 0 at the top and bottom, 40px on the left and right (<code>5ch</code> = 5 × 8px). There is no <code>border</code>: nothing moves in the layout. On <code>html</code>, two bars of 40 × 100. On the <code>body</code> and the <code>&lt;p></code>, 0 high, nothing.</p></div>
+<div class="cap" data-t="15" data-step="The outset"><h3>4. The outset: 40 more at the top and bottom</h3><p><code>/5ch 0</code> is the outset: the <code>border-image</code> area goes 40 past the box at the top and bottom. <code>html</code>'s bars go from 60 to 240. The <code>body</code>'s and the <code>&lt;p></code>'s go from 0 to 80 high: from 160 to 240. On the 40px-wide <code>&lt;p></code>, the two 40px sides are scaled down to 20: one bar of 40.</p></div>
+<div class="cap" data-t="20" data-step="Colors"><h3>5. A variable for the color</h3><p><code>*</code> sets <code>--a:#668884</code>, a green, on every element. The nested rule <code>+*</code> means <code>* + *</code>: an element that comes after a sibling. Only the <code>body</code> does (it comes after the <code>head</code>), and it gets the pink <code>#EED9D9</code>. The <code>&lt;p></code> gets the green again from <code>*</code>.</p></div>
+<div class="cap" data-t="25" data-step="Result" data-live="112 characters · 100% match"><h3>6. Result: 112 characters</h3><p>Three nested boxes, one margin, one <code>border-image</code>. Each box gives a pair of bars, and the outset gives them the height the boxes do not have.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1206 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const B = (k) => $(`.t1206-${k}`);
+  const K = (n) => $$(`.t1206-k${n}`);
+  const L = (k) => $(`.t1206-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300), margin:100 60 on every element:
+  // html x 60..340, y 100..200 (100 high: the collapsed 100 margin of the empty body and p)
+  // body x 120..280, p x 180..220, both at y 200 with zero height
+  // border-image widths 0 40px (5ch = 40 in Times 16px), outset 40px 0:
+  // html bars x 60..100 and 300..340, y 60..240; body bars x 120..160 and 240..280, y 160..240
+  // p: 40 + 40 > 40, widths scaled by 0.5: bars x 180..200 and 200..220, y 160..240
+  // --a #668884 everywhere, #EED9D9 on the body only (+* = * + *)
+  const T = { drop: [5.6, 8.6], w: [10.4, 13.4], o: [15.4, 18.4], col: [21.2, 22.6], fin: [25.2, 25.9] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v) => String(Math.round(v));
+  const c = fr ? '\u00a0:' : ':';
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  const mix = (a, b, k) => `color-mix(in srgb, ${b} ${Math.round(k * 100)}%, ${a})`;
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const fin = t >= T.fin[0];
+    const G = 'var(--t1206-g)', R = 'var(--t1206-r)';
+    // 1-2. boxes: the empty body and p drop from y 100 to 200, html grows from 0 to 100 high
+    const gd = pr(t, T.drop), yb = 100 + 100 * gd;
+    const showBox = win(t, 0.3, 19.6);
+    box(B('xh'), 60, 100, 280, Math.max(3, 100 * gd));
+    B('xh').style.opacity = showBox;
+    box(B('xb'), 120, yb - 1, 160, 0);
+    box(B('xp'), 180, yb + 1, 40, 0);
+    B('xb').style.opacity = Math.min(showBox, pr(t, [1.2, 1.8]));
+    B('xp').style.opacity = Math.min(showBox, pr(t, [2.2, 2.8]));
+    // 3. side widths 0 → 40 (html only shows them)
+    const gw = pr(t, T.w), w = 40 * gw;
+    // 4. outset 0 → 40
+    const go = pr(t, T.o), o = 40 * go;
+    // colors: teaching colors per element until step 5, then green, then the body's pink
+    const gc = pr(t, T.col);
+    const tcol = (el) => (teach && t < 20 ? `var(--t1206-${el})` : null);
+    const colH = tcol('h') || G, colP = tcol('p') || G;
+    const colB = tcol('b') || (t < 20 ? G : mix(G, R, gc));
+    const show = t >= T.w[0] - 0.2 ? 1 : 0;
+    // html bars: x 60..60+w and 340-w..340, y 100-o..200+o
+    box(B('hl'), 60, 100 - o, w, 100 + 2 * o);
+    box(B('hr'), 340 - w, 100 - o, w, 100 + 2 * o);
+    // body and p: zero height, so only the outset gives them a height
+    box(B('bl'), 120, 200 - o, w, 2 * o);
+    box(B('br'), 280 - w, 200 - o, w, 2 * o);
+    const wp = w / 2; // 40 + 40 > 40: both sides scaled by 0.5
+    box(B('pl'), 180, 200 - o, wp, 2 * o);
+    box(B('pr'), 220 - wp, 200 - o, wp, 2 * o);
+    [['hl', colH], ['hr', colH], ['bl', colB], ['br', colB], ['pl', colP], ['pr', colP]].forEach(([k, col]) => {
+      Object.assign(B(k).style, { opacity: show, background: col });
+    });
+    // digits in the code: the real values, except while their own step animates them
+    K(1).forEach((k) => (k.textContent = t < T.w[0] - 0.2 ? '5' : num(5 * gw)));
+    K(2).forEach((k) => (k.textContent = t < T.o[0] - 0.2 ? '5' : num(5 * go)));
+    // labels
+    L('a').style.opacity = win(t, 0.6, 9.6);
+    L('b').style.opacity = win(t, 1.4, 9.6);
+    L('c').style.opacity = win(t, 2.4, 9.6);
+    L('b').style.top = `${yb + 8}px`;
+    L('c').style.top = `${yb + 32}px`;
+    L('d').textContent = fr ? `marges repliées : y = ${num(yb)}` : `collapsed margins: y = ${num(yb)}`;
+    L('d').style.opacity = win(t, T.drop[0], 9.8);
+    L('e').style.opacity = win(t, T.w[0], 14.8);
+    L('f').textContent = `outset ${num(o)}px`;
+    L('f').style.opacity = win(t, T.o[0], 19.8);
+    L('g').style.opacity = win(t, 16.8, 19.8);
+    L('h').style.opacity = win(t, 20.6, T.fin[0]);
+    let txt = '';
+    if (step === 1) txt = `html 280 · body 160 · p 40`;
+    else if (step === 2) txt = `html${c} 100 → ${num(100 + 100 * gd)} · body, p${c} y = ${num(yb)}, ${fr ? 'hauteur' : 'height'} 0`;
+    else if (step === 3) txt = `${fr ? 'côtés' : 'sides'} ${num(w)}px · html${c} ${num(w)} × 100`;
+    else if (step === 4) txt = `outset ${num(o)} · html${c} ${num(100 - o)}..${num(200 + o)} · body, p${c} ${num(200 - o)}..${num(200 + o)}`;
+    else if (step === 5) txt = `--a${c} html, p #668884 · body #EED9D9`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
