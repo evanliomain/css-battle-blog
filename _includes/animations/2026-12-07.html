@@ -1,0 +1,113 @@
+<figure class="anim t1207" data-duration="25" data-scene="t1207" data-wide="-10 -365 420 680" data-off-label="14 -60" style="--bg:#ed6a9d">
+<style>
+.t1207{--t1207-ink:#605ba5;--t1207-h:#1c7ed6;--t1207-b:#e64980;--t1207-p:#f59f00}
+.t1207 .t1207-ol{position:absolute;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1207 .t1207-pb{position:absolute;box-sizing:border-box;background:#ed6a9d;border:0 solid transparent;opacity:0}
+.t1207 .t1207-img{position:absolute;left:0;top:0;width:400px;height:300px;opacity:0;image-rendering:auto}
+.t1207 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : dans mon Chrome, les marges en pourcentage placent html, body et deux paragraphes vides au-dessus du canevas ; zoom:20 fait passer la bordure par défaut de 3 à 60 ; une bordure pointillée violette en haut et en bas, transparente sur les côtés, dessine des demi-disques aux coins ; sur le site, le résultat est la cible : quatre demi-disques violets sur fond rose.{% else %}Animation: in my Chrome, the percentage margins place html, the body and two empty paragraphs above the canvas; zoom:20 turns the default 3px border into 60px; a dotted border, purple at the top and bottom and transparent on the sides, draws half-discs at the corners; on the site, the result is the target: four purple half-discs on pink.{% endif %}">
+<div class="scene">
+<div class="t1207-ol t1207-xh"></div>
+<div class="t1207-ol t1207-xb"></div>
+<div class="t1207-pb t1207-p1"></div>
+<div class="t1207-pb t1207-p2"></div>
+<img class="t1207-img" src="{{ '/assets/targets/2026-12-07.png' | relative_url }}" alt="">
+<span class="zlab t1207-l-a" style="left:64px;top:-196px">html{% if include.lang == "fr" %} : −51 % × 400 = −204{% else %}: −51% × 400 = −204{% endif %}</span>
+<span class="zlab t1207-l-b" style="left:108px;top:-340px">body{% if include.lang == "fr" %} : −51 % × 280 = −143 → y −347{% else %}: −51% × 280 = −143 → y −347{% endif %}</span>
+<span class="zlab t1207-l-c" style="left:136px;top:-286px">p{% if include.lang == "fr" %} : 15 % × 196 = 29,4 → x 131{% else %}: 15% × 196 = 29.4 → x 131{% endif %}</span>
+<span class="zlab t1207-l-d" style="left:136px;top:-340px">{% if include.lang == "fr" %}3px × 20 = 60px de bordure{% else %}3px × 20 = 60px border{% endif %}</span>
+<span class="zlab t1207-l-e" style="left:20px;top:-356px">{% if include.lang == "fr" %}haut et bas violets, côtés transparents{% else %}purple top and bottom, transparent sides{% endif %}</span>
+<span class="zlab t1207-l-f" style="left:96px;top:140px">{% if include.lang == "fr" %}ici, le canevas reste vide{% else %}here, the canvas stays empty{% endif %}</span>
+<span class="zlab t1207-l-g" style="left:96px;top:-90px">{% if include.lang == "fr" %}mon Chrome : p à y −347 et −209{% else %}my Chrome: p at y −347 and −209{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1207-h)"></i>html</span><span><i style="--c:var(--t1207-b)"></i>body</span><span><i style="--c:var(--t1207-p)"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 2 3 4 5">&lt;p> &lt;p> &lt;style></span>*{<span data-on="1">background:#ed6a9d</span><span data-on="1">;margin:-51%15%5.9</span>;p{<span data-on="2 3" data-tone="2">border:dotted</span><span data-on="3">;border-color:605ba5#0000</span><span data-on="2">;zoom:20</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges en %"><h3>1. Une marge en pourcentage, trois fois</h3><p>La règle <code>*</code> touche <code>html</code>, le <code>body</code> et les deux <code>&lt;p></code>. Une marge en <code>%</code> se calcule sur la largeur du parent : <code>html</code> a −51 % de 400, soit −204, en haut. Le <code>body</code> a −51 % de 280, soit −143. Sur les côtés, 15 % de 400 donne 60 et 15 % de 280 donne 42. Dans mon Chrome, le <code>body</code> commence à y = −347 et les deux <code>&lt;p></code> à x = 131, larges de 137.</p></div>
+<div class="cap" data-t="5" data-step="Zoom 20"><h3>2. <code>zoom:20</code> grossit la bordure</h3><p>La bordure par défaut, <code>medium</code>, fait 3px. Avec <code>zoom:20</code>, elle fait 3 × 20 = 60px. Chaque <code>&lt;p></code> est vide : sa hauteur, 120, est celle de ses deux bordures. Il n'y a pas d'unité à écrire, ni de <code>border-width</code>.</p></div>
+<div class="cap" data-t="10" data-step="Pointillés"><h3>3. Des pointillés violets en haut et en bas</h3><p><code>dotted</code> dessine des points ronds de la largeur de la bordure : 60px. <code>border-color:605ba5#0000</code> donne le violet au haut et au bas, et le transparent aux côtés. Quand un côté violet rencontre un côté transparent, la jonction est coupée à 45° : le point du coin devient un demi-disque. Chaque <code>&lt;p></code> en dessine quatre.</p></div>
+<div class="cap" data-t="15" data-step="Dans mon Chrome"><h3>4. Ce que donne mon Chrome</h3><p>Chez moi, les deux <code>&lt;p></code> restent au-dessus du canevas, à y = −347 et −209 : il reste vide. Je n'ai pas trouvé pourquoi le site les place au bon endroit.</p></div>
+<div class="cap" data-t="20" data-step="Sur le site" data-live="102 caractères · 100 % identique"><h3>5. Sur le site : 102 caractères</h3><p>Le site annonce un résultat à 100 %. La cible, ci-dessus, est ce qu'il compare : quatre demi-disques violets, de x = 136 à 263 et de y = 88 à 215, sur le rose.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Margins in %"><h3>1. A percentage margin, three times</h3><p>The <code>*</code> rule hits <code>html</code>, the <code>body</code> and both <code>&lt;p></code>. A <code>%</code> margin is computed on the parent's width: <code>html</code> gets −51% of 400, which is −204, at the top. The <code>body</code> gets −51% of 280, which is −143. On the sides, 15% of 400 is 60 and 15% of 280 is 42. In my Chrome, the <code>body</code> starts at y = −347 and the two <code>&lt;p></code> at x = 131, 137 wide.</p></div>
+<div class="cap" data-t="5" data-step="Zoom 20"><h3>2. <code>zoom:20</code> grows the border</h3><p>The default border, <code>medium</code>, is 3px. With <code>zoom:20</code>, it is 3 × 20 = 60px. Each <code>&lt;p></code> is empty: its height, 120, is its two borders. No unit to write, no <code>border-width</code>.</p></div>
+<div class="cap" data-t="10" data-step="Dots"><h3>3. Purple dots at the top and bottom</h3><p><code>dotted</code> draws round dots as wide as the border: 60px. <code>border-color:605ba5#0000</code> makes the top and bottom purple and the sides transparent. Where a purple side meets a transparent one, the join is cut at 45°: the dot in the corner becomes a half-disc. Each <code>&lt;p></code> draws four.</p></div>
+<div class="cap" data-t="15" data-step="In my Chrome"><h3>4. What my Chrome shows</h3><p>On my machine, both <code>&lt;p></code> stay above the canvas, at y = −347 and −209: it stays empty. I have not found why the site puts them in the right place.</p></div>
+<div class="cap" data-t="20" data-step="On the site" data-live="102 characters · 100% match"><h3>5. On the site: 102 characters</h3><p>The site reports a 100% match. The target, above, is what it compares: four purple half-discs, from x = 136 to 263 and y = 88 to 215, on pink.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1207 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const B = (k) => $(`.t1207-${k}`);
+  const L = (k) => $(`.t1207-l-${k}`);
+  // measured in Chrome 158 (quirks mode, iframe 400 × 300) with the official code:
+  // html x 60..340, y -204..294 (margin -51% 15% 5.9: -51% of 400 = -204, 15% of 400 = 60)
+  // body x 102..298, y -346.8 (-51% of 280, 15% of 280 = 42), 196 wide
+  // p x 131.39..268.61, 137.22 wide (15% of 196 = 29.4), 120 high (border 3px × 20 = 60 top and bottom)
+  // first p at y -346.8, second at y -208.75: the whole drawing is above the canvas
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const c = fr ? ' :' : ':';
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const ol = (el, col) => (el.style.borderColor = teach ? col : '#fff');
+    // 1. the three outlines (html, body) and both p
+    const o1 = win(t, 0.3, 14.6);
+    box(B('xh'), 60, -204, 280, 498.11);
+    box(B('xb'), 102, -346.8, 196, 522.9);
+    ol(B('xh'), 'var(--t1207-h)');
+    ol(B('xb'), 'var(--t1207-b)');
+    B('xh').style.opacity = o1;
+    B('xb').style.opacity = o1;
+    // 2. the p: border 0 → 60px (solid, neutral), 3. dotted purple top and bottom
+    const g = pr(t, [5.4, 9.2]);
+    const bw = 60 * g;
+    const dots = pr(t, [10.4, 11.6]);
+    const gone = pr(t, [20.2, 21.4]);
+    [['p1', -346.8], ['p2', -208.75]].forEach(([k, y]) => {
+      const el = B(k);
+      box(el, 131.39, y, 137.22, 120);
+      el.style.borderWidth = `${bw}px`;
+      el.style.borderStyle = dots > 0.5 ? 'dotted' : 'solid';
+      if (dots > 0.5) el.style.borderColor = '#605ba5 transparent';
+      else el.style.borderColor = teach ? 'rgb(245 159 0 / .55)' : 'rgb(255 255 255 / .45)';
+      el.style.opacity = t < 0.3 ? 0 : (1 - gone) * pr(t, [0.3, 0.9]);
+    });
+    // 5. the target
+    B('img').style.opacity = pr(t, [20.4, 22.4]);
+    // labels
+    L('a').style.opacity = win(t, 0.6, 5.2);
+    L('b').style.opacity = win(t, 1.6, 5.2);
+    L('c').style.opacity = win(t, 2.6, 5.2);
+    L('d').style.opacity = win(t, 5.6, 9.8);
+    L('e').style.opacity = win(t, 10.6, 14.8);
+    L('f').style.opacity = win(t, 15.4, 19.8);
+    L('g').style.opacity = win(t, 15.4, 19.8);
+    let txt = '';
+    if (step === 1) txt = `html${c} y −204 · body${c} y −347 · p${c} x 131, 137 ${fr ? 'de large' : 'wide'}`;
+    else if (step === 2) txt = `${fr ? 'bordure' : 'border'} ${Math.round(bw / 20)} × 20 = ${Math.round(bw)}px`;
+    else if (step === 3) txt = `dotted 60px · border-color 605ba5 ${fr ? 'transparent' : 'transparent'}`;
+    else if (step === 4) txt = `p${c} y −347, −209`;
+    else txt = $$('.caps .cap')[4].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
