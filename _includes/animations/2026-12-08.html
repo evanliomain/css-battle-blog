@@ -1,0 +1,161 @@
+<figure class="anim t1208" data-duration="35" data-scene="t1208" data-wide="-50 -40 500 380" data-off-label="-46 306" style="--bg:#ffffff">
+<style>
+.t1208{--t1208-t:#6dbab7;--t1208-v:#6159c6;--t1208-h:#1c7ed6;--t1208-b:#e64980;--t1208-s:#f59f00}
+.t1208 .t1208-bar{position:absolute;opacity:0}
+.t1208 .t1208-box{position:absolute;box-sizing:border-box;border:1.5px dashed #555;opacity:0;pointer-events:none}
+.t1208 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1208 .t1208-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : en mode quirks, html remplit le cadre de 400 × 300 et le body, avec ses marges de 125 et 160, fait 80 × 50 au centre ; une border-image unie sans fill peint un cadre vert d'eau sur html, 34 % de la hauteur en haut et en bas, 5ch = 40 sur les côtés ; la même règle peint le body ; font:0 met le ch du body à 0, il ne reste que deux barres de 17 ; un outset de 5q agrandit les deux zones de 4,72 et recale les bandes à 100 et 200 et les barres à 120..140 et 160..180 ; deux ombres violettes du body à ±116q dessinent les deux rectangles.{% else %}Animation: in quirks mode, html fills the 400 × 300 frame and the body, with its 125 and 160 margins, is 80 × 50 in the middle; a plain border-image with no fill paints a teal frame on html, 34% of the height at the top and bottom, 5ch = 40 on the sides; the same rule paints the body; font:0 sets the body's ch to 0, leaving two 17px bars; a 5q outset grows both areas by 4.72 and moves the bands to 100 and 200 and the bars to 120..140 and 160..180; two purple shadows of the body at ±116q draw the two rectangles.{% endif %}">
+<div class="scene">
+<div class="t1208-bar t1208-hT"></div>
+<div class="t1208-bar t1208-hB"></div>
+<div class="t1208-bar t1208-hL"></div>
+<div class="t1208-bar t1208-hR"></div>
+<div class="t1208-bar t1208-sL"></div>
+<div class="t1208-bar t1208-sR"></div>
+<div class="t1208-bar t1208-bT"></div>
+<div class="t1208-bar t1208-bB"></div>
+<div class="t1208-bar t1208-bL"></div>
+<div class="t1208-bar t1208-bR"></div>
+<div class="t1208-box t1208-xh"></div>
+<div class="t1208-box t1208-xb"></div>
+<div class="t1208-box t1208-xa"></div>
+<span class="zlab t1208-l-a" style="left:150px;top:30px">html · 400 × 300</span>
+<span class="zlab t1208-l-b" style="left:150px;top:184px">body · 80 × 50</span>
+<span class="zlab t1208-l-c" style="left:130px;top:40px">{% if include.lang == "fr" %}34 % × 300 = 102{% else %}34% × 300 = 102{% endif %}</span>
+<span class="zlab t1208-l-d" style="left:44px;top:212px">5ch = 5 × 8 = 40</span>
+<span class="zlab t1208-l-e" style="left:60px;top:184px">{% if include.lang == "fr" %}body : 34 % × 50 = 17 · 5ch = 40{% else %}body: 34% × 50 = 17 · 5ch = 40{% endif %}</span>
+<span class="zlab t1208-l-f" style="left:80px;top:184px">{% if include.lang == "fr" %}font:0 → 5ch = 0 sur le body{% else %}font:0 → 5ch = 0 on the body{% endif %}</span>
+<span class="zlab t1208-l-g" style="left:150px;top:40px"></span>
+<span class="zlab t1208-l-h" style="left:30px;top:212px">{% if include.lang == "fr" %}bords posés sur des pixels entiers{% else %}edges drawn on whole pixels{% endif %}</span>
+<span class="zlab t1208-l-i" style="left:150px;top:184px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1208-h)"></i>html</span><span><i style="--c:var(--t1208-b)"></i>body</span><span><i style="--c:var(--t1208-s)"></i>box-shadow</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2 3">border-image:image(#6DBAB7)1/<span class="t1208-k t1208-k1">34</span>%<span class="t1208-k t1208-k2">5</span>ch</span><span data-on="5">/<span class="t1208-k t1208-k3">5</span>q 0</span>;*{<span data-on="6" data-tone="2">color:6159C6</span>;<span data-on="1">margin:125 160</span>;<span data-on="6">box-shadow:<span class="t1208-k t1208-k4">116</span>q 0,-<span class="t1208-k t1208-k4">116</span>q 0</span>;<span data-on="4">font:0'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes : <code>html</code> et le <code>body</code></h3><p>Le premier <code>*</code> touche tous les éléments. Le <code>*</code> imbriqué veut dire <code>* *</code> : un élément dans un autre, donc pas <code>html</code>. Seul le <code>body</code> reçoit la marge (le <code>head</code> n'est pas affiché). En mode quirks, <code>html</code> remplit le cadre de 400 × 300, et le <code>body</code> remplit <code>html</code> moins ses marges : 80 × 50, de x = 160 à 240 et de y = 125 à 175.</p></div>
+<div class="cap" data-t="5" data-step="Le cadre de html"><h3>2. Une <code>border-image</code> unie sur <code>html</code></h3><p><code>image(#6DBAB7)</code> est une image d'une seule couleur. La tranche <code>1</code> est sans <code>fill</code> : seuls les bords sont peints, le centre reste vide. Il n'y a pas de <code>border</code>, et pourtant mon Chrome les peint. Les largeurs : <code>34%</code> de la hauteur en haut et en bas (102), <code>5ch</code> sur les côtés (40 avec la police par défaut, Times 16px). Il reste une fenêtre blanche de 40 à 360 et de 102 à 198.</p></div>
+<div class="cap" data-t="10" data-step="Le même sur le body"><h3>3. La même règle peint le <code>body</code></h3><p><code>border-image</code> est dans le premier <code>*</code> : le <code>body</code> l'a aussi. Ses 34 % se calculent sur sa propre hauteur : 34 % de 50 = 17, deux barres de 125 à 142 et de 158 à 175. Mais ses côtés font 40 aussi : avec 80 de large, le <code>body</code> devient un bloc vert d'eau.</p></div>
+<div class="cap" data-t="15" data-step="font:0"><h3>4. <code>font:0'</code> efface les côtés du <code>body</code></h3><p><code>ch</code> dépend de la police. La règle imbriquée met <code>font:0</code> sur le <code>body</code> : <code>5ch</code> y vaut 0, et les côtés disparaissent. <code>html</code> n'est pas touché et garde ses 40. Il reste deux barres de 17 dans le <code>body</code>.</p></div>
+<div class="cap" data-t="20" data-step="L'outset"><h3>5. Un outset de 5q recale tout</h3><p><code>/5q 0</code> agrandit la zone de la <code>border-image</code> de 4,72px en haut et en bas (1q = 0,945px). Les 34 % se calculent sur la zone agrandie. <code>html</code> : 309,45 de haut, la bande haute finit à 100,49. <code>body</code> : 59,45 de haut, barres de 120,28 à 140,49 et de 159,51 à 179,72. Mon Chrome pose ces bords sur des pixels entiers : 100 et 200, puis 120..140 et 160..180.</p></div>
+<div class="cap" data-t="25" data-step="Les ombres"><h3>6. Deux ombres pour les violets</h3><p><code>color:6159C6</code>, sans <code>#</code> (mode quirks), change la couleur du texte du <code>body</code>. Une ombre sans couleur la reprend. <code>116q</code> = 109,6px : deux copies de 80 × 50, de x = 50,4 à 130,4 et de 269,6 à 349,6. Une ombre n'est pas peinte sous sa boîte : rien ne cache les barres.</p></div>
+<div class="cap" data-t="30" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>7. Résultat : 113 caractères</h3><p>Une seule <code>border-image</code> pour le cadre et les deux barres, deux ombres pour les violets. Le blanc, c'est le canevas vide.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes: <code>html</code> and the <code>body</code></h3><p>The first <code>*</code> hits every element. The nested <code>*</code> means <code>* *</code>: an element inside another one, so not <code>html</code>. Only the <code>body</code> gets the margin (the <code>head</code> is not displayed). In quirks mode, <code>html</code> fills the 400 × 300 frame, and the <code>body</code> fills <code>html</code> minus its margins: 80 × 50, from x = 160 to 240 and y = 125 to 175.</p></div>
+<div class="cap" data-t="5" data-step="html's frame"><h3>2. A plain <code>border-image</code> on <code>html</code></h3><p><code>image(#6DBAB7)</code> is a one-color image. The slice <code>1</code> has no <code>fill</code>: only the edges are painted, the middle stays empty. There is no <code>border</code>, and my Chrome paints them anyway. The widths: <code>34%</code> of the height at the top and bottom (102), <code>5ch</code> on the sides (40 with the default font, Times 16px). A white window is left, from 40 to 360 and from 102 to 198.</p></div>
+<div class="cap" data-t="10" data-step="Same on the body"><h3>3. The same rule paints the <code>body</code></h3><p><code>border-image</code> is in the first <code>*</code>: the <code>body</code> gets it too. Its 34% is computed on its own height: 34% of 50 = 17, two bars from 125 to 142 and from 158 to 175. But its sides are 40 too: at 80 wide, the <code>body</code> turns into a teal block.</p></div>
+<div class="cap" data-t="15" data-step="font:0"><h3>4. <code>font:0'</code> removes the body's sides</h3><p><code>ch</code> depends on the font. The nested rule sets <code>font:0</code> on the <code>body</code>: there, <code>5ch</code> is 0, and the sides are gone. <code>html</code> is not hit and keeps its 40. Two 17px bars are left in the <code>body</code>.</p></div>
+<div class="cap" data-t="20" data-step="The outset"><h3>5. A 5q outset moves everything into place</h3><p><code>/5q 0</code> grows the <code>border-image</code> area by 4.72px at the top and bottom (1q = 0.945px). The 34% is computed on the bigger area. <code>html</code>: 309.45 high, the top band ends at 100.49. <code>body</code>: 59.45 high, bars from 120.28 to 140.49 and from 159.51 to 179.72. My Chrome puts these edges on whole pixels: 100 and 200, then 120..140 and 160..180.</p></div>
+<div class="cap" data-t="25" data-step="The shadows"><h3>6. Two shadows for the purple</h3><p><code>color:6159C6</code>, with no <code>#</code> (quirks mode), sets the body's text color. A shadow with no color uses it. <code>116q</code> = 109.6px: two copies of 80 × 50, from x = 50.4 to 130.4 and from 269.6 to 349.6. A shadow is not painted under its own box: nothing hides the bars.</p></div>
+<div class="cap" data-t="30" data-step="Result" data-live="113 characters · 100% match"><h3>7. Result: 113 characters</h3><p>One <code>border-image</code> for the frame and the two bars, two shadows for the purple. The white is the empty canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1208 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const B = (k) => $(`.t1208-${k}`);
+  const K = (n) => $$(`.t1208-k${n}`);
+  const L = (k) => $(`.t1208-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300) with the official code:
+  // html 0..400 × 0..300, 16px Times (ch = 8); body 160..240 × 125..175 (80 × 50), font 0
+  // border-image widths 34% 5ch, outset 5q (4.724px) 0: html area -4.72..304.72 (309.45 high)
+  // html bands: top ends at 100.49, bottom starts at 199.51, sides 40; drawn at 100 and 200
+  // body area 120.28..179.72 (59.45 high): bars 120.28..140.49 and 159.51..179.72, sides 0; drawn 120..140, 160..180
+  // without outset: html 102 / 198, body bars 125..142 and 158..175; without font:0: body sides 40 (solid block)
+  // box-shadow ±116q = ±109.606px, currentColor #6159c6: x 50.39..130.39 and 269.61..349.61, y 125..175
+  const T = { w: [5.4, 8.4], b: [10.4, 11.6], f: [15.4, 18.4], o: [20.4, 23.4], s: [25.4, 28.4], fin: [30.2, 31.2] };
+  const O = 4.7244, S = 109.606;
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v) => String(Math.round(v));
+  const dec = (v, n = 2) => (fr ? v.toFixed(n).replace('.', ',') : v.toFixed(n));
+  const c = fr ? ' :' : ':';
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${Math.max(0, w)}px`, height: `${Math.max(0, h)}px` });
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && t < T.fin[0];
+    const real = t >= T.fin[0];
+    const colH = teach ? 'var(--t1208-h)' : 'var(--t1208-t)';
+    const colB = teach ? 'var(--t1208-b)' : 'var(--t1208-t)';
+    const colS = teach ? 'var(--t1208-s)' : 'var(--t1208-v)';
+    // 2. html widths grow, 4. body sides shrink, 5. outset, 6. shadows
+    const gw = pr(t, T.w);
+    const gb = pr(t, T.b);
+    const gf = pr(t, T.f);
+    const go = pr(t, T.o);
+    const gs = pr(t, T.s);
+    const o = O * go;
+    const snap = go >= 1 ? Math.round : (v) => v;
+    // html: area -o..300+o
+    const hH = 300 + 2 * o, hw = 0.34 * hH * gw, sw = 40 * gw;
+    const hTop = snap(-o + hw), hBot = snap(300 + o - hw);
+    box(B('hT'), 0, -o, 400, hTop + o);
+    box(B('hB'), 0, hBot, 400, 300 + o - hBot);
+    box(B('hL'), 0, -o, sw, hH);
+    box(B('hR'), 400 - sw, -o, sw, hH);
+    ['hT', 'hB', 'hL', 'hR'].forEach((k) => Object.assign(B(k).style, { background: colH, opacity: t >= T.w[0] - 0.1 ? 1 : 0 }));
+    // body: area 125-o..175+o
+    const bH = 50 + 2 * o, bw = 0.34 * bH, bs = 40 * (1 - gf);
+    const bTop = snap(125 - o + bw), bBot = snap(175 + o - bw);
+    box(B('bT'), 160, snap(125 - o), 80, bTop - snap(125 - o));
+    box(B('bB'), 160, bBot, 80, snap(175 + o) - bBot);
+    box(B('bL'), 160, 125 - o, bs, bH);
+    box(B('bR'), 240 - bs, 125 - o, bs, bH);
+    ['bT', 'bB', 'bL', 'bR'].forEach((k) => Object.assign(B(k).style, { background: colB, opacity: gb }));
+    // shadows: copies of the body at ±s, not painted under the body itself
+    const s = S * gs;
+    box(B('sL'), 160 - s, 125, Math.min(s, 80), 50);
+    box(B('sR'), Math.max(160 + s, 240), 125, Math.min(s, 80), 50);
+    ['sL', 'sR'].forEach((k) => Object.assign(B(k).style, { background: colS, opacity: t >= T.s[0] - 0.1 ? 1 : 0 }));
+    // outlines
+    const showBox = real ? 0 : win(t, 0.3, T.fin[0]);
+    box(B('xh'), 0, 0, 400, 300);
+    box(B('xb'), 160, 125, 80, 50);
+    box(B('xa'), 157, 125 - o, 86, bH);
+    B('xh').style.opacity = showBox;
+    B('xb').style.opacity = showBox;
+    B('xa').style.opacity = win(t, T.o[0], 24.8);
+    // digits in the code: the real values, except while their own step animates them
+    K(1).forEach((k) => (k.textContent = t < T.w[0] - 0.2 ? '34' : num(34 * gw)));
+    K(2).forEach((k) => (k.textContent = t < T.w[0] - 0.2 ? '5' : num(5 * gw)));
+    K(3).forEach((k) => (k.textContent = t < T.o[0] - 0.2 ? '5' : num(5 * go)));
+    K(4).forEach((k) => (k.textContent = t < T.s[0] - 0.2 ? '116' : num(116 * gs)));
+    // labels
+    L('a').style.opacity = win(t, 0.6, 4.8);
+    L('b').style.opacity = win(t, 1.4, 4.8);
+    L('c').style.opacity = win(t, T.w[0], 9.8);
+    L('d').style.opacity = win(t, T.w[0] + 0.6, 9.8);
+    L('e').style.opacity = win(t, T.b[0], 14.8);
+    L('f').style.opacity = win(t, T.f[0], 19.8);
+    L('g').textContent = `outset ${dec(o)}px`;
+    L('g').style.opacity = win(t, T.o[0], 24.8);
+    L('h').style.opacity = win(t, 23.6, 24.8);
+    L('i').textContent = `${num(116 * gs)}q = ${dec(s, 1)}px`;
+    L('i').style.opacity = win(t, T.s[0], 29.8);
+    let txt = '';
+    if (step === 1) txt = `html 400 × 300 · body 80 × 50${c} x 160..240, y 125..175`;
+    else if (step === 2) txt = `html${c} ${fr ? 'haut et bas' : 'top and bottom'} ${dec(hw, 0)} · ${fr ? 'côtés' : 'sides'} ${num(sw)}`;
+    else if (step === 3) txt = `body${c} ${fr ? 'barres' : 'bars'} 17 · ${fr ? 'côtés' : 'sides'} 40`;
+    else if (step === 4) txt = `body${c} ${fr ? 'côtés' : 'sides'} ${num(bs)}`;
+    else if (step === 5) txt = `outset ${dec(o)} · html${c} ${dec(-o + 0.34 * hH)} · body${c} ${dec(125 - o)}..${dec(125 - o + bw)}`;
+    else if (step === 6) txt = `box-shadow ±${dec(s, 1)}px · x ${dec(160 - s, 1)}..${dec(240 - s, 1)}`;
+    else txt = $$('.caps .cap')[6].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
