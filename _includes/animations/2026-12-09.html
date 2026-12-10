@@ -1,0 +1,177 @@
+<figure class="anim t1209" data-duration="42" data-scene="t1209" data-wide="-50 -40 500 380" data-off-label="-46 306" style="--bg:#62306d">
+<style>
+.t1209{--t1209-o:#e38f66;--t1209-r:#aa445f;--t1209-y:#f7ec7d;--t1209-h:#1c7ed6;--t1209-b:#e64980;--t1209-c:#4dabf7}
+.t1209 .t1209-blank{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1209 .t1209-disc{position:absolute;opacity:0}
+.t1209 .t1209-ring{position:absolute;border-radius:50%;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1209 .t1209-box{position:absolute;box-sizing:border-box;border:1.5px dashed #ddd;opacity:0;pointer-events:none}
+.t1209 .t1209-tile{position:absolute;width:30px;height:30px;box-sizing:border-box;opacity:0}
+.t1209 .t1209-mbox{position:absolute;width:50px;height:50px;box-sizing:border-box;border:1px dotted #ccc;opacity:0;pointer-events:none}
+.t1209 .t1209-tag{position:absolute;width:30px;text-align:center;font:600 10px/30px ui-monospace,Menlo,monospace;color:#fff;opacity:0;pointer-events:none}
+.t1209 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1209 .t1209-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : neuf balises vides, un p puis des titres h1 à h4, deviennent neuf enfants du body ; html a 15 de padding, le body 45 et 95 de marge et 15 de padding, il fait 180 × 180 avec un contenu de 150 × 150 ; chaque case fait 30 × 30 avec 10 de marge et flotte à gauche, trois par rangée au pas de 50 ; le fond du body, un dégradé radial de 31q (29,3 px) dont l'orange va jusqu'à 393 %, soit 115,1 px, passe au canevas et dessine le disque orange centré en (200, 150) ; dans les cases, la variable --a ajoute « at 2% 0 » et le rose : 31q devient la fin d'un quart de disque rose ; h2 et h3 prennent « at 98% 0 » et le jaune ; h3 et h4 sont retournés par scale:-1.{% else %}Animation: nine empty tags, a p then h1 to h4 headings, become nine children of the body; html has a 15 padding, the body a 45 and 95 margin and a 15 padding, it is 180 × 180 with a 150 × 150 content box; each tile is 30 × 30 with a 10 margin and floats left, three per row at a 50 pitch; the body background, a radial gradient of 31q (29.3px) whose orange runs to 393%, that is 115.1px, moves to the canvas and draws the orange disc centered at (200, 150); in the tiles, the --a variable adds "at 2% 0" and the pink: 31q becomes the end of a pink quarter disc; h2 and h3 take "at 98% 0" and the yellow; h3 and h4 are turned over by scale:-1.{% endif %}">
+<div class="scene">
+<div class="t1209-blank"></div>
+<div class="t1209-disc"></div>
+<div class="t1209-ring"></div>
+<div class="t1209-box t1209-xh"></div>
+<div class="t1209-box t1209-xb"></div>
+<div class="t1209-box t1209-xc"></div>
+<div class="t1209-tiles"></div>
+<span class="zlab t1209-l-a" style="left:150px;top:22px">html · 400 × 300</span>
+<span class="zlab t1209-l-b" style="left:116px;top:243px">{% if include.lang == "fr" %}9 enfants du body{% else %}9 children of the body{% endif %}</span>
+<span class="zlab t1209-l-c" style="left:6px;top:22px"></span>
+<span class="zlab t1209-l-d" style="left:50px;top:243px">{% if include.lang == "fr" %}3 × 50 = 150 : la largeur du contenu{% else %}3 × 50 = 150: the content width{% endif %}</span>
+<span class="zlab t1209-l-e" style="left:150px;top:243px"></span>
+<span class="zlab t1209-l-f" style="left:96px;top:243px">{% if include.lang == "fr" %}fond du body → canevas, centré sur html{% else %}body background → canvas, centered on html{% endif %}</span>
+<span class="zlab t1209-l-g" style="left:30px;top:243px">{% if include.lang == "fr" %}at 2% 0 → centre (0,6 ; 0) · rayon 31q{% else %}at 2% 0 → center (0.6, 0) · radius 31q{% endif %}</span>
+<span class="zlab t1209-l-h" style="left:60px;top:243px"></span>
+<span class="zlab t1209-l-i" style="left:150px;top:243px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1209-h)"></i>html</span><span><i style="--c:var(--t1209-b)"></i>body</span><span><i style="--c:var(--t1209-c)"></i>{% if include.lang == "fr" %}fond des 9 cases{% else %}the 9 tiles' own background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;h2>&lt;h1>&lt;h3>&lt;h4>&lt;h3>&lt;h1>&lt;h2>&lt;h1></span>&lt;style><span data-on="6">h2,h3{--a:at <span class="t1209-k t1209-k4">98</span>%0,#F7EC7D}</span><span data-on="7">h3,h4{scale:<span class="t1209-k t1209-k5">-1</span>}</span>*{<span data-on="2 3">padding:15</span>;*{<span data-on="2">margin:<span class="t1209-k t1209-k1">45</span> <span class="t1209-k t1209-k2">95</span></span>;*{<span data-on="3">margin:10</span>;<span data-on="5">--a:at 2%0,#AA445F</span>;<span data-on="3">float:left</span>}<span data-on="4">background:radial-gradient(<span data-on="5" data-tone="2">var(--a,)</span>31q,#E38F66 0 <span class="t1209-k t1209-k3">393</span>%,#62306D</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Neuf cases"><h3>1. Neuf éléments vides</h3><p>Le code commence par <code>&lt;p></code>, puis huit titres. Une balise de titre ferme le <code>&lt;p></code> ouvert, et un titre ferme le titre ouvert juste avant. Les neuf éléments ne s'emboîtent donc pas : ce sont neuf enfants du <code>body</code>, dans l'ordre p, h2, h1, h3, h4, h3, h1, h2, h1. Ils sont vides.</p></div>
+<div class="cap" data-t="5" data-step="Les marges"><h3>2. Une boîte de 150 × 150 au centre</h3><p>Le premier <code>*</code> donne 15 de padding à tout le monde. Le <code>*</code> imbriqué vise les éléments dans un autre, dont le <code>body</code> : 45 de marge en haut et en bas, 95 sur les côtés. En mode quirks, <code>html</code> remplit les 400 × 300 et le <code>body</code> remplit <code>html</code>. J'ai mesuré : le <code>body</code> va de x = 110 à 290 et de y = 60 à 240, 180 × 180. Avec son padding, son contenu fait 150 × 150, de 125 à 275 et de 75 à 225.</p></div>
+<div class="cap" data-t="10" data-step="Les flottants"><h3>3. Trois cases par rangée</h3><p>Le troisième <code>*</code> vise les enfants du <code>body</code>. <code>margin:10</code> remplace la marge de 45 95 : même spécificité, et cette règle vient après. Une case vide avec 15 de padding fait 30 × 30, et 50 × 50 avec ses marges. <code>float:left</code> les range de gauche à droite : 3 × 50 = 150, la largeur du contenu, donc trois par rangée. Les cases sont à x = 135, 185, 235 et y = 85, 135, 185.</p></div>
+<div class="cap" data-t="15" data-step="Le disque"><h3>4. Le fond du <code>body</code> devient le disque</h3><p>Le <code>body</code> n'a pas de <code>--a</code> : <code>var(--a,)</code> ne vaut rien, et il reste <code>radial-gradient(31q,#E38F66 0 393%,#62306D)</code>. <code>31q</code> est la taille : un cercle de 29,29px de rayon (1q = 0,945px). Les pourcentages des arrêts se comptent sur ce rayon : l'orange va jusqu'à 393 % = 115,1px, puis le violet. <code>html</code> n'a pas de fond : celui du <code>body</code> passe au canevas, et il se place sur <code>html</code>. Le disque est centré en (200, 150).</p></div>
+<div class="cap" data-t="21" data-step="Le quart rose"><h3>5. La variable ajoute un arrêt</h3><p>Dans les cases, <code>--a</code> vaut <code>at 2%0,#AA445F</code>. Le même dégradé devient <code>radial-gradient(at 2%0,#AA445F 31q,#E38F66 0 393%,#62306D)</code>. Le <code>31q</code> n'est plus une taille : c'est la fin du rose. Le centre est en (0,6 ; 0), sur le bord haut de la case. Sans taille, mon Chrome dessine là un cercle : un quart de disque rose de 29,29 de rayon, puis l'orange jusqu'au bout de la case.</p></div>
+<div class="cap" data-t="27" data-step="h2 et h3 en jaune"><h3>6. <code>h2</code> et <code>h3</code> passent en jaune</h3><p><code>h2,h3{--a:at 98%0,#F7EC7D}</code> a une spécificité plus forte que <code>*</code> : leur <code>--a</code> gagne. Le centre passe en (29,4 ; 0), le coin haut droit, et le rose devient jaune. Il y a maintenant deux quarts : rose collé à gauche, jaune collé à droite.</p></div>
+<div class="cap" data-t="32" data-step="scale:-1"><h3>7. <code>scale:-1</code> retourne la rangée du milieu</h3><p><code>scale:-1</code> retourne une case dans les deux sens : c'est un demi-tour autour de son centre. Les <code>h3</code> et le <code>h4</code> sont les trois cases du milieu. Le quart jaune descend en bas à gauche, le rose en bas à droite.</p></div>
+<div class="cap" data-t="37" data-step="Résultat" data-live="215 caractères · 100 % identique"><h3>8. Résultat : 215 caractères</h3><p>Un seul dégradé, écrit une fois, sert au disque et aux neuf quarts. La variable décide de ce que veut dire <code>31q</code> : une taille dans le <code>body</code>, la fin d'une couleur dans les cases.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Nine tiles"><h3>1. Nine empty elements</h3><p>The code starts with <code>&lt;p></code>, then eight headings. A heading tag closes the open <code>&lt;p></code>, and a heading closes the heading opened just before it. So the nine elements are not nested: they are nine children of the <code>body</code>, in the order p, h2, h1, h3, h4, h3, h1, h2, h1. They are empty.</p></div>
+<div class="cap" data-t="5" data-step="The margins"><h3>2. A 150 × 150 box in the middle</h3><p>The first <code>*</code> gives everyone a 15 padding. The nested <code>*</code> hits elements inside another one, the <code>body</code> among them: a 45 margin at the top and bottom, 95 on the sides. In quirks mode, <code>html</code> fills the 400 × 300 frame and the <code>body</code> fills <code>html</code>. I measured it: the <code>body</code> goes from x = 110 to 290 and y = 60 to 240, 180 × 180. With its padding, its content box is 150 × 150, from 125 to 275 and from 75 to 225.</p></div>
+<div class="cap" data-t="10" data-step="The floats"><h3>3. Three tiles per row</h3><p>The third <code>*</code> hits the children of the <code>body</code>. <code>margin:10</code> replaces the 45 95 margin: same specificity, and this rule comes later. An empty tile with a 15 padding is 30 × 30, and 50 × 50 with its margins. <code>float:left</code> lines them up from left to right: 3 × 50 = 150, the content width, so three per row. The tiles are at x = 135, 185, 235 and y = 85, 135, 185.</p></div>
+<div class="cap" data-t="15" data-step="The disc"><h3>4. The body's background becomes the disc</h3><p>The <code>body</code> has no <code>--a</code>: <code>var(--a,)</code> is empty, which leaves <code>radial-gradient(31q,#E38F66 0 393%,#62306D)</code>. <code>31q</code> is the size: a circle with a 29.29px radius (1q = 0.945px). Percentages in the stops are measured on that radius: the orange runs to 393% = 115.1px, then the purple. <code>html</code> has no background, so the body's one moves to the canvas, and it is placed on <code>html</code>. The disc is centered at (200, 150).</p></div>
+<div class="cap" data-t="21" data-step="The pink quarter"><h3>5. The variable adds a stop</h3><p>In the tiles, <code>--a</code> is <code>at 2%0,#AA445F</code>. The same gradient becomes <code>radial-gradient(at 2%0,#AA445F 31q,#E38F66 0 393%,#62306D)</code>. <code>31q</code> is not a size any more: it is where the pink ends. The center is at (0.6, 0), on the top edge of the tile. With no size, my Chrome draws a circle there: a pink quarter disc with a 29.29 radius, then orange to the end of the tile.</p></div>
+<div class="cap" data-t="27" data-step="h2 and h3 in yellow"><h3>6. <code>h2</code> and <code>h3</code> turn yellow</h3><p><code>h2,h3{--a:at 98%0,#F7EC7D}</code> is more specific than <code>*</code>: their <code>--a</code> wins. The center moves to (29.4, 0), the top right corner, and the pink becomes yellow. There are now two quarters: pink against the left side, yellow against the right side.</p></div>
+<div class="cap" data-t="32" data-step="scale:-1"><h3>7. <code>scale:-1</code> turns the middle row over</h3><p><code>scale:-1</code> flips a tile both ways: that is a half turn around its center. The <code>h3</code>s and the <code>h4</code> are the three middle tiles. The yellow quarter goes to the bottom left, the pink one to the bottom right.</p></div>
+<div class="cap" data-t="37" data-step="Result" data-live="215 characters · 100% match"><h3>8. Result: 215 characters</h3><p>One gradient, written once, draws the disc and the nine quarters. The variable decides what <code>31q</code> means: a size in the <code>body</code>, the end of a color in the tiles.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1209 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const K = (n) => $$(`.t1209-k${n}`);
+  const L = (k) => $(`.t1209-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300) with the official code:
+  // html 0..400 × 0..300, padding 15; body 110..290 × 60..240 (180 × 180), padding 15, content 125..275 × 75..225
+  // 9 floats, 30 × 30 (padding 15, empty), margin 10: x 135/185/235, y 85/135/185 (p h2 h1 / h3 h4 h3 / h1 h2 h1)
+  // body: radial-gradient(31q, #e38f66 0 393%, #62306d): circle r 29.29, orange to 115.1, propagated to the canvas,
+  //   placed on html (an off-center body keeps the disc at x 200): center (200, 150)
+  // tiles: radial-gradient(at 2% 0, #aa445f 31q, …): center (0.6, 0); no size, drawn as a circle (100px stop: 100 across, 101 down)
+  // h2, h3: at 98% 0 (29.4, 0), #f7ec7d; h3, h4: scale -1 (half turn)
+  const Q = 31 * 0.25 * 96 / 25.4; // 29.29px
+  const T = { b: [5.4, 8.4], f: [10.4, 13.4], d: [15.6, 16.4], g: [17.0, 20.0], r: [21.4, 23.4], y: [27.4, 30.0], s: [32.4, 35.4], fin: [37.2, 38.2] };
+  const TAGS = ['p', 'h2', 'h1', 'h3', 'h4', 'h3', 'h1', 'h2', 'h1'];
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const dec = (v, n = 1) => (fr ? v.toFixed(n).replace('.', ',') : v.toFixed(n));
+  const c = fr ? ' :' : ':';
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${Math.max(0, w)}px`, height: `${Math.max(0, h)}px` });
+  // tiles
+  const holder = $('.t1209-tiles');
+  const tiles = TAGS.map((tag, i) => {
+    const x = 135 + 50 * (i % 3), y = 85 + 50 * Math.floor(i / 3);
+    const m = document.createElement('div'); m.className = 't1209-mbox'; box(m, x - 10, y - 10, 50, 50);
+    const d = document.createElement('div'); d.className = 't1209-tile'; box(d, x, y, 30, 30);
+    const l = document.createElement('span'); l.className = 't1209-tag'; box(l, x, y, 30, 30); l.textContent = tag;
+    holder.append(m, d, l);
+    return { tag, i, m, d, l, yel: tag === 'h2' || tag === 'h3', flip: tag === 'h3' || tag === 'h4' };
+  });
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && t < T.fin[0];
+    const real = t >= T.fin[0];
+    // 2. margins grow: body from html's content box to 110..290 × 60..240
+    const gb = pr(t, T.b);
+    const mt = 45 * gb, ms = 95 * gb;
+    box($('.t1209-xh'), 0, 0, 400, 300);
+    box($('.t1209-xb'), 15 + ms, 15 + mt, 370 - 2 * ms, 270 - 2 * mt);
+    box($('.t1209-xc'), 30 + ms, 30 + mt, 340 - 2 * ms, 240 - 2 * mt);
+    const showBox = real ? 0 : 1;
+    const blank = 1 - pr(t, T.d);
+    $('.t1209-blank').style.opacity = blank;
+    const grey = blank > 0.5 ? '#888' : '#ddd';
+    $('.t1209-xh').style.borderColor = teach ? 'var(--t1209-h)' : grey;
+    $('.t1209-xb').style.borderColor = teach ? 'var(--t1209-b)' : grey;
+    $('.t1209-xc').style.borderColor = teach ? 'var(--t1209-b)' : grey;
+    $('.t1209-xh').style.opacity = showBox * win(t, 0.2, T.fin[0]);
+    $('.t1209-xb').style.opacity = showBox * win(t, 0.6, T.fin[0]);
+    $('.t1209-xc').style.opacity = showBox * win(t, T.b[0], 15) * 0.7;
+    // 4. the disc: a 31q circle, then its orange stop goes from 100% to 393%
+    const gd = pr(t, T.d), gg = pr(t, T.g);
+    const pc = 100 + 293 * gg;
+    const r = Q * pc / 100;
+    box($('.t1209-disc'), 0, 0, 400, 300);
+    $('.t1209-disc').style.background = `radial-gradient(circle at 200px 150px, var(--t1209-o) ${r}px, #0000 0)`;
+    $('.t1209-disc').style.opacity = gd;
+    box($('.t1209-ring'), 200 - Q, 150 - Q, 2 * Q, 2 * Q);
+    $('.t1209-ring').style.opacity = win(t, T.d[0], 20.8);
+    // tiles
+    const gr = pr(t, T.r), gy = pr(t, T.y), gs = pr(t, T.s);
+    for (const k of tiles) {
+      const appear = pr(t, [0.6 + k.i * 0.45, 1.0 + k.i * 0.45]);
+      const own = teach ? 'var(--t1209-c)' : 'var(--t1209-o)';
+      let col = 'var(--t1209-r)', cx = 0.6;
+      if (k.yel && t >= T.y[0]) { col = 'var(--t1209-y)'; cx = 0.6 + 28.8 * gy; }
+      k.d.style.background = `radial-gradient(at ${cx}px 0, ${col} ${Q}px, ${own} 0)`;
+      k.d.style.opacity = gr;
+      const sc = k.flip ? 1 - 2 * gs : 1;
+      k.d.style.transform = `scale(${sc})`;
+      k.l.style.opacity = real ? 0 : appear * (1 - 0.6 * gr);
+      k.l.style.transform = `scale(${sc})`;
+      k.m.style.opacity = win(t, T.f[0], 14.8);
+      k.m.style.borderColor = grey;
+      k.l.style.color = blank > 0.5 ? '#333' : '#fff';
+    }
+    // digits in the code: the real values, except while their own step animates them
+    K(1).forEach((e) => (e.textContent = t < T.b[0] - 0.2 ? '45' : String(Math.round(mt))));
+    K(2).forEach((e) => (e.textContent = t < T.b[0] - 0.2 ? '95' : String(Math.round(ms))));
+    K(3).forEach((e) => (e.textContent = t < T.g[0] - 0.2 ? '393' : String(Math.round(pc))));
+    K(4).forEach((e) => (e.textContent = t < T.y[0] - 0.2 ? '98' : String(Math.round(2 + 96 * gy))));
+    K(5).forEach((e) => (e.textContent = t < T.s[0] - 0.2 ? '-1' : (1 - 2 * gs).toFixed(1).replace(/\.0$/, '').replace('-0', '0')));
+    // labels
+    L('a').style.opacity = win(t, 0.4, 9.8);
+    L('b').style.opacity = win(t, 1.2, 4.8);
+    L('c').textContent = `body ${Math.round(370 - 2 * ms)} × ${Math.round(270 - 2 * mt)} · ${fr ? 'contenu' : 'content'} ${Math.round(340 - 2 * ms)} × ${Math.round(240 - 2 * mt)}`;
+    L('c').style.opacity = win(t, T.b[0], 9.8);
+    L('d').style.opacity = win(t, T.f[0], 14.8);
+    L('e').textContent = fr ? `${Math.round(pc)} % × 29,29 = ${dec(r)}px` : `${Math.round(pc)}% × 29.29 = ${dec(r)}px`;
+    L('e').style.opacity = win(t, T.d[0], 18.6);
+    L('f').style.opacity = win(t, 18.8, 20.8);
+    L('g').style.opacity = win(t, T.r[0], 26.8);
+    L('h').textContent = fr ? 'h2, h3 : at 98% 0 → centre (29,4 ; 0)' : 'h2, h3: at 98% 0 → center (29.4, 0)';
+    L('h').style.opacity = win(t, T.y[0], 31.8);
+    L('i').textContent = `h3, h4${c} scale(${dec(1 - 2 * gs)})`;
+    L('i').style.opacity = win(t, T.s[0], 36.8);
+    let txt = '';
+    if (step === 1) txt = `${TAGS.filter((_, i) => t >= 0.6 + i * 0.45).length} / 9${c} p h2 h1 h3 h4 h3 h1 h2 h1`;
+    else if (step === 2) txt = `margin ${Math.round(mt)} ${Math.round(ms)} · body x ${Math.round(15 + ms)}..${Math.round(385 - ms)}, y ${Math.round(15 + mt)}..${Math.round(285 - mt)}`;
+    else if (step === 3) txt = `${fr ? 'cases' : 'tiles'} 30 × 30 · ${fr ? 'pas' : 'pitch'} 50 · x 135, 185, 235 · y 85, 135, 185`;
+    else if (step === 4) txt = fr ? `31q = 29,29px · ${Math.round(pc)} % → rayon ${dec(r)}px` : `31q = 29.29px · ${Math.round(pc)}% → radius ${dec(r)}px`;
+    else if (step === 5) txt = `${fr ? 'rose' : 'pink'} 0..${dec(Q, 2)} · ${fr ? 'centre' : 'center'} (${dec(0.6)}${fr ? ' ;' : ','} 0)`;
+    else if (step === 6) txt = `h2, h3${c} ${fr ? 'centre' : 'center'} x = ${dec(0.6 + 28.8 * gy)}`;
+    else if (step === 7) txt = `h3, h4${c} scale ${dec(1 - 2 * gs, 2)}`;
+    else txt = $$('.caps .cap')[7].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
