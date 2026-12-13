@@ -1,0 +1,156 @@
+<figure class="anim t1212" data-duration="39" data-scene="t1212" data-wide="-40 -30 480 360" data-off-label="-36 -26" style="--bg:#7e6293">
+<style>
+.t1212{--t1212-pink:#de817e;--t1212-yel:#ebe77e;--t1212-vio:#7e6293;--t1212-h:#e8590c;--t1212-t:#339af0;--t1212-r:#2f9e44;--t1212-c:#f59f00}
+.t1212 .t1212-blank{left:0;top:0;width:400px;height:300px;background:#fff}
+.t1212 .t1212-rep{left:0;top:0;width:400px;height:300px;overflow:hidden}
+.t1212 .t1212-rep i{position:absolute;width:270px;height:90px;box-sizing:border-box;border:1.5px dashed rgb(0 0 0 / .45)}
+.t1212 .t1212-tile{box-sizing:border-box}
+.t1212 .t1212-ring,.t1212 .t1212-cp{left:175px;top:125px;width:50px;height:50px}
+.t1212 .t1212-box{left:175px;top:125px;width:50px;height:50px;box-sizing:border-box;border:2px dashed var(--t1212-h)}
+.t1212 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1212 .t1212-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : margin:125 175 réduit html à une boîte de 50 × 50 au centre ; son fond part au canevas, violet ; la tuile image(#de817e) de 15lh × 5lh = 270 × 90 est centrée sur la boîte par 50% ; avec repeat elle couvrirait tout le canevas, avec space une seule est posée ; color:ebe77e donne le jaune des ombres ; l'ombre 0 0 0 5vw fait un cadre de 90 × 90 dont le centre laisse voir la tuile rose ; les ombres 5lh 0 et -5lh 0 copient la boîte à 90px de chaque côté.{% else %}Animation: margin:125 175 shrinks html to a 50 × 50 box in the middle; its background goes to the canvas, purple; the image(#de817e) tile of 15lh × 5lh = 270 × 90 is centered on the box by 50%; with repeat it would cover the whole canvas, with space only one is laid; color:ebe77e gives the shadows their yellow; the 0 0 0 5vw shadow makes a 90 × 90 frame whose middle shows the pink tile; the 5lh 0 and -5lh 0 shadows copy the box 90px to each side.{% endif %}">
+<div class="scene">
+<div class="t1212-rep"></div>
+<div class="t1212-tile"></div>
+<div class="t1212-cp t1212-cp1"></div>
+<div class="t1212-cp t1212-cp2"></div>
+<div class="t1212-ring"></div>
+<div class="t1212-blank"></div>
+<div class="t1212-box"></div>
+<span class="zlab t1212-l-a" style="left:120px;top:60px"></span>
+<span class="zlab t1212-l-b" style="left:14px;top:14px">{% if include.lang == "fr" %}fond de html → tout le canevas{% else %}html background → the whole canvas{% endif %}</span>
+<span class="zlab t1212-l-c" style="left:118px;top:212px"></span>
+<span class="zlab t1212-l-d" style="left:14px;top:14px">repeat</span>
+<span class="zlab t1212-l-e" style="left:14px;top:40px">{% if include.lang == "fr" %}space : 270 > 50, une seule tuile{% else %}space: 270 > 50, one tile only{% endif %}</span>
+<span class="zlab t1212-l-f" style="left:118px;top:212px"></span>
+<span class="zlab t1212-l-g" style="left:150px;top:82px">{% if include.lang == "fr" %}pas d'ombre sous la boîte{% else %}no shadow under the box{% endif %}</span>
+<span class="zlab t1212-l-h" style="left:60px;top:212px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1212-h)"></i>{% if include.lang == "fr" %}boîte de html{% else %}html box{% endif %}</span><span><i style="--c:var(--t1212-t)"></i>{% if include.lang == "fr" %}tuile du fond{% else %}background tile{% endif %}</span><span><i style="--c:var(--t1212-r)"></i>{% if include.lang == "fr" %}ombre étendue{% else %}spread shadow{% endif %}</span><span><i style="--c:var(--t1212-c)"></i>{% if include.lang == "fr" %}ombres décalées{% else %}offset shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1" data-tone="2">&amp;</span>{<span data-on="1">margin:<span class="t1212-k t1212-k-m1">125</span> <span class="t1212-k t1212-k-m2">175</span></span>;<span data-on="2 3 4">background:</span><span data-on="3">image(#de817e)50%/<span class="t1212-k t1212-k-w">15</span>lh <span class="t1212-k t1212-k-h">5</span>lh</span> <span data-on="4">space</span><span data-on="2">#7e6293</span>;<span data-on="5 6" data-tone="2">color:ebe77e</span>;<span data-on="5 6">box-shadow:</span><span data-on="5">0 0 0 <span class="t1212-k t1212-k-s">5</span>vw</span>,<span data-on="6"><span class="t1212-k t1212-k-d1">5</span>lh 0,-<span class="t1212-k t1212-k-d2">5</span>lh 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte"><h3>1. Une seule boîte : html, réduit à 50 × 50</h3><p>Pas de doctype : la page est en mode quirks, et <code>125</code> vaut 125px. Au premier niveau, <code>&amp;</code> désigne la racine : <code>html</code>, en 1 caractère. En mode quirks, <code>html</code> prend la taille de la fenêtre moins ses marges : 400 − 2 × 175 = 50 en largeur, 300 − 2 × 125 = 50 en hauteur. C'est une boîte de 50 × 50 en (175, 125), au centre. Le <code>body</code> reste dedans, vide et transparent : il ne dessine rien.</p></div>
+<div class="cap" data-t="6" data-step="Le canevas"><h3>2. Le fond de html part au canevas</h3><p>La couleur à la fin du <code>background</code>, <code>#7e6293</code>, est celle du fond. Le fond de la racine ne reste pas dans sa boîte : il est peint sur tout le canevas. Le violet couvre donc les 400 × 300, alors que <code>html</code> ne fait que 50 × 50.</p></div>
+<div class="cap" data-t="11.5" data-step="La tuile"><h3>3. Une tuile rose de 270 × 90</h3><p><code>image(#de817e)</code> est une image unie, rose, sans taille propre. Seule, elle prendrait la taille de la boîte : 50 × 50. <code>/15lh 5lh</code> lui donne sa taille (elle ne s'écrit qu'après une position et une barre). <code>1lh</code> est la hauteur de ligne, 18px ici : la tuile fait 270 × 90. La position se mesure dans la boîte de <code>html</code>, même si le fond est peint sur tout le canevas. <code>50%</code> met le centre de la tuile au centre de la boîte, en (200, 150) : la tuile va de (65, 105) à (335, 195).</p></div>
+<div class="cap" data-t="17.5" data-step="space"><h3>4. space : une seule tuile</h3><p>Par défaut, un fond se répète : les tuiles couvriraient tout le canevas, et tout serait rose. <code>space</code> ne pose que des tuiles entières dans la boîte. Elle fait 50 de large, et la tuile 270 : aucune ne tient. Dans ce cas, une seule tuile est posée, à sa position. J'ai vérifié : <code>no-repeat</code> donne les mêmes pixels, avec 4 caractères de plus.</p></div>
+<div class="cap" data-t="23.5" data-step="Le cadre"><h3>5. Une ombre étendue : le cadre du milieu</h3><p><code>color:ebe77e</code> fixe la couleur du texte. Sans dièse, la couleur passe en mode quirks. Une ombre sans couleur prend celle du texte : jaune. <code>0 0 0 5vw</code> n'a pas de décalage, mais une extension de 5vw = 20px (1vw = 4px). Elle déborde de 20 tout autour : un carré de 90 × 90, de (155, 105) à (245, 195). Une ombre externe n'est jamais peinte sous sa boîte, et la boîte n'a pas de fond (il est parti au canevas). Le centre de 50 × 50 laisse donc voir la tuile rose : la case du milieu est inversée sans rien de plus.</p></div>
+<div class="cap" data-t="29.5" data-step="Deux copies"><h3>6. Deux ombres décalées : les centres jaunes</h3><p><code>5lh 0</code> et <code>-5lh 0</code> sont deux copies de la boîte, sans extension, décalées de 5 × 18 = 90px à droite et à gauche. Elles tombent en (265, 125) et (85, 125) : les centres jaunes des cases roses. Le rose qui les entoure est la tuile.</p></div>
+<div class="cap" data-t="35" data-step="Résultat" data-live="121 caractères · 100 % identique"><h3>7. Résultat : 121 caractères</h3><p>Une boîte de 50 × 50, une tuile et trois ombres. Le fond du canevas, le bloc rose et le cadre jaune viennent tous de <code>html</code>.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One box"><h3>1. One box: html, shrunk to 50 × 50</h3><p>There is no doctype, so the page runs in quirks mode and <code>125</code> means 125px. At the top level, <code>&amp;</code> means the root: <code>html</code>, in 1 character. In quirks mode, <code>html</code> takes the size of the window minus its margins: 400 − 2 × 175 = 50 across, 300 − 2 × 125 = 50 down. It is a 50 × 50 box at (175, 125), in the middle. The <code>body</code> stays inside it, empty and transparent: it draws nothing.</p></div>
+<div class="cap" data-t="6" data-step="The canvas"><h3>2. html's background goes to the canvas</h3><p>The color at the end of the <code>background</code>, <code>#7e6293</code>, is the background color. The root's background does not stay in its box: it is painted over the whole canvas. So the purple covers all 400 × 300, while <code>html</code> is only 50 × 50.</p></div>
+<div class="cap" data-t="11.5" data-step="The tile"><h3>3. A 270 × 90 pink tile</h3><p><code>image(#de817e)</code> is a plain pink image with no size of its own. Alone, it would take the size of the box: 50 × 50. <code>/15lh 5lh</code> gives it a size (it can only come after a position and a slash). <code>1lh</code> is the line height, 18px here: the tile is 270 × 90. The position is measured in <code>html</code>'s box, even though the background is painted over the whole canvas. <code>50%</code> puts the center of the tile on the center of the box, at (200, 150): the tile runs from (65, 105) to (335, 195).</p></div>
+<div class="cap" data-t="17.5" data-step="space"><h3>4. space: a single tile</h3><p>By default, a background repeats: the tiles would cover the whole canvas, and everything would be pink. <code>space</code> only lays whole tiles inside the box. The box is 50 wide and the tile 270: not even one fits. In that case, a single tile is laid, at its position. I checked: <code>no-repeat</code> gives the same pixels, with 4 more characters.</p></div>
+<div class="cap" data-t="23.5" data-step="The frame"><h3>5. A spread shadow: the middle frame</h3><p><code>color:ebe77e</code> sets the text color. Without a hash, the color still works in quirks mode. A shadow with no color takes the text color: yellow. <code>0 0 0 5vw</code> has no offset, but a spread of 5vw = 20px (1vw = 4px). It reaches 20 past the box on every side: a 90 × 90 square, from (155, 105) to (245, 195). An outer shadow is never painted under its box, and the box has no background (it went to the canvas). So the 50 × 50 middle shows the pink tile: the middle square is inverted for free.</p></div>
+<div class="cap" data-t="29.5" data-step="Two copies"><h3>6. Two offset shadows: the yellow centers</h3><p><code>5lh 0</code> and <code>-5lh 0</code> are two copies of the box, with no spread, moved 5 × 18 = 90px to the right and to the left. They land at (265, 125) and (85, 125): the yellow centers of the pink squares. The pink around them is the tile.</p></div>
+<div class="cap" data-t="35" data-step="Result" data-live="121 characters · 100% match"><h3>7. Result: 121 characters</h3><p>One 50 × 50 box, one tile and three shadows. The canvas color, the pink block and the yellow frame all come from <code>html</code>.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1212 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const E = (k) => $(`.t1212-${k}`);
+  const L = (k) => $(`.t1212-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300) with the official code:
+  // html (175,125) 50 × 50 (margin 125px 175px); body (183,133) 34 × 34, transparent; 1lh = 18px, 5vw = 20px
+  // background-size 270px 90px at 50% 50% of html's box, painted over the canvas: tile (65,105)–(335,195)
+  // auto height → 270 × 50; repeat or round → all pink; no-repeat → same pixels; box-shadow color = color (black without it)
+  // test.sh: 0 wrong pixels; render vs target: 0 differing pixels
+  const T = { m: [0.8, 3.8], bg: [6.6, 7.8], tile: [12.4, 15.6], rep: [18.2, 19.2], sp: [20.8, 21.8], ring: [24.4, 27.4], cp: [30.4, 33.2], fin: [35, 35.6] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const dec = (v, n = 1) => (fr ? v.toFixed(n).replace('.', ',') : v.toFixed(n));
+  const num = (v) => (Math.abs(v - Math.round(v)) < 0.05 ? String(Math.round(v)) : dec(v));
+  const op = (el, v) => (el.style.opacity = v);
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  // the tiles that repeat would lay, aligned on the one at (65, 105)
+  const rep = E('rep');
+  for (let x = 65 - 270; x < 400; x += 270) for (let y = 105 - 180; y < 300; y += 90) {
+    const i = document.createElement('i');
+    i.style.left = `${x}px`; i.style.top = `${y}px`;
+    rep.appendChild(i);
+  }
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && t < T.fin[0];
+    // 1. html shrinks: margin 0 → 125 / 175
+    const gm = pr(t, T.m);
+    const mt = 125 * gm, ml = 175 * gm;
+    const bw = 400 - 2 * ml, bh = 300 - 2 * mt;
+    box(E('box'), ml, mt, bw, bh);
+    op(E('box'), t < T.fin[0] ? 1 - pr(t, [T.cp[1], T.fin[0]]) : 0);
+    $('.t1212-k-m1').textContent = t < T.bg[0] - 0.6 ? String(Math.round(mt)) : '125';
+    $('.t1212-k-m2').textContent = t < T.bg[0] - 0.6 ? String(Math.round(ml)) : '175';
+    // 2. the canvas: white until html's background is set
+    op(E('blank'), 1 - pr(t, T.bg));
+    // 3. the tile: 50 × 50 (the box) → 270 × 90, centered on (200, 150)
+    const gt = pr(t, T.tile);
+    const tw = 50 + 220 * gt, th = 50 + 40 * gt;
+    const tile = E('tile');
+    box(tile, 200 - tw / 2, 150 - th / 2, tw, th);
+    tile.style.background = teach ? 'var(--t1212-t)' : 'var(--t1212-pink)';
+    op(tile, t >= T.tile[0] - 1 ? 1 : 0);
+    $('.t1212-k-w').textContent = t >= T.tile[0] - 0.2 && t < T.rep[0] - 0.6 ? num(tw / 18) : '15';
+    $('.t1212-k-h').textContent = t >= T.tile[0] - 0.2 && t < T.rep[0] - 0.6 ? num(th / 18) : '5';
+    // 4. repeat (ghost tiles) then space (one tile)
+    const ghost = Math.min(pr(t, T.rep), 1 - pr(t, T.sp));
+    rep.style.background = 'none';
+    $$('.t1212-rep i').forEach((i) => (i.style.background = teach ? 'rgb(51 154 240 / .55)' : 'rgb(222 129 126 / .8)'));
+    op(rep, ghost);
+    // 5. the spread shadow: 0 → 20px
+    const gs = pr(t, T.ring);
+    const s = 20 * gs;
+    const ring = E('ring');
+    ring.style.boxShadow = `0 0 0 ${s}px ${teach ? 'var(--t1212-r)' : 'var(--t1212-yel)'}`;
+    op(ring, t >= T.ring[0] ? 1 : 0);
+    $('.t1212-k-s').textContent = t >= T.ring[0] - 0.2 && t < T.cp[0] - 0.6 ? num(s / 4) : '5';
+    // 6. the two offset shadows: 0 → ±90px
+    const gc = pr(t, T.cp);
+    const d = 90 * gc;
+    E('cp1').style.left = `${175 + d}px`;
+    E('cp2').style.left = `${175 - d}px`;
+    [E('cp1'), E('cp2')].forEach((c) => { c.style.background = teach ? 'var(--t1212-c)' : 'var(--t1212-yel)'; op(c, t >= T.cp[0] ? Math.min(1, gc * 4) : 0); });
+    $('.t1212-k-d1').textContent = t >= T.cp[0] - 0.2 && t < T.fin[0] ? num(d / 18) : '5';
+    $('.t1212-k-d2').textContent = $('.t1212-k-d1').textContent;
+    // labels
+    L('a').textContent = `html ${Math.round(bw)} × ${Math.round(bh)}`;
+    op(L('a'), win(t, 0.3, T.bg[1]));
+    op(L('b'), win(t, T.bg[0], T.tile[0] - 0.3));
+    L('c').textContent = (fr ? 'tuile ' : 'tile ') + `${Math.round(tw)} × ${Math.round(th)}` + (gt > 0.99 ? ' · 1lh = 18px' : '');
+    op(L('c'), win(t, T.tile[0] - 0.6, T.rep[0]));
+    op(L('d'), win(t, T.rep[0], T.sp[0] + 0.3));
+    op(L('e'), win(t, T.sp[0], T.ring[0] - 0.3));
+    L('f').textContent = (fr ? 'extension ' : 'spread ') + `${Math.round(s)}px · ${Math.round(50 + 2 * s)} × ${Math.round(50 + 2 * s)}`;
+    op(L('f'), win(t, T.ring[0], T.cp[0] - 0.3));
+    op(L('g'), win(t, T.ring[1], T.cp[0] - 0.3));
+    L('h').textContent = `${fr ? 'décalage' : 'offset'} ±${Math.round(d)}px → x ${Math.round(175 - d)} · ${Math.round(175 + d)}`;
+    op(L('h'), win(t, T.cp[0], T.fin[0]));
+    // live line
+    let txt = '';
+    if (step === 1) txt = `margin ${Math.round(mt)} ${Math.round(ml)} · html ${Math.round(bw)} × ${Math.round(bh)}` + (fr ? ` en (${Math.round(ml)}, ${Math.round(mt)})` : ` at (${Math.round(ml)}, ${Math.round(mt)})`);
+    else if (step === 2) txt = fr ? 'canevas 400 × 300 en #7e6293 · boîte de html 50 × 50' : 'canvas 400 × 300 in #7e6293 · html box 50 × 50';
+    else if (step === 3) txt = (fr ? `tuile ${Math.round(tw)} × ${Math.round(th)} · de (${Math.round(200 - tw / 2)}, ${Math.round(150 - th / 2)}) à (${Math.round(200 + tw / 2)}, ${Math.round(150 + th / 2)})` : `tile ${Math.round(tw)} × ${Math.round(th)} · from (${Math.round(200 - tw / 2)}, ${Math.round(150 - th / 2)}) to (${Math.round(200 + tw / 2)}, ${Math.round(150 + th / 2)})`);
+    else if (step === 4) txt = t < T.sp[0] ? (fr ? 'repeat : tout le canevas en rose' : 'repeat: the whole canvas pink') : (fr ? 'space : 270 > 50, une seule tuile' : 'space: 270 > 50, one tile only');
+    else if (step === 5) txt = fr ? `extension ${Math.round(s)}px · cadre ${Math.round(50 + 2 * s)} × ${Math.round(50 + 2 * s)} · trou 50 × 50` : `spread ${Math.round(s)}px · frame ${Math.round(50 + 2 * s)} × ${Math.round(50 + 2 * s)} · hole 50 × 50`;
+    else if (step === 6) txt = fr ? `copies en x ${Math.round(175 - d)} et ${Math.round(175 + d)}` : `copies at x ${Math.round(175 - d)} and ${Math.round(175 + d)}`;
+    else txt = $$('.caps .cap')[6].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
