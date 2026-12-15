@@ -1,0 +1,138 @@
+<figure class="anim t1214" data-duration="30" data-scene="t1214" data-wide="-60 -50 520 400" data-off-label="-56 356" style="--bg:#f8b140">
+<style>
+.t1214{--t1214-y:#f8b140;--t1214-o:#cf6939;--t1214-d:#2f434e;--t1214-hc:#4dabf7;--t1214-hr:#1c7ed6;--t1214-bq:#e64980;--t1214-br:#f59f00}
+.t1214 .t1214-html{position:absolute;left:0;top:0;width:400px;height:300px}
+.t1214 .t1214-body{position:absolute;opacity:0}
+.t1214 .t1214-box,.t1214 .t1214-tile,.t1214 .t1214-ring,.t1214 .t1214-core{position:absolute;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1214 .t1214-ring,.t1214 .t1214-core{border-radius:50%}
+.t1214 .t1214-tile{border:2px dashed #fff;background:rgb(255 255 255 / .1)}
+.t1214 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1214 .t1214-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : une seule règle * donne zoom:5 à html et au body ; le body cumule les deux zooms, 25, et ses marges de 3 et 5 deviennent 75 et 125 : une boîte de 150 × 150 en (125, 75) ; le même dégradé radial en cercle, avec des arrêts en px, fait sur html un disque orange de rayon 125 avec un cœur sombre de rayon 30, au centre du canevas, grâce à une tuile de 405 × 2400 dont la copie du dessus va de −1050 à 1350 ; sur le body, tout est 25 fois plus grand : la tuile fait 2025 × 1200 et le centre du dégradé tombe sur le coin bas-droit de la boîte, en (275, 225) ; le cœur sombre de rayon 150 y dessine le quart de disque, et le cœur de html reste caché dessous{% else %}Animation: one * rule gives zoom:5 to html and to the body; the body stacks both zooms, 25, and its margins of 3 and 5 become 75 and 125: a 150 × 150 box at (125, 75); the same circular radial gradient, with stops in px, makes on html an orange disc of radius 125 with a dark core of radius 30, centered on the canvas thanks to a 405 × 2400 tile whose copy above runs from −1050 to 1350; on the body, everything is 25 times bigger: the tile is 2025 × 1200 and the gradient's center falls on the box's bottom-right corner, at (275, 225); the dark core of radius 150 draws the quarter disc there, and html's core stays hidden under it{% endif %}">
+<div class="scene">
+<div class="t1214-html"></div>
+<div class="t1214-body"></div>
+<div class="t1214-tile"></div>
+<div class="t1214-ring"></div>
+<div class="t1214-core"></div>
+<div class="t1214-box"></div>
+<span class="zlab t1214-l-a" style="left:8px;top:6px"></span>
+<span class="zlab t1214-l-i" style="left:8px;top:250px"></span>
+<span class="zlab t1214-l-b" style="left:8px;top:6px"></span>
+<span class="zlab t1214-l-c" style="left:8px;top:6px">{% if include.lang == "fr" %}tuile 405 × 2400 · de −1050 à 1350{% else %}tile 405 × 2400 · from −1050 to 1350{% endif %}</span>
+<span class="zlab t1214-l-d" style="left:8px;top:250px">{% if include.lang == "fr" %}centre : −1050 + 2400 / 2 = 150{% else %}center: −1050 + 2400 / 2 = 150{% endif %}</span>
+<span class="zlab t1214-l-e" style="left:8px;top:6px"></span>
+<span class="zlab t1214-l-f" style="left:8px;top:250px">{% if include.lang == "fr" %}centre en (275, 225){% else %}center at (275, 225){% endif %}</span>
+<span class="zlab t1214-l-g" style="left:8px;top:6px">{% if include.lang == "fr" %}cœur de html, r30 : caché{% else %}html's core, r30: hidden{% endif %}</span>
+<span class="zlab t1214-l-h" style="left:8px;top:250px">{% if include.lang == "fr" %}orange du body jusqu'à r625{% else %}body orange up to r625{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1214-hc)"></i>{% if include.lang == "fr" %}cœur de html{% else %}html core{% endif %}</span><span><i style="--c:var(--t1214-hr)"></i>{% if include.lang == "fr" %}disque de html{% else %}html disc{% endif %}</span><span><i style="--c:var(--t1214-bq)"></i>{% if include.lang == "fr" %}cœur du body{% else %}body core{% endif %}</span><span><i style="--c:var(--t1214-br)"></i>{% if include.lang == "fr" %}orange du body{% else %}body orange{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1" data-tone="2">*</span>{<span data-on="1 4">*{margin:3 5}</span><span data-on="1">zoom:<span class="t1214-k t1214-k1">5</span></span>;background:<span data-on="3 4">46%90vh/81px 800%</span><span data-on="2">radial-gradient(1q,</span><span data-on="2 5">#2f434e 6px,#cf6939 0 25px,</span><span data-on="2">#f8b140</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux zooms"><h3>1. Un zoom, deux fois</h3><p>Le premier <code>*</code> touche <code>html</code> et le <code>body</code> : tous deux reçoivent <code>zoom:5</code>. Le <code>body</code> est dans <code>html</code>, les zooms se multiplient : 5 × 5 = 25. Le <code>*</code> imbriqué ne touche que le <code>body</code> : ses marges de 3 et 5 deviennent 75 et 125. En mode quirks, il remplit la hauteur : une boîte de 150 × 150 en (125, 75).</p></div>
+<div class="cap" data-t="5" data-step="Un cercle en px"><h3>2. Un cercle mesuré en px</h3><p><code>1q</code> donne au dégradé une seule taille : c'est un cercle. Les arrêts sont en px : sombre jusqu'à 6px, orange de 6 à 25px, puis le jaune jusqu'au bout. Sur <code>html</code>, le zoom de 5 en fait un cœur de rayon 30 dans un disque de rayon 125 : le disque de la cible.</p></div>
+<div class="cap" data-t="10" data-step="La tuile de html"><h3>3. Pourquoi au centre : la tuile</h3><p>La tuile fait <code>81px</code> × 800 % de la hauteur, soit 405 × 2400 avec le zoom. En x, <code>46%</code> de (400 − 405) la place à −2,3. En y, <code>90vh</code> = 270px, × 5 = 1350 : la tuile commence sous le canevas. Sa copie du dessus va de −1050 à 1350, et son centre tombe en y = 150.</p></div>
+<div class="cap" data-t="15" data-step="Le body, × 25"><h3>4. Le même fond sur le <code>body</code>, × 25</h3><p>Le <code>body</code> reçoit le même fond, 25 fois plus grand. Sa tuile fait 2025 × 1200 : en x, 46 % de (150 − 2025) = −862,5 ; en y, 270 × 25 = 6750, soit 750 dans la tuile. Le centre du dégradé tombe sur le coin bas-droit de la boîte, en (275, 225). Le cœur sombre fait 6 × 25 = 150 de rayon : le quart de disque.</p></div>
+<div class="cap" data-t="20" data-step="Ce qui est caché"><h3>5. Ce que le <code>body</code> cache</h3><p>Le cœur sombre de <code>html</code>, de rayon 30, est sous la boîte du <code>body</code>, qui va de 125 à 275 et de 75 à 225 : on ne le voit pas. Hors du quart, le <code>body</code> est orange jusqu'à 25 × 25 = 625 px du coin : toute la boîte, de la couleur du disque.</p></div>
+<div class="cap" data-t="25" data-step="Résultat" data-live="110 caractères · 100 % identique"><h3>6. Résultat : 110 caractères</h3><p>Un seul dégradé, posé deux fois. Sur <code>html</code>, il fait le disque ; sur le <code>body</code>, 25 fois plus grand et décalé par sa tuile, il fait le quart. Pas de <code>border-radius</code>, pas de taille : les marges et le zoom suffisent.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two zooms"><h3>1. One zoom, twice</h3><p>The first <code>*</code> matches <code>html</code> and the <code>body</code>: both get <code>zoom:5</code>. The <code>body</code> is inside <code>html</code>, so the zooms multiply: 5 × 5 = 25. The nested <code>*</code> only matches the <code>body</code>: its margins of 3 and 5 become 75 and 125. In quirks mode it fills the height: a 150 × 150 box at (125, 75).</p></div>
+<div class="cap" data-t="5" data-step="A circle in px"><h3>2. A circle measured in px</h3><p><code>1q</code> gives the gradient a single size: it is a circle. The stops are in px: dark up to 6px, orange from 6 to 25px, then yellow to the end. On <code>html</code>, the zoom of 5 makes it a core of radius 30 inside a disc of radius 125: the target's disc.</p></div>
+<div class="cap" data-t="10" data-step="html's tile"><h3>3. Why in the middle: the tile</h3><p>The tile is <code>81px</code> × 800% of the height: 405 × 2400 with the zoom. Across, <code>46%</code> of (400 − 405) puts it at −2.3. Down, <code>90vh</code> = 270px, × 5 = 1350: the tile starts below the canvas. Its copy above runs from −1050 to 1350, and its center falls at y = 150.</p></div>
+<div class="cap" data-t="15" data-step="The body, × 25"><h3>4. The same background on the <code>body</code>, × 25</h3><p>The <code>body</code> gets the same background, 25 times bigger. Its tile is 2025 × 1200: across, 46% of (150 − 2025) = −862.5; down, 270 × 25 = 6750, which is 750 into the tile. The gradient's center falls on the box's bottom-right corner, at (275, 225). The dark core has a radius of 6 × 25 = 150: the quarter disc.</p></div>
+<div class="cap" data-t="20" data-step="What is hidden"><h3>5. What the <code>body</code> hides</h3><p><code>html</code>'s dark core, radius 30, is under the <code>body</code>'s box, which runs from 125 to 275 and from 75 to 225: it never shows. Outside the quarter, the <code>body</code> is orange up to 25 × 25 = 625px from the corner: the whole box, in the disc's color.</p></div>
+<div class="cap" data-t="25" data-step="Result" data-live="110 characters · 100% match"><h3>6. Result: 110 characters</h3><p>One gradient, laid twice. On <code>html</code>, it makes the disc; on the <code>body</code>, 25 times bigger and shifted by its tile, it makes the quarter. No <code>border-radius</code>, no size: the margins and the zoom are enough.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1214 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const HTML = $('.t1214-html'), BODY = $('.t1214-body'), BOX = $('.t1214-box'), TILE = $('.t1214-tile'), RING = $('.t1214-ring'), CORE = $('.t1214-core');
+  const K = (n) => $$(`.t1214-k${n}`);
+  const L = (k) => $(`.t1214-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300):
+  // html zoom 5 (own size 80 × 60); body zoom 5 × 5 = 25, margin 3 5 → 75 125, box 150 × 150 at (125, 75), own 6 × 6
+  // html: tile 81px × 800% → 405 × 2400, x 46% × (80 − 81) = −0.46 → −2.3, y 90vh = 270px → 1350; copy above −1050..1350
+  //   disc: dark r 6 × 5 = 30, orange r 25 × 5 = 125, centered (200.2, 150)
+  // body: tile 2025 × 1200, x 46% × (6 − 81) = −34.5 → −862.5, y 270 × 25 = 6750 ≡ 750; center (275, 225)
+  //   dark r 150 (the quarter), orange up to r 625 (the whole box); no-repeat → all white; without 1q → tall ellipses
+  const T = { z: [0.6, 3.8], g: [5.4, 8.6], t: [10.6, 13.6], b: [15.4, 18.6], fin: [25.2, 25.9] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.');
+  const c = fr ? ' :' : ':';
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  const disc = (el, x, y, r) => box(el, x - r, y - r, 2 * r, 2 * r);
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const fin = t >= T.fin[0];
+    const tc = teach && !fin;
+    const Y = 'var(--t1214-y)', O = 'var(--t1214-o)', D = 'var(--t1214-d)';
+    // 1. zoom k: html k, body k × k; body margins 3 and 5 in its own px
+    const gz = pr(t, T.z), k = 1 + 4 * gz, zb = k * k;
+    const bx = 5 * zb, by = 3 * zb, bw = 400 - 10 * zb, bh = 300 - 6 * zb;
+    box(BOX, bx, by, bw, bh);
+    BOX.style.opacity = Math.max(win(t, 0.2, 9.6), win(t, 15, 19.6));
+    // 2. html's gradient: radii 6 and 25, × 1 → × 5
+    const gg = pr(t, T.g), m = 1 + 4 * gg;
+    const hc = 6 * m, hr = 25 * m;
+    const showG = t >= T.g[0] - 0.4;
+    HTML.style.background = showG
+      ? `radial-gradient(circle at 200px 150px,${tc ? 'var(--t1214-hc)' : D} ${hc}px,${tc ? 'var(--t1214-hr)' : O} 0 ${hr}px,${Y} 0)`
+      : Y;
+    // 3. html's tile: slides up from 1350..3750 to its copy −1050..1350
+    const gt = pr(t, T.t), ty = 1350 - 2400 * gt;
+    box(TILE, -2.3, ty, 405, 2400);
+    TILE.style.opacity = win(t, T.t[0] - 0.4, 15);
+    // 4. body: its own background, radii × 5 → × 25, centered at its bottom-right corner
+    const gb = pr(t, T.b), mb = 5 + 20 * gb;
+    const bc = 6 * mb, br = 25 * mb;
+    box(BODY, 125, 75, 150, 150);
+    BODY.style.opacity = t >= T.b[0] - 0.3 ? (tc && step === 5 ? 0.45 : 1) : 0;
+    BODY.style.background = `radial-gradient(circle at 150px 150px,${tc ? 'var(--t1214-bq)' : D} ${bc}px,${tc ? 'var(--t1214-br)' : O} 0 ${br}px,${Y} 0)`;
+    disc(RING, 275, 225, bc);
+    RING.style.opacity = win(t, T.b[0], 20);
+    disc(CORE, 200, 150, 30);
+    CORE.style.opacity = win(t, 20.2, T.fin[0]);
+    // digits in the code: the real values, except while their own step animates them
+    K(1).forEach((el) => (el.textContent = String(t < 5 ? Math.round(k) : 5)));
+    L('a').textContent = `zoom ${num(k, 1)} · body ${num(zb, 1)}`;
+    L('i').textContent = `margin ${num(by, 0)} ${num(bx, 0)} · ${num(bw, 0)} × ${num(bh, 0)}`;
+    L('b').textContent = `6 × ${num(m, 1)} = ${num(hc, 0)} · 25 × ${num(m, 1)} = ${num(hr, 0)}`;
+    L('e').textContent = `6 × ${num(mb, 0)} = ${num(bc, 0)} · 25 × ${num(mb, 0)} = ${num(br, 0)}`;
+    L('a').style.opacity = win(t, 0.3, 5 - 0.3);
+    L('i').style.opacity = win(t, 0.6, 5 - 0.3);
+    L('b').style.opacity = win(t, 5.2, 10 - 0.3);
+    L('c').style.opacity = win(t, 10.4, 15 - 0.3);
+    L('d').style.opacity = win(t, 12.8, 15 - 0.3);
+    L('e').style.opacity = win(t, 15.2, 20 - 0.3);
+    L('f').style.opacity = win(t, 16, 20 - 0.3);
+    L('g').style.opacity = win(t, 20.2, T.fin[0]);
+    L('h').style.opacity = win(t, 20.8, T.fin[0]);
+    let txt = '';
+    if (step === 1) txt = `html${c} zoom ${num(k, 1)} · body${c} ${num(k, 1)} × ${num(k, 1)} = ${num(zb, 1)}`;
+    else if (step === 2) txt = `html${c} ${fr ? 'rayons' : 'radii'} ${num(hc, 0)} ${fr ? 'et' : 'and'} ${num(hr, 0)}`;
+    else if (step === 3) txt = `html${c} ${fr ? 'tuile' : 'tile'} 405 × 2400 · y ${num(ty, 0)} → ${num(ty + 2400, 0)}`;
+    else if (step === 4) txt = `body${c} ${fr ? 'rayons' : 'radii'} ${num(bc, 0)} ${fr ? 'et' : 'and'} ${num(br, 0)} · (275, 225)`;
+    else if (step === 5) txt = `html${c} r30 ${fr ? 'sous le body' : 'under the body'}`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
