@@ -1,0 +1,157 @@
+<figure class="anim t1215" data-duration="30" data-scene="t1215" data-wide="-60 -110 520 520" data-off-label="-56 396" style="--bg:#668884">
+<style>
+.t1215{--t1215-g:#668984;--t1215-c:#e3d696;--t1215-arm:#4dabf7;--t1215-col:#e64980;--t1215-sq:#f59f00}
+.t1215 .t1215-cv{position:absolute;left:0;top:0;width:400px;height:300px}
+.t1215 .t1215-hc,.t1215 .t1215-bc,.t1215 .t1215-bg{position:absolute;opacity:0}
+.t1215 .t1215-out,.t1215 .t1215-ring{position:absolute;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1215 .t1215-ring{border-radius:50%;border-width:2px}
+.t1215 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : une seule règle * ; font:8%/4lh divise em par 12,5 et multiplie lh par 4 à chaque niveau : em vaut 1,28 px sur html et 0,1024 px sur le body, lh vaut 72 puis 288 ; margin:87em 77 donne une boîte html de 246 × 77 en (77, 111) et une boîte body de 92 × 59,5 en (154, 120) ; le dégradé radial à 195em fait un cercle vert de rayon 249,6 qui couvre tout le canevas, et sur le body un trou de rayon 20 dans un carré crème ; le border-image de html, en quatre coins de 140 × 50, dessine les quatre bras ; celui du body a des coins de 201,6 de haut, trop grands pour sa zone de 203 : Chrome réduit toutes les largeurs de moitié, et les coins de 20 de large se touchent en deux colonnes{% else %}Animation: one * rule; font:8%/4lh divides em by 12.5 and multiplies lh by 4 at each level: em is 1.28px on html and 0.1024px on the body, lh is 72 then 288; margin:87em 77 gives an html box of 246 × 77 at (77, 111) and a body box of 92 × 59.5 at (154, 120); the radial gradient at 195em makes a green circle of radius 249.6 that covers the whole canvas, and on the body a hole of radius 20 in a cream square; html's border-image, as four 140 × 50 corners, draws the four arms; the body's has corners 201.6 tall, too big for its 203-tall area: Chrome halves all the widths, and the 20-wide corners meet as two columns{% endif %}">
+<div class="scene">
+<div class="t1215-cv"></div>
+<div class="t1215-hc t1215-hc0"></div><div class="t1215-hc t1215-hc1"></div><div class="t1215-hc t1215-hc2"></div><div class="t1215-hc t1215-hc3"></div>
+<div class="t1215-bg"></div>
+<div class="t1215-bc t1215-bc0"></div><div class="t1215-bc t1215-bc1"></div><div class="t1215-bc t1215-bc2"></div><div class="t1215-bc t1215-bc3"></div>
+<div class="t1215-ring"></div>
+<div class="t1215-out t1215-o-h"></div>
+<div class="t1215-out t1215-o-b"></div>
+<div class="t1215-out t1215-o-ha"></div>
+<div class="t1215-out t1215-o-ba"></div>
+<span class="zlab t1215-l-a" style="left:8px;top:6px"></span>
+<span class="zlab t1215-l-b" style="left:8px;top:250px"></span>
+<span class="zlab t1215-l-c" style="left:8px;top:6px"></span>
+<span class="zlab t1215-l-d" style="left:8px;top:250px"></span>
+<span class="zlab t1215-l-e" style="left:8px;top:6px"></span>
+<span class="zlab t1215-l-f" style="left:8px;top:250px"></span>
+<span class="zlab t1215-l-g" style="left:8px;top:6px"></span>
+<span class="zlab t1215-l-h" style="left:8px;top:250px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1215-arm)"></i>{% if include.lang == "fr" %}border-image de html{% else %}html's border-image{% endif %}</span><span><i style="--c:var(--t1215-col)"></i>{% if include.lang == "fr" %}border-image du body{% else %}body's border-image{% endif %}</span><span><i style="--c:var(--t1215-sq)"></i>{% if include.lang == "fr" %}fond du body{% else %}body's background{% endif %}</span><span><i style="--c:var(--t1215-g)"></i>{% if include.lang == "fr" %}fond de html (canevas){% else %}html's background (canvas){% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">margin:87em 77</span>;<span data-on="3">background:radial-gradient(1q,#668984 195em,#E3D696)</span>;<span data-on="4 5">border-image:image(#E3D696)50%/</span><span data-on="4 5" data-tone="2">.7lh 41.2%</span><span data-on="4 5">/76q 37em</span>;<span data-on="1">font:<span class="t1215-k">8</span>%/4lh'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux échelles"><h3>1. Une règle, deux échelles</h3><p>Il n'y a qu'une règle, <code>*</code> : <code>html</code> et le <code>body</code> reçoivent tout. <code>font:8%/4lh'</code> rapetisse la police à chaque niveau : 8 % de 16 = 1,28 px sur <code>html</code>, 8 % de 1,28 = 0,1024 px sur le <code>body</code>. Mais <code>line-height:4lh</code> part de celui du parent : 4 × 18 = 72, puis 4 × 72 = 288. <code>em</code> rétrécit, <code>lh</code> grandit.</p></div>
+<div class="cap" data-t="5" data-step="Les boîtes"><h3>2. Deux boîtes par les marges</h3><p><code>margin:87em 77</code> : 87 × 1,28 = 111,4 sur <code>html</code>, 87 × 0,1024 = 8,9 sur le <code>body</code>, et 77 sur les côtés pour les deux. En mode quirks, chaque boîte remplit la hauteur moins ses marges. <code>html</code> fait 246 × 77 en (77, 111), le <code>body</code> 92 × 59,5 en (154, 120).</p></div>
+<div class="cap" data-t="10" data-step="Un dégradé"><h3>3. Un dégradé, deux tailles</h3><p><code>195em</code> vaut 249,6 px sur <code>html</code> : le cercle vert couvre toute sa boîte, donc tout le canevas est vert. Sur le <code>body</code>, il vaut 19,97 px : un trou vert de rayon 20 dans un carré crème.</p></div>
+<div class="cap" data-t="15" data-step="Les bras"><h3>4. Les bras : quatre coins de html</h3><p><code>border-image</code> découpe <code>image(#E3D696)</code> à <code>50%</code> : il ne reste que les quatre coins. Le débord <code>76q 37em</code> (71,8 et 47,4) agrandit la zone à 340,7 × 221. Chaque coin fait 41,2 % de 340,7 = 140,4 de large et <code>.7lh</code> = 50,4 de haut : les quatre bras.</p></div>
+<div class="cap" data-t="20" data-step="Les colonnes"><h3>5. Les colonnes : des coins écrasés</h3><p>Sur le <code>body</code>, la zone fait 99,6 × 203. Mais <code>.7lh</code> y vaut 201,6 : deux coins l'un sur l'autre font 403, deux fois trop. Chrome réduit alors les quatre largeurs du même facteur, 203 / 403, environ la moitié. Les coins font 20 de large et 101,5 de haut, et se touchent : deux colonnes, de 150 à 170 et de 230 à 250.</p></div>
+<div class="cap" data-t="26" data-step="Résultat" data-live="140 caractères · 100 % identique"><h3>6. Résultat : 140 caractères</h3><p>Quatre déclarations, posées deux fois. La même marge, le même dégradé et le même <code>border-image</code> dessinent deux choses différentes, parce que <code>em</code> et <code>lh</code> changent d'échelle en sens inverse d'un niveau à l'autre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two scales"><h3>1. One rule, two scales</h3><p>There is a single rule, <code>*</code>: <code>html</code> and the <code>body</code> both get everything. <code>font:8%/4lh'</code> shrinks the font at each level: 8% of 16 = 1.28px on <code>html</code>, 8% of 1.28 = 0.1024px on the <code>body</code>. But <code>line-height:4lh</code> starts from the parent's: 4 × 18 = 72, then 4 × 72 = 288. <code>em</code> shrinks, <code>lh</code> grows.</p></div>
+<div class="cap" data-t="5" data-step="The boxes"><h3>2. Two boxes from the margins</h3><p><code>margin:87em 77</code>: 87 × 1.28 = 111.4 on <code>html</code>, 87 × 0.1024 = 8.9 on the <code>body</code>, and 77 on the sides for both. In quirks mode, each box fills the height minus its margins. <code>html</code> is 246 × 77 at (77, 111), the <code>body</code> 92 × 59.5 at (154, 120).</p></div>
+<div class="cap" data-t="10" data-step="One gradient"><h3>3. One gradient, two sizes</h3><p><code>195em</code> is 249.6px on <code>html</code>: the green circle covers its whole box, so the whole canvas is green. On the <code>body</code>, it is 19.97px: a green hole of radius 20 in a cream square.</p></div>
+<div class="cap" data-t="15" data-step="The arms"><h3>4. The arms: html's four corners</h3><p><code>border-image</code> slices <code>image(#E3D696)</code> at <code>50%</code>: only the four corners are left. The outset <code>76q 37em</code> (71.8 and 47.4) grows the area to 340.7 × 221. Each corner is 41.2% of 340.7 = 140.4 wide and <code>.7lh</code> = 50.4 tall: the four arms.</p></div>
+<div class="cap" data-t="20" data-step="The columns"><h3>5. The columns: squeezed corners</h3><p>On the <code>body</code>, the area is 99.6 × 203. But <code>.7lh</code> is 201.6 there: two corners on top of each other make 403, twice too much. Chrome then shrinks all four widths by the same factor, 203 / 403, about one half. The corners are 20 wide and 101.5 tall, and they meet: two columns, from 150 to 170 and from 230 to 250.</p></div>
+<div class="cap" data-t="26" data-step="Result" data-live="140 characters · 100% match"><h3>6. Result: 140 characters</h3><p>Four declarations, used twice. The same margin, the same gradient and the same <code>border-image</code> draw two different things, because <code>em</code> and <code>lh</code> scale in opposite directions from one level to the next.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1215 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const CV = $('.t1215-cv'), BG = $('.t1215-bg'), RING = $('.t1215-ring');
+  const HC = $$('.t1215-hc'), BC = $$('.t1215-bc');
+  const OH = $('.t1215-o-h'), OB = $('.t1215-o-b'), OHA = $('.t1215-o-ha'), OBA = $('.t1215-o-ba');
+  const L = (k) => $(`.t1215-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300):
+  // html: font 1.28px, line-height 72; margin 111.36 77 → box (77, 111.36) 246 × 77.28
+  // body: font 0.1024px, line-height 288; margin 8.909 77 → box (154, 120.27) 92 × 59.47
+  // background 195em: 249.6 on html (canvas all green), 19.97 on body (hole r 20 at (200, 150))
+  // html border-image: outset 71.81 / 47.36 → area (29.64, 39.55) 340.72 × 220.9; corners 140.4 × 50.4
+  // body border-image: outset 71.81 / 3.79 → area (150.21, 48.45) 99.58 × 203.09; widths 201.6 tall, 41.03 wide,
+  //   reduced by 203.09 / 403.2 → 20 wide (drawn 150..170, 230..250), 101.5 tall: the corners meet
+  const T = { b: [5.6, 8.6], g: [10.6, 12.6], ho: [15.4, 16.8], hc: [16.8, 18.2], bo: [20.4, 21.6], sq: [22.4, 24.6], fin: [26.2, 26.9] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.');
+  const c = fr ? ' :' : ':';
+  const box = (el, x, y, w, h) => Object.assign(el.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` });
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const fin = t >= T.fin[0];
+    const tc = teach && !fin;
+    const G = 'var(--t1215-g)', C = 'var(--t1215-c)';
+    // 2. boxes: margins grow from 0 to their value
+    const gb = pr(t, T.b);
+    const hx = 77 * gb, hy = 111.36 * gb, hw = 400 - 2 * hx, hh = 300 - 2 * hy;
+    const bx = hx + 77 * gb, by = hy + 8.909 * gb, bw = hw - 154 * gb, bh = hh - 17.82 * gb;
+    box(OH, hx, hy, hw, hh);
+    box(OB, bx, by, bw, bh);
+    OH.style.opacity = win(t, 0.3, 15.2);
+    OB.style.opacity = Math.max(win(t, 0.3, 15.2), win(t, 20.2, 21.8));
+    // 3. html's background = the canvas; body's background = cream square with a hole
+    const gg = pr(t, T.g);
+    CV.style.background = t >= T.g[0] ? G : '#fff';
+    CV.style.opacity = t >= T.g[0] ? 0.35 + 0.65 * gg : 1;
+    box(RING, 200 - 249.6, 150 - 249.6, 499.2, 499.2);
+    RING.style.opacity = win(t, T.g[0], 15.2);
+    box(BG, 154, 120.27, 92, 59.47);
+    BG.style.opacity = t >= T.g[0] + 0.6 ? Math.min(1, gg * 1.5) : 0;
+    BG.style.background = `radial-gradient(circle at 46px 29.73px,${G} 19.97px,${tc ? 'var(--t1215-sq)' : C} 0)`;
+    // 4. html's border-image: area grows by the outset, then the four corners appear
+    const go = pr(t, T.ho);
+    const ax = 77 - 47.36 * go, ay = 111.36 - 71.81 * go, aw = 246 + 94.72 * go, ah = 77.28 + 143.62 * go;
+    box(OHA, ax, ay, aw, ah);
+    OHA.style.opacity = win(t, T.ho[0], 20.2);
+    const cw = 140.38, ch = 50.4;
+    [[29.64, 39.55], [370.36 - cw, 39.55], [29.64, 260.45 - ch], [370.36 - cw, 260.45 - ch]].forEach(([x, y], i) => {
+      box(HC[i], x, y, cw, ch);
+      HC[i].style.opacity = pr(t, T.hc);
+      HC[i].style.background = tc ? 'var(--t1215-arm)' : C;
+    });
+    // 5. body's border-image: corners 41.03 × 201.6, reduced to 20 × 101.54
+    box(OBA, 150.21, 48.45, 99.58, 203.09);
+    OBA.style.opacity = win(t, T.bo[0], 26);
+    const gs = pr(t, T.sq);
+    const w = 41.03 - 21.03 * gs, h = 201.6 - 100.06 * gs;
+    const x0 = 150 + 0.21 * (1 - gs), x1 = 250 - 0.21 * (1 - gs);
+    [[x0, 48.45], [x1 - w, 48.45], [x0, 251.54 - h], [x1 - w, 251.54 - h]].forEach(([x, y], i) => {
+      box(BC[i], x, y, w, h);
+      BC[i].style.opacity = t >= T.bo[1] ? (tc && gs < 1 ? 0.6 : 1) * pr(t, [T.bo[1], T.bo[1] + 0.6]) : 0;
+      BC[i].style.background = tc ? 'var(--t1215-col)' : C;
+    });
+    // code digit: font size, 100% → 8% while step 1 plays
+    const f = Math.round(100 - 92 * pr(t, [0.6, 3.6]));
+    $$('.t1215-k').forEach((el) => (el.textContent = String(t < 5 ? f : 8)));
+    const emH = 16 * f / 100, emB = emH * f / 100;
+    L('a').textContent = `html${c} em ${num(emH, 2)} · lh 72`;
+    L('b').textContent = `body${c} em ${num(emB, 4)} · lh 288`;
+    L('c').textContent = `html ${num(hw, 0)} × ${num(hh, 1)} · body ${num(bw, 0)} × ${num(bh, 1)}`;
+    L('d').textContent = `87em = ${num(111.36 * gb, 1)} · ${num(8.909 * gb, 1)}`;
+    L('e').textContent = `195em${c} html ${num(249.6, 1)} · body ${num(19.97, 2)}`;
+    L('f').textContent = fr ? '41,2\u00a0% × 340,7 = 140,4 · .7lh = 50,4' : '41.2% × 340.7 = 140.4 · .7lh = 50.4';
+    L('g').textContent = fr ? `2 × 201,6 = 403 > 203 → × ${num(1 - 0.5 * gs, 2)}` : `2 × 201.6 = 403 > 203 → × ${num(1 - 0.5 * gs, 2)}`;
+    L('h').textContent = `${fr ? 'coins' : 'corners'} ${num(w, 1)} × ${num(h, 1)}`;
+    L('a').style.opacity = win(t, 0.3, 5 - 0.3);
+    L('b').style.opacity = win(t, 0.6, 5 - 0.3);
+    L('c').style.opacity = win(t, 5.3, 10 - 0.3);
+    L('d').style.opacity = win(t, 5.6, 10 - 0.3);
+    L('e').style.opacity = win(t, 10.4, 15 - 0.3);
+    L('f').style.opacity = win(t, 16.6, 20 - 0.3);
+    L('g').style.opacity = win(t, 20.6, 26 - 0.3);
+    L('h').style.opacity = win(t, 21.4, 26 - 0.3);
+    let txt = '';
+    if (step === 1) txt = `font ${f}% · html em ${num(emH, 2)} · body em ${num(emB, 4)}`;
+    else if (step === 2) txt = `html (${num(hx, 0)}, ${num(hy, 1)}) · body (${num(bx, 0)}, ${num(by, 1)})`;
+    else if (step === 3) txt = fr ? 'canevas vert · trou de rayon 20' : 'green canvas · hole of radius 20';
+    else if (step === 4) txt = `${fr ? 'zone' : 'area'} ${num(aw, 1)} × ${num(ah, 1)}`;
+    else if (step === 5) txt = `${fr ? 'coins' : 'corners'} ${num(w, 1)} × ${num(h, 1)}`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
