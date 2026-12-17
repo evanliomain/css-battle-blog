@@ -1,0 +1,134 @@
+<figure class="anim t1216" data-duration="32" data-scene="t1216" data-wide="-70 -20 540 540" data-off-label="-66 498" style="--bg:#2f2f2f">
+<style>
+.t1216{--t1216-bg:#2f2f2f;--t1216-c:#d9d9d9;--t1216-p:#4dabf7;--t1216-hr:#e64980}
+.t1216 .t1216-cv{position:absolute;left:0;top:0;width:400px;height:300px;background:var(--t1216-bg)}
+.t1216 .t1216-g{position:absolute;left:0;top:0;width:400px;height:500px;transform-origin:200px 250px}
+.t1216 .t1216-out{position:absolute;box-sizing:border-box;border:1.5px dashed #fff;opacity:0;pointer-events:none}
+.t1216 .t1216-d{position:absolute;box-sizing:border-box;width:60px;height:60px;border:30px solid var(--t1216-c);transform-origin:30px 30px}
+.t1216 .t1216-off{position:absolute;left:200px;top:249px;width:100px;height:0;border-top:2px dashed #ffd43b;opacity:0}
+.t1216 .t1216-dot{position:absolute;left:195px;top:245px;width:10px;height:10px;border-radius:50%;background:#ffd43b;opacity:0}
+.t1216 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : <p><hr><p> donne trois frères dans le body ; * * imbriqué dans * vise ces trois boîtes ; margin:80 262 leur laisse une largeur nulle, chacune fait 60 × 60 (bordure de 30), en colonne à x 300, centres à y 110, 250 et 390, dans un html de 400 × 500 ; border-radius:50%50%0 arrondit trois coins : trois gouttes pointe en bas à droite ; rotate:135deg tourne chaque goutte sur elle-même, et scale:-1 retourne les deux p ; html et body, de même centre (200, 250), tournent aussi de 135° chacun : 270° en tout, la colonne devient une rangée à y 150, pointes en haut, en bas, en haut{% else %}Animation: <p><hr><p> gives three siblings in the body; * * nested in * targets these three boxes; margin:80 262 leaves them no width, each is 60 × 60 (a 30 border), in a column at x 300, centers at y 110, 250 and 390, inside a 400 × 500 html; border-radius:50%50%0 rounds three corners: three drops pointing bottom right; rotate:135deg turns each drop on itself, and scale:-1 flips the two p; html and body, with the same center (200, 250), turn 135° each too: 270° in all, the column becomes a row at y 150, points up, down, up{% endif %}">
+<div class="scene">
+<div class="t1216-cv"></div>
+<div class="t1216-g">
+<div class="t1216-out t1216-o-h" style="left:0;top:0;width:400px;height:500px"></div>
+<div class="t1216-out t1216-o-b" style="left:8px;top:80px;width:384px;height:340px"></div>
+<div class="t1216-d t1216-d0" style="left:270px;top:80px"></div>
+<div class="t1216-d t1216-d1" style="left:270px;top:220px"></div>
+<div class="t1216-d t1216-d2" style="left:270px;top:360px"></div>
+<div class="t1216-off"></div>
+<div class="t1216-dot"></div>
+</div>
+<span class="zlab t1216-l-a" style="left:8px;top:6px"></span>
+<span class="zlab t1216-l-b" style="left:8px;top:30px"></span>
+<span class="zlab t1216-l-c" style="left:8px;top:6px"></span>
+<span class="zlab t1216-l-d" style="left:8px;top:6px"></span>
+<span class="zlab t1216-l-e" style="left:8px;top:30px"></span>
+<span class="zlab t1216-l-f" style="left:8px;top:6px"></span>
+<span class="zlab t1216-l-g" style="left:8px;top:6px"></span>
+<span class="zlab t1216-l-h" style="left:8px;top:30px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1216-p)"></i>{% if include.lang == "fr" %}les deux &lt;p>{% else %}the two &lt;p>{% endif %}</span><span><i style="--c:var(--t1216-hr)"></i>&lt;hr></span><span><i style="--c:#ffd43b"></i>{% if include.lang == "fr" %}centre de html et du body{% else %}center of html and body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;hr>&lt;p></span>&lt;style>*{<span data-on="3 4">rotate:<span class="t1216-k">135</span>deg</span>;background:#2f2f2f;<span data-on="1">* *{border:32Q solid#d9d9d9</span>;<span data-on="2">border-radius:<span class="t1216-r">50</span>%<span class="t1216-r">50</span>%0</span>;<span data-on="1 5">margin:80 262</span>}<span data-on="3" data-tone="2">p{scale:-1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois boîtes"><h3>1. Trois boîtes en colonne</h3><p><code>&lt;p>&lt;hr>&lt;p></code> donne trois frères dans le <code>body</code> : le <code>&lt;hr></code> ferme le premier <code>&lt;p></code>. Dans <code>*{…}</code>, <code>* *</code> veut dire <code>* * *</code> : ces trois boîtes, pas le <code>body</code>. <code>margin:80 262</code> ne leur laisse aucune largeur : il reste la bordure de 30, soit 60 × 60. Centres à x 300 et y 110, 250, 390. <code>html</code> fait 400 × 500.</p></div>
+<div class="cap" data-t="5" data-step="Les gouttes"><h3>2. Trois gouttes</h3><p><code>border-radius:50%50%0</code> a trois valeurs : 50 % en haut à gauche, 50 % en haut à droite et en bas à gauche, 0 en bas à droite. Un carré de 60 aux coins de 30 devient un disque, sauf le coin bas-droit, qui reste une pointe.</p></div>
+<div class="cap" data-t="10" data-step="Chacune tourne"><h3>3. Chaque goutte tourne</h3><p><code>rotate:135deg</code> est sur <code>*</code> : chaque goutte tourne de 135° autour de son centre, et sa pointe passe du coin bas-droit à la gauche. Les deux <code>&lt;p></code> ont en plus <code>scale:-1</code>, un demi-tour : leur pointe va à droite.</p></div>
+<div class="cap" data-t="16" data-step="html et body"><h3>4. html et body tournent aussi</h3><p><code>html</code> tourne de 135° autour de son centre (200, 250). Le <code>body</code> aussi, autour du sien, qui est le même point : 8 + 384 / 2 = 200, 80 + 340 / 2 = 250. En tout, 270° autour de (200, 250) : la colonne devient une rangée, la pointe de gauche descend, celles de droite montent.</p></div>
+<div class="cap" data-t="22" data-step="y = 150"><h3>5. Pourquoi la rangée est à y = 150</h3><p>La colonne était 100 à droite du centre : 8 + 262 + 30 = 300. Après 270°, la droite devient le haut : la rangée est 100 au-dessus du centre, à 250 − 100 = 150. L'écart de 140 (60 + 80) donne x = 60, 200, 340. La marge 262 règle la hauteur de la rangée.</p></div>
+<div class="cap" data-t="27" data-step="Résultat" data-live="126 caractères · 100 % identique"><h3>6. Résultat : 126 caractères</h3><p>Une seule rotation, écrite une fois, compte trois fois pour chaque goutte : 135° pour <code>html</code>, 135° pour le <code>body</code>, 135° pour elle. Le <code>&lt;hr></code> finit à 405° = 45°, pointe en bas, les <code>&lt;p></code> à 225°, pointe en haut.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three boxes"><h3>1. Three boxes in a column</h3><p><code>&lt;p>&lt;hr>&lt;p></code> gives three siblings in the <code>body</code>: the <code>&lt;hr></code> closes the first <code>&lt;p></code>. Inside <code>*{…}</code>, <code>* *</code> means <code>* * *</code>: these three boxes, not the <code>body</code>. <code>margin:80 262</code> leaves them no width: only the 30 border is left, so 60 × 60. Centers at x 300 and y 110, 250, 390. <code>html</code> is 400 × 500.</p></div>
+<div class="cap" data-t="5" data-step="The drops"><h3>2. Three drops</h3><p><code>border-radius:50%50%0</code> has three values: 50% top left, 50% top right and bottom left, 0 bottom right. A 60 square with corners of 30 becomes a disc, except the bottom-right corner, which stays a point.</p></div>
+<div class="cap" data-t="10" data-step="Each turns"><h3>3. Each drop turns</h3><p><code>rotate:135deg</code> is on <code>*</code>: each drop turns 135° around its center, and its point moves from the bottom-right corner to the left. The two <code>&lt;p></code> also get <code>scale:-1</code>, a half turn: their point goes to the right.</p></div>
+<div class="cap" data-t="16" data-step="html and body"><h3>4. html and body turn too</h3><p><code>html</code> turns 135° around its center (200, 250). So does the <code>body</code>, around its own center, which is the same point: 8 + 384 / 2 = 200, 80 + 340 / 2 = 250. In all, 270° around (200, 250): the column becomes a row, the left point goes down, the right ones go up.</p></div>
+<div class="cap" data-t="22" data-step="y = 150"><h3>5. Why the row is at y = 150</h3><p>The column was 100 right of the center: 8 + 262 + 30 = 300. After 270°, right becomes up: the row is 100 above the center, at 250 − 100 = 150. The 140 gap (60 + 80) gives x = 60, 200, 340. The 262 margin sets the height of the row.</p></div>
+<div class="cap" data-t="27" data-step="Result" data-live="126 characters · 100% match"><h3>6. Result: 126 characters</h3><p>One rotation, written once, counts three times for each drop: 135° for <code>html</code>, 135° for the <code>body</code>, 135° for itself. The <code>&lt;hr></code> ends at 405° = 45°, point down, the <code>&lt;p></code> at 225°, point up.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1216 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const G = $('.t1216-g'), OH = $('.t1216-o-h'), OB = $('.t1216-o-b'), OFF = $('.t1216-off'), DOT = $('.t1216-dot');
+  const D = $$('.t1216-d');
+  const L = (k) => $(`.t1216-l-${k}`);
+  // measured in Chrome (quirks mode, 400 × 300), before the rotations:
+  // html 400 × 500 at (0, 0); body (8, 80) 384 × 340 (margin 8, the 80 margins collapse through it)
+  // p / hr / p: content 0 × 0, border 32Q = 30.24 drawn 30 → 60 × 60 at (270, 80), (270, 220), (270, 360)
+  // html and body both turn 135° around (200, 250): 270° in all; drops: 135° more each, p also scale -1
+  // final drop centers (60, 150), (200, 150), (340, 150); points at y 107.6 (p) and 192.4 (hr)
+  const T = { r: [5.6, 8.4], own: [10.6, 13.4], flip: [13.8, 15.4], big: [16.6, 20.6], fin: [27.2, 27.9] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.');
+  const c = fr ? ' :' : ':';
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const tc = teach && t < T.fin[0];
+    const r = 50 * pr(t, T.r);
+    const own = 135 * pr(t, T.own);
+    const s = 1 - 2 * pr(t, T.flip);
+    const R = 270 * pr(t, T.big);
+    G.style.transform = `rotate(${R}deg)`;
+    D.forEach((d, i) => {
+      d.style.borderRadius = `${r}% ${r}% 0`;
+      d.style.transform = `rotate(${own}deg)` + (i === 1 ? '' : ` scale(${s})`);
+      d.style.borderColor = tc ? (i === 1 ? 'var(--t1216-hr)' : 'var(--t1216-p)') : 'var(--t1216-c)';
+    });
+    OH.style.opacity = win(t, 0.3, 26.8);
+    OB.style.opacity = win(t, 0.6, 26.8);
+    DOT.style.opacity = win(t, 16.2, 26.8);
+    OFF.style.opacity = win(t, 22.2, 26.8);
+    // code digits: radius 0 → 50 in step 2, rotation 0 → 135 in step 3
+    $$('.t1216-r').forEach((el) => (el.textContent = String(Math.round(r))));
+    $$('.t1216-k').forEach((el) => (el.textContent = String(Math.round(own))));
+    // live drop centers: (300, 110 + 140 i) turned by R around (200, 250)
+    const a = (R * Math.PI) / 180;
+    const ctr = [0, 1, 2].map((i) => {
+      const dx = 100, dy = 140 * i - 140;
+      return `(${num(200 + dx * Math.cos(a) - dy * Math.sin(a), 0)}, ${num(250 + dx * Math.sin(a) + dy * Math.cos(a), 0)})`;
+    });
+    L('a').textContent = `html 400 × 500 · body 384 × 340`;
+    L('b').textContent = `margin 80 262 → 60 × 60`;
+    L('c').textContent = `border-radius ${num(r, 0)}% ${num(r, 0)}% 0`;
+    L('d').textContent = `rotate ${num(own, 0)}°`;
+    L('e').textContent = `<p> scale ${num(s, 2)}`;
+    L('f').textContent = `html 135° + body 135° → ${num(R, 0)}°`;
+    L('g').textContent = fr ? '100 à droite → 100 au-dessus' : '100 to the right → 100 above';
+    L('h').textContent = 'y = 250 − 100 = 150';
+    L('a').style.opacity = win(t, 0.3, 5 - 0.3);
+    L('b').style.opacity = win(t, 0.6, 5 - 0.3);
+    L('c').style.opacity = win(t, 5.3, 10 - 0.3);
+    L('d').style.opacity = win(t, 10.3, 16 - 0.3);
+    L('e').style.opacity = win(t, 13.6, 16 - 0.3);
+    L('f').style.opacity = win(t, 16.3, 22 - 0.3);
+    L('g').style.opacity = win(t, 22.3, 27 - 0.3);
+    L('h').style.opacity = win(t, 22.8, 27 - 0.3);
+    let txt = '';
+    if (step === 1) txt = fr ? '3 boîtes de 60 × 60 · x 270 → 330' : '3 boxes of 60 × 60 · x 270 → 330';
+    else if (step === 2) txt = `border-radius ${num(r, 0)}% ${num(r, 0)}% 0`;
+    else if (step === 3) txt = `hr ${num(own, 0)}° · p ${num(own, 0)}° + scale ${num(s, 2)}`;
+    else if (step === 4) txt = `${num(R, 0)}° · ${ctr.join(' ')}`;
+    else if (step === 5) txt = `${ctr.join(' ')}`;
+    else txt = $$('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
