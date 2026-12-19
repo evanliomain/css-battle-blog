@@ -1,0 +1,119 @@
+<figure class="anim t1218" data-duration="33" data-scene="t1218" data-wide="-90 -90 580 480" data-off-label="-86 452" style="--bg:#d62828">
+<style>
+.t1218{--t1218-h:#e64980;--t1218-b:#4dabf7;--t1218-bl:#d0ebff;--t1218-p:#ffd43b;--t1218-red:#d62828;--t1218-cream:#fdf0d5}
+.t1218 .t1218-cv{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1218 .t1218-g{position:absolute;left:-77px;top:-77px;width:554px;height:454px}
+.t1218 .t1218-ring{position:absolute;left:0;top:0;width:554px;height:454px;box-sizing:border-box;border:192px solid var(--t1218-red);border-radius:3in;opacity:0}
+.t1218 .t1218-hole{position:absolute;left:192px;top:192px;width:170px;height:70px;box-sizing:border-box;border:2px dashed rgb(0 0 0 / .6);border-radius:35px;opacity:0}
+.t1218 .t1218-b{position:absolute;left:115px;top:115px;width:170px;height:70px;box-sizing:border-box;border:10px solid var(--t1218-red);border-radius:35px;background:var(--t1218-cream);opacity:0}
+.t1218 .t1218-p{position:absolute;left:125px;top:125px;width:150px;height:49.78px;border-radius:25px;background:var(--t1218-cream);opacity:0}
+.t1218 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : border:12em solid et margin:-77 sur html (police de 16px, bordure de 192) donnent un anneau rouge qui couvre le canevas et un trou de 170 × 70 en (115, 115) ; le fond de html part au canevas, crème ; rotate:90deg et border-radius:3in font du trou une pilule verticale de 70 × 170 ; le body reçoit la même bordure, mais sa police de .9Q la réduit à 10px, et margin:0 annule le −77 : une pilule crème de 150 × 50 dans un anneau rouge de 10 ; il tourne aussi, donc à plat : la barre horizontale, dont l'anneau coupe la barre verticale en trois ; le p, 150 × 49,8 par la hauteur de ligne 59, tourne de 270° et rend le cou de 50 de large à la barre verticale{% else %}Animation: border:12em solid and margin:-77 on html (16px font, a 192 border) give a red ring that covers the canvas and a 170 × 70 hole at (115, 115); html's background goes to the canvas, cream; rotate:90deg and border-radius:3in make the hole a vertical pill of 70 × 170; the body gets the same border, but its .9Q font shrinks it to 10px, and margin:0 cancels the −77: a cream pill of 150 × 50 in a red ring of 10; it turns too, so it lies flat: the horizontal bar, whose ring cuts the vertical bar in three; the p, 150 × 49.8 thanks to the line height 59, turns 270° and gives the vertical bar its 50 wide neck back{% endif %}">
+<div class="scene">
+<div class="t1218-cv"></div>
+<div class="t1218-g"><div class="t1218-ring"></div><div class="t1218-hole"></div></div>
+<div class="t1218-b"></div>
+<div class="t1218-p"></div>
+<span class="zlab t1218-l1" style="left:8px;top:6px"></span>
+<span class="zlab t1218-l2" style="left:8px;top:30px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1218-h)"></i>html</span><span><i style="--c:var(--t1218-b)"></i>body</span><span><i style="--c:var(--t1218-p)"></i>&lt;p></span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5" data-tone="2">&lt;p>.</span>&lt;style><span data-on="1 3">&amp;,&amp;>*{border:<span class="t1218-e">12</span>em solid#d62828</span>;<span data-on="1">margin:-77</span>}*{<span data-on="1">background:#fdf0d5;border-radius:3in</span>;<span data-on="2 4 5">rotate:90deg</span>;<span data-on="3" data-tone="2">*{margin:0;font:.9Q</span><span data-on="5" data-tone="2">/59</span>"</pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html"><h3>1. html : une bordure et une marge négative</h3><p><code>&amp;</code> est <code>html</code>. Sa police fait 16px : <code>12em</code> = 192px de bordure rouge. <code>margin:-77</code> repousse la boîte hors du canevas, et en mode quirks <code>html</code> remplit la hauteur : il reste un trou de 170 × 70 (400 + 154 − 384, 300 + 154 − 384), en (115, 115), centré sur (200, 150). Le fond de <code>html</code> part au canevas : le trou est crème. <code>border-radius:3in</code> est bien plus grand que la boîte : le trou devient une pilule.</p></div>
+<div class="cap" data-t="5" data-step="html tourne"><h3>2. html tourne de 90°</h3><p><code>rotate:90deg</code> est sur <code>*</code> : <code>html</code> tourne autour de son centre (200, 150). Le trou passe à 70 × 170 : x de 165 à 235, y de 65 à 235. C'est la barre verticale de la croix. L'anneau couvre toujours tout le canevas.</p></div>
+<div class="cap" data-t="10.2" data-step="body"><h3>3. Le body : même bordure, mais 10px</h3><p><code>&amp;>*</code> vise aussi le <code>body</code>. Sa police est <code>.9Q</code> (réglée par <code>* *{font:…}</code>) : 0,85px, donc <code>12em</code> = 10px. <code>* *{margin:0}</code> annule le −77 : sans lui, le <code>body</code> ferait 324 × 224. En quirks, il remplit la boîte de contenu de <code>html</code> : 170 × 70 en (115, 115), contenu 150 × 50, crème et arrondi : une pilule dans un anneau rouge de 10.</p></div>
+<div class="cap" data-t="15.2" data-step="Le body tourne"><h3>4. Le body tourne aussi : la barre horizontale</h3><p>Même <code>rotate:90deg</code> : le <code>body</code> tourne de 90° dans <code>html</code>, 180° en tout. Sa boîte de 170 × 70 est à plat : la pilule crème de 150 × 50 (x de 125 à 275, y de 125 à 175) est la barre horizontale. Son anneau rouge de 10 coupe la barre verticale en y de 115 à 125 et de 175 à 185 : trois morceaux.</p></div>
+<div class="cap" data-t="21" data-step="Le p"><h3>5. Le p rend le cou</h3><p><code>&lt;p>.</code> est un paragraphe d'une ligne. <code>font:.9Q/59</code> donne une hauteur de ligne de 59 × 0,85 = 50,2px : le <code>p</code> fait 150 × 49,8, dans la boîte de contenu du <code>body</code>. Crème et arrondi par <code>*</code>, il tourne de 270° en tout : une pilule verticale de 49,8 × 150, x de 175 à 225. Elle repeint le cou, mais sur 50 de large seulement : il reste 10 de rouge de chaque côté, les crans de la cible.</p></div>
+<div class="cap" data-t="27.4" data-step="Résultat" data-live="128 caractères · 100 % identique"><h3>6. Résultat : 128 caractères</h3><p>Une bordure, un arrondi et une rotation, écrits une fois, servent trois boîtes : le trou de <code>html</code>, le <code>body</code> et le <code>p</code>. Le rouge et la crème ne sont écrits qu'une fois chacun.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html"><h3>1. html: a border and a negative margin</h3><p><code>&amp;</code> is <code>html</code>. Its font is 16px: <code>12em</code> = a 192px red border. <code>margin:-77</code> pushes the box out of the canvas, and in quirks mode <code>html</code> fills the height: a hole of 170 × 70 is left (400 + 154 − 384, 300 + 154 − 384), at (115, 115), centered on (200, 150). <code>html</code>'s background goes to the canvas: the hole is cream. <code>border-radius:3in</code> is far bigger than the box: the hole becomes a pill.</p></div>
+<div class="cap" data-t="5" data-step="html turns"><h3>2. html turns 90°</h3><p><code>rotate:90deg</code> is on <code>*</code>: <code>html</code> turns around its center (200, 150). The hole becomes 70 × 170: x from 165 to 235, y from 65 to 235. That is the vertical bar of the cross. The ring still covers the whole canvas.</p></div>
+<div class="cap" data-t="10.2" data-step="body"><h3>3. The body: same border, but 10px</h3><p><code>&amp;>*</code> also targets the <code>body</code>. Its font is <code>.9Q</code> (set by <code>* *{font:…}</code>): 0.85px, so <code>12em</code> = 10px. <code>* *{margin:0}</code> cancels the −77: without it the <code>body</code> would be 324 × 224. In quirks mode it fills <code>html</code>'s content box: 170 × 70 at (115, 115), content 150 × 50, cream and rounded: a pill in a 10px red ring.</p></div>
+<div class="cap" data-t="15.2" data-step="The body turns"><h3>4. The body turns too: the horizontal bar</h3><p>The same <code>rotate:90deg</code>: the <code>body</code> turns 90° inside <code>html</code>, 180° in all. Its 170 × 70 box lies flat: the 150 × 50 cream pill (x from 125 to 275, y from 125 to 175) is the horizontal bar. Its 10px red ring cuts the vertical bar at y 115 to 125 and 175 to 185: three pieces.</p></div>
+<div class="cap" data-t="21" data-step="The p"><h3>5. The p gives the neck back</h3><p><code>&lt;p>.</code> is a one-line paragraph. <code>font:.9Q/59</code> gives a line height of 59 × 0.85 = 50.2px: the <code>p</code> is 150 × 49.8, in the <code>body</code>'s content box. Cream and rounded through <code>*</code>, it turns 270° in all: a vertical pill of 49.8 × 150, x from 175 to 225. It repaints the neck, but only 50 wide: 10 of red remain on each side, the notches of the target.</p></div>
+<div class="cap" data-t="27.4" data-step="Result" data-live="128 characters · 100% match"><h3>6. Result: 128 characters</h3><p>One border, one radius and one rotation, written once, serve three boxes: the hole of <code>html</code>, the <code>body</code> and the <code>p</code>. The red and the cream are written once each.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1218 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live');
+  const CV = $('.t1218-cv'), G = $('.t1218-g'), RING = $('.t1218-ring'), HOLE = $('.t1218-hole'), B = $('.t1218-b'), P = $('.t1218-p');
+  const L1 = $('.t1218-l1'), L2 = $('.t1218-l2');
+  // measured in Chrome (quirks mode, 400 × 300), before the rotations:
+  // html: border-box 554 × 454 at (-77, -77), border 192 (12em of 16px), content box 170 × 70 at (115, 115)
+  // body: margin 0 (the * * rule beats -77), font 0.85px, border 10px, box 170 × 70 at (115, 115), content 150 × 50
+  // p: 150 × 49.78 at (125, 125) (line-height 59 × 0.85 = 50.17), cream
+  // rotations: html 90, body 90 more (180), p 90 more (270); final p box x 175.11-224.89, y 75.11-225
+  const T = { cv: [0.3, 1.6], ring: [1.8, 3.6], rot: [5.6, 9], body: [10.6, 12.4], turn: [15.8, 19], p: [21.4, 22.8], pturn: [23.6, 26.4], fin: [27.6, 28.3] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.');
+  const lerp = (a, b, k) => a + (b - a) * k;
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const tc = teach && t < T.fin[0];
+    const red = tc ? 'var(--t1218-h)' : 'var(--t1218-red)';
+    // canvas: white, then html's cream background
+    const kc = pr(t, T.cv);
+    CV.style.background = `rgb(${Math.round(lerp(255, 253, kc))},${Math.round(lerp(255, 240, kc))},${Math.round(lerp(255, 213, kc))})`;
+    // html: red ring + hole, turning 90°
+    RING.style.opacity = pr(t, T.ring);
+    RING.style.borderColor = red;
+    const rot = 90 * pr(t, T.rot);
+    G.style.transform = `rotate(${rot}deg)`;
+    HOLE.style.opacity = win(t, 2.6, 9.8) * (tc ? 1 : 0.5);
+    HOLE.style.borderColor = tc ? 'var(--t1218-h)' : 'rgb(0 0 0 / .6)';
+    // body: appears vertical (html's frame), then turns 90° more
+    B.style.opacity = pr(t, T.body);
+    const brot = 90 + 90 * pr(t, T.turn);
+    B.style.transform = `rotate(${brot}deg)`;
+    B.style.borderColor = tc ? 'var(--t1218-b)' : 'var(--t1218-red)';
+    B.style.background = tc ? 'var(--t1218-bl)' : 'var(--t1218-cream)';
+    // p: appears flat in the body, then turns 90° more
+    P.style.opacity = pr(t, T.p);
+    const prot = 180 + 90 * pr(t, T.pturn);
+    P.style.transform = `rotate(${prot}deg)`;
+    P.style.background = tc ? 'var(--t1218-p)' : 'var(--t1218-cream)';
+    // labels and live line
+    const hw = rot < 45 ? '170 × 70' : '70 × 170';
+    const d = fr ? ',' : '.';
+    L1.textContent = step === 1 ? 'html: 12em = 192px'
+      : step === 2 ? `rotate ${num(rot, 0)}° · ${fr ? 'trou' : 'hole'} ${hw}`
+      : step === 3 ? `body: .9Q → 12em = 10px`
+      : step === 4 ? `body: rotate ${num(brot, 0)}°`
+      : step === 5 ? `p: 59 × 0${d}85 = 50${d}2px`
+      : 'html + body + p';
+    L1.style.opacity = win(t, 0.3, T.fin[0] - 0.2);
+    L2.textContent = step === 1 ? (fr ? 'trou 170 × 70 · fond → canevas' : 'hole 170 × 70 · bg → canvas')
+      : step === 3 ? (fr ? 'margin:0 · sinon 324 × 224' : 'margin:0 · else 324 × 224')
+      : step === 4 ? (fr ? "l'anneau coupe la barre" : 'the ring cuts the bar')
+      : step === 5 ? `rotate ${num(prot, 0)}° · ${fr ? 'cou' : 'neck'} 50`
+      : '';
+    L2.style.opacity = step === 2 || step === 6 ? 0 : 1;
+    let txt = '';
+    if (step === 1) txt = fr ? 'trou 170 × 70 en (115, 115)' : 'hole 170 × 70 at (115, 115)';
+    else if (step === 2) txt = fr ? `rotation ${num(rot, 0)}° · trou ${hw}` : `rotation ${num(rot, 0)}° · hole ${hw}`;
+    else if (step === 3) txt = fr ? 'body 170 × 70 · contenu 150 × 50' : 'body 170 × 70 · content 150 × 50';
+    else if (step === 4) txt = fr ? `body ${num(brot, 0)}° · pilule 150 × 50 en (125, 125)` : `body ${num(brot, 0)}° · pill 150 × 50 at (125, 125)`;
+    else if (step === 5) txt = fr ? `p 150 × 49,8 · ${num(prot, 0)}° · x 175 à 225` : `p 150 × 49.8 · ${num(prot, 0)}° · x 175 to 225`;
+    else txt = fig.querySelectorAll('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
