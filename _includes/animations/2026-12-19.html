@@ -1,0 +1,116 @@
+<figure class="anim t1219" data-duration="33" data-scene="t1219" data-wide="-50 -40 500 380" data-off-label="-46 318" style="--bg:#bce48c">
+<style>
+.t1219{--t1219-h:#e64980;--t1219-r1:#ff922b;--t1219-b:#4dabf7;--t1219-p:#ffd43b;--t1219-ring:#6e983a;--t1219-cream:#bce48c}
+.t1219 .t1219-cv{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1219 .t1219-box{position:absolute;left:130px;top:80px;width:140px;height:140px;box-sizing:border-box;border:2px dashed rgb(0 0 0 / .5);opacity:0}
+.t1219 .t1219-r1{position:absolute;left:90px;top:40px;width:140px;height:140px;box-sizing:content-box;border:40px solid var(--t1219-ring);opacity:0}
+.t1219 .t1219-r2{position:absolute;left:110px;top:60px;width:140px;height:140px;box-sizing:content-box;border:20px solid rgb(0 0 0 / .4667);opacity:0}
+.t1219 .t1219-b{position:absolute;left:82px;top:80px;width:236px;height:30px;box-sizing:border-box;border:2px dashed var(--t1219-b);background:rgb(208 235 255 / .45);opacity:0}
+.t1219 .t1219-p{position:absolute;left:34px;width:332px;height:30px;box-sizing:border-box;border:2px dashed transparent;background:var(--t1219-cream);opacity:0}
+.t1219 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : margin:80 130 donne à html une boîte de 140 × 140 en (130, 80), car en mode quirks html remplit la hauteur ; 5ch (40px) fait un anneau vert de 40 autour d'elle ; 5vw (20px) en noir à 47 % recouvre la moitié intérieure de l'anneau et donne le vert foncé ; le fond de * va au canevas par le body, dont la boîte fait 236 × 30 en (82, 80) ; trois p de 332 × 30, aux y 80, 135 et 190, repeignent la couleur du canevas et effacent trois bandes de l'anneau : il reste une barre en haut, une en bas et quatre petits blocs sur les côtés{% else %}Animation: margin:80 130 gives html a 140 × 140 box at (130, 80), because in quirks mode html fills the height; 5ch (40px) makes a 40px green ring around it; 5vw (20px) in black at 47% covers the inner half of the ring and makes the dark green; the background of * goes to the canvas through the body, whose box is 236 × 30 at (82, 80); three 332 × 30 paragraphs, at y 80, 135 and 190, repaint the canvas color and erase three bands of the ring: a top bar, a bottom bar and four small blocks on the sides are left{% endif %}">
+<div class="scene">
+<div class="t1219-cv"></div>
+<div class="t1219-r1"></div>
+<div class="t1219-r2"></div>
+<div class="t1219-box"></div>
+<div class="t1219-b"></div>
+<div class="t1219-p t1219-p1" style="top:80px"></div>
+<div class="t1219-p t1219-p2" style="top:135px"></div>
+<div class="t1219-p t1219-p3" style="top:190px"></div>
+<span class="zlab t1219-l1" style="left:8px;top:6px"></span>
+<span class="zlab t1219-l2" style="left:8px;top:272px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1219-h)"></i>html</span><span><i style="--c:var(--t1219-r1)"></i>5ch</span><span><i style="--c:rgb(0 0 0 / .47)"></i>5vw</span><span><i style="--c:var(--t1219-b)"></i>body</span><span><i style="--c:var(--t1219-p)"></i>&lt;p></span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5" data-tone="2">&lt;p>&lt;p>&lt;p></span>&lt;style>&amp;{<span data-on="1">margin:80 130</span>;box-shadow:<span data-on="3">0 0 0 5vw#0007</span>,<span data-on="2">0 0 0 5ch#6E983A</span>;*{<span data-on="4 5" data-tone="2">margin:0-48 25</span>;<span data-on="5" data-tone="2">height:30</span>;<span data-on="4 5" data-tone="2">background:#BCE48C</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html"><h3>1. html : une boîte de 140 × 140</h3><p><code>&amp;</code> est <code>html</code>. Le document n'a pas de doctype : en mode quirks, <code>html</code> remplit la hauteur du canevas. Avec <code>margin:80 130</code>, il reste 400 − 260 = 140 de large et 300 − 160 = 140 de haut : une boîte en (130, 80), de 130 à 270 en x et de 80 à 220 en y. Elle n'a pas de fond : on ne la voit pas.</p></div>
+<div class="cap" data-t="5.5" data-step="anneau 5ch"><h3>2. Une ombre de 40px : l'anneau vert</h3><p><code>0 0 0 5ch #6E983A</code> est une ombre sans décalage ni flou, étalée de <code>5ch</code>. Un <code>ch</code> est la largeur d'un « 0 » : 8px avec la police de 16px, donc 40px. L'ombre dessine un anneau de 40 autour de la boîte : un carré de 220 × 220 en (90, 40), vert <code>#6e983a</code>.</p></div>
+<div class="cap" data-t="11" data-step="anneau 5vw"><h3>3. Une ombre noire à 47 % : le vert foncé</h3><p><code>0 0 0 5vw #0007</code> est la première ombre de la liste : elle est peinte par-dessus l'autre. <code>5vw</code> = 5 % de 400 = 20px, et <code>#0007</code> est du noir à 7/15 = 47 % d'opacité. Il recouvre les 20px intérieurs de l'anneau vert et les fonce : mon Chrome donne rgb(58, 81, 31), la cible rgb(58, 80, 30). Le vert foncé n'est écrit nulle part.</p></div>
+<div class="cap" data-t="16.5" data-step="fond"><h3>4. Un fond pour le canevas</h3><p><code>*</code> imbriqué dans <code>&amp;</code> vise les descendants de <code>html</code> : le <code>body</code> et les trois <code>p</code>. <code>html</code> n'a pas de fond, donc celui du <code>body</code> part au canevas : tout devient <code>#bce48c</code>, sous les ombres. La marge <code>0 -48 25</code> donne au <code>body</code> 140 + 96 = 236 de large, en (82, 80). On ne le voit pas, mais ses enfants en héritent.</p></div>
+<div class="cap" data-t="22" data-step="les p"><h3>5. Trois paragraphes gommes</h3><p>Chaque <code>p</code> vide fait <code>height:30</code> (sans cela il fait 0 et 6 848 pixels sont faux). Même marge que le <code>body</code> : 236 + 96 = 332 de large, en x = 34, donc plus large que l'anneau (90 à 310). Les 25 de marge basse les espacent de 55 : y = 80, 135 et 190. Chacun repeint de <code>#bce48c</code> une bande de l'anneau : y de 80 à 110, de 135 à 165 et de 190 à 220. Il reste la barre du haut (y de 40 à 80), la barre du bas (de 220 à 260) et quatre blocs de 20 × 25 sur les côtés.</p></div>
+<div class="cap" data-t="28.5" data-step="Résultat" data-live="120 caractères · 100 % identique"><h3>6. Résultat : 120 caractères</h3><p>Une boîte, deux ombres et trois paragraphes vides. Le fond est écrit une fois pour le canevas et pour les gommes, la marge une fois pour le <code>body</code> et les <code>p</code>, et le vert foncé n'est pas écrit.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html"><h3>1. html: a 140 × 140 box</h3><p><code>&amp;</code> is <code>html</code>. The document has no doctype: in quirks mode, <code>html</code> fills the height of the canvas. With <code>margin:80 130</code>, 400 − 260 = 140 is left in width and 300 − 160 = 140 in height: a box at (130, 80), from 130 to 270 in x and 80 to 220 in y. It has no background: you cannot see it.</p></div>
+<div class="cap" data-t="5.5" data-step="5ch ring"><h3>2. A 40px shadow: the green ring</h3><p><code>0 0 0 5ch #6E983A</code> is a shadow with no offset and no blur, spread by <code>5ch</code>. A <code>ch</code> is the width of a "0": 8px in the 16px font, so 40px. The shadow draws a 40px ring around the box: a 220 × 220 square at (90, 40), green <code>#6e983a</code>.</p></div>
+<div class="cap" data-t="11" data-step="5vw ring"><h3>3. A black shadow at 47%: the dark green</h3><p><code>0 0 0 5vw #0007</code> is the first shadow of the list: it is painted over the other one. <code>5vw</code> = 5% of 400 = 20px, and <code>#0007</code> is black at 7/15 = 47% opacity. It covers the inner 20px of the green ring and darkens them: my Chrome gives rgb(58, 81, 31), the target rgb(58, 80, 30). The dark green is written nowhere.</p></div>
+<div class="cap" data-t="16.5" data-step="background"><h3>4. One background for the canvas</h3><p><code>*</code> nested in <code>&amp;</code> targets the descendants of <code>html</code>: the <code>body</code> and the three <code>p</code>. <code>html</code> has no background, so the <code>body</code>'s goes to the canvas: everything becomes <code>#bce48c</code>, under the shadows. The margin <code>0 -48 25</code> makes the <code>body</code> 140 + 96 = 236 wide, at (82, 80). You cannot see it, but its children inherit the width.</p></div>
+<div class="cap" data-t="22" data-step="the p"><h3>5. Three paragraph erasers</h3><p>Each empty <code>p</code> gets <code>height:30</code> (without it, it is 0 tall and 6,848 pixels are wrong). Same margin as the <code>body</code>: 236 + 96 = 332 wide, at x = 34, wider than the ring (90 to 310). The 25 of bottom margin space them 55 apart: y = 80, 135 and 190. Each one repaints a band of the ring with <code>#bce48c</code>: y 80 to 110, 135 to 165 and 190 to 220. What is left is the top bar (y 40 to 80), the bottom bar (220 to 260) and four 20 × 25 blocks on the sides.</p></div>
+<div class="cap" data-t="28.5" data-step="Result" data-live="120 characters · 100% match"><h3>6. Result: 120 characters</h3><p>One box, two shadows and three empty paragraphs. The background is written once for the canvas and for the erasers, the margin once for the <code>body</code> and the <code>p</code>, and the dark green is not written at all.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1219 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live');
+  const CV = $('.t1219-cv'), R1 = $('.t1219-r1'), R2 = $('.t1219-r2'), BOX = $('.t1219-box'), B = $('.t1219-b');
+  const PS = [$('.t1219-p1'), $('.t1219-p2'), $('.t1219-p3')];
+  const L1 = $('.t1219-l1'), L2 = $('.t1219-l2');
+  // measured in Chrome (quirks mode, 400 × 300):
+  // html: 140 × 140 at (130, 80), no background; shadows 5ch = 40px (1ch = 8px) and 5vw = 20px, outer ring 220 × 220 at (90, 40)
+  // rendered dark ring: rgb(58, 81, 31) (black at 7/15 over #6e983a)
+  // body: margin 0 -48 25, height 30: 236 × 30 at (82, 80), background goes to the canvas
+  // p: 332 × 30 at x = 34, y = 80, 135, 190 (30 + 25 of margin)
+  const T = { box: [0.4, 1.6], r1: [6, 8.6], r2: [11.6, 14.2], cv: [17.4, 19.4], body: [16.8, 21.6], p: [[22.4, 23.4], [23.1, 24.1], [23.8, 24.8]], er: [25.6, 27.2], fin: [28.7, 29.4] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const rgb = (a, b, k) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], k))).join(',')})`;
+  const WHITE = [255, 255, 255], CREAM = [188, 228, 140], YEL = [255, 212, 59];
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const tc = teach && t < T.fin[0];
+    CV.style.background = rgb(WHITE, CREAM, pr(t, T.cv));
+    BOX.style.opacity = win(t, T.box[0], T.fin[0] - 0.2) * (tc ? 1 : 0.6);
+    BOX.style.borderColor = tc ? 'var(--t1219-h)' : 'rgb(0 0 0 / .5)';
+    R1.style.opacity = pr(t, T.r1);
+    R1.style.borderColor = tc ? 'var(--t1219-r1)' : 'var(--t1219-ring)';
+    R2.style.opacity = pr(t, T.r2);
+    B.style.opacity = win(t, T.body[0], T.body[1]);
+    B.style.borderColor = tc ? 'var(--t1219-b)' : 'rgb(0 0 0 / .5)';
+    B.style.background = tc ? 'rgb(208 235 255 / .45)' : 'transparent';
+    const keep = 1 - pr(t, T.fin);
+    PS.forEach((P, i) => {
+      P.style.opacity = pr(t, T.p[i]);
+      P.style.background = tc ? rgb(YEL, CREAM, pr(t, T.er)) : 'var(--t1219-cream)';
+      P.style.borderColor = tc ? `rgb(255 212 59 / ${keep})` : `rgb(0 0 0 / ${0.45 * keep})`;
+    });
+    L1.textContent = step === 1 ? 'html: margin 80 130'
+      : step === 2 ? '5ch = 5 × 8 = 40px'
+      : step === 3 ? '5vw = 20px · #0007'
+      : step === 4 ? 'body: margin 0 −48 25'
+      : step === 5 ? 'p: 332 × 30 · 3 × (30 + 25)'
+      : 'html + body + 3 p';
+    L1.style.opacity = win(t, 0.3, T.fin[0] - 0.2);
+    L2.textContent = step === 1 ? (fr ? 'quirks : 140 × 140 en (130, 80)' : 'quirks: 140 × 140 at (130, 80)')
+      : step === 2 ? (fr ? 'anneau 220 × 220 en (90, 40)' : 'ring 220 × 220 at (90, 40)')
+      : step === 3 ? (fr ? 'noir 47 % sur #6e983a → #3a511f' : 'black 47% on #6e983a → #3a511f')
+      : step === 4 ? (fr ? '236 × 30 en (82, 80) · fond → canevas' : '236 × 30 at (82, 80) · bg → canvas')
+      : step === 5 ? (fr ? 'x 34 · y 80, 135, 190' : 'x 34 · y 80, 135, 190')
+      : '';
+    L2.style.opacity = step === 6 ? 0 : 1;
+    let txt = '';
+    if (step === 1) txt = fr ? 'html 140 × 140 en (130, 80)' : 'html 140 × 140 at (130, 80)';
+    else if (step === 2) txt = fr ? 'ombre 5ch = 40px · carré de 220' : 'shadow 5ch = 40px · 220 square';
+    else if (step === 3) txt = fr ? 'ombre 5vw = 20px · noir à 47 %' : 'shadow 5vw = 20px · black at 47%';
+    else if (step === 4) txt = fr ? 'body 236 × 30 · fond du canevas' : 'body 236 × 30 · canvas background';
+    else if (step === 5) txt = fr ? 'p 332 × 30 · y 80, 135, 190' : 'p 332 × 30 · y 80, 135, 190';
+    else txt = fig.querySelectorAll('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
