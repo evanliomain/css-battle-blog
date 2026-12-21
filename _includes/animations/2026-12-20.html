@@ -1,0 +1,96 @@
+<figure class="anim t1220" data-duration="29" data-scene="t1220" data-wide="-50 -40 500 380" style="--bg:#e9d8a6">
+<style>
+.t1220{--t1220-h:#e64980;--t1220-b:#4dabf7;--t1220-bl:#a5d8ff;--t1220-p:#ffd43b;--t1220-beige:#e9d8a6;--t1220-or:#ca6702;--t1220-dk:#001219}
+.t1220 .t1220-cv{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1220 .t1220-pl{position:absolute;left:120px;top:50px;width:160px;height:200px;border-radius:20.8px;background:var(--t1220-or);opacity:0}
+.t1220 .t1220-dc{position:absolute;left:170px;top:90px;width:60px;height:60px;border-radius:50%;background:var(--t1220-dk);opacity:0}
+.t1220 .t1220-nk{position:absolute;left:170px;top:125px;width:60px;height:95px;background:var(--t1220-dk);clip-path:polygon(16.4px 0,43.6px 0,60px 95px,0 95px);opacity:0}
+.t1220 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : un dégradé radial partagé par html, le body et le p : canevas beige ; le body, zoomé par 2, devient une plaque orange de 160 × 200 aux coins arrondis ; le disque sombre du dégradé est le trou rond, de rayon 30px centré en (200, 120) ; le p découpe son disque sombre en cou aux bords droits{% else %}Animation: one radial gradient shared by html, the body and the p: beige canvas; the body zoomed by 2 becomes an orange plate of 160 × 200 with rounded corners; the dark disc of the gradient is the round hole, 30px of radius centered on (200, 120); the p clips its dark disc into the straight-sided neck of the keyhole{% endif %}">
+<div class="scene">
+<div class="t1220-cv"></div>
+<div class="t1220-pl"></div>
+<div class="t1220-dc"></div>
+<div class="t1220-nk"></div>
+<span class="zlab t1220-l1" style="left:8px;top:6px"></span>
+<span class="zlab t1220-l2" style="left:8px;top:30px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1220-h)"></i>html</span><span><i style="--c:var(--t1220-b)"></i>body</span><span><i style="--c:var(--t1220-p)"></i>&lt;p></span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4" data-tone="2"> &lt;p> </span>&lt;style>*{<span data-on="1 3">background:radial-gradient(1q,#001219 <span data-on="3">5vh</span>,#CA6702 0 <span data-on="2">2cm</span>,#E9D8A6)0-5vh</span>;*{<span data-on="2">border-radius:11q;margin:25 60;zoom:2</span>;*{<span data-on="4" data-tone="2">margin:37%0 0;clip-path:polygon(50%-28q,69%20q,0 99q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Dégradé"><h3>1. Un dégradé, trois couleurs</h3><p><code>*</code> donne à chaque élément le même <code>radial-gradient</code> : sombre jusqu'à <code>5vh</code> (15px), orange jusqu'à <code>2cm</code> (75,6px), beige au-delà. <code>html</code> a le premier, et un fond sur <code>html</code> part au canevas : le canevas est beige. Les petits disques sombre et orange de <code>html</code> sont peints aussi, mais la plaque les cache.</p></div>
+<div class="cap" data-t="6" data-step="Plaque"><h3>2. Le body devient la plaque</h3><p>Le deuxième <code>*{…}</code> est <code>* *</code> : il vise le <code>body</code> (et le <code>p</code>). <code>zoom:2</code> double chaque longueur du <code>body</code> : <code>margin:25 60</code> fait 50 et 120px, et <code>11Q</code> (10,4px) donne un rayon de 20,8px. En mode quirks, le <code>body</code> remplit ce qui reste : dans la cible, la plaque fait 160 × 200, de x 120 à 280 et de y 50 à 250. Son propre dégradé est orange du centre jusqu'à 2cm × 2 = 151px : donc partout.</p></div>
+<div class="cap" data-t="12" data-step="Disque"><h3>3. Le même dégradé dessine le trou rond</h3><p>Le <code>body</code> lit le dégradé à sa taille : avec <code>zoom:2</code>, <code>5vh</code> fait 30px, et <code>0-5vh</code> remonte le centre de 30px. Le centre de la plaque est (200, 150) : le disque sombre est centré en (200, 120), de rayon 30. Dans la cible, il va de y 90 à 150, et de x 170 à 229 à sa plus grande largeur.</p></div>
+<div class="cap" data-t="18" data-step="Cou"><h3>4. Le p dessine le cou</h3><p><code>&lt;p></code> reçoit le même dégradé et une troisième règle, <code>* * *</code> : <code>margin:37%0 0</code> et <code>clip-path:polygon(50%-28Q,69%20Q,0 99Q)</code>. Son zoom est 2 × 2 = 4. Le clip découpe son disque sombre en un cou aux bords droits : dans la cible, il fait 35 de large à y 148 (x de 182 à 217) et 60 à son pied, y 219 (x de 170 à 229).</p></div>
+<div class="cap" data-t="24" data-step="Résultat" data-live="178 caractères · 100 % identique"><h3>5. Résultat : 178 caractères</h3><p>Un seul dégradé, écrit une fois, peint le fond, la plaque et le trou rond. La règle du <code>zoom</code> donne sa taille à la plaque, et la dernière règle découpe le cou.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Gradient"><h3>1. One gradient, three colors</h3><p><code>*</code> gives every element the same <code>radial-gradient</code>: dark up to <code>5vh</code> (15px), orange up to <code>2cm</code> (75.6px), beige beyond. <code>html</code> has the first one, and a background on <code>html</code> goes to the canvas: the canvas is beige. The small dark and orange discs of <code>html</code> are painted too, but the plate will hide them.</p></div>
+<div class="cap" data-t="6" data-step="Plate"><h3>2. The body becomes the plate</h3><p>The second <code>*{…}</code> is <code>* *</code>: it reaches the <code>body</code> (and the <code>p</code>). <code>zoom:2</code> doubles every length of the <code>body</code>: <code>margin:25 60</code> is 50 and 120px, and <code>11Q</code> (10.4px) is a 20.8px radius. In quirks mode the <code>body</code> fills what is left: in the target the plate is 160 × 200, from x 120 to 280 and y 50 to 250. Its own gradient is orange from the center out to 2cm × 2 = 151px: all of it.</p></div>
+<div class="cap" data-t="12" data-step="Disc"><h3>3. The same gradient draws the round hole</h3><p>The <code>body</code> reads the gradient at its own size: with <code>zoom:2</code>, <code>5vh</code> is 30px, and <code>0-5vh</code> moves the center up by 30px. The center of the plate is (200, 150): the dark disc is centered on (200, 120), radius 30. In the target it is y from 90 to 150 and x from 170 to 229 at its widest.</p></div>
+<div class="cap" data-t="18" data-step="Neck"><h3>4. The p draws the neck</h3><p><code>&lt;p></code> gets the same gradient and a third rule, <code>* * *</code>: <code>margin:37%0 0</code> and <code>clip-path:polygon(50%-28Q,69%20Q,0 99Q)</code>. Its zoom is 2 × 2 = 4. The clip cuts its dark disc into the straight-sided neck: in the target it is 35 wide at y 148 (x 182 to 217) and 60 wide at its foot, y 219 (x 170 to 229).</p></div>
+<div class="cap" data-t="24" data-step="Result" data-live="178 characters · 100% match"><h3>5. Result: 178 characters</h3><p>One gradient, written once, paints the background, the plate and the round hole. The <code>zoom</code> rule sizes the plate, and the last rule cuts the neck.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1220 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live');
+  const CV = $('.t1220-cv'), PL = $('.t1220-pl'), DC = $('.t1220-dc'), NK = $('.t1220-nk');
+  const L1 = $('.t1220-l1'), L2 = $('.t1220-l2');
+  // measured on the target (400 × 300): plate x 120-279 (160 wide), y 50-249; disc y 90-150, x 170-229 at y 120;
+  // neck x 182-217 at y 148, x 170-229 at y 219; colors #e9d8a6, #ca6702, #001219.
+  // computed in Chrome (official code): body zoom 2, margin 25px 60px, border-radius 10.39px (11Q); p zoom 2 x 2 = 4, clip-path -26.46px, 18.9px, 93.54px (28Q, 20Q, 99Q)
+  const T = { cv: [0.3, 2.2], pl: [6.4, 8.6], dc: [12.4, 14.6], nk: [18.4, 20.8], fin: [24.6, 25.4] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const tc = teach && t < T.fin[0];
+    const kc = pr(t, T.cv);
+    CV.style.background = `rgb(${Math.round(lerp(255, 233, kc))},${Math.round(lerp(255, 216, kc))},${Math.round(lerp(255, 166, kc))})`;
+    CV.style.outline = tc && kc > 0 ? '3px solid var(--t1220-h)' : 'none';
+    CV.style.outlineOffset = '-3px';
+    PL.style.opacity = pr(t, T.pl);
+    PL.style.background = tc ? 'var(--t1220-bl)' : 'var(--t1220-or)';
+    PL.style.boxShadow = tc ? 'inset 0 0 0 3px var(--t1220-b)' : 'none';
+    DC.style.opacity = pr(t, T.dc);
+    DC.style.background = tc ? 'var(--t1220-b)' : 'var(--t1220-dk)';
+    NK.style.opacity = pr(t, T.nk);
+    NK.style.background = tc ? 'var(--t1220-p)' : 'var(--t1220-dk)';
+    L1.textContent = step === 1 ? 'html: radial-gradient'
+      : step === 2 ? 'body: zoom 2 · margin 50 120'
+      : step === 3 ? 'body: 5vh × 2 = 30px'
+      : step === 4 ? 'p: zoom 4 · clip-path'
+      : 'html + body + p';
+    L1.style.opacity = win(t, 0.3, T.fin[0] - 0.2);
+    L2.textContent = step === 1 ? '5vh · 2cm · beige'
+      : step === 2 ? (fr ? 'plaque 160 × 200' : 'plate 160 × 200')
+      : step === 3 ? (fr ? 'centre (200, 120)' : 'center (200, 120)')
+      : step === 4 ? (fr ? 'cou 60 de large au pied' : 'neck 60 wide at its foot')
+      : '';
+    L2.style.opacity = step === 5 ? 0 : 1;
+    let txt = '';
+    if (step === 1) txt = fr ? 'fond du canevas · #e9d8a6' : 'canvas background · #e9d8a6';
+    else if (step === 2) txt = fr ? 'plaque 160 × 200 en (120, 50)' : 'plate 160 × 200 at (120, 50)';
+    else if (step === 3) txt = fr ? 'disque rayon 30 en (200, 120)' : 'disc radius 30 at (200, 120)';
+    else if (step === 4) txt = fr ? 'cou de 35 à 60 de large' : 'neck 35 to 60 wide';
+    else txt = fig.querySelectorAll('.caps .cap')[4].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
