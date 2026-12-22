@@ -1,0 +1,119 @@
+<figure class="anim t1221" data-duration="35" data-scene="t1221" data-wide="-60 -40 520 440" style="--bg:#355070">
+<style>
+.t1221{--t1221-h:#e64980;--t1221-b:#4dabf7;--t1221-p:#ffd43b;--t1221-sky:#355070;--t1221-sun:#eaac8b;--t1221-sea:#6d597a}
+.t1221 .t1221-cv{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1221 .t1221-hb{position:absolute;left:-24px;top:-24px;width:448px;box-sizing:border-box;border:2px dashed var(--t1221-h);opacity:0}
+.t1221 .t1221-sn{position:absolute;left:120px;width:160px;background:radial-gradient(ellipse closest-side,var(--t1221-sun) 100%,#0000 0);opacity:0}
+.t1221 .t1221-se{position:absolute;background:var(--t1221-sea);opacity:0}
+.t1221 .t1221-bd{position:absolute;left:160.4px;top:235.2px;width:79.2px;background:var(--t1221-sun);opacity:0}
+.t1221 .t1221-pa{position:absolute;left:140.4px;top:215.2px;width:119.2px;height:8px;background:var(--t1221-sun);opacity:0}
+.t1221 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : un dégradé radial partagé peint le soleil saumon sur le ciel bleu ; le body et le p deviennent deux barres saumon ; une marge basse de 177 rend html carré et le disque rond, centré en (200, 200) ; l'ombre du body dessine la mer à partir de y 200{% else %}Animation: a shared radial gradient paints the salmon sun on the blue sky; the body and the p become two salmon bars; a bottom margin of 177 makes html square and the disc round, centered on (200, 200); the shadow of the body draws the sea from y 200{% endif %}">
+<div class="scene">
+<div class="t1221-cv"></div>
+<div class="t1221-sn"></div>
+<div class="t1221-se"></div>
+<div class="t1221-bd"></div>
+<div class="t1221-pa"></div>
+<div class="t1221-hb"></div>
+<span class="zlab t1221-l1" style="left:8px;top:6px"></span>
+<span class="zlab t1221-l2" style="left:8px;top:30px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1221-h)"></i>html</span><span><i style="--c:var(--t1221-b)"></i>body</span><span><i style="--c:var(--t1221-p)"></i>&lt;p></span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4" data-tone="2">&lt;p></span>&lt;style>*{<span data-on="1 3">margin:-24</span>;<span data-on="3 4">padding:4</span>;<span data-on="1">background:radial-gradient(#eaac8b 5pc,#355070 0)</span>;+*{<span data-on="2">margin:58%41%</span><span data-on="3"><span class="t1221-mb">177</span></span>;<span data-on="5">box-shadow:0 <span class="t1221-vh">55</span>vh 0 <span class="t1221-vw">50</span>vw#6d597a</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Dégradé"><h3>1. Un dégradé, deux couleurs</h3><p><code>*</code> donne à chaque élément le même <code>radial-gradient</code> : saumon jusqu'à <code>5pc</code> (80px), bleu au-delà. Sur <code>html</code>, le fond part au canevas : le ciel est bleu. <code>html</code> fait 448 × 348, grâce à <code>margin:-24</code> : le disque est aplati, centré en (200, 150).</p></div>
+<div class="cap" data-t="6" data-step="Body"><h3>2. Le body, une barre saumon</h3><p><code>+*</code> vise le <code>body</code>. Ses marges <code>58%</code> et <code>41%</code> font 255px et 180px : il fait 79 de large, à partir de y 235. Son dégradé est centré sur lui, et il tient dans le rayon de 80px : il est saumon partout. Sans marge basse, le mode quirks l'étire vers le bas.</p></div>
+<div class="cap" data-t="12" data-step="177"><h3>3. 177 fait deux choses</h3><p>La marge basse <code>177</code> ne laisse plus de place au <code>body</code> : il tombe à 8px, la hauteur de son <code>padding:4</code>. C'est la deuxième barre. Et <code>html</code> grandit jusqu'à 448 de haut : carré, son disque est rond et centré en (200, 200).</p></div>
+<div class="cap" data-t="18" data-step="p"><h3>4. Le p, l'autre barre</h3><p><code>&lt;p></code> est vide : 8px de haut avec son <code>padding:4</code>. Son <code>margin:-24</code> le fait déborder du <code>body</code> des deux côtés : 119px de large, et 20px plus haut. Il est saumon pour la même raison.</p></div>
+<div class="cap" data-t="24" data-step="Ombre"><h3>5. L'ombre est la mer</h3><p><code>box-shadow:0 55vh 0 50vw</code> copie la boîte du <code>body</code> 165px plus bas, étalée de 200px. Elle commence à y 200 et couvre la moitié basse du disque. Une ombre n'est pas peinte sous sa boîte, et le <code>p</code> passe au-dessus : les deux barres restent.</p></div>
+<div class="cap" data-t="30" data-step="Résultat" data-live="134 caractères · 100 % identique"><h3>6. Résultat : 134 caractères</h3><p>Un seul dégradé fait le ciel, le soleil et les deux reflets. L'ombre du <code>body</code> fait la mer et coupe le soleil.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Gradient"><h3>1. One gradient, two colors</h3><p><code>*</code> gives every element the same <code>radial-gradient</code>: salmon up to <code>5pc</code> (80px), blue beyond. A background on <code>html</code> goes to the canvas: the sky is blue. <code>html</code> is 448 × 348 thanks to <code>margin:-24</code>: the disc is flattened, centered on (200, 150).</p></div>
+<div class="cap" data-t="6" data-step="Body"><h3>2. The body, a salmon bar</h3><p><code>+*</code> reaches the <code>body</code>. Its <code>58%</code> and <code>41%</code> margins are 255px and 180px: it is 79 wide, from y 235. Its gradient is centered on it, and it fits inside the 80px radius: it is salmon all over. With no bottom margin, quirks mode stretches it downwards.</p></div>
+<div class="cap" data-t="12" data-step="177"><h3>3. 177 does two things</h3><p>The <code>177</code> bottom margin leaves no room for the <code>body</code>: it falls to 8px, the height of its <code>padding:4</code>. That is the second bar. And <code>html</code> grows to 448 high: it is square, so its disc is round and centered on (200, 200).</p></div>
+<div class="cap" data-t="18" data-step="p"><h3>4. The p, the other bar</h3><p><code>&lt;p></code> is empty: 8px high with its <code>padding:4</code>. Its <code>margin:-24</code> makes it stick out of the <code>body</code> on both sides: 119px wide, and 20px higher. It is salmon for the same reason.</p></div>
+<div class="cap" data-t="24" data-step="Shadow"><h3>5. The shadow is the sea</h3><p><code>box-shadow:0 55vh 0 50vw</code> copies the box of the <code>body</code> 165px lower, spread by 200px. It starts at y 200 and covers the lower half of the disc. A shadow is not painted under its own box, and the <code>p</code> is painted above it: both bars stay.</p></div>
+<div class="cap" data-t="30" data-step="Result" data-live="134 characters · 100% match"><h3>6. Result: 134 characters</h3><p>One gradient makes the sky, the sun and its two reflections. The shadow of the <code>body</code> makes the sea and cuts the sun in half.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1221 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live');
+  const CV = $('.t1221-cv'), HB = $('.t1221-hb'), SN = $('.t1221-sn'), SE = $('.t1221-se'), BD = $('.t1221-bd'), PA = $('.t1221-pa');
+  const MB = $('.t1221-mb'), VH = $('.t1221-vh'), VW = $('.t1221-vw'), L1 = $('.t1221-l1'), L2 = $('.t1221-l2');
+  // computed in Chrome (official code, 400 x 300): html -24,-24, 448 x 448.19 (448 x 348 with a bottom margin of 0);
+  // body 160.39,235.19, 79.22 x 8 (84.81 with a bottom margin of 0); p 140.39,215.19, 119.22 x 8; shadow 0 165px 0 200px.
+  const T = { cv: [0.3, 2.2], bd: [6.4, 8.4], mb: [12.4, 15.4], pa: [18.4, 20.6], se: [24.4, 27.6], fin: [30.4, 31.4] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && t < T.fin[0];
+    const kc = pr(t, T.cv);
+    CV.style.background = `rgb(${Math.round(lerp(255, 53, kc))},${Math.round(lerp(255, 80, kc))},${Math.round(lerp(255, 112, kc))})`;
+    const m = 177 * pr(t, T.mb);
+    const hh = Math.max(348, 271.19 + m);
+    const bh = Math.max(8, 84.81 - m);
+    const cy = -24 + hh / 2, ry = 80 * hh / 448.19;
+    MB.textContent = step < 3 ? '0' : Math.round(m);
+    HB.style.height = hh + 'px';
+    HB.style.opacity = teach ? kc : 0;
+    SN.style.opacity = kc;
+    SN.style.top = (cy - ry) + 'px';
+    SN.style.height = (2 * ry) + 'px';
+    BD.style.opacity = pr(t, T.bd);
+    BD.style.height = bh + 'px';
+    BD.style.background = teach ? 'var(--t1221-b)' : 'var(--t1221-sun)';
+    PA.style.opacity = pr(t, T.pa);
+    PA.style.background = teach ? 'var(--t1221-p)' : 'var(--t1221-sun)';
+    const k = pr(t, T.se);
+    const off = 165 * k, sp = 200 * k;
+    VH.textContent = step < 5 ? '55' : Math.round(55 * k);
+    VW.textContent = step < 5 ? '50' : Math.round(50 * k);
+    SE.style.opacity = t >= T.se[0] ? 1 : 0;
+    SE.style.left = (160.39 - sp) + 'px';
+    SE.style.width = (79.22 + 2 * sp) + 'px';
+    SE.style.top = (235.19 + off - sp) + 'px';
+    SE.style.height = (8 + 2 * sp) + 'px';
+    SE.style.background = teach ? 'rgb(77 171 247 / .45)' : 'var(--t1221-sea)';
+    L1.textContent = step === 1 ? 'html: radial-gradient'
+      : step === 2 ? 'body: margin 58% 41%'
+      : step === 3 ? (fr ? 'html : hauteur ' : 'html: height ') + Math.round(hh)
+      : step === 4 ? 'p: margin -24 · padding 4'
+      : step === 5 ? 'body: box-shadow'
+      : 'html + body + p';
+    L1.style.opacity = win(t, 0.3, T.fin[0] - 0.2);
+    L2.textContent = step === 1 ? '#eaac8b 5pc · #355070'
+      : step === 2 ? '79 × ' + Math.round(bh)
+      : step === 3 ? (fr ? 'centre (200, ' : 'center (200, ') + Math.round(cy) + ')'
+      : step === 4 ? '119 × 8'
+      : step === 5 ? (fr ? 'bord haut à y ' : 'top edge at y ') + Math.round(235.19 + off - sp)
+      : '';
+    L2.style.opacity = step === 6 ? 0 : 1;
+    let txt = '';
+    if (step === 1) txt = fr ? 'disque 160 × 124 centré en (200, 150)' : 'disc 160 × 124 centered on (200, 150)';
+    else if (step === 2) txt = fr ? 'barre 79 × ' + Math.round(bh) + ' en (160, 235)' : 'bar 79 × ' + Math.round(bh) + ' at (160, 235)';
+    else if (step === 3) txt = fr ? 'disque rayon 80 en (200, ' + Math.round(cy) + ')' : 'disc radius 80 at (200, ' + Math.round(cy) + ')';
+    else if (step === 4) txt = fr ? 'barre 119 × 8 en (140, 215)' : 'bar 119 × 8 at (140, 215)';
+    else if (step === 5) txt = fr ? 'la mer commence à y 200' : 'the sea starts at y 200';
+    else txt = fig.querySelectorAll('.caps .cap')[5].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
