@@ -1,0 +1,135 @@
+<figure class="anim t0408" data-duration="40" data-scene="t0408" data-wide="-50 -40 500 380" data-off-label="-42 -33" style="--bg:#4a9a86">
+<style>
+.t0408 .scene .t0408-wh{left:0;top:0;width:400px;height:300px;background:#fff;z-index:1}
+.t0408 .scene .t0408-gn{left:0;top:0;width:400px;height:300px;background:#4a9a86;z-index:2}
+.t0408 .scene .t0408-gr{left:0;top:0;width:400px;height:300px;z-index:3}
+.t0408 .scene .t0408-fr{box-sizing:border-box;left:130px;top:30px;width:140px;height:240px;border:20px solid #fae29e;z-index:4}
+.t0408 .scene .t0408-ol{box-sizing:border-box;outline:calc(1.5px * var(--k, 1)) dashed #fff;outline-offset:calc(-0.75px * var(--k, 1));filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a) drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a);opacity:0;z-index:10;pointer-events:none}
+.t0408 .scene .t0408-ol[data-r]{border-radius:50%}
+.t0408 .scene .t0408-ln{background:#14142a;box-shadow:0 0 0 calc(1px * var(--k, 1)) rgb(255 255 255 / .75);opacity:0;z-index:11}
+.t0408 .scene .zlab{left:var(--x);top:var(--y);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;opacity:0}
+@media (max-width:700px){.t0408 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html est une boîte de 140 × 240 avec une bordure jaune de 20px, et son fond vert couvre le canevas. Un dégradé radial y peint un anneau jaune entre 45px et 85,04px. La tuile du dégradé ne fait que 70px de large : elle coupe l'anneau en deux arcs. Sans space, elle se répéterait sur tout le canevas ; avec space, il n'en reste qu'une.{% else %}Animation: html is a 140 × 240 box with a yellow 20px border, and its green background covers the canvas. A radial gradient paints a yellow ring between 45px and 85.04px. The gradient's tile is only 70px wide: it cuts the ring into two arcs. Without space, it would repeat over the whole canvas; with space, only one is left.{% endif %}">
+<div class="scene">
+<div class="t0408-wh"></div>
+<div class="t0408-gn"></div>
+<div class="t0408-gr"></div>
+<div class="t0408-fr"></div>
+<div class="t0408-ol" data-o="0"></div>
+<div class="t0408-ol" data-o="1" data-r></div>
+<div class="t0408-ol" data-o="2" data-r></div>
+<div class="t0408-ln" data-n="0"></div>
+<div class="t0408-ln" data-n="1"></div>
+<div class="t0408-ln" data-n="2"></div>
+<div class="t0408-ln" data-n="3"></div>
+<div class="t0408-ln" data-n="4"></div>
+<div class="t0408-ln" data-n="5"></div>
+<span class="zlab" data-l="1" style="--x:6px;--y:6px">{% if include.lang == "fr" %}html : 140 × 240{% else %}html: 140 × 240{% endif %}</span>
+<span class="zlab" data-l="1" style="--x:56px;--y:128px">130</span>
+<span class="zlab" data-l="1" style="--x:326px;--y:128px">130</span>
+<span class="zlab" data-l="1" style="--x:206px;--y:6px">30</span>
+<span class="zlab" data-l="1" style="--x:206px;--y:278px">30</span>
+<span class="zlab" data-l="1b" style="--x:160px;--y:170px">100 × 200</span>
+<span class="zlab" data-l="2" style="--x:6px;--y:6px">{% if include.lang == "fr" %}le fond de html → tout le canevas{% else %}html's background → whole canvas{% endif %}</span>
+<span class="zlab" data-l="3" style="--x:6px;--y:6px">{% if include.lang == "fr" %}cercle de rayon 1q = 0,945px{% else %}circle with radius 1q = 0.945px{% endif %}</span>
+<span class="zlab" data-l="3b" style="--x:274px;--y:140px">45px</span>
+<span class="zlab" data-l="4" style="--x:6px;--y:6px">{% if include.lang == "fr" %}100 % = 0,945px, avant 90q{% else %}100% = 0.945px, before 90q{% endif %}</span>
+<span class="zlab" data-l="4b" style="--x:274px;--y:56px">{% if include.lang == "fr" %}90q = 85,04px{% else %}90q = 85.04px{% endif %}</span>
+<span class="zlab" data-l="5" style="--x:6px;--y:6px">{% if include.lang == "fr" %}70 % de 100px = 70px{% else %}70% of 100px = 70px{% endif %}</span>
+<span class="zlab" data-l="5b" style="--x:290px;--y:140px">15 + 70 + 15</span>
+<span class="zlab" data-l="6" style="--x:6px;--y:6px">{% if include.lang == "fr" %}sans space : des tuiles partout{% else %}without space: tiles everywhere{% endif %}</span>
+<span class="zlab" data-l="6b" style="--x:6px;--y:6px">{% if include.lang == "fr" %}space : une seule tuile tient{% else %}space: only one tile fits{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#fb923c"></i>{% if include.lang == "fr" %}bordure de html{% else %}html's border{% endif %}</span><span><i style="--c:#38bdf8"></i>{% if include.lang == "fr" %}1er arrêt : transparent{% else %}1st stop: transparent{% endif %}</span><span><i style="--c:#f472b6"></i>{% if include.lang == "fr" %}2e arrêt : jaune{% else %}2nd stop: yellow{% endif %}</span><span><i style="--c:#a78bfa"></i>{% if include.lang == "fr" %}dernier arrêt : transparent{% else %}last stop: transparent{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1" data-tone="2">&amp;</span>{<span data-on="1">margin:30 130</span>;<span data-on="1">border:5vw solid#FAE29E</span>;background:<span data-on="5">50%/70%</span><span data-on="6">space</span><span data-on="2">#4A9A86</span> <span data-on="3" data-tone="2">radial-gradient(1q</span>,<span data-on="3">#0000 45px,#FAE29E 0</span> <span data-on="4">90q,#0000</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, un cadre"><h3>1. html : un cadre</h3><p><code>&amp;</code> vise html. Ses marges lui laissent 400 − 2 × 130 = 140px de large et 300 − 2 × 30 = 240px de haut. <code>5vw</code> fait 20px : la bordure est le cadre jaune. Il reste 100 × 200 à l'intérieur.</p></div>
+<div class="cap" data-t="6.5" data-step="Le fond du canevas"><h3>2. Le fond va au canevas</h3><p>html est la racine de la page. Son fond n'est donc pas limité à sa boîte : <code>#4A9A86</code> couvre tout le canevas. La bordure, elle, reste sur la boîte.</p></div>
+<div class="cap" data-t="11.5" data-step="Un trou de 45px"><h3>3. Un dégradé plus grand que son cercle</h3><p><code>1q</code> donne un cercle de 0,945px de rayon. Les arrêts en px continuent bien au-delà. Transparent jusqu'à 45px : c'est le trou. Le <code>0</code> du jaune est avant 45px, donc il compte pour 45px : le bord est net.</p></div>
+<div class="cap" data-t="17.5" data-step="Le bord extérieur"><h3>4. Le dernier arrêt</h3><p>Le dernier <code>#0000</code> n'a pas de position : il est à 100 %, soit 0,945px. C'est avant <code>90q</code>, donc il compte pour 90q. Le jaune s'arrête net à 85,04px.</p></div>
+<div class="cap" data-t="23" data-step="70 % de large"><h3>5. Une tuile de 70px</h3><p><code>70%</code> réduit la tuile à 70px de large, et <code>50%</code> la centre. L'anneau est coupé à gauche et à droite : il reste un arc en haut et un en bas.</p></div>
+<div class="cap" data-t="28.5" data-step="Une seule tuile"><h3>6. space : une seule tuile</h3><p>Un fond se répète, et celui de html se répète sur tout le canevas. <code>space</code> ne garde que des tuiles entières dans la boîte de 100px. Deux tuiles de 70px n'y tiennent pas : il en reste une.</p></div>
+<div class="cap" data-t="36.5" data-step="Résultat" data-live="127 caractères · 100 % identique"><h3>7. Résultat : 127 caractères</h3><p>Une seule boîte : une bordure pour le cadre, une tuile pour les deux arcs.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a frame"><h3>1. html: a frame</h3><p><code>&amp;</code> targets html. Its margins leave it 400 − 2 × 130 = 140px of width and 300 − 2 × 30 = 240px of height. <code>5vw</code> is 20px: the border is the yellow frame. 100 × 200 is left inside.</p></div>
+<div class="cap" data-t="6.5" data-step="The canvas background"><h3>2. The background goes to the canvas</h3><p>html is the root of the page. So its background is not limited to its box: <code>#4A9A86</code> covers the whole canvas. The border stays on the box.</p></div>
+<div class="cap" data-t="11.5" data-step="A 45px hole"><h3>3. A gradient bigger than its circle</h3><p><code>1q</code> makes a circle with a radius of 0.945px. The stops in px go on well past it. Transparent up to 45px: that is the hole. The <code>0</code> of the yellow is before 45px, so it counts as 45px: the edge is sharp.</p></div>
+<div class="cap" data-t="17.5" data-step="The outer edge"><h3>4. The last stop</h3><p>The last <code>#0000</code> has no position: it is at 100%, which is 0.945px. That is before <code>90q</code>, so it counts as 90q. The yellow stops sharply at 85.04px.</p></div>
+<div class="cap" data-t="23" data-step="70% wide"><h3>5. A 70px tile</h3><p><code>70%</code> makes the tile 70px wide, and <code>50%</code> centers it. The ring is cut on the left and on the right: one arc is left at the top and one at the bottom.</p></div>
+<div class="cap" data-t="28.5" data-step="Only one tile"><h3>6. space: only one tile</h3><p>A background repeats, and html's repeats over the whole canvas. <code>space</code> only keeps whole tiles inside the 100px box. Two 70px tiles do not fit: one is left.</p></div>
+<div class="cap" data-t="36.5" data-step="Result" data-live="127 characters · 100% match"><h3>7. Result: 127 characters</h3><p>A single box: a border for the frame, a tile for the two arcs.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0408 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured on the official code in local Chrome (400 × 300 page, quirks mode, getBoundingClientRect, recolored stops):
+  // html 140 × 240 at (130, 30), border 20px, tile 70 × 200 at (165, 50), center (200, 150), radii 45px and 90q.
+  const wh = $('.t0408-wh'), gn = $('.t0408-gn'), gr = $('.t0408-gr'), fm = $('.t0408-fr'), scene = $('.scene');
+  const ol = $$('.t0408-ol'), ln = $$('.t0408-ln'), labs = $$('.zlab');
+  const ivs = { 1: [0.8, 6.3], '1b': [4, 6.3], 2: [7, 11.3], 3: [11.8, 17.3], '3b': [14, 17.3], 4: [17.8, 22.8], '4b': [19.8, 22.8], 5: [23.3, 28.3], '5b': [25.2, 28.3], 6: [28.8, 33], '6b': [33, 36.3] };
+  const box = (el, x, y, w, h, o) => { const s = el.style; s.left = x + 'px'; s.top = y + 'px'; s.width = w + 'px'; s.height = h + 'px'; s.opacity = o; };
+  return (t, step) => {
+    const tw = fig.dataset.teach === '1' ? 1 - pr(t, 36.6, 37.6) : 0;
+    const th = 1.5 * (+getComputedStyle(scene).getPropertyValue('--k') || 1);
+    const hl = (i, x1, x2, y, o) => box(ln[i], x1, y - th / 2, Math.max(0, x2 - x1), th, x2 > x1 ? o : 0);
+    const vl = (i, x, y1, y2, o) => box(ln[i], x - th / 2, y1, th, Math.max(0, y2 - y1), y2 > y1 ? o : 0);
+    // html: margins, then border
+    const m = pr(t, 0.6, 2), mo = win(t, 0.6, 6.3);
+    hl(0, 0, 130 * m, 150, mo); hl(1, 400 - 130 * m, 400, 150, mo); vl(2, 200, 0, 30 * m, mo); vl(3, 200, 300 - 30 * m, 300, mo);
+    fm.style.borderWidth = 20 * pr(t, 2.4, 3.8) + 'px';
+    fm.style.borderColor = mix(tw, '#fb923c', '#fae29e');
+    // the green: html's box first, then the whole canvas
+    const g = pr(t, 8.4, 10.2);
+    wh.style.opacity = t < 10.3 ? 1 : 0;
+    gn.style.opacity = t < 10.3 ? pr(t, 7, 7.8) : 0;
+    gn.style.clipPath = `inset(${30 * (1 - g)}px ${130 * (1 - g)}px)`;
+    // the gradient: hole, yellow, last stop; then the tile's width; then the repeats
+    const r1 = 45 * pr(t, 12.8, 14.4), cut = pr(t, 19, 20.6), W = 100 - 30 * pr(t, 24, 25.6);
+    const c = [mix(tw, '#38bdf8', '#0000'), mix(tw, '#f472b6', '#FAE29E'), mix(tw, '#a78bfa', '#0000')];
+    const r2 = cut >= 1 ? '90q' : 113 - (113 - 85.04) * cut + 'px';
+    const e = pr(t, 29.4, 31) * (1 - pr(t, 33.2, 34.8));
+    gr.style.opacity = pr(t, 12, 12.7);
+    gr.style.backgroundImage = `radial-gradient(1q, ${c[0]} ${r1}px, ${c[1]} 0 ${r2}, ${c[2]} 0)`;
+    gr.style.backgroundSize = `${W}px 200px`;
+    gr.style.backgroundPosition = `${200 - W / 2}px 50px`;
+    gr.style.backgroundRepeat = e > 0 ? 'repeat' : 'no-repeat';
+    gr.style.clipPath = e > 0 ? `inset(${50 * (1 - e)}px ${165 * (1 - e)}px)` : 'none';
+    // guides: html's box or the tile, the two circles, the two radii, the tile's width
+    if (t < 11.4) box(ol[0], 130, 30, 140, 240, win(t, 0.2, 11.3));
+    else box(ol[0], 200 - W / 2, 50, W, 200, win(t, 11.8, 36.3));
+    box(ol[1], 200 - r1, 150 - r1, 2 * r1, 2 * r1, win(t, 13, 28.3));
+    box(ol[2], 114.96, 64.96, 170.08, 170.08, win(t, 19.8, 28.3));
+    hl(4, 200, 200 + r1, 150, win(t, 13, 17.3));
+    vl(5, 200, 150 - 85.04 * pr(t, 19, 20.6), 150, win(t, 18.8, 22.8));
+    labs.forEach((l) => { const iv = ivs[l.dataset.l]; l.style.opacity = iv ? win(t, ...iv) : 0; });
+    live.textContent = [
+      '400 − 260 = 140 · 300 − 60 = 240',
+      fr ? 'fond de html → canevas : #4A9A86' : "html's background → canvas: #4A9A86",
+      fr ? '0 → 45px : transparent, puis jaune' : '0 → 45px: transparent, then yellow',
+      fr ? '90q = 85,04px' : '90q = 85.04px',
+      '100 × 70% = 70 · (100 − 70) / 2 = 15',
+      '2 × 70 = 140 > 100',
+    ][step] ?? ($$('.caps .cap')[6].dataset.live || '');
+    if (fr) live.textContent = live.textContent.replace('70%', '70 %');
+  };
+};
+</script>
+</figure>
