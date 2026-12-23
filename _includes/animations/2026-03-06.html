@@ -1,0 +1,115 @@
+<figure class="anim t0306" data-duration="83" data-scene="t0306" data-wide="-50 -80 510 440" data-off-label="-44 -76" style="--bg:#fff">
+<style>
+.t0306 .scene [data-p]{position:absolute;box-sizing:border-box;opacity:0}
+.t0306 .scene .t0306-o{border:calc(2px * var(--k, 1)) dashed #14142a;outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .8);z-index:52}
+.t0306 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+@media (max-width:700px){.t0306 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : les marges laissent à html une boîte un peu décalée. Une ombre intérieure y peint un L en haut et à droite. Une ombre extérieure peint un autre L à gauche et en bas. Une troisième ombre remplit la boîte de gris, sous le premier L. Une quatrième entoure la boîte de vert et couvre le reste du canevas.{% else %}Animation: margins leave html a slightly off-center box. An inner shadow paints an L in it, at the top and on the right. An outer shadow paints another L, on the left and at the bottom. A third shadow fills the box with gray, under the first L. A fourth one surrounds the box with green and covers the rest of the canvas.{% endif %}">
+<div class="scene">
+<div data-p="g" style="background:#5dc392"></div>
+<div data-p="n"></div>
+<div data-p="w" style="left:85px;top:30px;width:260px;height:210px;background:#fff"></div>
+<div data-p="y"></div>
+<div data-p="l" style="left:85px;top:30px;width:260px;height:210px"></div>
+<div class="t0306-o" data-p="ob"></div>
+<div class="t0306-o" data-p="oh"></div>
+<div class="t0306-o" data-p="og"></div>
+<span class="zlab" data-l="a1" style="--x:215px;--y:15px">30</span>
+<span class="zlab" data-l="a2" style="--x:372px;--y:135px">55</span>
+<span class="zlab" data-l="a3" style="--x:215px;--y:270px">60</span>
+<span class="zlab" data-l="a4" style="--x:42px;--y:135px">85</span>
+<span class="zlab" data-l="a5" style="--x:215px;--y:135px">{% if include.lang == "fr" %}html : 260 × 210{% else %}html: 260 × 210{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:185px;--y:165px">{% if include.lang == "fr" %}le trou{% else %}the hole{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:215px;--y:45px">{% if include.lang == "fr" %}30,24{% else %}30.24{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:330px;--y:150px">{% if include.lang == "fr" %}30,24{% else %}30.24{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:120px">{% if include.lang == "fr" %}une copie de 260 × 210{% else %}a copy: 260 × 210{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:165px">{% if include.lang == "fr" %}rien sous la boîte{% else %}nothing under the box{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:215px">{% if include.lang == "fr" %}bas de la boîte : y = 240{% else %}bottom of the box: y = 240{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:215px;--y:338px">{% if include.lang == "fr" %}le trou : dès y = 318{% else %}the hole: from y = 318{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:120px">{% if include.lang == "fr" %}#ccc, opaque à 73 %{% else %}#ccc, 73% opaque{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:200px;--y:165px">{% if include.lang == "fr" %}sur du blanc : #dadada{% else %}over white: #dadada{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:215px;--y:318px">{% if include.lang == "fr" %}96 autour de la boîte{% else %}96 around the box{% endif %}</span>
+<span class="zlab" data-l="f2" style="--x:37px;--y:135px">96 &gt; 85</span>
+<span class="zlab" data-l="g1" style="--x:215px;--y:135px">{% if include.lang == "fr" %}si le gris était en premier{% else %}if the gray came first{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}si le vert était en premier{% else %}if the green came first{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f472b6"></i>{% if include.lang == "fr" %}1re ombre, dedans{% else %}1st shadow, inside{% endif %}</span><span><i style="--c:#f59e0b"></i>{% if include.lang == "fr" %}2e ombre, dehors{% else %}2nd shadow, outside{% endif %}</span><span><i style="--c:#a5b4fc"></i>{% if include.lang == "fr" %}3e ombre, dedans{% else %}3rd shadow, inside{% endif %}</span><span><i style="--c:#5dc392"></i>{% if include.lang == "fr" %}4e ombre, dehors{% else %}4th shadow, outside{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;&amp;{<span data-on="1">margin:30 55 60 85</span>;box-shadow:<span data-on="2 7">inset -32q 32q</span>,<span data-on="3 7">-32q 32q</span>,<span data-on="4 7" data-tone="2">inset 0 3in</span><span data-on="4 5 7" data-tone="2">#CCCB</span>,<span data-on="6 7" data-tone="2">0 0 0 1in#5DC392</span>;<span data-on="2 3">color:243D83</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte décalée"><h3>1. Une boîte décalée</h3><p>Quatre marges différentes laissent à html une boîte de 260 × 210. Elle est un peu trop haut et un peu trop à droite.</p></div>
+<div class="cap" data-t="9" data-step="Un L dedans"><h3>2. Un L dedans</h3><p>Une ombre <code>inset</code> se peint autour d'un trou, grand comme la boîte. Le trou glisse de 30,24px vers la gauche et vers le bas. Il reste un L en haut et à droite.</p></div>
+<div class="cap" data-t="21" data-step="Un L dehors"><h3>3. Un L dehors</h3><p>Même décalage, sans <code>inset</code> : l'ombre est une copie de la boîte. Elle n'est jamais peinte sous sa propre boîte. Il reste un L à gauche et en bas.</p></div>
+<div class="cap" data-t="34" data-step="Un trou qui tombe dehors"><h3>4. Un trou qui tombe dehors</h3><p><code>3in</code> fait 288px, et la boîte fait 210px de haut. Le trou descend et sort entièrement de la boîte. L'ombre remplit tout l'intérieur, sous le premier L.</p></div>
+<div class="cap" data-t="45" data-step="Un gris translucide"><h3>5. Un gris translucide</h3><p>Le dernier chiffre de <code>#CCCB</code> est l'opacité. Derrière, il n'y a que la page blanche : le gris s'éclaircit.</p></div>
+<div class="cap" data-t="53" data-step="Du vert tout autour"><h3>6. Du vert tout autour</h3><p>La dernière ombre ne bouge pas : elle grandit de <code>1in</code>, soit 96px de chaque côté. La plus grande marge fait 85px : tout le canevas est couvert.</p></div>
+<div class="cap" data-t="64" data-step="La première au-dessus"><h3>7. La première au-dessus</h3><p>La première ombre de la liste est au-dessus des autres. Avec le gris en premier, le L du dedans disparaît. Avec le vert en premier, c'est le L du dehors.</p></div>
+<div class="cap" data-t="77" data-step="Résultat" data-live="109 caractères · 100 % identique"><h3>8. Résultat : 109 caractères</h3><p>Une boîte, quatre ombres, et deux L de la même couleur.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box off center"><h3>1. A box off center</h3><p>Four different margins leave html a box of 260 × 210. It is a bit too high and a bit too far right.</p></div>
+<div class="cap" data-t="9" data-step="An L inside"><h3>2. An L inside</h3><p>An <code>inset</code> shadow is painted around a hole, as big as the box. The hole slides 30.24px to the left and down. An L is left at the top and on the right.</p></div>
+<div class="cap" data-t="21" data-step="An L outside"><h3>3. An L outside</h3><p>Same offset, without <code>inset</code>: the shadow is a copy of the box. It is never painted under its own box. An L is left on the left and at the bottom.</p></div>
+<div class="cap" data-t="34" data-step="A hole that falls out"><h3>4. A hole that falls out</h3><p><code>3in</code> is 288px, and the box is 210px tall. The hole goes down and leaves the box entirely. The shadow fills the whole inside, under the first L.</p></div>
+<div class="cap" data-t="45" data-step="A translucent gray"><h3>5. A translucent gray</h3><p>The last digit of <code>#CCCB</code> is the opacity. Behind it, there is only the white page: the gray gets lighter.</p></div>
+<div class="cap" data-t="53" data-step="Green all around"><h3>6. Green all around</h3><p>The last shadow does not move: it grows by <code>1in</code>, 96px on each side. The largest margin is 85px, so the whole canvas is covered.</p></div>
+<div class="cap" data-t="64" data-step="First on top"><h3>7. First on top</h3><p>The first shadow of the list is above the others. With the gray first, the inner L disappears. With the green first, the outer L does.</p></div>
+<div class="cap" data-t="77" data-step="Result" data-live="109 characters · 100% match"><h3>8. Result: 109 characters</h3><p>One box, four shadows, and two Ls of the same color.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0306 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const op = (e, o) => { e.style.opacity = o; };
+  const box = (e, x, y, w, h) => { e.style.left = `${x}px`; e.style.top = `${y}px`; e.style.width = `${w}px`; e.style.height = `${h}px`; };
+  const D = 32 * 96 / 101.6;
+  const L = { a1: [2, 8.7], a2: [3, 8.7], a3: [4, 8.7], a4: [5, 8.7], a5: [6, 8.7], b1: [10.4, 20.7], b2: [16, 20.7], c1: [22.6, 33.7], c2: [29, 33.7], d1: [35, 44.7], d2: [40.4, 44.7], e1: [47, 52.7], e2: [49, 52.7], f1: [59, 63.7], f2: [60.4, 63.7], g1: [66, 69.8], g2: [71.6, 75.6] };
+  return (t) => {
+    const kt = fig.dataset.teach === '1' ? 1 : 0, kc = kt * (1 - pr(t, 77.2, 79.2)), end = t >= 77;
+    // 1. The box
+    box(P.ob, 85, 30, 260, 210); op(P.ob, win(t, 0.4, 77.2)); op(P.w, end ? 0 : 1);
+    // 2. The hole of the first shadow slides: a band at the top, one on the right
+    const a = D * pr(t, 12, 15), A = t < 15 ? a : Math.round(a), c1 = mix(kc, '#f472b6', '#243d83');
+    P.l.style.clipPath = `polygon(0 0,260px 0,260px 210px,${260 - A}px 210px,${260 - A}px ${A}px,0 ${A}px)`; P.l.style.background = c1;
+    const h1 = 1 - Math.min(pr(t, 65, 65.8), 1 - pr(t, 69.2, 70));
+    op(P.l, a > 0 ? h1 : 0);
+    // 3. The second shadow, a copy of the box that slides under it
+    const b = D * pr(t, 24.4, 27.4);
+    box(P.n, 85 - b, 30 + b, 260, 210); P.n.style.background = mix(kc, '#f59e0b', '#243d83');
+    op(P.n, b > 0 ? 1 - Math.min(pr(t, 70.6, 71.4), 1 - pr(t, 75, 75.8)) : 0);
+    // 4. The hole of the third shadow falls out of the box
+    const d = 288 * pr(t, 36, 40), r = end ? 29 : 0;
+    box(P.y, 85, 30 + r, 260 - r, Math.max(0, Math.min(d, 210) - r));
+    P.y.style.background = mix(kt * (1 - pr(t, 45.6, 47)), '#a5b4fc', '#dadada'); op(P.y, d > 0 ? 1 : 0);
+    if (t < 21) { box(P.oh, 85 - a, 30 + a, 260, 210); op(P.oh, win(t, 9.6, 20.9)); }
+    else if (t < 34) { box(P.oh, 85 - b, 30 + b, 260, 210); op(P.oh, win(t, 22, 33.9)); }
+    else { box(P.oh, 85, 30 + d, 260, 210); op(P.oh, win(t, 34.6, 44.9)); }
+    // 6. The fourth shadow grows around the box
+    const s = 96 * pr(t, 54.4, 58);
+    box(P.g, 85 - s, 30 - s, 260 + 2 * s, 210 + 2 * s); op(P.g, s > 0 ? 1 : 0);
+    box(P.og, 85 - s, 30 - s, 260 + 2 * s, 210 + 2 * s); op(P.og, win(t, 53.6, 63.9));
+    labs.forEach((e) => op(e, win(t, ...L[e.dataset.l])));
+    const x = t < 6 ? '400 − 85 − 55 = 260' : t < 9 ? '300 − 30 − 60 = 210' : t < 34 ? '32 × 0.945 = 30.24'
+      : t < 40 ? '3 × 96 = 288' : t < 45 ? '30 + 288 = 318 > 240' : t < 53 ? '0.733 × 204 + 0.267 × 255 = 218'
+      : t < 60 ? '260 + 2 × 96 = 452' : t < 64 ? '85 − 96 = −11' : t < 77 ? '1 > 2 > 3 > 4' : '';
+    live.textContent = x ? (t >= 64 ? (fr ? 'de haut en bas : 1, 2, 3, 4' : 'top to bottom: 1, 2, 3, 4') : fr ? x.replace(/(\d)\.(\d)/g, '$1,$2') : x) : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
