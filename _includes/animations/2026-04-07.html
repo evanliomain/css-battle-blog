@@ -1,0 +1,133 @@
+<figure class="anim t0407" data-duration="40" data-scene="t0407" data-wide="-50 -40 500 380" data-off-label="-42 -33" style="--bg:#6d1477">
+<style>
+.t0407 .scene .t0407-wh{left:0;top:0;width:400px;height:300px;background:#fff;z-index:1}
+.t0407 .scene .t0407-bg{left:0;top:0;width:400px;height:300px;background:#6d1477;z-index:2}
+.t0407 .scene .t0407-h{box-sizing:border-box;left:75px;top:25px;width:250px;height:250px;border:40px solid #f5e3b5;border-radius:50%;z-index:3}
+.t0407 .scene .t0407-b{box-sizing:border-box;left:140px;top:90px;width:120px;height:120px;border:solid #f5e3b5;border-width:0 60px 60px 0;border-radius:50%;background:#6d1477;z-index:4}
+.t0407 .scene .t0407-ol{box-sizing:border-box;outline:calc(1.5px * var(--k, 1)) dashed #fff;outline-offset:calc(-0.75px * var(--k, 1));filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a) drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a);opacity:0;z-index:10;pointer-events:none}
+.t0407 .scene .t0407-ln{background:#14142a;box-shadow:0 0 0 calc(1px * var(--k, 1)) rgb(255 255 255 / .75);opacity:0;z-index:11}
+.t0407 .scene .zlab{left:var(--x);top:var(--y);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;opacity:0}
+.t0407 .scene .zlab[data-l="4c"]{padding:0 1px}
+@media (max-width:700px){.t0407 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html est une boîte de 250 × 250 dont le fond violet couvre le canevas. Avec un rayon de 50 %, sa bordure de 40px est un anneau beige. body, au centre, est une boîte ronde de 120 × 120. Sa bordure droite et sa bordure basse, de 60px chacune, couvrent trois quarts du disque. Le quart restant est du violet du canevas.{% else %}Animation: html is a 250 × 250 box whose purple background covers the canvas. With a 50% radius, its 40px border is a cream ring. body, in the center, is a round 120 × 120 box. Its right border and its bottom border, 60px each, cover three quarters of the disc. The quarter that is left has the purple of the canvas.{% endif %}">
+<div class="scene">
+<div class="t0407-wh"></div>
+<div class="t0407-bg"></div>
+<div class="t0407-h"></div>
+<div class="t0407-b"></div>
+<div class="t0407-ol"></div>
+<div class="t0407-ol"></div>
+<div class="t0407-ln"></div>
+<div class="t0407-ln"></div>
+<div class="t0407-ln"></div>
+<div class="t0407-ln"></div>
+<span class="zlab" data-l="1" style="--x:6px;--y:6px">{% if include.lang == "fr" %}html : 250 × 250{% else %}html: 250 × 250{% endif %}</span>
+<span class="zlab" data-l="1" style="--x:28px;--y:142px">75</span>
+<span class="zlab" data-l="1" style="--x:354px;--y:142px">75</span>
+<span class="zlab" data-l="1" style="--x:192px;--y:5px">25</span>
+<span class="zlab" data-l="1" style="--x:192px;--y:281px">25</span>
+<span class="zlab" data-l="2" style="--x:6px;--y:6px">{% if include.lang == "fr" %}le fond de html → tout le canevas{% else %}html's background → whole canvas{% endif %}</span>
+<span class="zlab" data-l="3" style="--x:6px;--y:6px">{% if include.lang == "fr" %}43q = 40,63px → 40px{% else %}43q = 40.63px → 40px{% endif %}</span>
+<span class="zlab" data-l="3b" style="--x:174px;--y:142px">170 × 170</span>
+<span class="zlab" data-l="4" style="--x:6px;--y:6px">{% if include.lang == "fr" %}body, avec les valeurs partagées{% else %}body, with the shared values{% endif %}</span>
+<span class="zlab" data-l="4b" style="--x:6px;--y:6px">{% if include.lang == "fr" %}body : 120 × 120{% else %}body: 120 × 120{% endif %}</span>
+<span class="zlab" data-l="4c" style="--x:119px;--y:142px">25</span>
+<span class="zlab" data-l="4c" style="--x:264px;--y:142px">25</span>
+<span class="zlab" data-l="4c" style="--x:192px;--y:69px">25</span>
+<span class="zlab" data-l="4c" style="--x:192px;--y:214px">25</span>
+<span class="zlab" data-l="5" style="--x:6px;--y:6px">{% if include.lang == "fr" %}haut 0, droite 60, bas 60, gauche 0{% else %}top 0, right 60, bottom 60, left 0{% endif %}</span>
+<span class="zlab" data-l="5b" style="--x:220px;--y:142px">60</span>
+<span class="zlab" data-l="5b" style="--x:192px;--y:172px">60</span>
+<span class="zlab" data-l="6" style="--x:6px;--y:6px">{% if include.lang == "fr" %}le fond de body : 60 × 60{% else %}body's background: 60 × 60{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#fb923c"></i>{% if include.lang == "fr" %}bordure de html{% else %}html's border{% endif %}</span><span><i style="--c:#38bdf8"></i>{% if include.lang == "fr" %}body : bordures haut et droite{% else %}body: top and right borders{% endif %}</span><span><i style="--c:#4ade80"></i>{% if include.lang == "fr" %}body : bordures bas et gauche{% else %}body: bottom and left borders{% endif %}</span><span><i style="--c:#f472b6"></i>{% if include.lang == "fr" %}fond de body{% else %}body's background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1" data-tone="2">*</span>{<span data-on="2 6">background:#6D1477</span>;<span data-on="3 4">border-radius:50%</span>;<span data-on="1">margin:25 75</span>;<span data-on="3 4">border:43q solid#F5E3B5</span>;<span data-on="4" data-tone="2">*</span>{<span data-on="4" data-tone="2">margin:25</span>;<span data-on="5">border-width:0 60 60 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html : une boîte carrée"><h3>1. html : 250 × 250</h3><p><code>*</code> vise html et body. Pour html, les marges laissent 400 − 2 × 75 = 250px de large et 300 − 2 × 25 = 250px de haut. Une boîte carrée, au milieu.</p></div>
+<div class="cap" data-t="6" data-step="Le fond du canevas"><h3>2. Le fond va au canevas</h3><p>html est la racine de la page. Son fond violet n'est donc pas limité à sa boîte : il couvre tout le canevas.</p></div>
+<div class="cap" data-t="11" data-step="L'anneau"><h3>3. La bordure de html est l'anneau</h3><p><code>43q</code> fait 40,63px, et mon Chrome peint 40px. Avec <code>50%</code> de rayon, la boîte carrée devient un cercle, et sa bordure un anneau. Il reste 170 × 170 à l'intérieur.</p></div>
+<div class="cap" data-t="17.5" data-step="body, un petit anneau"><h3>4. body : la même règle</h3><p>body reçoit aussi le rayon, la bordure et les marges de la première règle. La seconde ne vise que lui : <code>margin:25</code> lui laisse 170 − 2 × 25 = 120px de côté. C'est un petit anneau, au même centre.</p></div>
+<div class="cap" data-t="24.5" data-step="Deux bordures"><h3>5. Deux bordures de 60px</h3><p><code>0 60 60 0</code> : rien en haut ni à gauche, 60px à droite et en bas. 60px, c'est la moitié de la boîte. Les deux bordures couvrent trois quarts du disque.</p></div>
+<div class="cap" data-t="31" data-step="Le quart manquant"><h3>6. Le quart manquant</h3><p>Il reste 60 × 60 en haut à gauche. Le fond de body y peint un quart de disque, du même violet que le canevas : on ne le voit pas.</p></div>
+<div class="cap" data-t="36.5" data-step="Résultat" data-live="117 caractères · 100 % identique"><h3>7. Résultat : 117 caractères</h3><p>Deux boîtes rondes, l'une dans l'autre, et rien que des bordures.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a square box"><h3>1. html: 250 × 250</h3><p><code>*</code> targets html and body. For html, the margins leave 400 − 2 × 75 = 250px of width and 300 − 2 × 25 = 250px of height. A square box, in the middle.</p></div>
+<div class="cap" data-t="6" data-step="The canvas background"><h3>2. The background goes to the canvas</h3><p>html is the root of the page. So its purple background is not limited to its box: it covers the whole canvas.</p></div>
+<div class="cap" data-t="11" data-step="The ring"><h3>3. html's border is the ring</h3><p><code>43q</code> is 40.63px, and my Chrome paints 40px. With a <code>50%</code> radius, the square box becomes a circle, and its border a ring. 170 × 170 is left inside.</p></div>
+<div class="cap" data-t="17.5" data-step="body, a small ring"><h3>4. body: the same rule</h3><p>body also gets the radius, the border and the margins of the first rule. The second rule only targets body: <code>margin:25</code> leaves it 170 − 2 × 25 = 120px on each side. It is a small ring, with the same center.</p></div>
+<div class="cap" data-t="24.5" data-step="Two borders"><h3>5. Two 60px borders</h3><p><code>0 60 60 0</code>: nothing at the top and on the left, 60px on the right and at the bottom. 60px is half of the box. The two borders cover three quarters of the disc.</p></div>
+<div class="cap" data-t="31" data-step="The missing quarter"><h3>6. The missing quarter</h3><p>60 × 60 is left at the top left. body's background paints a quarter disc there, in the same purple as the canvas: it does not show.</p></div>
+<div class="cap" data-t="36.5" data-step="Result" data-live="117 characters · 100% match"><h3>7. Result: 117 characters</h3><p>Two round boxes, one inside the other, and nothing but borders.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0407 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured on the official code in local Chrome (400 × 300 page, quirks mode, getBoundingClientRect):
+  // html 250 × 250 at (75, 25), border 40px; body 120 × 120 at (140, 90), border 0 60px 60px 0.
+  // Without the second rule: body 80 × 120 at (190, 90), border 40px.
+  const wh = $('.t0407-wh'), bg = $('.t0407-bg'), h = $('.t0407-h'), b = $('.t0407-b'), scene = $('.scene');
+  const ol = $$('.t0407-ol'), ln = $$('.t0407-ln'), labs = $$('.zlab');
+  const ivs = { 1: [0.8, 5.8], 2: [6.4, 10.8], 3: [11.4, 17.3], '3b': [14.6, 17.3], 4: [17.9, 20.6], '4b': [20.8, 24.3], '4c': [22, 24.3], 5: [24.9, 30.8], '5b': [27.4, 30.8], 6: [31.4, 36.3] };
+  const box = (el, x, y, w, hh, o) => { const s = el.style; s.left = x + 'px'; s.top = y + 'px'; s.width = w + 'px'; s.height = hh + 'px'; s.opacity = o; };
+  return (t, step) => {
+    const tw = fig.dataset.teach === '1' ? 1 - pr(t, 36.6, 37.6) : 0;
+    const th = 1.5 * (+getComputedStyle(scene).getPropertyValue('--k') || 1);
+    const hl = (i, x1, x2, y, o) => box(ln[i], x1, y - th / 2, Math.max(0, x2 - x1), th, x2 > x1 ? o : 0);
+    const vl = (i, x, y1, y2, o) => box(ln[i], x - th / 2, y1, th, Math.max(0, y2 - y1), y2 > y1 ? o : 0);
+    // html's margins
+    const m = pr(t, 0.6, 2), mo = win(t, 0.6, 5.8);
+    hl(0, 0, 75 * m, 150, mo); hl(1, 400 - 75 * m, 400, 150, mo); vl(2, 200, 0, 25 * m, mo); vl(3, 200, 300 - 25 * m, 300, mo);
+    // the purple: html's box first, then the whole canvas
+    const g = pr(t, 7.8, 9.6);
+    wh.style.opacity = t < 9.7 ? 1 : 0;
+    bg.style.opacity = pr(t, 6.4, 7.2);
+    bg.style.clipPath = g < 1 ? `inset(${25 * (1 - g)}px ${75 * (1 - g)}px)` : 'none';
+    // html's border, then its radius
+    const w = Math.round(40 * pr(t, 11.5, 12.7));
+    h.style.opacity = w > 0 ? 1 : 0;
+    h.style.borderWidth = w + 'px';
+    h.style.borderColor = mix(tw, '#fb923c', '#f5e3b5');
+    h.style.borderRadius = 50 * pr(t, 13, 14.4) + '%';
+    // body: shared values, its own margin, its own border widths
+    const p = pr(t, 20.6, 21.9), q = pr(t, 25.4, 27.2), a = Math.round(40 * (1 - q)), c = Math.round(40 + 20 * q);
+    box(b, 190 - 50 * p, 90, 80 + 40 * p, 120, pr(t, 18, 18.8));
+    b.style.borderWidth = `${a}px ${c}px ${c}px ${a}px`;
+    const cr = mix(tw, '#38bdf8', '#f5e3b5'), cb = mix(tw, '#4ade80', '#f5e3b5');
+    b.style.borderColor = `${cr} ${cr} ${cb} ${cb}`;
+    b.style.backgroundColor = mix(tw * pr(t, 31.4, 32.2), '#f472b6', '#6d1477');
+    // guides: html's box, then its content box, then what body's borders leave
+    if (t < 11.2) box(ol[0], 75, 25, 250, 250, win(t, 0.2, 11.2));
+    else box(ol[0], 115, 65, 170, 170, win(t, 14.4, 24.3));
+    if (t < 31) box(ol[1], 190 - 50 * p, 90, 80 + 40 * p, 120, win(t, 18, 30.8));
+    else box(ol[1], 140, 90, 60, 60, win(t, 31.2, 36.3));
+    labs.forEach((l) => { l.style.opacity = win(t, ...ivs[l.dataset.l]); });
+    live.textContent = [
+      '400 − 150 = 250 · 300 − 50 = 250',
+      fr ? 'fond de html → canevas : #6D1477' : "html's background → canvas: #6D1477",
+      '250 − 2 × 40 = 170',
+      '170 − 2 × 25 = 120',
+      '120 / 2 = 60',
+      '120 − 60 = 60',
+    ][step] ?? ($$('.caps .cap')[6].dataset.live || '');
+  };
+};
+</script>
+</figure>
