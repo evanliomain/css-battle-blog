@@ -1,0 +1,113 @@
+<figure class="anim t0303" data-duration="70" data-scene="t0303" data-wide="-700 -40 1800 690" data-off-label="-690 642" style="--bg:#3c8b98">
+<style>
+.t0303 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0303 .scene [data-p=h]{left:-670px;top:0;width:1740px;height:578px;border-style:solid;border-width:0;border-radius:29%}
+.t0303 .scene .t0303-a{border-style:solid;border-width:0;background:#3c8b98;opacity:0}
+.t0303 .scene .t0303-o{border:calc(2px * var(--k, 1)) dashed #14142a;outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .85);z-index:52;opacity:0}
+.t0303 .off-lab:not(.in-canvas){transform:scale(var(--k, 1)) translateY(-100%)}
+.t0303 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0303 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+@media (max-width:700px){.t0303 .scene .zlab{font-size:8px;padding:0 3px}}
+@media (min-width:701px){.t0303{container-type:inline-size}.t0303 .anim-col{grid-template-columns:minmax(0,1fr)}.t0303[data-view="wide"] .stage{width:100cqw}.t0303[data-view="wide"] .anim-side{margin-top:calc(100cqw * 690 / 1800 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html s'élargit loin des deux côtés du canevas, et seule sa bordure du haut le traverse : c'est la barre jaune. Dans html, deux liens vides grandissent grâce à leur padding et à leur bordure, puis leurs coins s'arrondissent. Le canevas ne montre qu'une partie de chaque lien.{% else %}Animation: html grows far past both sides of the canvas, and only its top border crosses it: this is the yellow bar. Inside html, two empty links grow with their padding and their border, then their corners become round. The canvas only shows a part of each link.{% endif %}">
+<div class="scene">
+<div data-p="h"></div>
+<div class="t0303-a" data-p="a"></div>
+<div class="t0303-a" data-p="c"></div>
+<div class="t0303-o" data-p="oh"></div>
+<div class="t0303-o" data-p="ob"></div>
+<div class="t0303-o" data-p="oa"></div>
+<div class="t0303-o" data-p="oc"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}marges : 0 -670{% else %}margins: 0 -670{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html : 1740 de large{% else %}html: 1740 wide{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:75px">5ch = 40</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}les coins sont hors du canevas{% else %}the corners are off canvas{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}intérieur de html : y = 220{% else %}inside of html: y = 220{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body : y = 280{% else %}body: y = 280{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}un lien vide : 0 × 18{% else %}an empty link: 0 × 18{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:150px">padding:180</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}bordure : 40{% else %}border: 40{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:150px">70 + 70 = 140</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}127,6 × 132,82{% else %}127.6 × 132.82{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f9a8d4"></i>{% if include.lang == "fr" %}bordure de html{% else %}html’s border{% endif %}</span><span><i style="--c:#f97316"></i>{% if include.lang == "fr" %}bordure du 1er lien{% else %}1st link’s border{% endif %}</span><span><i style="--c:#bef264"></i>{% if include.lang == "fr" %}bordure du 2e lien{% else %}2nd link’s border{% endif %}</span><span><i style="--c:#a78bfa"></i>{% if include.lang == "fr" %}fond des liens{% else %}links’ background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4 5">&lt;a&gt;&lt;a&gt;</span>&lt;style&gt;&amp;,a{<span data-on="1 4">background:#3c8b98</span>;<span data-on="2 4 5">border:5ch solid#f4da64</span>;<span data-on="1">margin:0-670</span>;<span data-on="2 6">border-radius:29%</span>;<span data-on="3 4 5">padding:180</span>;<span data-on="3 4 5" data-tone="2">*{margin:60 70</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, très large"><h3>1. html, très large</h3><p>Deux marges de -670px poussent les côtés de html loin du canevas. Il fait 1740px de large. Son fond bleu-vert couvre tout le canevas.</p></div>
+<div class="cap" data-t="11" data-step="La bordure du haut"><h3>2. La bordure du haut</h3><p><code>5ch</code> font 40px. Seul le côté haut de la bordure traverse le canevas : c'est la barre. Les coins sont arrondis, mais bien plus loin. La barre reste droite.</p></div>
+<div class="cap" data-t="22" data-step="body descend"><h3>3. body descend</h3><p>La bordure et le padding de html font 220px. La marge de body en ajoute 60 : il commence à y = 280. Il n'a ni fond ni bordure, donc il ne se voit pas.</p></div>
+<div class="cap" data-t="32" data-step="Un lien vide grandit"><h3>4. Un lien vide grandit</h3><p>Le premier lien est vide. Son padding et sa bordure poussent de tous les côtés, vers le haut aussi : il remonte de 220px. Il s'arrête à y = 60.</p></div>
+<div class="cap" data-t="45" data-step="Le deuxième lien"><h3>5. Le deuxième lien</h3><p>Même boîte, à la suite. Chaque lien a 70px de marge de chaque côté, donc il y a 140px entre les deux.</p></div>
+<div class="cap" data-t="54" data-step="29 % d'arrondi"><h3>6. 29 % d'arrondi</h3><p>Le pourcentage se calcule sur chaque lien : 29 % de sa largeur, et 29 % de sa hauteur. Le canevas ne montre que la partie droite du premier, et la partie gauche du deuxième.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="117 caractères · 100 % identique"><h3>7. Résultat : 117 caractères</h3><p>Une règle pour html et deux liens vides, et une marge pour les placer.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, very wide"><h3>1. html, very wide</h3><p>Two margins of -670px push the sides of html far from the canvas. It is 1740px wide. Its blue-green background covers the whole canvas.</p></div>
+<div class="cap" data-t="11" data-step="The top border"><h3>2. The top border</h3><p><code>5ch</code> is 40px. Only the top side of the border crosses the canvas: this is the bar. The corners are round, but much farther away. The bar stays straight.</p></div>
+<div class="cap" data-t="22" data-step="body moves down"><h3>3. body moves down</h3><p>The border and the padding of html take 220px. The margin of body adds 60: it starts at y = 280. It has no background and no border, so it does not show.</p></div>
+<div class="cap" data-t="32" data-step="An empty link grows"><h3>4. An empty link grows</h3><p>The first link is empty. Its padding and its border push on every side, upwards too: it goes back up by 220px. It stops at y = 60.</p></div>
+<div class="cap" data-t="45" data-step="The second link"><h3>5. The second link</h3><p>Same box, right after. Each link has a margin of 70px on each side, so there are 140px between the two.</p></div>
+<div class="cap" data-t="54" data-step="29% round corners"><h3>6. 29% round corners</h3><p>The percentage is based on each link: 29% of its width, and 29% of its height. The canvas only shows the right part of the first one, and the left part of the second one.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="117 characters · 100% match"><h3>7. Result: 117 characters</h3><p>One rule for html and two empty links, and one margin to place them.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0303 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const op = (e, o) => { e.style.opacity = o; };
+  const n = (v, d = 2) => String(+v.toFixed(d)).replace('.', fr ? ',' : '.');
+  const edges = (e, l, t, r, b) => { e.style.left = `${l}px`; e.style.top = `${t}px`; e.style.width = `${r - l}px`; e.style.height = `${b - t}px`; };
+  const Y = '#f4da64', G = '#3c8b98';
+  const L = { a1: [0.8, 5.4], a2: [6, 10.8], b1: [12, 16], b2: [16.4, 21.7], c1: [23.2, 26.4], c2: [27.2, 31.7], d1: [32.6, 35], d2: [35.2, 39.2], d3: [39.6, 44.7], e1: [46, 53.7], f1: [56, 62.6] };
+  // An empty link: x is its left edge, p its padding, w its border
+  const link = (box, out, x, p, w, r, show, dash) => {
+    for (const e of [box, out]) edges(e, x, 280 - p - w, x + 2 * (p + w), 298 + p + w);
+    box.style.borderWidth = `${w}px`; box.style.borderRadius = out.style.borderRadius = `${r}%`;
+    op(box, show); op(out, dash);
+  };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 63.4, 65.4));
+    // 1. The margins widen html
+    const m = 670 * pr(t, 1.4, 5);
+    edges(P.oh, -m, 0, 400 + m, 578);
+    P.oh.style.borderRadius = `${29 * pr(t, 14, 16.4)}%`;
+    op(P.oh, win(t, 0.2, 31.8));
+    // 2. Its border, then its corners
+    P.h.style.borderWidth = `${40 * pr(t, 11.6, 13.6)}px`; P.h.style.borderColor = mix(k, '#f9a8d4', Y);
+    P.h.style.borderRadius = P.oh.style.borderRadius;
+    // 3. body: from the content box of html to its own box
+    const s = pr(t, 26, 28);
+    edges(P.ob, -450 + 70 * s, 220 + 60 * s, 850 - 70 * s, 358 - 60 * s);
+    op(P.ob, win(t, 22.6, 63));
+    // 4 to 6. The two links
+    const r = 29 * pr(t, 55, 58);
+    link(P.a, P.oa, -310, 180 * pr(t, 35.4, 38.4), 40 * pr(t, 39.8, 41.6), r, t >= 35.4 ? 1 : 0, win(t, 32.4, 63));
+    link(P.c, P.oc, 270, 180 * pr(t, 46.6, 49), 40 * pr(t, 49.2, 50.6), r, t >= 46.6 ? 1 : 0, win(t, 45.4, 63));
+    P.a.style.borderColor = mix(k, '#f97316', Y); P.c.style.borderColor = mix(k, '#bef264', Y);
+    P.a.style.backgroundColor = P.c.style.backgroundColor = mix(k, '#a78bfa', G);
+    labs.forEach((e) => op(e, win(t, ...L[e.dataset.l])));
+    live.textContent = t < 11 ? '400 + 670 + 670 = 1740' : t < 16.4 ? '5 × 8 = 40' : t < 22 ? (fr ? `29 % de 1740 = ${n(504.6)}` : `29% of 1740 = ${n(504.6)}`)
+      : t < 26 ? '40 + 180 = 220' : t < 32 ? '220 + 60 = 280' : t < 39.4 ? '280 - 180 = 100' : t < 45 ? '100 - 40 = 60'
+      : t < 54 ? '130 + 70 + 70 = 270' : t < 58.4 ? (fr ? `29 % de 440 = ${n(127.6)}` : `29% of 440 = ${n(127.6)}`) : t < 63 ? (fr ? `29 % de 458 = ${n(132.82)}` : `29% of 458 = ${n(132.82)}`) : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
