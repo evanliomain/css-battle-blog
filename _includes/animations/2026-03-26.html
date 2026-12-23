@@ -1,0 +1,113 @@
+<figure class="anim t0326" data-duration="60" data-scene="t0326" data-wide="-60 -95 520 490" data-off-label="-54 -91" style="--bg:#a82828">
+<style>
+.t0326 .scene div{position:absolute;box-sizing:border-box}
+.t0326 .scene .t0326-p{left:30px;width:340px;height:280px;border:0 dotted #fef6e2;border-block-width:140px;opacity:0}
+.t0326 .scene .t0326-o{left:30px;width:340px;height:280px;border:calc(1.5px * var(--k, 1)) dashed #fff;outline:calc(1.5px * var(--k, 1)) solid #14142a;opacity:0}
+.t0326 .scene .t0326-w{height:140px;border-style:solid}
+.t0326 .scene .t0326-m{left:30px;width:340px;height:20px;background:repeating-linear-gradient(135deg,#fff 0 3px,#14142a 3px 6px);opacity:0}
+.t0326 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+@media (max-width:700px){.t0326 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : un canevas rouge et un premier p de 340 × 280, en y = 90. Chacune de ses deux bordures en pointillés montre deux disques crème de 140px. Un second p identique remonte jusqu'à y = −70 et chevauche le premier. clip-path ne garde que la moitié centrale de chaque boîte : il reste huit demi-disques, et une fente rouge de 20px au milieu.{% else %}Animation: a red canvas and a first p, 340 × 280, at y = 90. Each of its two dotted borders shows two cream discs 140px across. A second, identical p climbs to y = −70 and overlaps the first one. clip-path keeps only the middle half of each box: eight half discs are left, with a red slit of 20px in the middle.{% endif %}">
+<div class="scene">
+<div class="t0326-p" data-p="a" style="top:90px"></div>
+<div class="t0326-p" data-p="b" style="top:-70px"></div>
+<div class="t0326-m" data-p="m" style="top:140px"></div>
+<div class="t0326-o" data-p="ao" style="top:90px"></div>
+<div class="t0326-o" data-p="bo" style="top:-70px"></div>
+<div class="t0326-o t0326-w" data-p="aw" style="top:160px"></div>
+<div class="t0326-o t0326-w" data-p="bw" style="top:0"></div>
+<span class="zlab" data-l="1" style="--x:200px;--y:150px">html 400 × 300</span>
+<span class="zlab" data-l="2" style="--x:200px;--y:45px">90</span>
+<span class="zlab" data-l="2" style="--x:12px;--y:230px">30</span>
+<span class="zlab" data-l="2" style="--x:388px;--y:230px">30</span>
+<span class="zlab" data-l="2" style="--x:200px;--y:230px">p 340 × 280</span>
+<span class="zlab" data-l="3" style="--x:100px;--y:160px">140</span>
+<span class="zlab" data-l="3" style="--x:200px;--y:160px">60</span>
+<span class="zlab" data-l="3" style="--x:300px;--y:160px">140</span>
+<span class="zlab" data-l="4" style="--x:200px;--y:350px">{% if include.lang == "fr" %}fin du 1er p : y = 370{% else %}end of the 1st p: y = 370{% endif %}</span>
+<span class="zlab" data-l="5" style="--x:200px;--y:-50px">y = −70</span>
+<span class="zlab" data-l="6" style="--x:200px;--y:150px">90 → 210</span>
+<span class="zlab" data-l="7" style="--x:200px;--y:125px">70</span>
+<span class="zlab" data-l="7" style="--x:200px;--y:335px">70</span>
+<span class="zlab" data-l="8" style="--x:200px;--y:-35px">70</span>
+<span class="zlab" data-l="8" style="--x:200px;--y:175px">70</span>
+<span class="zlab" data-l="9" style="--x:200px;--y:70px">y = 0 → 140</span>
+<span class="zlab" data-l="9" style="--x:200px;--y:230px">y = 160 → 300</span>
+<span class="zlab" data-l="10" style="--x:200px;--y:115px">20px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2dd4bf"></i>{% if include.lang == "fr" %}1er p, bordure du haut{% else %}1st p, top border{% endif %}</span><span><i style="--c:#818cf8"></i>{% if include.lang == "fr" %}1er p, bordure du bas{% else %}1st p, bottom border{% endif %}</span><span><i style="--c:#fbbf24"></i>{% if include.lang == "fr" %}2e p, bordure du haut{% else %}2nd p, top border{% endif %}</span><span><i style="--c:#f9a8d4"></i>{% if include.lang == "fr" %}2e p, bordure du bas{% else %}2nd p, bottom border{% endif %}</span><span><i style="background:none;border:1.5px dashed currentColor"></i>{% if include.lang == "fr" %}boîtes{% else %}boxes{% endif %}</span><span><i style="background:none;border:1.5px solid currentColor"></i>{% if include.lang == "fr" %}partie gardée{% else %}part kept{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2 4" data-tone="2">&lt;p&gt;&lt;p&gt;</span>&lt;style&gt;<span data-on="1">&amp;{background:#A82828}</span>p{<span data-on="2 4 5">margin:90 22-530</span>;<span data-on="3">border-block:35vw dotted#FEF6E2</span>;<span data-on="6 7">clip-path:inset(25%0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un canevas rouge"><h3>1. Un canevas rouge</h3><p>Hors de toute règle, <code>&amp;</code> désigne l'élément racine, html. Son fond peint tout le canevas.</p></div>
+<div class="cap" data-t="6" data-step="La boîte du premier p"><h3>2. La boîte du premier p</h3><p><code>90</code> en haut, <code>22</code> de chaque côté, plus les 8px de marge de body : la boîte commence en (30 ; 90). Le p est vide, ses 280px de haut sont ses deux bordures.</p></div>
+<div class="cap" data-t="14" data-step="Deux points par bordure"><h3>3. Deux points par bordure</h3><p><code>35vw</code> font 140px. Un point est aussi large que sa bordure : ce sont des disques de 140px. Il y en a un à chaque bout, avec 60px entre les deux.</p></div>
+<div class="cap" data-t="22" data-step="Le second p remonte"><h3>4. Le second p remonte</h3><p>Entre les deux p, la marge de <code>-530</code> et celle de <code>90</code> n'en font qu'une : −440px. Le second p part de y = 370 et arrive à y = −70.</p></div>
+<div class="cap" data-t="32" data-step="Les boîtes se chevauchent"><h3>5. Les boîtes se chevauchent</h3><p>Le second p a les mêmes quatre disques, 160px plus haut. Au milieu, ses disques du bas recouvrent en partie ceux du haut du premier p.</p></div>
+<div class="cap" data-t="39" data-step="Couper un quart, deux fois"><h3>6. Couper un quart, deux fois</h3><p><code>inset(25%0</code> retire 25 % de la hauteur en haut et en bas, soit 70px : la moitié d'un disque. Chaque bordure garde sa moitié intérieure.</p></div>
+<div class="cap" data-t="48" data-step="La fente rouge"><h3>7. La fente rouge</h3><p>Le second p s'arrête à y = 140, le premier commence à y = 160. Entre les deux, rien n'est peint : on voit le canevas.</p></div>
+<div class="cap" data-t="54.5" data-step="Résultat" data-live="105 caractères · 100 % identique"><h3>8. Résultat : 105 caractères</h3><p>Deux boîtes identiques, huit demi-disques.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A red canvas"><h3>1. A red canvas</h3><p>Outside any rule, <code>&amp;</code> means the root element, html. Its background paints the whole canvas.</p></div>
+<div class="cap" data-t="6" data-step="The first p's box"><h3>2. The first p's box</h3><p><code>90</code> at the top, <code>22</code> on each side, plus the 8px margin of body: the box starts at (30, 90). The p is empty, so its 280px of height are its two borders.</p></div>
+<div class="cap" data-t="14" data-step="Two dots per border"><h3>3. Two dots per border</h3><p><code>35vw</code> is 140px. A dot is as wide as its border, so these are discs 140px across. There is one at each end, with 60px between them.</p></div>
+<div class="cap" data-t="22" data-step="The second p climbs"><h3>4. The second p climbs</h3><p>Between the two p, the margin of <code>-530</code> and the one of <code>90</code> become a single one: −440px. The second p goes from y = 370 to y = −70.</p></div>
+<div class="cap" data-t="32" data-step="The boxes overlap"><h3>5. The boxes overlap</h3><p>The second p has the same four discs, 160px higher. In the middle, its bottom discs partly cover the top discs of the first p.</p></div>
+<div class="cap" data-t="39" data-step="Cut a quarter, twice"><h3>6. Cut a quarter, twice</h3><p><code>inset(25%0</code> removes 25% of the height at the top and at the bottom. That is 70px, half a disc. Each border keeps its inner half.</p></div>
+<div class="cap" data-t="48" data-step="The red slit"><h3>7. The red slit</h3><p>The second p stops at y = 140, the first one starts at y = 160. Nothing is painted in between: this is the canvas.</p></div>
+<div class="cap" data-t="54.5" data-step="Result" data-live="105 characters · 100% match"><h3>8. Result: 105 characters</h3><p>Two identical boxes, eight half discs.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0326 = (fig) => {
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries([...fig.querySelectorAll('.scene [data-p]')].map((e) => [e.dataset.p, e]));
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured in local Chrome (400 × 300 page), on the official code: both p are 340 × 280,
+  // the first at (30, 90), the second at (30, -70); the borders are the real dotted ones.
+  const C = '#fef6e2';
+  const cut = (n) => (n > 0 ? `inset(${70 * n}px 0)` : 'none');
+  const labs = [...fig.querySelectorAll('.scene [data-l]')];
+  const ivs = { 1: [0.6, 5.8], 2: [8, 13.9], 3: [16, 21.8], 4: [22.6, 25.4], 5: [29.2, 31.9], 6: [33.5, 38.8], 7: [41.2, 43], 8: [43.8, 45.6], 9: [45.8, 47.9], 10: [49, 54.2] };
+  return (t, step) => {
+    const k = fig.dataset.teach === '1' ? 1 - pr(t, 54.5, 55.5) : 0;
+    P.a.style.borderBlockColor = `${mix(k, '#2dd4bf', C)} ${mix(k, '#818cf8', C)}`;
+    P.b.style.borderBlockColor = `${mix(k, '#fbbf24', C)} ${mix(k, '#f9a8d4', C)}`;
+    P.ao.style.opacity = win(t, 6.8, 48);
+    P.a.style.opacity = pr(t, 14.6, 15.8);
+    const up = 440 * (1 - pr(t, 25.5, 29));
+    P.b.style.transform = P.bo.style.transform = up ? `translateY(${up}px)` : 'none';
+    // The second p is slightly see-through in teaching colors, until the cuts are done
+    P.b.style.opacity = t < 25 ? 0 : 1 - 0.3 * k * (1 - pr(t, 43.2, 44.2));
+    P.bo.style.opacity = t < 25 ? 0 : win(t, 25, 48);
+    P.a.style.clipPath = cut(pr(t, 39.8, 41.2));
+    P.b.style.clipPath = cut(pr(t, 42.6, 43.8));
+    P.aw.style.opacity = win(t, 40.8, 48);
+    P.bw.style.opacity = win(t, 43.4, 48);
+    P.m.style.opacity = win(t, 48.6, 54.3);
+    labs.forEach((q) => { q.style.opacity = win(t, ...ivs[q.dataset.l]); });
+    live.textContent = [
+      '& = html',
+      '400 − 2 × (8 + 22) = 340',
+      t < 18 ? '35vw = 0.35 × 400 = 140px'.replace('.', document.documentElement.lang === 'fr' ? ',' : '.') : '340 − 2 × 140 = 60',
+      '370 − 530 + 90 = −70',
+      '90 − (−70) = 160',
+      document.documentElement.lang === 'fr' ? '25 % × 280 = 70px' : '25% × 280 = 70px',
+      '160 − 140 = 20px',
+    ][step] ?? (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
