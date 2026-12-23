@@ -1,0 +1,161 @@
+<figure class="anim t1222" data-duration="44" data-scene="t1222" data-wide="-30 -40 560 380" data-off-label="-26 306" style="--bg:#ffffff">
+<style>
+.t1222{--t1222-ink:#355070;--t1222-sand:#c4b365;--t1222-hi:#1c7ed6;--t1222-hg:#d0e3f7;--t1222-bi:#d6336c;--t1222-bg:#fbd9e5;--t1222-cut:#e8590c}
+.t1222 .t1222-pic,.t1222 .t1222-g{position:absolute;left:0;top:0;width:400px;height:300px}
+.t1222 .t1222-g{transform-origin:200px 150px}
+.t1222 .t1222-g i{position:absolute;top:150px;height:150px;display:block}
+.t1222 .t1222-ln{position:absolute;border:0 dashed var(--t1222-cut);opacity:0}
+.t1222 .t1222-lv{top:0;height:300px;width:0;border-left-width:2px}
+.t1222 .t1222-lh{left:0;width:400px;height:0;top:149px;border-top-width:2px}
+.t1222 .t1222-box{position:absolute;box-sizing:border-box;border:2px dashed var(--t1222-cut);top:150px;height:150px;opacity:0}
+.t1222 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1222 .t1222-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : l'image du border-image fait 400 × 300, une ellipse ardoise de 53,3 × 40 au milieu d'un fond kaki ; la découpe 50% 94 la coupe au milieu de la hauteur et à 94px des côtés ; les largeurs 0 0 50% 20% ne peignent que la bande du bas, avec un coin de 80 à gauche et 320 à remplir ; round y met deux tranches de 212 resserrées à 160 : les demi-ellipses deviennent des demi-disques centrés en x 160 et 320 ; scale:-1 retourne html, sa bande passe en haut et ses demi-disques en x 80 et 240 ; le body reçoit la même bande, retournée deux fois : elle reste en bas.{% else %}Animation: the border-image picture is 400 × 300, a slate 53.3 × 40 ellipse in the middle of a khaki ground; the 50% 94 slice cuts it at half its height and 94px from the sides; the 0 0 50% 20% widths paint only the bottom band, with an 80 corner on the left and 320 to fill; round puts two 212 slices there, squeezed to 160: the half ellipses become half-discs centered at x 160 and 320; scale:-1 turns html over, its band moves to the top and its half-discs to x 80 and 240; the body gets the same band, turned over twice: it stays at the bottom.{% endif %}">
+<div class="scene">
+<div class="t1222-pic"></div>
+<div class="t1222-g t1222-h"><i></i><i></i><i></i></div>
+<div class="t1222-g t1222-b"><i></i><i></i><i></i></div>
+<div class="t1222-ln t1222-lv t1222-x1"></div>
+<div class="t1222-ln t1222-lv t1222-x2"></div>
+<div class="t1222-ln t1222-lh t1222-y1"></div>
+<div class="t1222-box t1222-q1"></div>
+<div class="t1222-box t1222-q2"></div>
+<span class="zlab t1222-l-a" style="left:10px;top:10px">html · 400 × 300</span>
+<span class="zlab t1222-l-b" style="left:150px;top:200px"></span>
+<span class="zlab t1222-l-c" style="left:12px;top:215px"></span>
+<span class="zlab t1222-l-d" style="left:160px;top:215px"></span>
+<span class="zlab t1222-l-e" style="left:120px;top:250px"></span>
+<span class="zlab t1222-l-f" style="left:10px;top:20px"></span>
+<span class="zlab t1222-l-g" style="left:10px;top:250px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1222-hi)"></i>html</span><span><i style="--c:var(--t1222-bi)"></i>body</span><span><i style="--c:var(--t1222-cut)"></i>{% if include.lang == "fr" %}découpe et zones à peindre{% else %}cuts and areas to paint{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="6" data-tone="2">*</span>{margin:0;<span data-on="5 6">scale:<span class="t1222-k t1222-k-s">-1</span></span>;<span data-on="1 2 3 4">border-image:</span><span data-on="4">round</span> <span data-on="2">50%<span class="t1222-k t1222-k-c">94</span></span><span data-on="3">/0 0 50%<span class="t1222-k t1222-k-w">20</span>%</span><span data-on="1">radial-gradient(#355070 <span class="t1222-k t1222-k-r">40</span>pt,#c4b365 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="L'image"><h3>1. L'image : une ellipse au milieu</h3><p>Sans doctype, la page est en mode quirks : <code>html</code> remplit la fenêtre, 400 × 300. La source du <code>border-image</code> est un <code>radial-gradient</code> de cette taille. Sans forme donnée, c'est une ellipse aux proportions de la boîte, 4 pour 3. L'arrêt <code>40pt</code> = 53,33px se mesure à l'horizontale : l'ellipse ardoise fait donc 53,33 de demi-largeur et 40 de demi-hauteur. Le <code>0</code> fait commencer le kaki juste après : bord net.</p></div>
+<div class="cap" data-t="7" data-step="La découpe"><h3>2. La découpe : 50% 94</h3><p><code>50%</code> coupe l'image au milieu de sa hauteur, y = 150 : la ligne passe par le centre de l'ellipse. <code>94</code> la coupe à 94px de la gauche et de la droite. En bas, cela donne un coin gauche de 94 × 150, tout kaki, et une tranche de 212 × 150 avec une demi-ellipse.</p></div>
+<div class="cap" data-t="13" data-step="Les largeurs"><h3>3. Les largeurs : la bande du bas</h3><p>Après la barre, les quatre côtés : haut <code>0</code>, droite <code>0</code>, bas <code>50%</code>, gauche <code>20%</code>. Seule la moitié basse est peinte, sur 150 de haut. Le coin gauche prend 20 % de 400 = 80px. Il reste 320px à remplir avec la tranche de 212.</p></div>
+<div class="cap" data-t="20" data-step="round"><h3>4. round : deux tranches, deux cercles</h3><p><code>round</code> répète la tranche un nombre entier de fois. 320 / 212 = 1,51, arrondi à 2. Chaque copie est donc resserrée de 212 à 160. L'ellipse passe de 53,33 à 40,25 de demi-largeur, pour 40 de haut : un demi-disque, à 0,25px près. Les centres tombent en x = 80 + 80 = 160 et en x = 320.</p></div>
+<div class="cap" data-t="27" data-step="scale:-1"><h3>5. scale:-1 : html se retourne</h3><p><code>scale:-1</code> inverse la gauche et la droite, puis le haut et le bas, autour du centre de la boîte. La bande de <code>html</code> passe en haut. Ses demi-disques sont maintenant bombés vers le haut, et leurs centres 160 et 320 deviennent 240 et 80.</p></div>
+<div class="cap" data-t="33" data-step="Le body"><h3>6. Le body : retourné deux fois</h3><p>Le <code>*</code> touche aussi le <code>body</code>. Avec <code>margin:0</code>, il a la même boîte, donc la même bande. Il est retourné une fois par sa règle, et une fois avec <code>html</code>, qui le contient : −1 × −1 = 1. Il revient à l'endroit, en bas, avec ses centres en 160 et 320. Les deux moitiés se complètent.</p></div>
+<div class="cap" data-t="40" data-step="Résultat" data-live="100 caractères · 100 % identique"><h3>7. Résultat : 100 caractères</h3><p>Une seule règle et aucune balise ajoutée. Chaque boîte peint sa moitié de page, fond compris.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The picture"><h3>1. The picture: an ellipse in the middle</h3><p>With no doctype, the page runs in quirks mode: <code>html</code> fills the window, 400 × 300. The <code>border-image</code> source is a <code>radial-gradient</code> of that size. With no shape given, it is an ellipse with the box's proportions, 4 to 3. The <code>40pt</code> = 53.33px stop is measured across: the slate ellipse has a radius of 53.33 across and 40 down. The <code>0</code> starts the khaki right there: a hard edge.</p></div>
+<div class="cap" data-t="7" data-step="The slice"><h3>2. The slice: 50% 94</h3><p><code>50%</code> cuts the picture at half its height, y = 150: the line goes through the center of the ellipse. <code>94</code> cuts it 94px from the left and from the right. At the bottom, that gives a 94 × 150 left corner, all khaki, and a 212 × 150 slice with half an ellipse.</p></div>
+<div class="cap" data-t="13" data-step="The widths"><h3>3. The widths: the bottom band</h3><p>After the slash, the four sides: top <code>0</code>, right <code>0</code>, bottom <code>50%</code>, left <code>20%</code>. Only the bottom half is painted, 150 high. The left corner takes 20% of 400 = 80px. That leaves 320px to fill with the 212 slice.</p></div>
+<div class="cap" data-t="20" data-step="round"><h3>4. round: two slices, two circles</h3><p><code>round</code> repeats the slice a whole number of times. 320 / 212 = 1.51, rounded to 2. So each copy is squeezed from 212 to 160. The ellipse goes from 53.33 to 40.25 across, for 40 down: a half-disc, within 0.25px. The centers land at x = 80 + 80 = 160 and at x = 320.</p></div>
+<div class="cap" data-t="27" data-step="scale:-1"><h3>5. scale:-1: html turns over</h3><p><code>scale:-1</code> swaps left and right, then top and bottom, around the center of the box. The band of <code>html</code> moves to the top. Its half-discs now bulge upward, and their centers, 160 and 320, become 240 and 80.</p></div>
+<div class="cap" data-t="33" data-step="The body"><h3>6. The body: turned over twice</h3><p>The <code>*</code> hits the <code>body</code> too. With <code>margin:0</code>, it has the same box, so the same band. It is turned over once by its own rule, and once with <code>html</code>, which contains it: −1 × −1 = 1. It ends up the right way round, at the bottom, with its centers at 160 and 320. The two halves complete each other.</p></div>
+<div class="cap" data-t="40" data-step="Result" data-live="100 characters · 100% match"><h3>7. Result: 100 characters</h3><p>One rule and no added tag. Each box paints its half of the page, ground included.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1222 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const E = (k) => $(`.t1222-${k}`);
+  const L = (k) => $(`.t1222-l-${k}`);
+  const live = $('.live');
+  // measured in Chrome (quirks mode, 400 × 300) with the official code:
+  // html and body (0,0) 400 × 300, no border, scale -1
+  // picture alone (fill 0/0): ellipse x 147..253, y 110..190; without scale: half-discs x 120..200 and 280..360, y 150..190, top half white
+  // html alone: x 40..120 and 200..280, y 110..150, bottom half white; body alone: x 120..200 and 280..360, y 150..190, top half white
+  // test.sh: 0 wrong pixels on flat areas, 244 on curves (anti-aliasing)
+  const T = { r: [0.8, 4.6], cx: [7.6, 9.8], cy: [10.2, 11], keep: [13.6, 14.8], sq: [15.4, 17.2], area: [17.4, 18], two: [20.8, 21.6], rnd: [22.8, 25.2], hx: [27.6, 29.2], hy: [29.8, 31.4], bin: [33.4, 34.2], bx: [34.6, 35.4], by: [35.4, 36.2], cxx: [37, 37.8], cyy: [37.8, 38.6], fin: [40, 40.6] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const op = (el, v) => (el.style.opacity = v);
+  const dec = (v, n) => (fr ? v.toFixed(n).replace('.', ',') : v.toFixed(n));
+  const RX = 160 / 3; // 40pt
+  const half = (w, ink, sand) => `radial-gradient(${(RX * w) / 212}px 40px at ${w / 2}px 0,${ink} 100%,${sand} 0)`;
+  const band = (g, cw, w, two, ink, sand) => {
+    const [c, a, b] = g.children;
+    Object.assign(c.style, { left: 0, width: `${cw + 1}px`, background: sand });
+    Object.assign(a.style, { left: `${cw}px`, width: `${w + (two ? 1 : 0)}px`, background: half(w, ink, sand) });
+    Object.assign(b.style, { left: `${cw + w}px`, width: `${w}px`, background: half(w, ink, sand), opacity: two });
+  };
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && t < T.fin[0];
+    const C = teach ? ['var(--t1222-hi)', 'var(--t1222-hg)', 'var(--t1222-bi)', 'var(--t1222-bg)'] : ['var(--t1222-ink)', 'var(--t1222-sand)', 'var(--t1222-ink)', 'var(--t1222-sand)'];
+    // 1. the picture: the stop grows from 0 to 40pt
+    const g = pr(t, T.r);
+    const pic = E('pic');
+    pic.style.background = g > 0.001 ? `radial-gradient(${RX * g}px ${40 * g}px at 200px 150px,${C[0]} 100%,${C[1]} 0)` : C[1];
+    op(pic, 1 - pr(t, T.keep));
+    // both bands in place: plain ground behind them, so that no hairline shows between the pieces
+    if (!teach && t >= T.cyy[1]) { pic.style.background = C[1]; op(pic, 1); }
+    $('.t1222-k-r').textContent = String(Math.round(40 * g));
+    // 2. the cut lines
+    const c = 94 * pr(t, T.cx);
+    E('x1').style.left = `${c - 1}px`;
+    E('x2').style.left = `${399 - c}px`;
+    const gone = 1 - pr(t, T.keep);
+    op(E('x1'), Math.min(pr(t, [T.cx[0] - 0.3, T.cx[0]]), gone));
+    op(E('x2'), Math.min(pr(t, [T.cx[0] - 0.3, T.cx[0]]), gone));
+    op(E('y1'), Math.min(pr(t, T.cy), gone));
+    $('.t1222-k-c').textContent = step === 2 ? String(Math.round(c)) : '94';
+    // 3. only the bottom corner and slice stay, the corner is squeezed to 80
+    const cw = 94 - 14 * pr(t, T.sq);
+    $('.t1222-k-w').textContent = step === 3 && t >= T.keep[0] ? String(Math.round(cw / 4)) : '20';
+    // 4. round: a second copy, then both squeezed from 212 to 160
+    const w = 212 - 52 * pr(t, T.rnd);
+    const two = pr(t, T.two);
+    const H = E('h');
+    band(H, cw, w, two, C[0], C[1]);
+    op(H, t >= T.keep[0] ? 1 : 0);
+    // 5. html turns over: left-right, then top-bottom
+    const hx = 1 - 2 * pr(t, T.hx), hy = 1 - 2 * pr(t, T.hy);
+    H.style.transform = `scale(${hx},${hy})`;
+    // 6. the body: its own turn, then the turn of html
+    const bx = (1 - 2 * pr(t, T.bx)) * (1 - 2 * pr(t, T.cxx)), by = (1 - 2 * pr(t, T.by)) * (1 - 2 * pr(t, T.cyy));
+    const B = E('b');
+    band(B, 80, 160, 1, C[2], C[3]);
+    op(B, pr(t, T.bin));
+    B.style.transform = `scale(${bx},${by})`;
+    $('.t1222-k-s').textContent = step === 5 && t < T.hx[0] + 0.8 ? '1' : '-1';
+    // dashed areas: the corner and the part to fill, or the two copies
+    const q1 = E('q1'), q2 = E('q2');
+    const a = Math.min(pr(t, T.keep), 1 - pr(t, [T.hx[0] - 0.7, T.hx[0] - 0.2]));
+    Object.assign(q1.style, { left: 0, width: `${cw}px` });
+    Object.assign(q2.style, { left: `${cw}px`, width: `${212 - (212 - 320) * pr(t, T.area)}px` });
+    op(q1, a);
+    op(q2, a);
+    // labels
+    op(L('a'), win(t, 0.3, T.cx[0]));
+    L('b').textContent = `r ${dec(RX * g, 1)} × ${Math.round(40 * g)}`;
+    op(L('b'), win(t, 0.8, 6.8));
+    L('c').textContent = t < T.sq[0] ? '94 × 150' : `${Math.round(cw)} × 150`;
+    op(L('c'), win(t, T.cy[1], T.two[0]));
+    L('d').textContent = t < T.area[0] ? '212 × 150' : fr ? '212 dans 320' : '212 into 320';
+    op(L('d'), win(t, T.cy[1], T.two[0]));
+    L('e').textContent = `2 × ${Math.round(w)} = ${Math.round(2 * w)}${t < T.rnd[0] ? ' > 320' : ''}`;
+    op(L('e'), win(t, T.two[0], T.hx[0] - 0.2));
+    L('f').textContent = t < T.hy[0] ? (fr ? 'html : gauche ↔ droite' : 'html: left ↔ right') : fr ? 'html : haut ↔ bas' : 'html: top ↔ bottom';
+    op(L('f'), win(t, T.hx[0] - 0.2, T.bin[0]));
+    L('g').textContent = t < T.bx[0] ? (fr ? 'body : même bande' : 'body: same band') : t < T.cxx[0] ? (fr ? 'body : × −1, sa règle' : 'body: × −1, its own rule') : fr ? 'body : × −1 × −1, avec html' : 'body: × −1 × −1, with html';
+    op(L('g'), win(t, T.bin[0], T.fin[0]));
+    // live line
+    let txt = '';
+    if (step === 1) txt = fr ? `${Math.round(40 * g)}pt = ${dec(RX * g, 2)}px · ellipse ${dec(RX * g, 1)} × ${dec(40 * g, 1)}` : `${Math.round(40 * g)}pt = ${dec(RX * g, 2)}px · ellipse ${dec(RX * g, 1)} × ${dec(40 * g, 1)}`;
+    else if (step === 2) txt = fr ? `coupes en x ${Math.round(c)} et ${Math.round(400 - c)}, y 150 · tranche de ${Math.round(400 - 2 * c)}` : `cuts at x ${Math.round(c)} and ${Math.round(400 - c)}, y 150 · slice ${Math.round(400 - 2 * c)} wide`;
+    else if (step === 3) txt = fr ? `coin ${Math.round(cw)}px · reste 400 − ${Math.round(cw)} = ${400 - Math.round(cw)}px` : `corner ${Math.round(cw)}px · left 400 − ${Math.round(cw)} = ${400 - Math.round(cw)}px`;
+    else if (step === 4) txt = fr ? `tranche ${Math.round(w)} de large · ellipse ${dec((RX * w) / 212, 2)} × 40` : `slice ${Math.round(w)} wide · ellipse ${dec((RX * w) / 212, 2)} × 40`;
+    else if (step === 5) txt = fr ? 'centres : x → 400 − x · 160 → 240, 320 → 80' : 'centers: x → 400 − x · 160 → 240, 320 → 80';
+    else if (step === 6) txt = fr ? 'html : centres 80 et 240, en haut · body : 160 et 320, en bas' : 'html: centers 80 and 240, top · body: 160 and 320, bottom';
+    else txt = fig.querySelectorAll('.caps .cap')[6].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
