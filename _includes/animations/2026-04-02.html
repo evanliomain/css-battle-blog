@@ -1,0 +1,158 @@
+<figure class="anim t0402" data-duration="46" data-scene="t0402" data-wide="-50 -40 500 380" data-off-label="-42 -34" style="--bg:#f1eba7">
+<style>
+.t0402 .scene div{position:absolute;box-sizing:border-box}
+.t0402 .scene .t0402-w,.t0402 .scene .t0402-y{left:0;top:0;width:400px;height:300px;background:#fff;opacity:0}
+.t0402 .scene .t0402-y{background:#dc2}
+.t0402 .scene .t0402-s{left:160px;top:110px;width:80px;height:80px;opacity:0}
+.t0402 .scene .t0402-h{left:160px;top:110px;width:80px;height:80px;border:calc(1.5px * var(--k, 1)) dashed #14142a;opacity:0}
+.t0402 .scene .t0402-r{left:200px;top:150px;width:0;height:0}
+.t0402 .scene .t0402-b{top:-30px;height:60px;border:calc(1.5px * var(--k, 1)) dashed #14142a;opacity:0}
+.t0402 .scene .t0402-d{left:-143px;top:-30px;width:286px;height:60px;border-top:60px dotted #e76}
+.t0402[data-teach="1"] .scene .t0402-h{border-color:#0369a1;background:rgb(14 165 233 / .22)}
+.t0402[data-teach="1"] .scene .t0402-b{border-color:#c2410c;background:rgb(249 115 22 / .4)}
+.t0402 .scene .t0402-ln{background:#14142a;box-shadow:0 0 0 calc(1px * var(--k, 1)) rgb(255 255 255 / .8);opacity:0}
+.t0402 .scene .zlab{left:var(--x);top:var(--y);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;opacity:0}
+@media (max-width:700px){.t0402 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html est un carré vide de 80px au centre. Ses quatre ombres glissent chacune d'un côté et forment une croix verte. body, large de 286px, porte trois points corail alignés, puis tourne de 45 degrés : les points se rangent en diagonale.{% else %}Animation: html is an empty 80px square in the center. Its four shadows slide out, one on each side, and make a green cross. body, 286px wide, carries three coral dots in a row, then turns by 45 degrees: the dots line up on a diagonal.{% endif %}">
+<div class="scene">
+<div class="t0402-w"></div>
+<div class="t0402-y"></div>
+<div class="t0402-s"></div>
+<div class="t0402-h"></div>
+<div class="t0402-r"><div class="t0402-b"></div><div class="t0402-d"></div></div>
+<div class="t0402-ln"></div>
+<div class="t0402-ln"></div>
+<div class="t0402-ln"></div>
+<div class="t0402-ln"></div>
+<span class="zlab" data-l="1a" style="--x:180px;--y:140px">#dc2</span>
+<span class="zlab" data-l="1b" style="--x:158px;--y:140px">{% if include.lang == "fr" %}#dc26 : 40 %{% else %}#dc26: 40%{% endif %}</span>
+<span class="zlab" data-l="2" style="--x:66px;--y:126px">160</span>
+<span class="zlab" data-l="2" style="--x:306px;--y:126px">160</span>
+<span class="zlab" data-l="2" style="--x:208px;--y:46px">110</span>
+<span class="zlab" data-l="2" style="--x:208px;--y:236px">110</span>
+<span class="zlab" data-l="2" style="--x:170px;--y:141px">80 × 80</span>
+<span class="zlab" data-l="3r" style="--x:260px;--y:141px">5pc 0</span>
+<span class="zlab" data-l="3l" style="--x:98px;--y:141px">-5pc 0</span>
+<span class="zlab" data-l="3d" style="--x:176px;--y:221px">0 5pc</span>
+<span class="zlab" data-l="3u" style="--x:173px;--y:61px">0 -5pc</span>
+<span class="zlab" data-l="4" style="--x:167px;--y:141px">73AB7C</span>
+<span class="zlab" data-l="5a" style="--x:92px;--y:96px">−103</span>
+<span class="zlab" data-l="5a" style="--x:274px;--y:96px">−103</span>
+<span class="zlab" data-l="5b" style="--x:164px;--y:141px">286 × 60</span>
+<span class="zlab" data-l="6" style="--x:77px;--y:191px">60</span>
+<span class="zlab" data-l="6" style="--x:133px;--y:96px">113</span>
+<span class="zlab" data-l="6" style="--x:246px;--y:96px">113</span>
+<span class="zlab" data-l="7" style="--x:226px;--y:156px">{% if include.lang == "fr" %}79,9{% else %}79.9{% endif %}</span>
+<span class="zlab" data-l="7" style="--x:286px;--y:118px">{% if include.lang == "fr" %}79,9{% else %}79.9{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#0ea5e9"></i>html</span><span><i style="--c:#8b5cf6"></i>{% if include.lang == "fr" %}ses ombres{% else %}its shadows{% endif %}</span><span><i style="--c:#f97316"></i>body</span><span><i style="--c:#ec4899"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;&amp;{<span data-on="1">background:#dc26</span>;<span data-on="4">color:73AB7C</span>;<span data-on="2">margin:110 160</span>;<span data-on="3">box-shadow:5pc 0,-5pc 0,0 5pc,0-5pc</span>;*{<span data-on="6">border-top:64Q dotted#e76</span>;<span data-on="5">margin:10-103</span>;<span data-on="7">rotate:-45deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un jaune à 40 %"><h3>1. Un jaune à 40 %</h3><p>Dans <code>#dc26</code>, le quatrième chiffre est l'opacité. Le fond de html couvre tout le canevas : ce jaune vif, posé sur du blanc, donne le jaune pâle <code>#f1eba7</code>.</p></div>
+<div class="cap" data-t="6" data-step="html, un carré vide"><h3>2. html, un carré vide</h3><p>Les marges <code>110 160</code> laissent à html un carré de 80px, au centre. Son fond est parti sur le canevas : on n'y voit que la couleur du canevas.</p></div>
+<div class="cap" data-t="11.5" data-step="Quatre ombres"><h3>3. Quatre ombres</h3><p>Chaque ombre est une copie du carré, décalée de <code>5pc</code>, soit 80px : juste sa taille. Une ombre par côté, et le milieu reste vide.</p></div>
+<div class="cap" data-t="19" data-step="La couleur du texte"><h3>4. La couleur du texte</h3><p>Une ombre sans couleur prend celle du texte. <code>color</code> est donc écrit une fois pour les quatre. En mode quirks, il accepte une couleur sans <code>#</code>.</p></div>
+<div class="cap" data-t="24" data-step="body, plus large que html"><h3>5. body, plus large que html</h3><p>Des marges de −103px élargissent body des deux côtés : 286px. En haut et en bas, <code>10</code> lui laisse 60px de haut.</p></div>
+<div class="cap" data-t="30" data-step="Trois points"><h3>6. Trois points</h3><p>La bordure du haut fait 60px d'épaisseur et remplit body. En pointillés, Chrome y place trois points : un à chaque bout, un au milieu, tous les 113px.</p></div>
+<div class="cap" data-t="36" data-step="Un huitième de tour"><h3>7. Un huitième de tour</h3><p>body tourne de −45° autour du centre. Les points du bout passent à 79,9px du milieu dans chaque sens : le pas de la croix, à 0,1px près.</p></div>
+<div class="cap" data-t="42" data-step="Résultat" data-live="145 caractères · 100 % identique"><h3>8. Résultat : 145 caractères</h3><p>Quatre ombres et une bordure, sur html et body. Aucune balise de plus que <code>&lt;style&gt;</code>.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A yellow at 40%"><h3>1. A yellow at 40%</h3><p>In <code>#dc26</code>, the fourth digit is the opacity. The background of html covers the whole canvas: this bright yellow, laid over white, gives the pale yellow <code>#f1eba7</code>.</p></div>
+<div class="cap" data-t="6" data-step="html, an empty square"><h3>2. html, an empty square</h3><p>The margins <code>110 160</code> leave html an 80px square, in the center. Its background went to the canvas: all you see there is the canvas color.</p></div>
+<div class="cap" data-t="11.5" data-step="Four shadows"><h3>3. Four shadows</h3><p>Each shadow is a copy of the square, moved by <code>5pc</code>, or 80px: exactly its size. One shadow on each side, and the middle stays empty.</p></div>
+<div class="cap" data-t="19" data-step="The text color"><h3>4. The text color</h3><p>A shadow with no color takes the text color. So <code>color</code> is written once for all four. In quirks mode, it accepts a color without <code>#</code>.</p></div>
+<div class="cap" data-t="24" data-step="body, wider than html"><h3>5. body, wider than html</h3><p>Margins of −103px make body wider on both sides: 286px. Above and below, <code>10</code> leaves it 60px of height.</p></div>
+<div class="cap" data-t="30" data-step="Three dots"><h3>6. Three dots</h3><p>The top border is 60px thick and fills body. It is dotted, and Chrome puts three dots in it: one at each end, one in the middle, 113px apart.</p></div>
+<div class="cap" data-t="36" data-step="An eighth of a turn"><h3>7. An eighth of a turn</h3><p>body turns by −45° around the center. The end dots land 79.9px away from the middle in each direction: the step of the cross, to within 0.1px.</p></div>
+<div class="cap" data-t="42" data-step="Result" data-live="145 characters · 100% match"><h3>8. Result: 145 characters</h3><p>Four shadows and one border, on html and body. No tag other than <code>&lt;style&gt;</code>.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0402 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured in local Chrome (400 × 300 page, quirks mode), on the official code:
+  // html 80 × 80 at (160, 110); body 286 × 60 at (57, 120) before the rotation, all border;
+  // dots 60px wide from x = 57, 170 and 283.
+  const scene = $('.scene'), w = $('.t0402-w'), y = $('.t0402-y'), s = $('.t0402-s'), h = $('.t0402-h');
+  const r = $('.t0402-r'), b = $('.t0402-b'), d = $('.t0402-d'), ln = $$('.t0402-ln'), labs = $$('.zlab');
+  const ivs = { '1a': [1.6, 3.2], '1b': [4, 5.9], 2: [7.4, 11.4], '3r': [13, 18.9], '3l': [14.2, 18.9], '3d': [15.4, 18.9], '3u': [16.6, 18.9], 4: [20, 23.9], '5a': [25.6, 29.9], '5b': [27.6, 29.9], 6: [32.6, 35.9], 7: [38.6, 41.9] };
+  const box = (el, x, yy, ww, hh, o) => { const c = el.style; c.left = x + 'px'; c.top = yy + 'px'; c.width = ww + 'px'; c.height = hh + 'px'; c.opacity = o; };
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1';
+    const th = 1.5 * (+getComputedStyle(scene).getPropertyValue('--k') || 1);
+    // canvas: white, then the opaque yellow, then the same at 40%
+    w.style.opacity = t < 5.6 ? 1 : 0;
+    y.style.opacity = t < 5.6 ? pr(t, 0.6, 1.6) - 0.6 * pr(t, 3.2, 4.4) : 0;
+    // html, then its four shadows, each moved by its own size
+    h.style.opacity = pr(t, 6.4, 7.2) * (1 - pr(t, 41.6, 42.4));
+    const o = [12, 13.2, 14.4, 15.6].map((a) => 80 * pr(t, a, a + 1.2));
+    const c = mix(teach ? 1 - pr(t, 19.8, 21.2) : 0, '#8b5cf6', '#73AB7C');
+    s.style.opacity = t > 12 ? 1 : 0;
+    s.style.boxShadow = `${o[0]}px 0 ${c},${-o[1]}px 0 ${c},0 ${o[2]}px ${c},0 ${-o[3]}px ${c}`;
+    // body: 80px wide like html, then 103px more on each side
+    const g = 103 * pr(t, 25.6, 27.4);
+    b.style.left = -40 - g + 'px';
+    b.style.width = 80 + 2 * g + 'px';
+    b.style.opacity = pr(t, 24.4, 25.2) * (1 - pr(t, 41.6, 42.4));
+    // its dotted border, revealed from left to right
+    d.style.clipPath = `inset(0 ${100 - 100 * pr(t, 30.6, 32.6)}% 0 0)`;
+    d.style.opacity = t > 30.6 ? 1 : 0;
+    d.style.borderTopColor = mix(teach ? 1 - pr(t, 42.2, 43.2) : 0, '#ec4899', '#e76');
+    r.style.rotate = -45 * pr(t, 36.6, 38.6) + 'deg';
+    // measuring lines
+    if (t < 20) {
+      const m = pr(t, 7, 7.9), q = win(t, 7, 11.4);
+      box(ln[0], 0, 150 - th / 2, 160 * m, th, q);
+      box(ln[1], 400 - 160 * m, 150 - th / 2, 160 * m, th, q);
+      box(ln[2], 200 - th / 2, 0, th, 110 * m, q);
+      box(ln[3], 200 - th / 2, 300 - 110 * m, th, 110 * m, q);
+    } else if (t < 30) {
+      const q = win(t, 25.6, 29.9);
+      box(ln[0], 160 - g, 117 - th / 2, g, th, q);
+      box(ln[1], 240, 117 - th / 2, g, th, q);
+      box(ln[2], 0, 0, 0, 0, 0);
+      box(ln[3], 0, 0, 0, 0, 0);
+    } else if (t < 36) {
+      const q = win(t, 32.6, 35.9);
+      box(ln[0], 89, 117 - th / 2, 109, th, q);
+      box(ln[1], 202, 117 - th / 2, 109, th, q);
+      box(ln[2], 57, 184 - th / 2, 60, th, q);
+      box(ln[3], 0, 0, 0, 0, 0);
+    } else {
+      const m = pr(t, 38.6, 39.6), q = win(t, 38.6, 41.9);
+      box(ln[0], 200, 150 - th / 2, 80 * m, th, q);
+      box(ln[1], 280 - th / 2, 150 - 80 * m, th, 80 * m, q);
+      box(ln[2], 0, 0, 0, 0, 0);
+      box(ln[3], 0, 0, 0, 0, 0);
+    }
+    labs.forEach((l) => { l.style.opacity = win(t, ...ivs[l.dataset.l]); });
+    live.textContent = [
+      fr ? '0x66 / 0xff = 102 / 255 = 40 %' : '0x66 / 0xff = 102 / 255 = 40%',
+      '400 − 2 × 160 = 80 · 300 − 2 × 110 = 80',
+      '5pc = 5 × 16 = 80px',
+      'color:73AB7C = color:#73AB7C',
+      '80 + 2 × 103 = 286 · 80 − 2 × 10 = 60',
+      '(286 − 60) / 2 = 113',
+      fr ? '113 / √2 = 79,9' : '113 / √2 = 79.9',
+    ][step] ?? ($$('.caps .cap')[7].dataset.live || '');
+  };
+};
+</script>
+</figure>
