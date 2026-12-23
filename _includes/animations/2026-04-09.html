@@ -1,0 +1,142 @@
+<figure class="anim t0409" data-duration="40" data-scene="t0409" data-wide="-50 -30 500 480" data-off-label="-42 -24" style="--bg:#594c94">
+<style>
+.t0409 .scene .t0409-cv{left:0;top:0;width:400px;height:300px;background:#2dd4bf;opacity:0;z-index:1}
+.t0409 .scene .t0409-bx{top:210px;width:180px;height:180px;border-radius:50%}
+.t0409 .scene .t0409-bx[data-b="0"]{left:50px;z-index:2}
+.t0409 .scene .t0409-bx[data-b="1"]{left:170px;z-index:4}
+.t0409 .scene .t0409-bg{left:170px;top:210px;width:180px;height:180px;border-radius:50%;opacity:0;z-index:3}
+.t0409 .scene .t0409-ol{box-sizing:border-box;border-radius:50%;outline:calc(1.5px * var(--k, 1)) dashed #fff;outline-offset:calc(-0.75px * var(--k, 1));filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a);opacity:0;z-index:10;pointer-events:none}
+.t0409 .scene .t0409-ln{background:#fff;box-shadow:0 0 calc(2px * var(--k, 1)) #14142a;opacity:0;z-index:11}
+.t0409 .scene .t0409-pt{width:calc(8px * var(--k, 1));height:calc(8px * var(--k, 1));margin:calc(-4px * var(--k, 1)) 0 0 calc(-4px * var(--k, 1));border-radius:50%;background:#fff;box-shadow:0 0 0 calc(1.5px * var(--k, 1)) #14142a;opacity:0;z-index:12}
+.t0409 .scene .zlab{left:var(--x);top:var(--y);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;opacity:0}
+.t0409 .scene .t0409-lo{--y:320px}
+.t0409[data-view="canvas"] .scene .t0409-lo{--y:260px}
+@media (max-width:700px){.t0409 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : sur un canevas violet, html est un cercle vide de 180px dont le centre est sur le bord bas du canevas. Sa première ombre, agrandie de 40px, fait un anneau noir : les épaules. La seconde, remontée de 200px et réduite de 40px, fait un disque noir de 100px : la tête. body a la même taille, 120px plus à droite, avec les mêmes ombres en blanc. Le fond violet de body va au canevas, donc l'anneau noir se voit à travers body.{% else %}Animation: on a purple canvas, html is an empty 180px circle whose center is on the bottom edge of the canvas. Its first shadow, grown by 40px, makes a black ring: the shoulders. The second, moved up by 200px and shrunk by 40px, makes a black 100px disc: the head. body has the same size, 120px further right, with the same shadows in white. body's purple background goes to the canvas, so the black ring shows through body.{% endif %}">
+<div class="scene">
+<div class="t0409-cv"></div>
+<div class="t0409-bx" data-b="0"></div>
+<div class="t0409-bg"></div>
+<div class="t0409-bx" data-b="1"></div>
+<div class="t0409-ol" data-o="0"></div>
+<div class="t0409-ol" data-o="1"></div>
+<div class="t0409-ol" data-o="2"></div>
+<div class="t0409-ln" data-n="0"></div>
+<div class="t0409-ln" data-n="1"></div>
+<div class="t0409-ln" data-n="2"></div>
+<div class="t0409-ln" data-n="3"></div>
+<div class="t0409-ln" data-n="4"></div>
+<div class="t0409-ln" data-n="5"></div>
+<div class="t0409-ln" data-n="6"></div>
+<div class="t0409-pt" data-p="0"></div>
+<div class="t0409-pt" data-p="1"></div>
+<span class="zlab" data-l="1" style="--x:6px;--y:6px">{% if include.lang == "fr" %}html : 180 × 180{% else %}html: 180 × 180{% endif %}</span>
+<span class="zlab" data-l="1" style="--x:146px;--y:96px">210</span>
+<span class="zlab t0409-lo" data-l="1" style="--x:12px">50</span>
+<span class="zlab t0409-lo" data-l="1" style="--x:300px">170</span>
+<span class="zlab" data-l="1" style="--x:146px;--y:338px">−90</span>
+<span class="zlab" data-l="2" style="--x:6px;--y:6px">{% if include.lang == "fr" %}étalement 5ch = 40px{% else %}spread 5ch = 40px{% endif %}</span>
+<span class="zlab" data-l="2b" style="--x:146px;--y:236px">90 + 40 = 130</span>
+<span class="zlab" data-l="3" style="--x:6px;--y:6px">{% if include.lang == "fr" %}−50vw = −200px, vers le haut{% else %}−50vw = −200px, upward{% endif %}</span>
+<span class="zlab" data-l="3b" style="--x:200px;--y:92px">{% if include.lang == "fr" %}rayon 90 − 40 = 50{% else %}radius 90 − 40 = 50{% endif %}</span>
+<span class="zlab" data-l="4" style="--x:6px;--y:6px">{% if include.lang == "fr" %}body : 180 × 180{% else %}body: 180 × 180{% endif %}</span>
+<span class="zlab" data-l="4" style="--x:182px;--y:180px">+120</span>
+<span class="zlab" data-l="5" style="--x:6px;--y:6px">{% if include.lang == "fr" %}mêmes ombres, color:fff{% else %}same shadows, color:fff{% endif %}</span>
+<span class="zlab" data-l="6" style="--x:6px;--y:6px">{% if include.lang == "fr" %}un fond peint dans body ?{% else %}a background inside body?{% endif %}</span>
+<span class="zlab" data-l="6b" style="--x:6px;--y:6px">{% if include.lang == "fr" %}non : il va au canevas{% else %}no: it goes to the canvas{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#fb923c"></i>{% if include.lang == "fr" %}1re ombre de html{% else %}html's 1st shadow{% endif %}</span><span><i style="--c:#f472b6"></i>{% if include.lang == "fr" %}2e ombre de html{% else %}html's 2nd shadow{% endif %}</span><span><i style="--c:#38bdf8"></i>{% if include.lang == "fr" %}1re ombre de body{% else %}body's 1st shadow{% endif %}</span><span><i style="--c:#a3e635"></i>{% if include.lang == "fr" %}2e ombre de body{% else %}body's 2nd shadow{% endif %}</span><span><i style="--c:#2dd4bf"></i>{% if include.lang == "fr" %}fond de body{% else %}body's background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1" data-tone="2">*</span>{box-shadow:<span data-on="2 5">0 0 0 5ch</span>,<span data-on="3 5">0-50vw 0-5ch</span>;<span data-on="1">margin:210 170-90 50</span>;<span data-on="1">border-radius:50%</span>;<span data-on="4 5 6" data-tone="2">*</span>{<span data-on="6">background:#594c94</span>;<span data-on="4">margin:0-120 0 120</span>;<span data-on="5">color:fff</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, un cercle"><h3>1. html : un cercle vide</h3><p>Les marges laissent à html 400 − 50 − 170 = 180px de large. En mode quirks, html remplit la hauteur de la fenêtre moins ses marges. Celle du bas est négative : 300 − 210 + 90 = 180. <code>border-radius:50%</code> en fait un cercle, centré sur le bord bas du canevas.</p></div>
+<div class="cap" data-t="7" data-step="Les épaules"><h3>2. Première ombre : les épaules</h3><p>Sans décalage ni flou, l'étalement <code>5ch</code> agrandit l'ombre de 40px tout autour. Une ombre n'est jamais peinte sous sa propre boîte : il reste un anneau. Sans couleur écrite, elle prend <code>color</code>, noir par défaut.</p></div>
+<div class="cap" data-t="12.5" data-step="La tête"><h3>3. Seconde ombre : la tête</h3><p><code>-5ch</code> réduit l'ombre de 40px tout autour : un disque de 100px. <code>-50vw</code> la remonte de 200px. Son centre passe de y = 300 à y = 100.</p></div>
+<div class="cap" data-t="19" data-step="body, 120px à droite"><h3>4. body : la même boîte, décalée</h3><p>Le <code>*</code> imbriqué vise body. Sa marge gauche de 120 le pousse à droite. Sa marge droite de −120 lui rend la même largeur : 180 − 120 + 120 = 180.</p></div>
+<div class="cap" data-t="24.5" data-step="Des ombres blanches"><h3>5. Les mêmes ombres, en blanc</h3><p>Le premier <code>*</code> vise aussi body : il a déjà le rayon et les deux ombres. Il suffit de changer <code>color</code>. body est dans html, donc son anneau passe par-dessus celui de html.</p></div>
+<div class="cap" data-t="30" data-step="Un body transparent"><h3>6. Le fond va au canevas</h3><p>Peint dans body, le fond cacherait un morceau de l'anneau de html. Mais html n'a pas de fond : celui de body va donc au canevas entier. Le disque de body reste vide, et l'anneau de html se voit à travers.</p></div>
+<div class="cap" data-t="37" data-step="Résultat" data-live="131 caractères · 100 % identique"><h3>7. Résultat : 131 caractères</h3><p>Deux boîtes, une liste de deux ombres : deux têtes et deux paires d'épaules.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a circle"><h3>1. html: an empty circle</h3><p>The margins leave html 400 − 50 − 170 = 180px of width. In quirks mode, html fills the height of the window minus its margins. The bottom one is negative: 300 − 210 + 90 = 180. <code>border-radius:50%</code> makes it a circle, centered on the bottom edge of the canvas.</p></div>
+<div class="cap" data-t="7" data-step="The shoulders"><h3>2. First shadow: the shoulders</h3><p>With no offset and no blur, the spread <code>5ch</code> grows the shadow by 40px all around. A shadow is never painted under its own box: a ring is left. With no color written, it takes <code>color</code>, black by default.</p></div>
+<div class="cap" data-t="12.5" data-step="The head"><h3>3. Second shadow: the head</h3><p><code>-5ch</code> shrinks the shadow by 40px all around: a 100px disc. <code>-50vw</code> moves it up by 200px. Its center goes from y = 300 to y = 100.</p></div>
+<div class="cap" data-t="19" data-step="body, 120px right"><h3>4. body: the same box, moved</h3><p>The nested <code>*</code> targets body. Its left margin of 120 pushes it to the right. Its right margin of −120 gives it the same width back: 180 − 120 + 120 = 180.</p></div>
+<div class="cap" data-t="24.5" data-step="White shadows"><h3>5. The same shadows, in white</h3><p>The first <code>*</code> targets body too: it already has the radius and the two shadows. Changing <code>color</code> is enough. body is inside html, so its ring goes over html's.</p></div>
+<div class="cap" data-t="30" data-step="A see-through body"><h3>6. The background goes to the canvas</h3><p>Painted inside body, the background would hide a piece of html's ring. But html has no background, so body's goes to the whole canvas. body's disc stays empty, and html's ring shows through.</p></div>
+<div class="cap" data-t="37" data-step="Result" data-live="131 characters · 100% match"><h3>7. Result: 131 characters</h3><p>Two boxes, one list of two shadows: two heads and two pairs of shoulders.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0409 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured on the official code in local Chrome (400 × 300 page, quirks mode, getBoundingClientRect, getComputedStyle):
+  // html 180 × 180 at (50, 210), body 180 × 180 at (170, 210), radius 50%, shadows 0 0 0 40px and 0 -200px 0 -40px, black and white.
+  const TC = [['#fb923c', '#f472b6'], ['#38bdf8', '#a3e635']], RC = ['#000', '#fff'];
+  const bx = $$('.t0409-bx'), ol = $$('.t0409-ol'), ln = $$('.t0409-ln'), pt = $$('.t0409-pt'), labs = $$('.zlab');
+  const bg = $('.t0409-bg'), cv = $('.t0409-cv'), scene = $('.scene');
+  const ivs = { 1: [0.8, 6.8], 2: [7.2, 12.3], '2b': [9.4, 12.3], 3: [12.8, 18.8], '3b': [16.8, 18.8], 4: [19.3, 24.3], 5: [24.8, 29.8], 6: [30.3, 33], '6b': [33, 36.8] };
+  const circ = (el, cx, cy, r, o) => { el.style.left = cx - r + 'px'; el.style.top = cy - r + 'px'; el.style.width = el.style.height = 2 * r + 'px'; el.style.opacity = o; };
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1';
+    const tw = teach ? 1 - pr(t, 37.1, 38.1) : 0;
+    const th = 1.5 * (+getComputedStyle(scene).getPropertyValue('--k') || 1);
+    const hl = (i, x1, x2, y, o) => { const s = ln[i].style; s.left = x1 + 'px'; s.top = y - th / 2 + 'px'; s.width = x2 - x1 + 'px'; s.height = th + 'px'; s.opacity = x2 > x1 ? o : 0; };
+    const vl = (i, x, y1, y2, o) => { const s = ln[i].style; s.left = x - th / 2 + 'px'; s.top = y1 + 'px'; s.width = th + 'px'; s.height = y2 - y1 + 'px'; s.opacity = y2 > y1 ? o : 0; };
+    // the code's own shadows, on a circle of the same size
+    const cast = (i, ring, shrink, up) => {
+      const c = TC[i].map((x) => mix(tw, x, RC[i]));
+      bx[i].style.boxShadow = `0 0 0 ${40 * ring}px ${c[0]}, 0 ${-200 * up}px 0 ${-40 * shrink}px ${c[1]}`;
+    };
+    const h = [pr(t, 7.6, 9.2), pr(t, 13.2, 14.4), pr(t, 14.6, 16.6)];
+    const b = [pr(t, 25.2, 26.8), 1, pr(t, 27, 28.8)];
+    cast(0, ...h); cast(1, ...b);
+    // margins of html
+    const m = pr(t, 0.6, 2), mo = win(t, 0.6, 6.8);
+    const my = fig.dataset.view === 'canvas' ? 286 : 314;
+    vl(0, 140, 0, 210 * m, mo); hl(1, 0, 51 * m, my, mo); hl(2, 400 - 171 * m, 400, my, mo); vl(3, 140, 300, 300 + 90 * m, mo);
+    // radius of the ring, move of the head, move of body
+    vl(4, 140, 300 - 90 - 40 * h[0], 300, win(t, 7.2, 12.3));
+    vl(5, 140, 300 - 200 * h[2], 300, win(t, 14.4, 18.8));
+    const g = pr(t, 19.8, 21.8);
+    hl(6, 140, 140 + 120 * g, 210, win(t, 19.4, 24.3));
+    pt[0].style.left = '140px'; pt[0].style.top = (t < 19 ? 300 : 210) + 'px'; pt[0].style.opacity = Math.max(win(t, 2, 18.8), win(t, 19.4, 24.3));
+    pt[1].style.left = (t < 19 ? 140 : 140 + 120 * g) + 'px'; pt[1].style.top = (t < 19 ? 300 - 200 * h[2] : 210) + 'px';
+    pt[1].style.opacity = Math.max(win(t, 14.4, 18.8), win(t, 19.4, 24.3));
+    // outlines: html's box, the moving shadow, body's box
+    circ(ol[0], 140, 300, 90, win(t, 0.2, 24.3));
+    circ(ol[1], 140, 300 - 200 * h[2], 90 - 40 * h[1], win(t, 12.8, 18.8));
+    circ(ol[2], 140 + 120 * g, 300, 90, win(t, 19.4, 36.8));
+    // body's background: drawn in the disc first, then sent to the canvas
+    const inn = pr(t, 30.4, 31.2) * (1 - pr(t, 33, 34));
+    bg.style.background = mix(tw, '#2dd4bf', '#594c94');
+    bg.style.opacity = inn;
+    cv.style.opacity = teach ? pr(t, 33, 34) * (1 - pr(t, 37.1, 38.1)) : 0;
+    labs.forEach((l) => { const iv = ivs[l.dataset.l]; l.style.opacity = iv ? win(t, ...iv) : 0; });
+    live.textContent = [
+      '400 − 50 − 170 = 180 · 300 − 210 + 90 = 180',
+      '90 + 40 = 130',
+      '90 − 40 = 50 · 300 − 200 = 100',
+      '50 + 120 = 170 · 180 − 120 + 120 = 180',
+      '140 + 120 = 260',
+      fr ? 'html : aucun fond → canevas : #594c94' : 'html: no background → canvas: #594c94',
+    ][step] ?? ($$('.caps .cap')[6].dataset.live || '');
+  };
+};
+</script>
+</figure>
