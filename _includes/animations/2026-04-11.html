@@ -1,0 +1,156 @@
+<figure class="anim t0411" data-duration="40" data-scene="t0411" data-wide="-50 -40 500 380" data-off-label="-46 314" style="--bg:#ddffe6">
+<style>
+.t0411{--t0411-hb:#a78bfa;--t0411-ho:#fde047;--t0411-bb:#fb923c;--t0411-bo:#38bdf8}
+.t0411 .scene .t0411-white{left:0;top:0;width:400px;height:300px;background:#fff;z-index:1}
+.t0411 .scene .t0411-box{box-sizing:border-box;opacity:0}
+.t0411 .scene .t0411-h{left:110px;top:60px;width:100px;height:180px}
+.t0411 .scene .t0411-b{left:110px;top:140px;width:180px;height:100px}
+.t0411 .scene .t0411-hb{z-index:2}
+.t0411 .scene .t0411-bb{z-index:3}
+.t0411 .scene .t0411-bo{z-index:4;border-radius:50px 50px 50px 0}
+.t0411 .scene .t0411-bf{z-index:4;left:141px;top:171px;width:118px;height:38px;border-radius:19px 19px 19px 0;opacity:0}
+.t0411 .scene .t0411-ho{z-index:5;border-radius:50px 50px 50px 0}
+.t0411 .scene .t0411-hf{z-index:5;left:141px;top:91px;width:38px;height:118px;border-radius:19px 19px 19px 0;opacity:0}
+.t0411 .scene .t0411-ol{box-sizing:border-box;outline:calc(1.5px * var(--k, 1)) dashed #fff;outline-offset:calc(-0.75px * var(--k, 1));filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a);opacity:0;z-index:10;pointer-events:none}
+.t0411 .scene .t0411-line{left:160px;top:110px;width:0;height:80px;border-left:calc(1.5px * var(--k, 1)) dashed #fff;filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #14142a);opacity:0;z-index:10;pointer-events:none}
+.t0411 .scene .t0411-ring{width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%}
+.t0411 .scene .zlab{left:var(--x);top:var(--y);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;opacity:0}
+@media (max-width:700px){.t0411 .scene .zlab{font-size:8px;padding:0 3px}}
+.t0411 .legend .t0411-dash{background:none;outline:2px dashed currentColor;outline-offset:-2px}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : * vise html et body. La marge 60 190 60 110 fait de html une boîte de 100 × 180 en (110, 60). Son fond translucide #0f42 passe au canevas et donne #ddffe6 sur le blanc. Sa bordure violette de 53q, soit 50px dans mon Chrome, remplit toute la boîte. Le rayon de 9in, réduit à 50px, arrondit trois coins ; celui du bas à gauche reste droit. L'outline turquoise de 20px est rentré de 50px par outline-offset : il forme une pilule de 40 × 120 en (140, 90). body reçoit la même règle avec la marge 30 −130 −50 −50 : une boîte de 180 × 100 en (110, 140), et une pilule turquoise de 120 × 40 en (140, 170). Les deux boîtes ont le même coin droit en bas à gauche, et chacune couvre un coin arrondi en trop de l'autre : un L bicolore.{% else %}Animation: * matches html and body. The margin 60 190 60 110 makes html a 100 × 180 box at (110, 60). Its translucent background #0f42 goes to the canvas and gives #ddffe6 over white. Its purple border of 53q, 50px in my Chrome, fills the whole box. The 9in radius, reduced to 50px, rounds three corners; the bottom-left one stays square. The 20px turquoise outline is pulled in by 50px with outline-offset: it makes a 40 × 120 pill at (140, 90). body gets the same rule with the margin 30 −130 −50 −50: a 180 × 100 box at (110, 140), and a 120 × 40 turquoise pill at (140, 170). Both boxes share the same square bottom-left corner, and each covers a round corner of the other: a two-tone L.{% endif %}">
+<div class="scene">
+<div class="t0411-white"></div>
+<div class="t0411-box t0411-h t0411-hb"></div>
+<div class="t0411-box t0411-b t0411-bb"></div>
+<div class="t0411-box t0411-b t0411-bo"></div>
+<div class="t0411-bf"></div>
+<div class="t0411-box t0411-h t0411-ho"></div>
+<div class="t0411-hf"></div>
+<div class="t0411-ol t0411-h t0411-dh"></div>
+<div class="t0411-ol t0411-dbody"></div>
+<div class="t0411-line"></div>
+<div class="t0411-ol t0411-ring" style="left:118px;top:148px"></div>
+<div class="t0411-ol t0411-ring" style="left:202px;top:232px"></div>
+<div class="t0411-ol t0411-ring" style="left:144px;top:174px"></div>
+<div class="t0411-ol t0411-ring" style="left:176px;top:206px"></div>
+<span class="zlab" data-l="1" style="--x:6px;--y:6px">{% if include.lang == "fr" %}html : 100 × 180 en (110, 60){% else %}html: 100 × 180 at (110, 60){% endif %}</span>
+<span class="zlab" data-l="2" style="--x:6px;--y:6px">{% if include.lang == "fr" %}#0f42 sur du blanc → #ddffe6{% else %}#0f42 over white → #ddffe6{% endif %}</span>
+<span class="zlab" data-l="3" style="--x:6px;--y:6px">{% if include.lang == "fr" %}bordure : 53q = 50px dans mon Chrome{% else %}border: 53q = 50px in my Chrome{% endif %}</span>
+<span class="zlab" data-l="3" style="--x:216px;--y:130px">{% if include.lang == "fr" %}intérieur : 0 × 80{% else %}inside: 0 × 80{% endif %}</span>
+<span class="zlab" data-l="4" style="--x:6px;--y:6px">{% if include.lang == "fr" %}9in = 864px, réduit à 50px{% else %}9in = 864px, scaled down to 50px{% endif %}</span>
+<span class="zlab" data-l="4" style="--x:42px;--y:246px">{% if include.lang == "fr" %}rayon 0 : coin droit{% else %}radius 0: square corner{% endif %}</span>
+<span class="zlab" data-l="5" style="--x:6px;--y:6px">outline-offset: 0 → −50px</span>
+<span class="zlab" data-l="5b" style="--x:218px;--y:130px">{% if include.lang == "fr" %}pilule : 40 × 120{% else %}pill: 40 × 120{% endif %}</span>
+<span class="zlab" data-l="6" style="--x:6px;--y:6px">{% if include.lang == "fr" %}body : 180 × 100 en (110, 140){% else %}body: 180 × 100 at (110, 140){% endif %}</span>
+<span class="zlab" data-l="6b" style="--x:218px;--y:112px">{% if include.lang == "fr" %}pilule : 120 × 40{% else %}pill: 120 × 40{% endif %}</span>
+<span class="zlab" data-l="7" style="--x:6px;--y:6px">{% if include.lang == "fr" %}4 coins arrondis en trop, tous couverts{% else %}4 unwanted round corners, all covered{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i class="t0411-dash"></i>{% if include.lang == "fr" %}boîtes{% else %}boxes{% endif %}</span><span><i style="--c:#a78bfa"></i>{% if include.lang == "fr" %}bordure de html{% else %}html's border{% endif %}</span><span><i style="--c:#fde047"></i>{% if include.lang == "fr" %}outline de html{% else %}html's outline{% endif %}</span><span><i style="--c:#fb923c"></i>{% if include.lang == "fr" %}bordure de body{% else %}body's border{% endif %}</span><span><i style="--c:#38bdf8"></i>{% if include.lang == "fr" %}outline de body{% else %}body's outline{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 6" data-tone="2">*</span>{<span data-on="2">background:#0F42</span>;<span data-on="3 6">border:solid+53q#6D62BA</span>;<span data-on="4 6 7">border-radius:9in 9in 9in 0</span>;<span data-on="1">margin:60 190 60 110</span>;<span data-on="5 6">outline:solid+22q#A1E6E4</span>;<span data-on="5 6">outline-offset:-53q</span>;<span data-on="6" data-tone="2">*</span>{<span data-on="6">margin:30-130-50-50</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. html : 100 × 180</h3><p>Le premier <code>*</code> vise html et body. Pas de doctype : mode quirks, les marges sans unité sont des px. <code>margin:60 190 60 110</code> laisse à html 400 − 190 − 110 = 100px de large, et 300 − 60 − 60 = 180px de haut. Rien n'est encore peint : le canevas est blanc.</p></div>
+<div class="cap" data-t="5" data-step="Le canevas"><h3>2. Un vert translucide</h3><p><code>#0F42</code> est un vert vif avec une opacité de 2/15. Le fond de html passe au canevas. Sur le blanc de la page, il donne <code>#ddffe6</code>, le vert menthe de la cible.</p></div>
+<div class="cap" data-t="10" data-step="La bordure"><h3>3. Une bordure qui remplit la boîte</h3><p><code>53q</code> valent 50,08px, et mon Chrome en fait une bordure de 50px. Deux bordures de 50px prennent les 100px de large : l'intérieur fait 0 × 80. La boîte entière est violette.</p></div>
+<div class="cap" data-t="15" data-step="Les coins"><h3>4. Trois coins ronds, un coin droit</h3><p><code>9in</code> valent 864px, bien trop pour la boîte. Le navigateur réduit tous les rayons du même facteur, jusqu'à ce que deux coins tiennent sur les 100px : 50px chacun. Le quatrième rayon est 0 : le coin en bas à gauche reste droit.</p></div>
+<div class="cap" data-t="20" data-step="L'outline rentré"><h3>5. Un outline rentré dans la boîte</h3><p>Un outline se dessine d'habitude autour de la boîte. <code>outline-offset:-53q</code> le rentre de 50px de chaque côté : il entoure alors l'intérieur de 0 × 80. <code>22q</code> donnent 20px d'épaisseur : l'outline forme une pilule pleine de 40 × 120, avec les mêmes coins que la boîte.</p></div>
+<div class="cap" data-t="25" data-step="body"><h3>6. body : la même règle, couchée</h3><p>body reçoit les mêmes déclarations. Seule la marge change : <code>30-130-50-50</code>. Il part de l'intérieur de html, 0 × 80 en (160, 110). Sa largeur : 0 + 130 + 50 = 180. Sa hauteur : 80 − 30 + 50 = 100. Sa position : (160 − 50, 110 + 30) = (110, 140). Son outline fait 120 × 40.</p></div>
+<div class="cap" data-t="32" data-step="Les coins en trop"><h3>7. Chacun couvre l'autre</h3><p>Les deux boîtes ont le même coin droit en bas à gauche. Le coin arrondi en haut à gauche de body tombe sur html, et celui en bas à droite de html passe sous body. Pareil pour les outlines : celui de html est peint par-dessus body, et celui de body remplit le coin qui manque.</p></div>
+<div class="cap" data-t="38" data-step="Résultat" data-live="165 caractères · 100 % identique"><h3>8. Résultat : 165 caractères</h3><p>Une règle dessine deux pilules à coin droit, chacune avec son cœur turquoise. Ensemble, elles font le L.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html's box"><h3>1. html: 100 × 180</h3><p>The first <code>*</code> matches html and body. No doctype: quirks mode, unitless margins are px. <code>margin:60 190 60 110</code> leaves html 400 − 190 − 110 = 100px of width, and 300 − 60 − 60 = 180px of height. Nothing is painted yet: the canvas is white.</p></div>
+<div class="cap" data-t="5" data-step="The canvas"><h3>2. A translucent green</h3><p><code>#0F42</code> is a bright green with an opacity of 2/15. html's background goes to the canvas. Over the white page, it gives <code>#ddffe6</code>, the mint green of the target.</p></div>
+<div class="cap" data-t="10" data-step="The border"><h3>3. A border that fills the box</h3><p><code>53q</code> is 50.08px, and my Chrome makes it a 50px border. Two 50px borders take the whole 100px of width: the inside is 0 × 80. The entire box is purple.</p></div>
+<div class="cap" data-t="15" data-step="The corners"><h3>4. Three round corners, one square</h3><p><code>9in</code> is 864px, far too much for the box. The browser scales all the radii down by the same factor, until two corners fit on the 100px side: 50px each. The fourth radius is 0: the bottom-left corner stays square.</p></div>
+<div class="cap" data-t="20" data-step="The outline, pulled in"><h3>5. An outline pulled into the box</h3><p>An outline is usually drawn around the box. <code>outline-offset:-53q</code> pulls it in by 50px on each side: it now surrounds the 0 × 80 inside. <code>22q</code> gives a 20px thickness: the outline makes a full 40 × 120 pill, with the same corners as the box.</p></div>
+<div class="cap" data-t="25" data-step="body"><h3>6. body: the same rule, lying down</h3><p>body gets the same declarations. Only the margin changes: <code>30-130-50-50</code>. It starts from html's inside, 0 × 80 at (160, 110). Its width: 0 + 130 + 50 = 180. Its height: 80 − 30 + 50 = 100. Its position: (160 − 50, 110 + 30) = (110, 140). Its outline is 120 × 40.</p></div>
+<div class="cap" data-t="32" data-step="The extra corners"><h3>7. Each one covers the other</h3><p>Both boxes share the same square bottom-left corner. body's round top-left corner lands on html, and html's round bottom-right corner goes under body. The same goes for the outlines: html's is painted over body, and body's fills the corner that is missing.</p></div>
+<div class="cap" data-t="38" data-step="Result" data-live="165 characters · 100% match"><h3>8. Result: 165 characters</h3><p>One rule draws two pills with a square corner, each with its turquoise core. Together, they make the L.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0411 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured on the official code in local Chrome 159 (400 × 300 page, quirks mode, getBoundingClientRect, getComputedStyle):
+  // html 110, 60, 100 × 180, content 0 × 80; body 110, 140, 180 × 100, content 80 × 0, margin 30px -130px -50px -50px.
+  // Both: border 50px rgb(109, 98, 186), radius 864px 864px 864px 0 (50px once scaled), outline 20px rgb(161, 230, 228), offset -50px.
+  // Outlines: html 40 × 120 at (140, 90), body 120 × 40 at (140, 170). Paint order: html's border, body's border, body's outline, html's outline.
+  // Rendered colors: #ddffe6 (canvas), #6d62ba, #a1e6e4.
+  const PU = '#6d62ba', TU = '#a1e6e4';
+  const HB = $('.t0411-hb'), BB = $('.t0411-bb'), HO = $('.t0411-ho'), BO = $('.t0411-bo'), HF = $('.t0411-hf'), BF = $('.t0411-bf');
+  const DB = $('.t0411-dbody');
+  const rings = $$('.t0411-ring'), labs = $$('.zlab');
+  const ivs = { 1: [0.3, 4.8], 2: [5.3, 9.8], 3: [10.3, 14.8], 4: [15.3, 19.8], 5: [20.3, 24.8], '5b': [22.8, 24.8], 6: [25.3, 31.8], '6b': [30, 31.8], 7: [32.3, 37.8] };
+  // an outline that slides from offset 0 to -50px, then gets a fill of its own color under its center line
+  const ring = (el, fill, k, on, color) => {
+    el.style.opacity = on;
+    el.style.outline = `20px solid ${color}`;
+    el.style.outlineOffset = -50 * k + 'px';
+    fill.style.background = color;
+    fill.style.opacity = k >= 1 ? on : 0;
+  };
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1';
+    const tw = teach ? 1 - pr(t, 38.1, 38.9) : 0;
+    const hb = mix(tw, 'var(--t0411-hb)', PU), ho = mix(tw, 'var(--t0411-ho)', TU);
+    const bb = mix(tw, 'var(--t0411-bb)', PU), bo = mix(tw, 'var(--t0411-bo)', TU);
+    $('.t0411-white').style.opacity = 1 - pr(t, 5.5, 7);
+    // html: the border grows inward to 50px, then three corners get round
+    const g = pr(t, 10.5, 12.5), q = pr(t, 15.5, 17.5) * 50;
+    HB.style.opacity = g > 0 ? 1 : 0;
+    HB.style.border = `${50 * g}px solid ${hb}`;
+    HB.style.background = g >= 1 ? hb : 'none';
+    HB.style.borderRadius = `${q}px ${q}px ${q}px 0`;
+    // result: keep only the part of html above body's straight left edge (y = 191), so that shared edges are not smoothed twice
+    HB.style.clipPath = HO.style.clipPath = t >= 39 ? 'inset(0 0 49px 0)' : 'none';
+    ring(HO, HF, pr(t, 21.3, 22.8), pr(t, 20.4, 20.9), ho);
+    // body: its box, then the same border, radius and outline
+    const b = pr(t, 25.4, 27);
+    DB.style.left = 160 - 50 * b + 'px';
+    DB.style.top = 110 + 30 * b + 'px';
+    DB.style.width = 180 * b + 'px';
+    DB.style.height = 80 + 20 * b + 'px';
+    DB.style.opacity = win(t, 25.4, 37.8);
+    const on = pr(t, 27.2, 27.9);
+    BB.style.opacity = on;
+    BB.style.background = bb;
+    BB.style.borderRadius = '50px 50px 50px 0';
+    ring(BO, BF, pr(t, 28.8, 30), pr(t, 28.2, 28.7), bo);
+    const dr = pr(t, 32.3, 33) * 50;
+    DB.style.borderRadius = `${dr}px ${dr}px ${dr}px 0`;
+    $('.t0411-dh').style.opacity = Math.max(win(t, 0.3, 24.8), win(t, 32.3, 37.8));
+    $('.t0411-dh').style.borderRadius = `${q}px ${q}px ${q}px 0`;
+    $('.t0411-line').style.opacity = win(t, 12.5, 14.8);
+    rings.forEach((r, i) => { r.style.opacity = win(t, 33.2 + i * 0.4, 37.8); });
+    labs.forEach((l) => { const iv = ivs[l.dataset.l]; l.style.opacity = iv ? win(t, ...iv) : 0; });
+    let txt;
+    if (step === 0) txt = `400 − 190 − 110 = 100 · 300 − 60 − 60 = 180`;
+    else if (step === 1) txt = `255 × 13/15 = 221 = #dd`;
+    else if (step === 2) txt = `53 × 0.945 = 50.08 → 50 · 100 − 50 − 50 = 0`;
+    else if (step === 3) txt = `864 × 100 / (864 + 864) = 50`;
+    else if (step === 4) txt = `0 + 20 + 20 = 40 · 80 + 20 + 20 = 120`;
+    else if (step === 5) txt = `0 + 130 + 50 = 180 · 80 − 30 + 50 = 100`;
+    else if (step === 6) txt = fr ? `coin commun : (110, 240)` : `shared corner: (110, 240)`;
+    else txt = $$('.caps .cap')[7].dataset.live || '';
+    live.textContent = n(txt);
+  };
+};
+</script>
+</figure>
