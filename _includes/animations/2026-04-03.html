@@ -1,0 +1,133 @@
+<figure class="anim t0403" data-duration="44" data-scene="t0403" data-wide="-50 -30 500 380" data-off-label="-42 -24" style="--bg:#262d80">
+<style>
+.t0403 .scene .t0403-x{position:absolute;box-sizing:border-box;border:0 solid #8bb248;background:#262d80;opacity:0}
+.t0403 .scene .t0403-b{background:none}
+.t0403 .scene .t0403-n{position:absolute;box-sizing:border-box;left:194px;top:145px;width:12px;height:60px;border:calc(1px * var(--k, 1)) dashed #fff;background:rgb(20 20 42 / .55);opacity:0;z-index:4}
+.t0403 .scene .t0403-ln{position:absolute;background:#fff;box-shadow:0 0 0 calc(1px * var(--k, 1)) rgb(20 20 42 / .8);opacity:0;z-index:5}
+.t0403 .scene .zlab{left:var(--x);top:var(--y);color:#14142a;background:rgb(255 255 255 / .92);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;opacity:0}
+@media (max-width:700px){.t0403 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : body est un cadre vert de 250 × 250, qui devient un anneau. Le premier p est un carré de 40px, puis une espace insécable l'allonge jusqu'à 100px : c'est la barre du i. Le deuxième p remonte au-dessus et s'arrondit : c'est le point.{% else %}Animation: body is a green 250 × 250 frame, which becomes a ring. The first p is a 40px square, then a no-break space makes it 100px high: the stem of the i. The second p moves up above it and gets round: the dot.{% endif %}">
+<div class="scene">
+<div class="t0403-x t0403-b"></div>
+<div class="t0403-x t0403-p"></div>
+<div class="t0403-x t0403-q"></div>
+<div class="t0403-n"></div>
+<div class="t0403-ln"></div>
+<div class="t0403-ln"></div>
+<div class="t0403-ln"></div>
+<div class="t0403-ln"></div>
+<span class="zlab" data-l="1a" style="--x:28px;--y:122px">75</span>
+<span class="zlab" data-l="1a" style="--x:352px;--y:122px">75</span>
+<span class="zlab" data-l="1a" style="--x:212px;--y:2px">25</span>
+<span class="zlab" data-l="1b" style="--x:128px;--y:120px">250 × 250</span>
+<span class="zlab" data-l="1c" style="--x:128px;--y:156px">{% if include.lang == "fr" %}3,8 × 8 = 30,4{% else %}3.8 × 8 = 30.4{% endif %}</span>
+<span class="zlab" data-l="2" style="--x:150px;--y:138px">192 → 125</span>
+<span class="zlab" data-l="3a" style="--x:134px;--y:120px">75</span>
+<span class="zlab" data-l="3a" style="--x:248px;--y:120px">75</span>
+<span class="zlab" data-l="3b" style="--x:118px;--y:180px">{% if include.lang == "fr" %}3,8 × 5,33 = 20,3{% else %}3.8 × 5.33 = 20.3{% endif %}</span>
+<span class="zlab" data-l="4" style="--x:232px;--y:164px">{% if include.lang == "fr" %}59,5{% else %}59.5{% endif %}</span>
+<span class="zlab" data-l="5a" style="--x:248px;--y:250px">+70</span>
+<span class="zlab" data-l="5b" style="--x:117px;--y:172px">−220</span>
+<span class="zlab" data-l="6" style="--x:230px;--y:84px">192 → 20</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#0ea5e9"></i>body</span><span><i style="--c:#f97316"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#ec4899"></i>{% if include.lang == "fr" %}deuxième p{% else %}second p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p&gt;</span><span data-on="4">&nbsp;</span><span data-on="5">&lt;p&gt;</span>&lt;style&gt;* *{background:#262d80;<span data-on="1 3" data-tone="2">border:3.8ch solid#8bb248</span>;<span data-on="1">margin:25 75</span>;<span data-on="2 6">+*{border-radius:2in}</span>p{margin:<span data-on="5">70</span> <span data-on="3">75</span><span data-on="5">-220</span>;font:<span data-on="3">8pt</span>/<span data-on="4">63Q</span>"</pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Le cadre de body"><h3>1. Le cadre de body</h3><p>Les marges <code>25 75</code> laissent à body un carré de 250px. Sa bordure suit sa police de 16px : <code>3.8ch</code> donne 30,4px, et Chrome dessine 30px.</p></div>
+<div class="cap" data-t="7" data-step="Un anneau"><h3>2. Un anneau</h3><p><code>+*</code> vise un élément qui en suit un autre. body vient après head : il est arrondi. Le rayon de 192px est réduit à 125px, la moitié du carré.</p></div>
+<div class="cap" data-t="12.5" data-step="Le premier p"><h3>3. Le premier p, tout en bordures</h3><p>Dans les 190px de body, deux marges de 75px laissent 40px. La police de <code>8pt</code> réduit la même bordure à 20px : il ne reste pas de place entre les deux.</p></div>
+<div class="cap" data-t="20.5" data-step="L'espace insécable"><h3>4. Une espace insécable</h3><p>Ce caractère invisible crée une ligne de texte de <code>63Q</code>, soit 59,5px de haut. Avec les deux bordures, le carré devient la barre du i, haute de 99,5px.</p></div>
+<div class="cap" data-t="27" data-step="Le deuxième p remonte"><h3>5. Le deuxième p remonte</h3><p>Il est vide : un carré de 40px. Sa marge du haut (70) et la marge du bas du premier p (−220) fusionnent : −150px. Il passe au-dessus de la barre.</p></div>
+<div class="cap" data-t="35" data-step="Le point"><h3>6. Le point</h3><p>Le deuxième p suit un autre p : <code>+*</code> l'arrondit aussi, avec un rayon réduit à 20px. Le premier p n'a rien avant lui et garde ses angles droits.</p></div>
+<div class="cap" data-t="40" data-step="Résultat" data-live="129 caractères · 100 % identique"><h3>7. Résultat : 129 caractères</h3><p>Une seule bordure, écrite une fois, pour l'anneau, la barre et le point.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The frame of body"><h3>1. The frame of body</h3><p>The margins <code>25 75</code> leave body a 250px square. Its border follows its 16px font: <code>3.8ch</code> is 30.4px, and Chrome draws 30px.</p></div>
+<div class="cap" data-t="7" data-step="A ring"><h3>2. A ring</h3><p><code>+*</code> matches an element that follows another one. body comes after head, so it gets round. The 192px radius is reduced to 125px, half of the square.</p></div>
+<div class="cap" data-t="12.5" data-step="The first p"><h3>3. The first p, all borders</h3><p>In the 190px of body, two margins of 75px leave 40px. The <code>8pt</code> font shrinks the same border to 20px: no room is left between the two sides.</p></div>
+<div class="cap" data-t="20.5" data-step="The no-break space"><h3>4. A no-break space</h3><p>This invisible character makes a line of text <code>63Q</code> high, or 59.5px. With the two borders, the square becomes the stem of the i, 99.5px high.</p></div>
+<div class="cap" data-t="27" data-step="The second p moves up"><h3>5. The second p moves up</h3><p>It is empty: a 40px square. Its top margin (70) and the bottom margin of the first p (−220) collapse into −150px. It goes above the stem.</p></div>
+<div class="cap" data-t="35" data-step="The dot"><h3>6. The dot</h3><p>The second p follows another p: <code>+*</code> makes it round too, with a radius reduced to 20px. The first p has nothing before it and keeps its square corners.</p></div>
+<div class="cap" data-t="40" data-step="Result" data-live="129 characters · 100% match"><h3>7. Result: 129 characters</h3><p>One border, written once, for the ring, the stem and the dot.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0403 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  // Measured in local Chrome (400 × 300 page, quirks mode), on the official code:
+  // body 250 × 250 at (75, 25), 30px border; first p 40 × 99.53 at (180, 125), painted down to y = 225;
+  // second p 40 × 40 at (180, 74.53), painted at y = 75; both p have a 20px border.
+  const scene = $('.scene'), b = $('.t0403-b'), p = $('.t0403-p'), q = $('.t0403-q'), n = $('.t0403-n');
+  const ln = $$('.t0403-ln'), labs = $$('.zlab');
+  const ivs = { '1a': [0.8, 3.4], '1b': [3.4, 6.9], '1c': [4.4, 6.9], 2: [8.4, 12.4], '3a': [13.6, 16.4], '3b': [17, 20.4], 4: [21.8, 26.9], '5a': [29, 34.9], '5b': [31.6, 34.9], 6: [36, 39.9] };
+  const box = (el, x, y, w, hh, o) => { const s = el.style; s.left = x + 'px'; s.top = y + 'px'; s.width = w + 'px'; s.height = hh + 'px'; s.opacity = o; };
+  return (t, step) => {
+    const tw = fig.dataset.teach === '1' ? 1 - pr(t, 40.1, 41.1) : 0;
+    const th = 1.5 * (+getComputedStyle(scene).getPropertyValue('--k') || 1);
+    // body: the border grows inward, then the corners get round
+    const bw = 30 * pr(t, 3.2, 4.4);
+    box(b, 75, 25, 250, 250, bw > 0 ? 1 : 0);
+    b.style.borderWidth = bw + 'px';
+    b.style.borderColor = mix(tw, '#0ea5e9', '#8bb248');
+    b.style.borderRadius = 125 * pr(t, 8, 10) + 'px';
+    // first p: the border grows until it fills the box, then one line of text makes it taller
+    const pw = 20 * pr(t, 16.2, 17.4), g = 60 * pr(t, 21, 22.6);
+    box(p, 180, 125, 40, 40 + g, pw > 0 ? 1 : 0);
+    p.style.borderWidth = pw + 'px';
+    p.style.borderColor = mix(tw, '#f97316', '#8bb248');
+    n.style.height = g + 'px';
+    n.style.opacity = g > 1 ? win(t, 21, 26.9) : 0;
+    // second p: 70px down, 220px up, then round
+    box(q, 180, 225 + 70 * pr(t, 28.6, 29.8) - 220 * pr(t, 31, 32.8), 40, 40, pr(t, 27.4, 28));
+    q.style.borderWidth = '20px';
+    q.style.borderColor = mix(tw, '#ec4899', '#8bb248');
+    q.style.borderRadius = 20 * pr(t, 35.6, 37.2) + 'px';
+    // margins
+    if (t < 10) {
+      const m = pr(t, 0.3, 1.2), o = win(t, 0.3, 3.4);
+      box(ln[0], 0, 150 - th / 2, 75 * m, th, o);
+      box(ln[1], 400 - 75 * m, 150 - th / 2, 75 * m, th, o);
+      box(ln[2], 200 - th / 2, 0, th, 25 * m, o);
+      box(ln[3], 0, 0, 0, 0, 0);
+    } else if (t < 24) {
+      const m = pr(t, 13, 14), o = win(t, 13, 16.4);
+      box(ln[0], 105, 145 - th / 2, 75 * m, th, o);
+      box(ln[1], 295 - 75 * m, 145 - th / 2, 75 * m, th, o);
+      box(ln[2], 0, 0, 0, 0, 0);
+      box(ln[3], 0, 0, 0, 0, 0);
+    } else {
+      const d = 70 * pr(t, 28.6, 29.8), u = 220 * pr(t, 31, 32.8);
+      box(ln[0], 238 - th / 2, 225, th, d, win(t, 28.6, 34.9));
+      box(ln[1], 171 - th / 2, 295 - u, th, u, win(t, 31, 34.9));
+      box(ln[2], 0, 0, 0, 0, 0);
+      box(ln[3], 0, 0, 0, 0, 0);
+    }
+    labs.forEach((l) => { l.style.opacity = win(t, ...ivs[l.dataset.l]); });
+    live.textContent = [
+      '400 − 2 × 75 = 250 · 300 − 2 × 25 = 250',
+      '2in = 192px · 250 / 2 = 125px',
+      '190 − 2 × 75 = 40 = 2 × 20',
+      fr ? '20 + 59,5 + 20 = 99,5' : '20 + 59.5 + 20 = 99.5',
+      fr ? '125 + 99,5 + 70 − 220 = 74,5' : '125 + 99.5 + 70 − 220 = 74.5',
+      '2in = 192px · 40 / 2 = 20px',
+    ][step] ?? ($$('.caps .cap')[6].dataset.live || '');
+  };
+};
+</script>
+</figure>
