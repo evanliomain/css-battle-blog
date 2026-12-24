@@ -1,0 +1,114 @@
+<figure class="anim t0702" data-duration="63" data-scene="t0702" data-wide="-60 -40 520 880" data-off-label="-56 -36" style="--bg:#eff8fe">
+<style>
+.t0702 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-color:transparent;opacity:0}
+.t0702 .scene [data-b="html"]{outline-style:dashed}
+.t0702 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0702 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0702 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0702 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu très pâle, un graphique bleu vif&nbsp;: un axe vertical, un axe horizontal et trois barres de hauteurs différentes{% else %}On a very pale blue background, a bright blue chart: a vertical axis, a horizontal axis and three bars of different heights{% endif %}"><div class="scene">
+<div data-b="white"></div><div data-b="ink"></div>
+<div data-b="s6"></div><div data-b="s5"></div><div data-b="s4"></div><div data-b="s3"></div><div data-b="s2"></div><div data-b="s1"></div><div data-b="html"></div>
+<div data-d="foot" style="left:80px;top:250px;width:60px;height:70px"></div><div data-d="foot" style="left:260px;top:250px;width:60px;height:110px"></div><div data-d="block" style="left:50px;top:250px;width:300px;height:450px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:70px">#19F</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">#19F1</span>
+<span class="zlab" data-l="a2" style="--x:24px;--y:28px">html</span>
+<span class="zlab" data-l="b2" style="--x:104px;--y:155px">60 × 210px</span>
+<span class="zlab" data-l="a3" style="--x:84px;--y:155px">11q 0</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:30px">201q 0</span>
+<span class="zlab" data-l="b4" style="--x:110px;--y:90px">25vw 64q</span>
+<span class="zlab" data-l="c4" style="--x:290px;--y:130px">70vw 25vw</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:350px">201q 80vw</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:475px">+ 30vw → 300 × 450px</span>
+<span class="zlab" data-l="a6" style="--x:202px;--y:414px">2in 4in</span>
+<span class="zlab" data-l="b6" style="--x:202px;--y:539px">+ 58vh → 408 × 558px</span>
+<span class="zlab" data-l="c6" style="--x:366px;--y:236px">y = 260</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>{% if include.lang == "fr" %}axe vertical{% else %}vertical axis{% endif %}</span><span><i style="--c:#a08bff"></i>{% if include.lang == "fr" %}barres{% else %}bars{% endif %}</span><span><i style="--c:#f0b23c"></i>{% if include.lang == "fr" %}axe horizontal{% else %}horizontal axis{% endif %}</span><span><i style="--c:#2fb3c6"></i>{% if include.lang == "fr" %}ombre pâle{% else %}pale shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>&amp;{<span data-on="1">background:#19F1</span>;<span data-on="3 4 5" data-tone="2">color:4F77FF</span>;<span data-on="2">margin:50 90%40-20</span>;box-shadow:<span data-on="3">11q 0</span>,<span data-on="6">2in 4in 0 58vh#EFF8FE</span>,<span data-on="5">201q 80vw 0 30vw</span>,<span data-on="4">25vw 64q</span>,<span data-on="4">201q 0</span>,<span data-on="4">70vw 25vw</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un bleu presque transparent"><h3>1. Un bleu presque transparent</h3><p>Le dernier chiffre de <code>#19F1</code> est l'opacité&nbsp;: 1 sur 15. Sur la page blanche, ce bleu vif devient un bleu très pâle. Il couvre tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="La boîte de html"><h3>2. La boîte de html</h3><p>Les marges laissent à html 60px de large et 210px de haut. Celle de gauche est négative&nbsp;: html commence 20px avant le canevas. Rien ne dessine ses bords.</p></div>
+<div class="cap" data-t="17" data-step="Une ombre décalée de 10px"><h3>3. Une ombre décalée de 10px</h3><p>Une ombre a la taille de sa boîte, mais elle n'est jamais peinte dessous. Décalée de <code>11q</code>, elle ne montre qu'une bande&nbsp;: l'axe vertical.</p></div>
+<div class="cap" data-t="25" data-step="Trois ombres, trois barres"><h3>4. Trois ombres, trois barres</h3><p>Trois autres ombres ont la taille de html. Seul leur décalage change. Celles de gauche et de droite descendent trop bas.</p></div>
+<div class="cap" data-t="36" data-step="Un axe épais de 450px"><h3>5. Un axe épais de 450px</h3><p>Cette ombre descend, puis grandit de 120px de chaque côté. Elle fait 300px de large, comme l'axe horizontal, mais 450px de haut.</p></div>
+<div class="cap" data-t="46" data-step="L'ombre pâle coupe"><h3>6. L'ombre pâle coupe</h3><p>Une ombre de la couleur du fond passe devant les barres et le bloc. Elle commence à y = 260&nbsp;: il ne reste que 10px du bloc. L'axe vertical, écrit avant elle, reste devant.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="139 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 139 caractères</h3><p>Une boîte, six ombres&nbsp;: cinq bleues qui dessinent, une pâle qui coupe.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A nearly transparent blue"><h3>1. A nearly transparent blue</h3><p>The last digit of <code>#19F1</code> is the opacity: 1 out of 15. Over the white page, this bright blue becomes a very pale one. It covers the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="The box of html"><h3>2. The box of html</h3><p>The margins leave html 60px wide and 210px high. The left one is negative: html starts 20px before the canvas. Nothing draws its edges.</p></div>
+<div class="cap" data-t="17" data-step="A shadow moved by 10px"><h3>3. A shadow moved by 10px</h3><p>A shadow has the size of its box, but it is never painted under it. Moved by <code>11q</code>, it only shows a strip: the vertical axis.</p></div>
+<div class="cap" data-t="25" data-step="Three shadows, three bars"><h3>4. Three shadows, three bars</h3><p>Three more shadows have the size of html. Only their offset changes. The left one and the right one go down too far.</p></div>
+<div class="cap" data-t="36" data-step="An axis 450px thick"><h3>5. An axis 450px thick</h3><p>This shadow moves down, then grows by 120px on every side. It is 300px wide, like the horizontal axis, but 450px high.</p></div>
+<div class="cap" data-t="46" data-step="The pale shadow cuts"><h3>6. The pale shadow cuts</h3><p>A shadow in the background color goes over the bars and the block. It starts at y = 260: only 10px of the block are left. The vertical axis, written before it, stays in front.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="139 characters · 100% match"><h3>7. Result: 139 characters</h3><p>One box, six shadows: five blue ones that draw, a pale one that cuts.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0702 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), pc = fr ? '\u00a0%' : '%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PALE = '#eff8fe', BLUE = '#4f77ff';
+  /* html, measured in Chrome: x -20 to 40, y 50 to 260. Shadows: [offset x, offset y, spread, teaching color, start, end of the move, end of the spread], on the target's whole pixels */
+  const S = {
+    s1: [10, 0, 0, '#ff7a66', 18.2, 20.2, 20.2],
+    s5: [190, 0, 0, '#a08bff', 25.8, 27.6, 27.6],
+    s4: [100, 60, 0, '#a08bff', 28.4, 30.2, 30.2],
+    s6: [280, 100, 0, '#a08bff', 31, 32.8, 32.8],
+    s3: [190, 320, 120, '#f0b23c', 36.8, 39, 42],
+    s2: [192, 384, 174, '#2fb3c6', 46.8, 49, 52],
+  };
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { a1: [0.6, 4], b1: [6.4, 9], a2: [10.6, 17], b2: [12, 17], a3: [20, 25], a4: [27.4, 36], b4: [30, 36], c4: [32.6, 36], a5: [38.6, 40.4], b5: [41.6, 46], a6: [48.6, 50.4], b6: [51.6, 57], c6: [52.4, 57] };
+  return (t) => {
+    const end = pr(t, 57.4, 58.6), teach = fig.dataset.teach === '1' ? 1 - end : 0, line = 1 - end, done = t >= 58.6;
+    const { white, ink, html } = E;
+    /* the canvas: an opaque #19f swatch loses its opacity, then covers the page */
+    const first = t < 8.6 ? 1 : 0, g = pr(t, 5, 6.4);
+    put(white, -60, -40, 520, 880); white.style.background = '#fff'; white.style.opacity = first;
+    put(ink, 140 - 200 * g, 90 - 130 * g, 120 + 400 * g, 120 + 760 * g); ink.style.background = '#19f';
+    ink.style.opacity = first * pr(t, 0.2, 0.8) * (1 - (14 / 15) * pr(t, 2.6, 4.6));
+    ink.style.outlineColor = 'transparent';
+    put(html, -20, 50, 60, 210);
+    html.style.background = mix(teach * 0.35, '#45c486', PALE);
+    html.style.outlineColor = `rgb(20 25 45 / ${(0.75 * line).toFixed(3)})`;
+    html.style.opacity = done ? 0 : pr(t, 9.4, 10.6);
+    for (const [name, [dx, dy, sp, color, a, b, c]] of Object.entries(S)) {
+      const e = E[name], m = pr(t, a, b), s = sp * (c > b ? pr(t, b + 0.6, c) : 0);
+      /* in the final colors the block goes a little under the vertical axis, and the axis loses its part hidden by html: no seam */
+      const under = !done ? 0 : name === 's3' ? 5 : name === 's1' ? -50 : 0;
+      put(e, -20 + dx * m - s - under, 50 + dy * m - s, 60 + 2 * s + under, 210 + 2 * s);
+      e.style.background = mix(teach, color, name === 's2' ? PALE : BLUE);
+      e.style.outlineColor = name === 's2' ? `rgb(20 25 45 / ${(0.6 * line).toFixed(3)})` : `rgb(255 255 255 / ${line.toFixed(3)})`;
+      e.style.opacity = t >= a ? 1 : 0;
+    }
+    dash.forEach((d) => { d.style.opacity = d.dataset.d === 'foot' ? 0.8 * win(t, 42, 57.6) : win(t, 52, 57.6); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? n('1 / 15 = 6.7') + pc + ' · #19F1 → #EFF8FF'
+      : t < 17 ? '400 − 360 + 20 = 60px · 300 − 50 − 40 = 210px'
+      : t < 25 ? n('11q = 10.39px')
+      : t < 36 ? n('201q = 189.92px · 64q = 60.47px')
+      : t < 46 ? '60 + 2 × 120 = 300px · 210 + 2 × 120 = 450px'
+      : t < 57 ? '50 + 384 − 174 = 260'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
