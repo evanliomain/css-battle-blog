@@ -1,0 +1,134 @@
+<figure class="anim t0707" data-duration="71" data-scene="t0707" data-wide="-125 -125 825 635" data-off-label="-121 472" style="--bg:#32295a">
+<style>
+.t0707 .scene [data-tile]{position:absolute;left:0;top:0;width:400px;height:300px;opacity:0;background:radial-gradient(at 70% 280.625px,var(--t0707-in) var(--t0707-a),var(--t0707-out) var(--t0707-b))}
+.t0707 .scene [data-tile]::after{content:"";position:absolute;inset:0;border:calc(1px * var(--k, 1)) solid rgb(255 255 255 / var(--t0707-line))}
+.t0707 .scene [data-ell]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;border-radius:50%;opacity:0;z-index:20}
+.t0707 .scene [data-ray]{position:absolute;background:#fff;opacity:0;z-index:20}
+.t0707 .scene [data-dot]{position:absolute;width:calc(9px * var(--k, 1));height:calc(9px * var(--k, 1));margin:calc(-4.5px * var(--k, 1));border-radius:50%;background:#fff;box-shadow:0 0 0 calc(1.5px * var(--k, 1)) #1b2036;opacity:0;z-index:21}
+.t0707 .scene .t0707-lens{position:absolute;left:50px;top:50px;width:300px;height:200px;z-index:25;opacity:0;box-shadow:0 0 0 calc(2px * var(--k, 1)) #fff;background:repeating-linear-gradient(90deg,rgb(255 255 255 / .6) 0 calc(1.2px * var(--k, 1)),transparent calc(1.2px * var(--k, 1)) 50px),repeating-linear-gradient(rgb(255 255 255 / .6) 0 calc(1.2px * var(--k, 1)),transparent calc(1.2px * var(--k, 1)) 50px),linear-gradient(90deg,var(--t0707-out) 137px,#48bf7d 157px)}
+.t0707 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0707 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0707 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet sombre, un grand disque vert coupé net à droite et en bas, à 30px des bords du canevas{% else %}On a dark purple background, a large green disc cut straight on the right and at the bottom, 30px from the edges of the canvas{% endif %}"><div class="scene">
+<div data-tile></div><div data-tile></div><div data-tile></div><div data-tile></div><div data-tile></div><div data-tile></div><div data-tile></div><div data-tile></div><div data-tile></div>
+<div data-ell="far" style="left:-115.98px;top:-116.24px;width:791.96px;height:793.72px"></div>
+<div data-ell="disc" style="left:29.94px;top:30.01px;width:500.12px;height:501.24px"></div>
+<div data-ray="h"></div><div data-ray="v"></div>
+<div data-dot="corner" style="left:0;top:0"></div><div data-dot="center" style="left:280px;top:280.6px"></div>
+<div class="t0707-lens"></div>
+<span class="zlab" data-l="size" style="--x:112px;--y:60px">400 × 300px</span>
+<span class="zlab" data-l="ctr" style="--x:280px;--y:236px">{% if include.lang == "fr" %}(280 ; 280,6){% else %}(280, 280.6){% endif %}</span>
+<span class="zlab" data-l="far" style="--x:76px;--y:34px">{% if include.lang == "fr" %}coin le plus loin{% else %}farthest corner{% endif %}</span>
+<span class="zlab" data-l="rx2" style="--x:90px;--y:240px">396px</span>
+<span class="zlab" data-l="ry2" style="--x:280px;--y:130px">{% if include.lang == "fr" %}396,9px{% else %}396.9px{% endif %}</span>
+<span class="zlab" data-l="rx3" style="--x:120px;--y:240px">250px</span>
+<span class="zlab" data-l="ry3" style="--x:280px;--y:130px">250px</span>
+<span class="zlab" data-l="ramp" style="--x:197px;--y:80px">{% if include.lang == "fr" %}0,4px{% else %}0.4px{% endif %}</span>
+<span class="zlab" data-l="pix" style="--x:262px;--y:224px">{% if include.lang == "fr" %}1 carré = 1px{% else %}1 square = 1px{% endif %}</span>
+<span class="zlab" data-l="first" style="--x:0px;--y:60px">{% if include.lang == "fr" %}premier carreau{% else %}first tile{% endif %}</span>
+<span class="zlab" data-l="x5" style="--x:352px;--y:150px">x = 370</span>
+<span class="zlab" data-l="y6" style="--x:338px;--y:270px">y = 270</span>
+<span class="zlab" data-l="m7" style="--x:190px;--y:130px">370 × 270px</span>
+<span class="zlab" data-l="r7" style="--x:374px;--y:130px">30px</span>
+<span class="zlab" data-l="b7" style="--x:320px;--y:285px">30px</span>
+</div>
+</div>
+<div class="legend">
+{%- if include.lang == "fr" %}
+<span><i style="--c:#9a6cf0"></i>premier carreau</span><span><i style="--c:#3f6fd8"></i>copie au disque visible</span><span><i style="--c:#e8862e"></i>copie de droite</span><span><i style="--c:#e0559a"></i>copie du bas</span><span><i style="--c:#e9c531"></i>copie du coin</span>
+{%- else %}
+<span><i style="--c:#9a6cf0"></i>first tile</span><span><i style="--c:#3f6fd8"></i>copy with the visible disc</span><span><i style="--c:#e8862e"></i>copy on the right</span><span><i style="--c:#e0559a"></i>copy below</span><span><i style="--c:#e9c531"></i>copy in the corner</span>
+{%- endif %}
+</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{background:<span data-on="2">radial-gradient</span>(<span data-on="1">at 70%297q</span>,<span data-on="3">#48BF7D <span data-on="4">63.1%</span></span>,<span data-on="7">#32295A <span data-on="4">63.2%</span></span>)<span data-on="5">65lh</span> <span data-on="6">90vh</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un carreau de 400 × 300px"><h3>1. Un carreau de 400 × 300px</h3><p>Le fond de html est un dégradé. Son carreau a la taille de html&nbsp;: 400&nbsp;×&nbsp;300px, tout le canevas. Le centre du dégradé est à 70 % de la largeur et à 297q du haut.</p></div>
+<div class="cap" data-t="8" data-step="Une ellipse jusqu'au coin"><h3>2. Une ellipse jusqu'au coin</h3><p>Le code ne donne pas de taille. L'ellipse passe donc par le coin le plus loin, en haut à gauche. Ses deux rayons sont presque égaux&nbsp;: c'est presque un cercle.</p></div>
+<div class="cap" data-t="17" data-step="63,1 % de ses rayons"><h3>3. 63,1 % de ses rayons</h3><p>Le vert s'arrête à 63,1 % des rayons, soit 250px. Le bord du carreau coupe le disque à droite et en bas.</p></div>
+<div class="cap" data-t="25" data-step="Un bord de 0,4px"><h3>4. Un bord de 0,4px</h3><p>De 63,1 % à 63,2 %, le vert devient violet sur 0,4px (ici, le bord gauche du disque, 50 fois plus grand). Quelques pixels du bord prennent une couleur mélangée.</p></div>
+<div class="cap" data-t="34" data-step="1 170px vers la droite"><h3>5. 1 170px vers la droite</h3><p>Le fond se répète de tous les côtés. <code>65lh</code> fait 1 170px dans mon Chrome. Le premier carreau sort du canevas, et une copie arrive 30px à gauche de sa place de départ.</p></div>
+<div class="cap" data-t="45" data-step="270px vers le bas"><h3>6. 270px vers le bas</h3><p><code>90vh</code> fait 270px. Les carreaux font 300px de haut&nbsp;: la copie du dessus se place 30px plus haut que le canevas.</p></div>
+<div class="cap" data-t="54" data-step="Quatre carreaux visibles"><h3>7. Quatre carreaux visibles</h3><p>Une copie couvre 370 × 270px. Trois autres remplissent les bandes de 30px, à droite et en bas. Leurs disques commencent à 30px de leur bord&nbsp;: juste hors du canevas.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="84 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 84 caractères</h3><p>Un seul dégradé, décalé&nbsp;: le bord de son carreau coupe le disque, et ses copies font les marges.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A 400 × 300px tile"><h3>1. A 400 × 300px tile</h3><p>The background of html is a gradient. Its tile has the size of html: 400 × 300px, the whole canvas. The center of the gradient is at 70% of the width and 297q from the top.</p></div>
+<div class="cap" data-t="8" data-step="An ellipse up to the corner"><h3>2. An ellipse up to the corner</h3><p>The code gives no size. So the ellipse goes through the farthest corner, at the top left. Its two radii are almost equal: it is almost a circle.</p></div>
+<div class="cap" data-t="17" data-step="63.1% of its radii"><h3>3. 63.1% of its radii</h3><p>The green stops at 63.1% of the radii, which is 250px. The edge of the tile cuts the disc on the right and at the bottom.</p></div>
+<div class="cap" data-t="25" data-step="A 0.4px edge"><h3>4. A 0.4px edge</h3><p>From 63.1% to 63.2%, the green turns purple over 0.4px (here, the left edge of the disc, 50 times bigger). Some pixels of the edge get a mixed color.</p></div>
+<div class="cap" data-t="34" data-step="1,170px to the right"><h3>5. 1,170px to the right</h3><p>The background repeats on all sides. <code>65lh</code> is 1,170px in my Chrome. The first tile leaves the canvas, and a copy arrives 30px to the left of where it started.</p></div>
+<div class="cap" data-t="45" data-step="270px down"><h3>6. 270px down</h3><p><code>90vh</code> is 270px. The tiles are 300px high: the copy from above lands 30px higher than the canvas.</p></div>
+<div class="cap" data-t="54" data-step="Four visible tiles"><h3>7. Four visible tiles</h3><p>One copy covers 370 × 270px. Three others fill the 30px strips, on the right and at the bottom. Their discs start 30px from their edge: just outside the canvas.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="84 characters · 100% match"><h3>8. Result: 84 characters</h3><p>A single gradient, shifted: the edge of its tile cuts the disc, and its copies make the margins.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0707 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), lens = fig.querySelector('.t0707-lens');
+  const tiles = $$('.scene [data-tile]'), labels = $$('.scene [data-l]');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.dataset[a], e]));
+  const ell = by('ell'), ray = by('ray'), dot = by('dot');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const dec = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const num = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, fr ? '\u00a0' : ',');
+  const REAL = '#32295a', GREEN = '#48bf7d';
+  /* column,row of a tile, counted from the first one: the four that end up in the canvas have their own color */
+  const TINT = { '0,0': '#9a6cf0', '-3,-1': '#3f6fd8', '-2,-1': '#e8862e', '-3,0': '#e0559a', '-2,0': '#e9c531' };
+  const W = { size: [1, 8], ctr: [3, 8], far: [10, 17], rx2: [12.6, 17], ry2: [13.2, 17], rx3: [20.6, 25], ry3: [21.2, 25], ramp: [27, 34], pix: [27.6, 34], first: [35.4, 45], x5: [42.8, 45], y6: [49.6, 54], m7: [55, 64], r7: [55.6, 64], b7: [56.2, 64] };
+  return (t) => {
+    const x = 1170 * pr(t, 37, 42.6), y = 270 * pr(t, 46.4, 49.4);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 65.6) : 0;
+    const line = 1 - pr(t, 64.4, 65.6);
+    const x0 = Math.floor(x / 400), y0 = Math.floor(y / 300);
+    const grow = pr(t, 18, 20.4), stop = 63.1 * grow;
+    const others = pr(t, 34.4, 35.4);
+    tiles.forEach((e, n) => {
+      const c = n % 3 - 1 - x0, r = Math.floor(n / 3) - 1 - y0;
+      const out = mix(teach, TINT[`${c},${r}`] || '#6b7080', REAL);
+      e.style.transform = `translate(${x + 400 * c}px,${y + 300 * r}px)`;
+      e.style.opacity = c || r ? others : pr(t, 0.3, 1);
+      e.style.setProperty('--t0707-in', grow > 0 ? GREEN : out);
+      e.style.setProperty('--t0707-out', out);
+      /* the discs of the other copies stop 0.5px earlier, so that no trace of them shows on the canvas edges once scaled */
+      const s = (c || r) && !(c === -3 && r === -1) ? stop - 0.13 : stop;
+      e.style.setProperty('--t0707-a', s + '%');
+      e.style.setProperty('--t0707-b', s + 0.1 * grow + '%');
+      e.style.setProperty('--t0707-line', (0.8 * line).toFixed(3));
+    });
+    ell.far.style.opacity = win(t, 9, 18.6);
+    ell.disc.style.opacity = win(t, 20.2, 25);
+    const len = pr(t, 11, 12.6) * (1 - 0.369 * grow), seen = win(t, 11, 25);
+    ray.h.style.cssText = `right:auto;top:calc(280.6px - 1px * var(--k, 1));height:calc(2px * var(--k, 1));left:${280 - 396 * len}px;width:${396 * len}px;opacity:${seen}`;
+    ray.v.style.cssText = `left:calc(280px - 1px * var(--k, 1));width:calc(2px * var(--k, 1));top:${280.6 - 396.9 * len}px;height:${396.9 * len}px;opacity:${seen}`;
+    dot.center.style.opacity = win(t, 2.4, 25); dot.corner.style.opacity = win(t, 9.6, 17);
+    lens.style.opacity = win(t, 26, 34);
+    lens.style.setProperty('--t0707-out', mix(teach, TINT['0,0'], REAL));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const first = labels.find((l) => l.dataset.l === 'first');
+    first.style.setProperty('--x', x + 200 + 'px');
+    if (x > 520) first.style.opacity = 0;
+    live.textContent = t < 8 ? dec('70% × 400 = 280px · 297q = 280.6px')
+      : t < 17 ? dec('280 × √2 = 396px · 280.6 × √2 = 396.9px')
+      : t < 25 ? dec('396 × 63.1% = 249.9px · 396.9 × 63.1% = 250.4px')
+      : t < 34 ? dec('396 × 0.1% = 0.4px')
+      : t < 45 ? `65 × 18 = ${num(1170)}px · ${num(1170)} − 3 × 400 = −30`
+      : t < 54 ? dec('90% × 300 = 270px') + ' · 270 − 300 = −30'
+      : t < 64 ? '−30 + 400 = 370 · −30 + 300 = 270'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
