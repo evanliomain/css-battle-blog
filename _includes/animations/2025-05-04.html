@@ -1,0 +1,105 @@
+<figure class="anim t0504" data-duration="74" data-scene="t0504" data-wide="-100 -225 600 790" data-off-label="-94 392" style="--bg:#fae29e">
+<style>
+.t0504 .scene [data-b],.t0504 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0504 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1));opacity:0}
+.t0504 .scene [data-d]{border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0504 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0504 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0504 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, deux crochets dos à dos : un vert ouvert vers le haut et, dessous, un violet sombre ouvert vers le bas{% else %}On a pale yellow background, two brackets back to back: a green one open at the top and, below it, a dark purple one open at the bottom{% endif %}"><div class="scene">
+<div data-b="hy"></div><div data-b="hp"></div><div data-b="hg"></div><div data-b="html"></div>
+<div data-b="by"></div><div data-b="bp"></div><div data-b="bg"></div><div data-b="body"></div>
+<div data-d style="left:115px;top:40px;width:170px;height:50px"></div><div data-d style="left:115px;top:210px;width:170px;height:50px"></div>
+<span class="zlab" data-l="h1" style="--x:272px;--y:280px">html</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:85px">0 -55vw</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:215px">0 -5lh</span>
+<span class="zlab" data-l="y4" style="--x:200px;--y:497px">0 2in</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:65px">body</span>
+<span class="zlab" data-l="g6" style="--x:200px;--y:-166px">0 -55vw</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:-37px">0 -5lh</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:65px">body</span>
+<span class="zlab" data-l="y6" style="--x:200px;--y:240px">0 2in</span>
+<span class="zlab" data-l="u7" style="--x:200px;--y:65px">170 × 50px</span>
+<span class="zlab" data-l="v7" style="--x:200px;--y:235px">170 × 50px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#6fb4ff"></i>{% if include.lang == "fr" %}html et son ombre jaune{% else %}html and its yellow shadow{% endif %}</span><span><i style="--c:#ff8a5c"></i>{% if include.lang == "fr" %}body et son ombre jaune{% else %}body and its yellow shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1 5 7" data-tone="2">background:#FAE29E</span>;<span data-on="1">margin:65%75-50</span>;box-shadow:<span data-on="2 6">0-55vw#4A9A86</span>,<span data-on="3 6">0-5lh#4C4C6B</span>,<span data-on="4 6 7">0 2in#FAE29E</span>;*{<span data-on="5">margin:-97%40 260</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte en bas"><h3>1. Une boîte en bas</h3><p>Les marges de html le font commencer à y = 260. Il fait 250 × 90px et dépasse du canevas de 50px. Son fond jaune colore tout le canevas.</p></div>
+<div class="cap" data-t="11" data-step="L'ombre verte"><h3>2. L'ombre verte</h3><p><code>0-55vw</code> copie la boîte 220px plus haut. Le rectangle vert va de y = 40 à y = 130.</p></div>
+<div class="cap" data-t="19" data-step="L'ombre violette"><h3>3. L'ombre violette</h3><p><code>0-5lh</code> monte de cinq hauteurs de ligne&nbsp;: 90px dans mon Chrome. Le rectangle violet va de y = 170 à y = 260.</p></div>
+<div class="cap" data-t="27" data-step="L'ombre perdue"><h3>4. L'ombre perdue</h3><p><code>0 2in</code> descend de 192px. Sous html, on est déjà hors du canevas. Personne ne voit cette ombre jaune.</p></div>
+<div class="cap" data-t="35" data-step="body creuse le vert"><h3>5. body creuse le vert</h3><p>40px de marge de chaque côté&nbsp;: il reste 170px. Puis <code>-97%</code> et <code>260</code> remontent body, qui finit à y = 90. Son fond jaune cache le milieu du vert.</p></div>
+<div class="cap" data-t="47" data-step="Les mêmes ombres, sur body"><h3>6. Les mêmes ombres, sur body</h3><p>body a les trois mêmes ombres. La verte et la violette sortent par le haut. La jaune, cette fois, tombe dans le canevas et creuse le violet.</p></div>
+<div class="cap" data-t="59" data-step="Ce qui est caché"><h3>7. Ce qui est caché</h3><p>Deux zones de 170 × 50px (en pointillés). body cache celle du haut, son ombre jaune cache celle du bas.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="114 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 114 caractères</h3><p>html dessine deux rectangles avec ses ombres. body et son ombre jaune les ouvrent.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box at the bottom"><h3>1. A box at the bottom</h3><p>The margins of html make it start at y = 260. It is 250 × 90px and goes 50px past the canvas. Its yellow background colors the whole canvas.</p></div>
+<div class="cap" data-t="11" data-step="The green shadow"><h3>2. The green shadow</h3><p><code>0-55vw</code> copies the box 220px higher. The green rectangle goes from y = 40 to y = 130.</p></div>
+<div class="cap" data-t="19" data-step="The purple shadow"><h3>3. The purple shadow</h3><p><code>0-5lh</code> goes up by five line heights: 90px in my Chrome. The purple rectangle goes from y = 170 to y = 260.</p></div>
+<div class="cap" data-t="27" data-step="The wasted shadow"><h3>4. The wasted shadow</h3><p><code>0 2in</code> goes down by 192px. Below html, that is already outside the canvas. Nobody sees this yellow shadow.</p></div>
+<div class="cap" data-t="35" data-step="body opens the green"><h3>5. body opens the green</h3><p>Margins of 40px on each side leave 170px. Then <code>-97%</code> and <code>260</code> move body up, and it ends at y = 90. Its yellow background hides the middle of the green.</p></div>
+<div class="cap" data-t="47" data-step="The same shadows, on body"><h3>6. The same shadows, on body</h3><p>body has the same three shadows. The green and the purple ones leave through the top. This time, the yellow one lands in the canvas and opens the purple.</p></div>
+<div class="cap" data-t="59" data-step="What is hidden"><h3>7. What is hidden</h3><p>Two areas of 170 × 50px (dashed). body hides the top one, and its yellow shadow hides the bottom one.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="114 characters · 100% match"><h3>8. Result: 114 characters</h3><p>html draws two rectangles with its shadows. body and its yellow shadow open them.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0504 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', dec = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#fae29e', GREEN = '#4a9a86', PURPLE = '#4c4c6b', BLUE = '#6fb4ff', ORANGE = '#ff8a5c';
+  const put = (n, x, y, w, h, show, col) => { const s = E[n].style; s.left = x + 'px'; s.top = y + 'px'; s.width = w + 'px'; s.height = h + 'px'; s.opacity = show; s.backgroundColor = col; };
+  const W = { h1: [2, 11], g2: [14, 19], p3: [22, 27], y4: [30, 35], b5: [43, 47], g6: [50.4, 59], p6: [52.6, 59], b6: [48, 59], y6: [55.4, 59], u7: [60.4, 67], v7: [60.4, 67] };
+  return (t) => {
+    const end = pr(t, 67.4, 68.6), line = 1 - end;
+    const teach = fig.dataset.teach === '1' ? line : 0;
+    const see = win(t, 59.6, 67); /* the hidden areas show through */
+    const tint = (col) => mix(teach * 0.85, col, BG);
+    const glass = (col) => `color-mix(in srgb, ${col} ${(100 - 50 * see).toFixed(1)}%, transparent)`;
+    /* html: 250 × 90 at (75, 260); its shadows leave from it. Boxes measured in Chrome on the official code */
+    put('html', 75, 260, 250, 90, pr(t, 0.4, 1.4), tint(BLUE));
+    put('hg', 75, 260 - 220 * pr(t, 11.8, 14), 250, 90, t < 11.6 ? 0 : 1, GREEN);
+    put('hp', 75, 260 - 90 * pr(t, 19.8, 22), 250, 90, t < 19.6 ? 0 : 1, PURPLE);
+    put('hy', 75, 260 + 192 * pr(t, 27.8, 30), 250, 90, t < 27.6 ? 0 : 1, tint(BLUE));
+    /* body: side margins first, then the top and bottom ones */
+    const s = pr(t, 37, 38.6), m = pr(t, 40, 43);
+    const x = 75 + 40 * s, w = 250 - 80 * s, y = 260 - 242.5 * m, h = 90 - 17.5 * m;
+    put('body', x, y, w, h, pr(t, 35.4, 36.4), glass(tint(ORANGE)));
+    put('bg', x, y - 220 * pr(t, 48, 50.2), w, h, t < 47.8 ? 0 : 1, GREEN);
+    /* it ends exactly at y = 0: in the canvas view, once it has left, hide it so that its edge leaves no line there */
+    put('bp', x, y - 90 * pr(t, 50.6, 52.4), w, h, t < 50.4 || (t >= 52.4 && fig.dataset.view === 'canvas') ? 0 : 1, PURPLE);
+    /* the top edge is at 209.5; Chrome paints it from 210 */
+    put('by', x, y + 192.5 * pr(t, 53, 55.2), w, h - 0.5 * pr(t, 54.8, 55.2), t < 52.8 ? 0 : 1, glass(tint(ORANGE)));
+    for (const n in E) E[n].style.outlineColor = `rgb(16 21 40 / ${(0.7 * line).toFixed(3)})`;
+    dash.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 11 ? (fr ? '65\u00a0%' : '65%') + ' × 400 = 260px · 300 − 260 + 50 = 90px'
+      : t < 19 ? '55vw = 220px · 260 − 220 = 40'
+      : t < 27 ? '5lh = 5 × 18 = 90px · 260 − 90 = 170'
+      : t < 35 ? '2in = 192px · 260 + 192 = 452'
+      : t < 47 ? '250 − 2 × 40 = 170px · 350 − 260 = 90'
+      : t < 59 ? dec('17.5 + 192 = 209.5')
+      : t < 67 ? (fr ? 'cachés' : 'hidden') + c + '2 × (170 × 50px)'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
