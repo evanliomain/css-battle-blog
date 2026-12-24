@@ -122,7 +122,7 @@
       : t < 28 ? n('5em = 5 × 16 × 1.25 = 100px')
       : t < 38 ? 'body' + c + '100 + 0 + 100 = 200px'
       : t < 47 ? n('5em = 5 × 8 × 1.25 = 50px')
-      : t < 56 ? n('1.33lh = 1.33 × 0 = 0')
+      : t < 56 ? '1.33lh = ' + n('1.33 × 0 = 0')
       : t < 63 ? '#F141 → #ffeff3 · #36FD → #4e78fe'
       : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
   };
