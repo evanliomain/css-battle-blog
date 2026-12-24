@@ -1,0 +1,117 @@
+<figure class="anim t0917" data-duration="69" data-scene="t0917" data-wide="-150 -80 580 460" data-off-label="-146 -76" style="--bg:#fae29e">
+<style>
+.t0917 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0917 .scene [data-o]{fill:none;stroke-width:calc(2px * var(--k, 1))}
+.t0917 .scene [data-o="dash"],.t0917 .scene [data-o="ring"]{stroke:#101528;stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0917 .scene [data-o="line"]{stroke:#101528}
+.t0917 .off-lab.in-canvas{transform:scale(var(--k, 1)) translateY(5px)}
+.t0917 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0917 .caps code{white-space:nowrap}
+.t0917 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0917 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, un grand disque vert d'eau coupé par le haut, le bas et les côtés du canevas, avec deux épais demi-anneaux jaune pâle qui se croisent au milieu{% else %}On a pale yellow background, a large teal disc cut by all four sides of the canvas, with two thick pale yellow half rings that cross in the middle{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<clipPath id="t0917-clip"><path d="M0 0H400V300H0Z"/></clipPath>
+<g clip-path="url(#t0917-clip)"><circle data-s="disc" cx="200" cy="150" fill="#4a9a86"/></g>
+<circle data-o="dash" cx="200" cy="150" r="210"/>
+<path data-s="html" d="M0-140A140 140 0 0 1 0 140V110A110 110 0 0 0 0-110Z"/>
+<g data-s="turn"><path data-s="body" d="M0-140A140 140 0 0 1 0 140V110A110 110 0 0 0 0-110Z"/><path data-o="body" d="M9 9H391V291H9Z"/></g>
+<path data-o="html" d="M1 1H399V299H1Z"/>
+<path data-o="ring" d="M0-140A140 140 0 0 0 0 140M0-110A110 110 0 0 0 0 110"/>
+<path data-o="line" data-w="r2" d="M200 150H410"/>
+<path data-o="line" data-w="i3" d="M0 150H110"/><path data-o="line" data-w="o3" d="M0 150L99 249"/>
+<path data-o="line" data-w="p4" d="M0 150H130.4"/><path data-o="line" data-w="p5" d="M8 150H129.9"/>
+<path data-o="line" data-w="w7" d="M130 170H270M130 162V178M270 162V178"/>
+<path data-o="dash" data-w="x7" d="M200 0V132M200 178V300"/>
+</svg>
+<span class="zlab" data-l="h1" style="--x:200px;--y:105px">html · 400 × 300px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:165px">body · 384 × 284px</span>
+<span class="zlab" data-l="m1" style="--x:38px;--y:24px">8px</span>
+<span class="zlab" data-l="r2" style="--x:285px;--y:132px">210px</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:250px">{% if include.lang == "fr" %}disque{% else %}disc{% endif %}</span>
+<span class="zlab" data-l="i3" style="--x:62px;--y:133px">110px</span>
+<span class="zlab" data-l="o3" style="--x:40px;--y:222px">140px</span>
+<span class="zlab" data-l="p4" style="--x:65px;--y:132px">{% if include.lang == "fr" %}130,4px{% else %}130.4px{% endif %}</span>
+<span class="zlab" data-l="p5" style="--x:69px;--y:132px">{% if include.lang == "fr" %}121,9px{% else %}121.9px{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="h7" style="--x:310px;--y:100px">html</span>
+<span class="zlab" data-l="b7" style="--x:90px;--y:100px">body</span>
+<span class="zlab" data-l="w7" style="--x:200px;--y:150px">140px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#4a9a86"></i>{% if include.lang == "fr" %}disque (html){% else %}disc (html){% endif %}</span><span><i style="--c:#33419e"></i>{% if include.lang == "fr" %}demi-anneau de html{% else %}half ring of html{% endif %}</span><span><i style="--c:#ff7a5c"></i>{% if include.lang == "fr" %}demi-anneau de body{% else %}half ring of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1">*{*{</span><span data-on="1 5">--c:129q</span>;<span data-on="1 6">scale:-1</span><span data-on="1">}</span>background:<span data-on="3">radial-gradient(1q at 0,#0000 110px,#FAE29E+0+35vw,#0000)</span><span data-on="2 5" data-tone="2">var(--c,</span><span data-on="2 4">138q</span>,<span data-on="2">radial-gradient(1q,#4A9A86 70vh,#FAE29E</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html remplit le canevas. body garde sa marge par défaut de 8px. <code>*{*{…}}</code> donne <code>--c</code> et <code>scale:-1</code> à body seulement, et le fond aux deux.</p></div>
+<div class="cap" data-t="8" data-step="html prend le repli"><h3>2. html prend le repli</h3><p>html n'a pas de <code>--c</code>, donc <code>var()</code> prend tout ce qui suit la première virgule : une position, <code>138q</code>, et une deuxième couche. Cette couche est le disque, de 210px de rayon.</p></div>
+<div class="cap" data-t="18" data-step="Un demi-anneau"><h3>3. Un demi-anneau</h3><p>La première couche est un anneau, transparent jusqu'à 110px et jaune jusqu'à 140px. <code>at 0</code> met son centre sur le bord gauche de la boîte : seule la moitié droite est peinte.</p></div>
+<div class="cap" data-t="28" data-step="138q vers la droite"><h3>4. 138q vers la droite</h3><p>La position décale toute la couche de 130,4px. Le bord gauche de la couche se décale aussi : il coupe l'anneau net, en haut et en bas.</p></div>
+<div class="cap" data-t="36" data-step="body : 129q, sans disque"><h3>5. body : 129q, sans disque</h3><p>body a <code>--c:129q</code>, le repli est donc ignoré, et le disque avec. Le même demi-anneau se décale de 121,9px, depuis un bord à 8px. Il couvre celui de html.</p></div>
+<div class="cap" data-t="46" data-step="body se retourne"><h3>6. body se retourne</h3><p><code>scale:-1</code> retourne body de gauche à droite et de haut en bas, autour du centre du canevas. Son demi-anneau s'ouvre maintenant à droite.</p></div>
+<div class="cap" data-t="55" data-step="Deux arcs croisés"><h3>7. Deux arcs croisés</h3><p>Les bouts plats sont à 140px l'un de l'autre. Les deux arcs se croisent en haut et en bas, sur la ligne x = 200.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="149 caractères · 100 % identique"><h3>8. Résultat : 149 caractères</h3><p>Un seul fond pour deux boîtes, et une variable qui décide aussi qui reçoit le disque.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html fills the canvas. body keeps its default margin of 8px. <code>*{*{…}}</code> sets <code>--c</code> and <code>scale:-1</code> on body only, and the background on both.</p></div>
+<div class="cap" data-t="8" data-step="html takes the fallback"><h3>2. html takes the fallback</h3><p>html has no <code>--c</code>, so <code>var()</code> uses all that follows the first comma: a position, <code>138q</code>, and a second layer. That layer is the disc, with a radius of 210px.</p></div>
+<div class="cap" data-t="18" data-step="Half a ring"><h3>3. Half a ring</h3><p>The first layer is a ring, see-through up to 110px and yellow up to 140px. <code>at 0</code> puts its center on the left edge of the box: only the right half is painted.</p></div>
+<div class="cap" data-t="28" data-step="138q to the right"><h3>4. 138q to the right</h3><p>The position moves the whole layer by 130.4px. The left edge of the layer moves too: it cuts the ring straight, at the top and at the bottom.</p></div>
+<div class="cap" data-t="36" data-step="body: 129q, no disc"><h3>5. body: 129q, no disc</h3><p>body has <code>--c:129q</code>, so the fallback is dropped, and the disc with it. The same half ring moves by 121.9px, from an edge at 8px. It covers the one of html.</p></div>
+<div class="cap" data-t="46" data-step="body turns over"><h3>6. body turns over</h3><p><code>scale:-1</code> flips body from left to right and from top to bottom, around the center of the canvas. Its half ring now opens to the right.</p></div>
+<div class="cap" data-t="55" data-step="Two crossed arcs"><h3>7. Two crossed arcs</h3><p>The flat ends are 140px apart. The two arcs cross at the top and at the bottom, on the line x = 200.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="149 characters · 100% match"><h3>8. Result: 149 characters</h3><p>One background for two boxes, and one variable that also decides who gets the disc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0917 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s), $$ = (s) => [...fig.querySelectorAll('.scene ' + s)];
+  const live = fig.querySelector('.live');
+  const disc = $('[data-s="disc"]'), html = $('[data-s="html"]'), body = $('[data-s="body"]'), turn = $('[data-s="turn"]');
+  const oh = $('[data-o="html"]'), ob = $('[data-o="body"]'), circle = $('circle[data-o="dash"]'), ring = $('[data-o="ring"]');
+  const marks = $$('[data-w]'), labels = $$('[data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replaceAll('.', ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#fae29e', DARK = '#101528', BLUE = '#33419e', CORAL = '#ff7a5c';
+  const W = { h1: [1, 8], b1: [2.6, 8], m1: [3.4, 8], r2: [12, 18], d2: [12.6, 18], i3: [21, 28], o3: [22, 28], p4: [31.4, 36], p5: [41, 46], b6: [47, 55], h7: [56, 63], b7: [56, 63], w7: [57, 63], x7: [58, 63] };
+  return (t) => {
+    const end = pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    disc.setAttribute('r', 210 * pr(t, 9, 11.4));
+    circle.style.opacity = win(t, 11.6, 18);
+    /* the centers, measured in Chrome: 138q = 130.39px, 8px + 129q = 129.89px */
+    const xh = 130.39 * pr(t, 29, 31) - 0.39 * end, xb = 8 + 121.89 * pr(t, 38.4, 40.6) + 0.11 * end; /* end: the edges of the target, 130 and 270 */
+    html.setAttribute('transform', `translate(${xh} 150)`);
+    body.setAttribute('transform', `translate(${xb} 150)`);
+    html.style.opacity = pr(t, 19, 20.2); body.style.opacity = pr(t, 36.8, 37.8);
+    html.style.fill = mix(teach, BLUE, INK); body.style.fill = mix(teach, CORAL, INK);
+    ring.setAttribute('transform', `translate(${xh} 150)`);
+    ring.style.opacity = win(t, 20.4, 36);
+    /* left-right, then up-down, around (200,150) */
+    const fx = 1 - 2 * pr(t, 47.4, 49.8), fy = 1 - 2 * pr(t, 50.4, 52.8);
+    turn.setAttribute('transform', `translate(200 150) scale(${fx} ${fy}) translate(-200 -150)`);
+    oh.style.stroke = mix(teach, BLUE, DARK); ob.style.stroke = mix(teach, CORAL, DARK);
+    oh.style.opacity = win(t, 0.4, 8); ob.style.opacity = Math.max(win(t, 2, 8), win(t, 36.6, 55));
+    marks.forEach((m) => { m.style.opacity = win(t, ...W[m.dataset.w]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 8 = 384px · 300 − 2 × 8 = 284px'
+      : t < 18 ? '70vh = 210px'
+      : t < 28 ? '35vw = 140px · 140 − 110 = 30px'
+      : t < 36 ? n('138q = 130.4px')
+      : t < 46 ? n('129q = 121.9px · 8 + 121.9 = 129.9px')
+      : t < 55 ? n('400 − 129.9 = 270.1px')
+      : t < 63 ? '270 − 130 = 140px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
