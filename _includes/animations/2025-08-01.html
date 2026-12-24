@@ -1,0 +1,112 @@
+<figure class="anim t0801" data-duration="66" data-scene="t0801" data-wide="-60 -125 520 440" data-off-label="80 -121" style="--bg:#b6ebe7">
+<style>
+.t0801 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:dashed;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t0801 .scene [data-g]{position:absolute;width:0;border-left:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0801 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0801 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0801 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond turquoise pâle, trois rectangles violet sombre : un large en haut à gauche, un étroit et haut au centre, un large en bas à droite{% else %}On a pale turquoise background, three dark purple rectangles: a wide one at the top left, a tall narrow one in the center, a wide one at the bottom right{% endif %}"><div class="scene">
+<div data-b="fill"></div><div data-b="html"></div><div data-b="body"></div>
+<div data-g style="left:182px;top:8px;height:284px"></div><div data-g style="left:218px;top:8px;height:284px"></div>
+<span class="zlab" data-l="m1" style="--x:200px;--y:60px">{% if include.lang == "fr" %}30&nbsp;% × 400 = 120px{% else %}30% × 400 = 120px{% endif %}</span>
+<span class="zlab" data-l="n1" style="--x:50px;--y:150px">100px</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 200 × 60px{% else %}html: 200 × 60px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:282px;--y:252px">87q 108q</span>
+<span class="zlab" data-l="b2" style="--x:118px;--y:48px">-87q -108q</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="r3" style="--x:218px;--y:150px">{% if include.lang == "fr" %}82&nbsp;% × 200 = 164px{% else %}82% × 200 = 164px{% endif %}</span>
+<span class="zlab" data-l="t3" style="--x:228px;--y:96px">{% if include.lang == "fr" %}body&nbsp;: 36 × 108px{% else %}body: 36 × 108px{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:118px;--y:90px">body</span>
+<span class="zlab" data-l="c4" style="--x:262px;--y:150px">87q 108q</span>
+<span class="zlab" data-l="d4" style="--x:104px;--y:-54px">-87q -108q</span>
+<span class="zlab" data-l="b5" style="--x:118px;--y:90px">body</span>
+<span class="zlab" data-l="f5" style="--x:92px;--y:212px">{% if include.lang == "fr" %}fond → canevas{% else %}whole canvas{% endif %}</span>
+<span class="zlab" data-l="x6" style="--x:150px;--y:245px">x = {% if include.lang == "fr" %}182,2{% else %}182.2{% endif %}</span>
+<span class="zlab" data-l="y6" style="--x:254px;--y:87px">18px</span>
+<span class="zlab" data-l="z6" style="--x:254px;--y:213px">18px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#d9480f"></i>{% if include.lang == "fr" %}html et ses ombres{% else %}html and its shadows{% endif %}</span><span><i style="--c:#2563eb"></i>{% if include.lang == "fr" %}body et ses ombres{% else %}body and its shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:30%100</span>;<span data-on="2 4 6">box-shadow:87q 108q,-87q -108q</span>;<span data-on="2 4" data-tone="2">color:3A335A</span>;*{<span data-on="5">background:#B6EBE7</span>;<span data-on="3">margin:-63%82%78 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte au centre"><h3>1. Une boîte au centre</h3><p>Les marges de html laissent une boîte de 200 × 60px au milieu du canevas. Elle n'a pas de fond. On ne la verra jamais.</p></div>
+<div class="cap" data-t="9" data-step="Deux ombres opposées"><h3>2. Deux ombres opposées</h3><p>Une ombre part en bas à droite, l'autre en haut à gauche, à la même distance. Elles prennent la couleur du texte. Les deux longs rectangles sont là.</p></div>
+<div class="cap" data-t="19" data-step="body, étroit et haut"><h3>3. body, étroit et haut</h3><p>La marge droite réduit body à 36px de large. Celle du haut, négative, fait monter son bord du haut de 126px. Celle du bas l'arrête à 78px du bas de html.</p></div>
+<div class="cap" data-t="32" data-step="Les mêmes ombres sur body"><h3>4. Les mêmes ombres sur body</h3><p>La première ombre de body tombe au centre. C'est le rectangle étroit. La seconde s'arrête juste au-dessus du canevas&nbsp;: on ne la voit pas.</p></div>
+<div class="cap" data-t="42" data-step="Le fond quitte body"><h3>5. Le fond quitte body</h3><p>html n'a pas de fond. Celui de body va donc à tout le canevas, et body reste transparent. Le rectangle du haut n'est pas coupé là où il croise body.</p></div>
+<div class="cap" data-t="52" data-step="Des bords communs"><h3>6. Des bords communs</h3><p>html et body commencent tous les deux à x = 100. La même ombre les amène donc tous les deux à x = 182,2. Il reste 18px entre les rectangles.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="106 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 106 caractères</h3><p>Deux boîtes invisibles, deux ombres chacune&nbsp;: trois dans le canevas, une dehors.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box in the center"><h3>1. A box in the center</h3><p>The margins of html leave a box of 200 × 60px in the middle of the canvas. It has no background. It will never show.</p></div>
+<div class="cap" data-t="9" data-step="Two opposite shadows"><h3>2. Two opposite shadows</h3><p>One shadow goes to the bottom right, the other to the top left, at the same distance. They take the color of the text. The two long rectangles are there.</p></div>
+<div class="cap" data-t="19" data-step="body, narrow and tall"><h3>3. body, narrow and tall</h3><p>The right margin makes body 36px wide. The top one is negative and moves its top up by 126px. The bottom one stops it 78px above the bottom of html.</p></div>
+<div class="cap" data-t="32" data-step="The same shadows on body"><h3>4. The same shadows on body</h3><p>The first shadow of body lands in the center. It is the narrow rectangle. The second one stops just above the canvas: it does not show.</p></div>
+<div class="cap" data-t="42" data-step="The background leaves body"><h3>5. The background leaves body</h3><p>html has no background. The one of body goes to the whole canvas instead, and body stays see-through. The top rectangle is not cut where it crosses body.</p></div>
+<div class="cap" data-t="52" data-step="Shared edges"><h3>6. Shared edges</h3><p>html and body both start at x = 100. So the same shadow brings both to x = 182.2. That leaves 18px between the rectangles.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="106 characters · 100% match"><h3>7. Result: 106 characters</h3><p>Two invisible boxes, two shadows each: three on the canvas, one outside.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0801 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const guides = $$('.scene [data-g]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const clear = (col, a) => `color-mix(in srgb, ${col} ${(a * 100).toFixed(1)}%, transparent)`;
+  const INK = '#3a335a', ORANGE = '#d9480f', BLUE = '#2563eb';
+  /* boxes [left, top, right, bottom], measured in Chrome with the margins added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [100, 120, 300, 180]],
+    body: [[100, 120, 300, 180], [100, 120, 136, 180], [100, -6, 136, 180], [100, -6, 136, 102]],
+    fill: [[100, -6, 136, 102], [0, 0, 400, 300]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, i) => { x += (list[i + 1][j] - list[i][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* the real offsets are 82.2 and 102.05px; drawn at 82 and 102px, the edges of the target */
+  const cast = (e, k, col) => { e.style.boxShadow = k > 0 ? `${82 * k}px ${102 * k}px ${col},${-82 * k}px ${-102 * k}px ${col}` : 'none'; };
+  const W = { m1: [3, 9], n1: [3.4, 9], s1: [3.8, 9], a2: [13, 19], b2: [13, 19], h2: [10, 19], r3: [23, 26], t3: [29.2, 32], b4: [32.6, 42], c4: [36, 42], d4: [36, 42], b5: [42.6, 52], f5: [46, 52], x6: [54, 61], y6: [55.4, 61], z6: [55.4, 61] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const line = 1 - pr(t, 61.4, 62.6), { html, body, fill } = E;
+    const hc = mix(teach, ORANGE, INK), bc = mix(teach, BLUE, INK);
+    put(html, at(S.html, [pr(t, 0.8, 2.8)]));
+    put(body, at(S.body, [pr(t, 21, 23), pr(t, 26, 27.6), pr(t, 27.8, 29.2)]));
+    put(fill, at(S.fill, [pr(t, 43.6, 46)]));
+    cast(html, pr(t, 10.6, 13), hc); cast(body, pr(t, 33.6, 36), bc);
+    html.style.outlineColor = clear(hc, line);
+    html.style.backgroundColor = clear(hc, 0.18 * teach);
+    const seen = pr(t, 19.6, 20.6);
+    body.style.opacity = seen;
+    body.style.outlineColor = clear(bc, line);
+    body.style.backgroundColor = clear(bc, 0.22 * teach * (1 - pr(t, 43.2, 43.8)));
+    const f = Math.min(pr(t, 43.2, 43.8), 1 - pr(t, 48.6, 50.4));
+    fill.style.opacity = f;
+    fill.style.outlineColor = bc;
+    fill.style.backgroundColor = clear(bc, 0.22 * teach);
+    guides.forEach((g) => { g.style.opacity = win(t, 53, 61); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 100 = 200px · 300 − 2 × 120 = 60px'
+      : t < 19 ? n('87q = 82.2px · 108q = 102.05px')
+      : t < 32 ? '200 − 164 = 36px · 60 + 126 − 78 = 108px'
+      : t < 42 ? n('-6 + 102.05 = 96.05 · 102 − 102.05 = -0.05')
+      : t < 52 ? 'html' + c + (fr ? 'pas de fond' : 'no background') + ' · body → ' + (fr ? 'canevas' : 'canvas')
+      : t < 61 ? n('100 + 82.2 = 182.2 · 96 − 78 = 18px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
