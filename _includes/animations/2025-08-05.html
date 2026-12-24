@@ -1,0 +1,106 @@
+<figure class="anim t0805" data-duration="67" data-scene="t0805" data-wide="-180 -55 760 595" data-off-label="-172 -47" style="--bg:#423f36">
+<style>
+.t0805 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0805 .scene [data-b]::after{content:"";position:absolute;inset:0;border-radius:inherit;border:calc(2px * var(--k, 1)) dashed #fff;opacity:var(--t0805-line, 0)}
+.t0805 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #ffd9a0;opacity:0}
+.t0805 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0805 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0805[data-view="canvas"] .scene [data-l="c2"],.t0805[data-view="canvas"] .scene [data-d="c"]{display:none}
+@media (max-width:700px){.t0805 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-brun foncé, une bande jaune vif avec un verre rouge à gauche, un verre bleu à droite, et une bosse foncée au milieu, comme des lunettes 3D{% else %}On a dark gray-brown background, a bright yellow band with a red lens on the left, a blue lens on the right, and a dark bump in the middle, like 3D glasses{% endif %}"><div class="scene">
+<div data-b="yellow"></div><div data-b="blue"></div><div data-b="red"></div><div data-b="html"></div><div data-b="body"></div>
+<div data-d="c" style="left:-109px;top:12px;width:124.44px;height:30px"></div><div data-d="s" style="left:69px;top:203.58px;width:262px;height:261.42px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:42px">html · 618 × 60px</span>
+<span class="zlab" data-l="c2" style="--x:-47px;--y:98px">{% if include.lang == "fr" %}124,44 × 30px{% else %}124.44 × 30px{% endif %}</span>
+<span class="zlab" data-l="r3" style="--x:50px;--y:150px">-4in 6lh</span>
+<span class="zlab" data-l="b3" style="--x:350px;--y:150px">4in 6lh</span>
+<span class="zlab" data-l="y4" style="--x:200px;--y:222px">658 × 100px</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:334px">{% if include.lang == "fr" %}body · 262 × 261,42px{% else %}body · 262 × 261.42px{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:334px">{% if include.lang == "fr" %}coins&nbsp;: 20,16 × 24px{% else %}corners: 20.16 × 24px{% endif %}</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:334px">body · 45°</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9e78"></i>html</span><span><i style="--c:#d94e4e"></i>{% if include.lang == "fr" %}ombre rouge{% else %}red shadow{% endif %}</span><span><i style="--c:#3e5aa9"></i>{% if include.lang == "fr" %}ombre bleue{% else %}blue shadow{% endif %}</span><span><i style="--c:#feff58"></i>{% if include.lang == "fr" %}ombre jaune{% else %}yellow shadow{% endif %}</span><span><i style="--c:#a678e8"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1" data-tone="2">.</span>&lt;style>*{<span data-on="2 6">border-radius:14em/3lh</span>;<span data-on="7" data-tone="2">background:#423F36</span>}&amp;{<span data-on="1">margin:12-109 228</span>;box-shadow:<span data-on="3">-4in 6lh#D94E4E</span>,<span data-on="3">4in 6lh#3E5AA9</span>,<span data-on="4">0 6lh 0 5vw#FEFF58</span>;*{<span data-on="5">margin:31%178-393</span>;<span data-on="7">rotate:45deg</span>;<span data-on="6" data-tone="2">font:9%a</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bande plus large que le canevas"><h3>1. Une bande plus large que le canevas</h3><p>Les marges de html lui laissent 60px de haut. Les -109px le font dépasser de chaque côté. Il a la couleur du canevas&nbsp;: il ne se voit pas. Sans le point du début, il fait 251,58px de haut.</p></div>
+<div class="cap" data-t="10" data-step="Des bouts en demi-ellipse"><h3>2. Des bouts en demi-ellipse</h3><p><code>14em/3lh</code> fait 224px sur 54px. Deux fois 54px, c'est trop pour 60px de haut. Tout est réduit, et chaque bout devient une demi-ellipse.</p></div>
+<div class="cap" data-t="20" data-step="Deux ombres pour les verres"><h3>3. Deux ombres pour les verres</h3><p>Les deux ombres descendent de 108px. L'une va 384px plus à gauche, l'autre 384px plus à droite. Chacune ne montre qu'un bout dans le canevas.</p></div>
+<div class="cap" data-t="30" data-step="Une ombre jaune derrière"><h3>4. Une ombre jaune derrière</h3><p>La troisième ombre descend aussi de 108px, et <code>5vw</code> l'agrandit de 20px de chaque côté. Elle est la dernière de la liste, donc sous les deux autres.</p></div>
+<div class="cap" data-t="39" data-step="body, sous la bande"><h3>5. body, sous la bande</h3><p>body est presque carré. Il commence juste sous la bande. Ici, il a encore la police de html, donc de grands coins très plats.</p></div>
+<div class="cap" data-t="48" data-step="Une police minuscule"><h3>6. Une police minuscule</h3><p>Le rayon est écrit en <code>em</code> et en <code>lh</code>&nbsp;: il suit la police. Avec <code>font:9%a</code>, les coins de body deviennent petits et presque ronds.</p></div>
+<div class="cap" data-t="55" data-step="Un huitième de tour"><h3>7. Un huitième de tour</h3><p>body tourne autour de son centre. Un de ses coins monte dans la bande jaune et la cache. Le reste est sur le canevas, de la même couleur.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="174 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 174 caractères</h3><p>Trois ombres de html font la monture et les verres. Un coin de body fait la place du nez.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A bar wider than the canvas"><h3>1. A bar wider than the canvas</h3><p>The margins of html leave it 60px high. The -109px make it stick out on each side. It has the color of the canvas, so it does not show. Without the period at the start, it is 251.58px high.</p></div>
+<div class="cap" data-t="10" data-step="Half-ellipse ends"><h3>2. Half-ellipse ends</h3><p><code>14em/3lh</code> is 224px by 54px. Twice 54px is too much for a height of 60px. Everything is scaled down, and each end becomes half an ellipse.</p></div>
+<div class="cap" data-t="20" data-step="Two shadows for the lenses"><h3>3. Two shadows for the lenses</h3><p>Both shadows go down by 108px. One goes 384px to the left, the other 384px to the right. Each one shows only one end in the canvas.</p></div>
+<div class="cap" data-t="30" data-step="A yellow shadow behind"><h3>4. A yellow shadow behind</h3><p>The third shadow goes down by 108px too, and <code>5vw</code> makes it 20px bigger on each side. It is the last of the list, so it is under the two others.</p></div>
+<div class="cap" data-t="39" data-step="body, below the band"><h3>5. body, below the band</h3><p>body is almost a square. It starts just below the band. Here, it still has the font of html, so its corners are large and very flat.</p></div>
+<div class="cap" data-t="48" data-step="A tiny font"><h3>6. A tiny font</h3><p>The radius is written in <code>em</code> and <code>lh</code>, so it follows the font. With <code>font:9%a</code>, the corners of body become small and almost round.</p></div>
+<div class="cap" data-t="55" data-step="An eighth of a turn"><h3>7. An eighth of a turn</h3><p>body turns around its center. One of its corners goes up into the yellow band and hides it. The rest is on the canvas, in the same color.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="174 characters · 100% match"><h3>8. Result: 174 characters</h3><p>Three shadows of html make the frame and the lenses. One corner of body makes room for the nose.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0805 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), labels = $$('.scene [data-l]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const BG = '#423f36';
+  /* boxes measured in Chrome [left, top, right, bottom] */
+  const HTML = [-109, 12, 509, 72], BODY = [69, 203.578, 331, 465];
+  const put = (e, b, dx, dy, s, rx, ry, turn) => {
+    e.style.transform = `translate(${b[0] + dx - s}px,${b[1] + dy - s}px)` + (turn ? ` rotate(${turn}deg)` : '');
+    e.style.width = b[2] - b[0] + 2 * s + 'px'; e.style.height = b[3] - b[1] + 2 * s + 'px';
+    e.style.borderRadius = `${rx}px / ${ry}px`;
+  };
+  const W = { h1: [5.4, 10], c2: [13.8, 20], r3: [24.4, 30], b3: [27.4, 30], y4: [35, 39], p5: [41, 48], p6: [51, 55], p7: [58.4, 62] };
+  return (t) => {
+    const end = 1 - pr(t, 62.4, 63.8), teach = fig.dataset.teach === '1' ? end : 0;
+    const a = pr(t, 1, 2.8), b = pr(t, 3.2, 5), c = pr(t, 11.4, 13.4);
+    put(E.html, [HTML[0] * b, HTML[1] * a, 400 + 109 * b, 300 - 228 * a], 0, 0, 0, 124.44 * c, 30 * c);
+    const r = pr(t, 21.4, 24), l = pr(t, 24.6, 27.2), y = pr(t, 31, 33), g = pr(t, 33.4, 34.8);
+    put(E.red, HTML, -384 * r, 108 * r, 0, 124.44, 30);
+    put(E.blue, HTML, 384 * l, 108 * l, 0, 124.44, 30);
+    put(E.yellow, HTML, 0, 108 * y, 20 * g, 124.44 + 20 * g, 30 + 20 * g);
+    const f = pr(t, 49, 51), w = pr(t, 56, 58.4);
+    put(E.body, BODY, 0, 0, 0, lerp(131, 20.16, f), lerp(31.58, 24, f), 45 * w);
+    const on = (x) => (t >= x ? 1 : 0);
+    const show = (e, color, o, line) => { e.style.backgroundColor = color; e.style.opacity = o; e.style.setProperty('--t0805-line', line); };
+    show(E.html, mix(teach, '#1f9e78', BG), pr(t, 0.2, 0.8), end);
+    show(E.red, '#d94e4e', on(21.4), win(t, 21.4, 30));
+    show(E.blue, '#3e5aa9', on(24.6), win(t, 24.6, 30));
+    show(E.yellow, '#feff58', on(31), win(t, 31, 39));
+    show(E.body, mix(teach, '#a678e8', BG), pr(t, 39.4, 40.2), end);
+    D.c.style.opacity = win(t, 13.4, 20);
+    D.s.style.opacity = win(t, 56, 62);
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 10 ? '300 − 12 − 228 = 60 · 400 + 2 × 109 = 618'
+      : t < 20 ? n('30 / 54 × 224 = 124.44px')
+      : t < 30 ? '4 × 96 = 384px · 6 × 18 = 108px'
+      : t < 39 ? '618 + 2 × 20 = 658 · 60 + 2 × 20 = 100'
+      : t < 48 ? n('618 − 2 × 178 = 262 · 60 − 191.58 + 393 = 261.42')
+      : t < 55 ? n('14 × 1.44 = 20.16px · 3 × 8 = 24px')
+      : t < 62 ? '360° / 8 = 45°'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
