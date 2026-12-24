@@ -1,0 +1,118 @@
+<figure class="anim t0515" data-duration="62" data-scene="t0515" data-wide="-110 -76 620 530" data-off-label="-104 -70" style="--bg:#fff">
+<style>
+.t0515 .scene [data-b]{box-sizing:border-box;opacity:0}
+.t0515 .scene [data-d]{box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #14142a;opacity:0;z-index:20}
+.t0515 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0515 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0515 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune, une croix bleu marine : une barre verticale et deux rectangles horizontaux, avec des bandes rouge corail{% else %}On a yellow background, a navy cross: a vertical bar and two horizontal rectangles, with coral red strips{% endif %}"><div class="scene">
+<div data-b="hy"></div><div data-b="hf"></div><div data-b="hn"></div><div data-b="hs"></div>
+<div data-b="bf"></div><div data-b="bn"></div><div data-b="bs"></div>
+<div data-b="hi"></div><div data-b="bi"></div>
+<div data-b="yl"></div><div data-b="yr"></div>
+<div data-d="html"></div><div data-d="body"></div><div data-d="near"></div><div data-d="far"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:106px">html 220 × 40px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:96px">{% if include.lang == "fr" %}11q = 10,39px{% else %}11q = 10.39px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:230px">0 0 0 12em = 192px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:342px">12em = 192px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:420px">15lh = 270px</span>
+<span class="zlab" data-l="a4" style="--x:318px;--y:56px">body 40 × 130px</span>
+<span class="zlab" data-l="b4" style="--x:318px;--y:88px">5pc = 80px</span>
+<span class="zlab" data-l="a5" style="--x:92px;--y:196px">{% if include.lang == "fr" %}12em = 9,6px{% else %}12em = 9.6px{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:290px;--y:240px">15lh</span>
+<span class="zlab" data-l="a6" style="--x:112px;--y:92px">{% if include.lang == "fr" %}9,6px{% else %}9.6px{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:288px;--y:92px">{% if include.lang == "fr" %}9,6px{% else %}9.6px{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:112px;--y:76px">0 12em</span>
+<span class="zlab" data-l="b7" style="--x:290px;--y:240px">0 15lh</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9e89"></i>{% if include.lang == "fr" %}html, bleu marine{% else %}html, navy{% endif %}</span><span><i style="--c:#a6e3cf"></i>{% if include.lang == "fr" %}html, rouge{% else %}html, red{% endif %}</span><span><i style="--c:#7a4fd3"></i>{% if include.lang == "fr" %}body, bleu marine{% else %}body, navy{% endif %}</span><span><i style="--c:#cdb4ff"></i>{% if include.lang == "fr" %}body, rouge{% else %}body, red{% endif %}</span><span><i style="--c:#ff9ccf"></i>{% if include.lang == "fr" %}body, jaune{% else %}body, yellow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">color:D95F5B</span>;<span data-on="1">margin:130 90</span>;box-shadow:<span data-on="1 4">inset 0 5pc#243D83</span>,<span data-on="3 5 7">0 12em</span>,<span data-on="3 5 7" data-tone="2">0 15lh#243D83</span>,<span data-on="2 4">0-11q</span>,<span data-on="2 6">0 0 0 12em#F4DA64</span>;*{<span data-on="4">margin:-90 90 0</span>;<span data-on="5 6">font:5%a</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, rempli par une ombre"><h3>1. html, rempli par une ombre</h3><p>Les marges laissent à html 220 × 40px. L'ombre <code>inset</code> entre par le haut, sur <code>5pc</code> = 80px. C'est plus que les 40px de html : elle le remplit.</p></div>
+<div class="cap" data-t="8" data-step="Une bande rouge, un fond jaune"><h3>2. Une bande rouge, un fond jaune</h3><p><code>0-11q</code> monte de 10,39px. Sans couleur écrite, cette ombre prend celle du texte, <code>D95F5B</code>. La dernière ombre grandit de 192px de chaque côté : elle couvre tout le canevas.</p></div>
+<div class="cap" data-t="17" data-step="Deux ombres hors du canevas"><h3>3. Deux ombres hors du canevas</h3><p>Sur html, <code>12em</code> fait 192px et <code>15lh</code> fait 270px dans mon Chrome. Ces deux ombres commencent sous y = 300 : on ne les voit jamais.</p></div>
+<div class="cap" data-t="26" data-step="body, sans fond"><h3>4. body, sans fond</h3><p>body monte de 90px et fait 40 × 130px. L'ombre <code>inset</code> ne remplit que ses 80px du haut. Dans les 50px du bas, on voit html à travers. <code>0-11q</code> pose une bande rouge en haut.</p></div>
+<div class="cap" data-t="36" data-step="Une police 20 fois plus petite"><h3>5. Une police 20 fois plus petite</h3><p><code>5%</code> de 16px font 0,8px : <code>12em</code> passe de 192px à 9,6px. <code>lh</code> rétrécit aussi. Sur la cible, la barre bleue s'arrête à y = 260, soit 90px sous body.</p></div>
+<div class="cap" data-t="46" data-step="Le jaune coupe la barre"><h3>6. Le jaune coupe la barre</h3><p>L'ombre jaune de body ne grandit que de 9,6px. body est peint après html : cet anneau jaune passe sur la barre de html, et ouvre un espace de chaque côté.</p></div>
+<div class="cap" data-t="53" data-step="La première ombre passe devant"><h3>7. La première ombre passe devant</h3><p>Dans une liste, la première ombre est au-dessus. La rouge couvre donc le haut de la bleue, sur 9,6px. Le jaune, écrit en dernier, reste sous les deux.</p></div>
+<div class="cap" data-t="59" data-step="Résultat" data-live="137 caractères · 100 % identique"><h3>8. Résultat : 137 caractères</h3><p>Une seule liste de cinq ombres, sur deux boîtes, avec deux tailles de police.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, filled by a shadow"><h3>1. html, filled by a shadow</h3><p>The margins leave 220 × 40px to html. The <code>inset</code> shadow comes in from the top, over <code>5pc</code> = 80px. That is more than the 40px of html: it fills it.</p></div>
+<div class="cap" data-t="8" data-step="A red strip, a yellow ground"><h3>2. A red strip, a yellow ground</h3><p><code>0-11q</code> goes up by 10.39px. With no color written, this shadow takes the text color, <code>D95F5B</code>. The last shadow grows by 192px on each side: it covers the whole canvas.</p></div>
+<div class="cap" data-t="17" data-step="Two shadows off the canvas"><h3>3. Two shadows off the canvas</h3><p>On html, <code>12em</code> is 192px and <code>15lh</code> is 270px in my Chrome. These two shadows start below y = 300: they never show.</p></div>
+<div class="cap" data-t="26" data-step="body, with no background"><h3>4. body, with no background</h3><p>body goes up by 90px and is 40 × 130px. The <code>inset</code> shadow only fills its top 80px. In the bottom 50px, html shows through. <code>0-11q</code> puts a red strip on top.</p></div>
+<div class="cap" data-t="36" data-step="A font 20 times smaller"><h3>5. A font 20 times smaller</h3><p><code>5%</code> of 16px is 0.8px: <code>12em</code> goes from 192px to 9.6px. <code>lh</code> shrinks too. On the target, the navy bar stops at y = 260, which is 90px below body.</p></div>
+<div class="cap" data-t="46" data-step="Yellow cuts the bar"><h3>6. Yellow cuts the bar</h3><p>The yellow shadow of body only grows by 9.6px. body is painted after html: this yellow ring goes over the bar of html, and opens a gap on each side.</p></div>
+<div class="cap" data-t="53" data-step="The first shadow is on top"><h3>7. The first shadow is on top</h3><p>In a list, the first shadow is above the others. So the red one covers the top of the navy one, over 9.6px. The yellow one, written last, stays under both.</p></div>
+<div class="cap" data-t="59" data-step="Result" data-live="137 characters · 100% match"><h3>8. Result: 137 characters</h3><p>One list of five shadows, on two boxes, with two font sizes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0515 = (fig) => {
+  const all = (s, k) => Object.fromEntries([...fig.querySelectorAll(s)].map((e) => [e.dataset[k], e]));
+  const live = fig.querySelector('.live');
+  const B = all('.scene [data-b]', 'b'), D = all('.scene [data-d]', 'd'), L = all('.scene [data-l]', 'l');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (v, n) => { const s = v.toFixed(n); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#243d83', RED = '#d95f5b', YEL = '#f4da64';
+  const TC = { hy: [YEL, YEL], hf: ['#1f9e89', NAVY], hn: ['#a6e3cf', RED], hs: ['#a6e3cf', RED], hi: ['#1f9e89', NAVY], bf: ['#7a4fd3', NAVY], bn: ['#cdb4ff', RED], bs: ['#cdb4ff', RED], bi: ['#7a4fd3', NAVY], yl: ['#ff9ccf', YEL], yr: ['#ff9ccf', YEL] };
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = Math.max(0, w) + 'px'; e.style.height = Math.max(0, h) + 'px'; };
+  /* html 90,130 220×40 and body 180,40 40×130, measured in Chrome; 11q = 10.39px; 15lh of body: 90px, the edge of the target */
+  const Q = 10.394;
+  const W = { a1: [1.4, 8], a2: [10.4, 17], b2: [14, 17], a3: [19.8, 26], b3: [22, 26], a4: [28.6, 36], b4: [31, 36], a5: [41, 46], b5: [41, 46], a6: [48.4, 53], b6: [48.4, 53], a7: [54, 59], b7: [54, 59] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 59.2, 60.4) : 0;
+    for (const k in TC) B[k].style.background = mix(teach, ...TC[k]);
+    const on = (k, a) => { B[k].style.opacity = pr(t, a, a + 0.5); };
+    /* html */
+    const inset = 80 * pr(t, 3, 5.4);
+    put(B.hi, 90, 130, 220, Math.min(40, inset)); on('hi', 2.6);
+    const up = Q * pr(t, 9, 10.4);
+    put(B.hs, 90, 130 - up, 220, up + 4); on('hs', 8.6);
+    const s = 192 * pr(t, 11.6, 14);
+    put(B.hy, 90 - s, 130 - s, 220 + 2 * s, 40 + 2 * s); on('hy', 11.2);
+    put(B.hn, 90, 130 + 192 * pr(t, 18, 19.8), 220, 40); on('hn', 17.4);
+    put(B.hf, 90, 130 + 270 * pr(t, 20, 22), 220, 40); on('hf', 19.6);
+    /* body: its shadows are cut where its own box is, and slip a little under their neighbours (no seam) */
+    const h = 80 * pr(t, 29, 31);
+    put(B.bi, 180, 40, 40, h); on('bi', 28.6);
+    const u2 = Q * pr(t, 32.4, 33.8);
+    put(B.bs, 180, 40 - u2, 40, u2 + 4); on('bs', 32);
+    const f = pr(t, 38, 40.8), near = 192 + (9.6 - 192) * f, far = 270 + (90 - 270) * f;
+    const under = (o) => [Math.max(160, 40 + o), 170 + o];
+    let [a, b] = under(near); put(B.bn, 180, a, 40, b - a); on('bn', 36.6);
+    [a, b] = under(far); put(B.bf, 180, a, 40, b - a); on('bf', 36.6);
+    const g = 9.6 * pr(t, 47, 48.4);
+    put(B.yl, 180 - g, 40 - g, g, 130 + 2 * g); put(B.yr, 220, 40 - g, g, 130 + 2 * g); on('yl', 46.8); on('yr', 46.8);
+    /* outlines */
+    put(D.html, 90, 130, 220, 40); D.html.style.opacity = win(t, 0.3, 8);
+    put(D.body, 180, 40, 40, 130); D.body.style.opacity = win(t, 27, 53);
+    put(D.near, 180, 49.6, 40, 130); D.near.style.opacity = win(t, 54, 59);
+    put(D.far, 180, 130, 40, 130); D.far.style.opacity = win(t, 54, 59);
+    for (const k in L) L[k].style.opacity = win(t, ...W[k]);
+    live.textContent = t < 8 ? '400 − 2 × 90 = 220px · 300 − 2 × 130 = 40px'
+      : t < 17 ? `11q${c}${num(up, 2)}px · 12em${c}${Math.round(s)}px`
+      : t < 26 ? '130 + 192 = 322 · 130 + 270 = 400'
+      : t < 36 ? '220 − 2 × 90 = 40px · 40 + 90 = 130px'
+      : t < 46 ? `12em${c}${num(near, 1)}px` + (f >= 1 ? ` · 15lh${c}90px (${fr ? 'bord de la cible' : 'target edge'})` : '')
+      : t < 53 ? `12em${c}12 × ${num(0.8, 1)} = ${num(9.6, 1)}px`
+      : t < 59 ? (fr ? 'rouge, puis bleu marine, puis jaune' : 'red, then navy, then yellow')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
