@@ -1,0 +1,100 @@
+<figure class="anim t0905" data-duration="60" data-scene="t0905" data-wide="-50 -25 500 555" data-off-label="-46 -21" style="--bg:#ca8e75">
+<style>
+.t0905 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0905 .scene svg rect{stroke:#101528;stroke-width:calc(1.5px * var(--k, 1))}
+.t0905 .scene svg [data-r="c"]{stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0905 .scene svg circle{fill:#fff;stroke:#101528;stroke-width:1.5px}
+.t0905 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0905 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0905 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond brun clair, un rectangle jaune penché, traversé par une large bande bleu foncé penchée dans l'autre sens, avec un petit rectangle jaune au milieu{% else %}On a light brown background, a tilted yellow rectangle crossed by a wide dark blue band that leans the other way, with a small yellow rectangle in the middle{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect data-r="a"/><rect data-r="b"/><rect data-r="c"/><circle r="3.5"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:400px">{% if include.lang == "fr" %}deuxième p{% else %}second p{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:518px">{% if include.lang == "fr" %}troisième p, plus bas{% else %}third p, further down{% endif %}</span>
+<span class="zlab" data-l="gap" style="--x:200px;--y:275px">50px</span>
+<span class="zlab" data-l="pile" style="--x:200px;--y:150px">220 × 200px</span>
+<span class="zlab" data-l="r15" style="--x:200px;--y:120px">15°</span>
+<span class="zlab" data-l="rm" style="--x:200px;--y:180px">−15°</span>
+<span class="zlab" data-l="r1" style="--x:262px;--y:250px">15°</span>
+<span class="zlab" data-l="s2" style="--x:100px;--y:180px">341 × 120px</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:205px">{% if include.lang == "fr" %}79,2 × 60px{% else %}79.2 × 60px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:190px;--y:75px">p · #feff58</span>
+<span class="zlab" data-l="c2" style="--x:312px;--y:110px">[b] · #414b81</span>
+<span class="zlab" data-l="c0" style="--x:322px;--y:24px">html · #ca8e75</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff9ec4"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#3fc1e8"></i>{% if include.lang == "fr" %}deuxième p{% else %}second p{% endif %}</span><span><i style="--c:#7ee081"></i>{% if include.lang == "fr" %}troisième p{% else %}third p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;p b>&lt;p></span>&lt;style>*{background:<span data-on="7">var(--b,#ca8e75)</span>}p{<span data-on="7">--b:#feff58</span>;<span data-on="1">height:200</span>;<span data-on="1">margin:50 82</span><span data-on="2">-250</span>;<span data-on="3">rotate:15deg</span>}<span data-on="4 5">[b]</span>{<span data-on="7">--b:#414b81</span>;<span data-on="5">scale:1.55.6</span>;<span data-on="4">rotate:-15deg</span>;<span data-on="6">+p{scale:.36.3</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois paragraphes"><h3>1. Trois paragraphes</h3><p>Les trois p sont vides. Chacun fait 220 × 200px. Sans la marge de -250px, ils se suivent de haut en bas, avec 50px entre deux. Le troisième commence à y = 550.</p></div>
+<div class="cap" data-t="8" data-step="Au même endroit"><h3>2. Au même endroit</h3><p>La marge du bas de -250px et celle du haut de 50px se combinent&nbsp;: -200px. Chaque p remonte de toute la hauteur du précédent. Je dessine le troisième en pointillés, car il est par-dessus les deux autres.</p></div>
+<div class="cap" data-t="17" data-step="Pencher de 15°"><h3>3. Pencher de 15°</h3><p><code>rotate:15deg</code> est dans la règle p. Les trois boîtes tournent autour de leur centre, qui est aussi celui du canevas.</p></div>
+<div class="cap" data-t="23" data-step="Le deuxième change de sens"><h3>4. Le deuxième change de sens</h3><p><code>[b]</code> vise le deuxième p. Cette règle l'emporte sur la règle p, et la boîte penche de 15° dans l'autre sens.</p></div>
+<div class="cap" data-t="30" data-step="Étirer le deuxième"><h3>5. Étirer le deuxième</h3><p><code>1.55.6</code> se lit 1,55 et 0,6. La boîte s'étire dans sa largeur et se resserre dans sa hauteur, le long de ses propres côtés. Elle reste donc un rectangle.</p></div>
+<div class="cap" data-t="38" data-step="Réduire le troisième"><h3>6. Réduire le troisième</h3><p><code>+p</code> vise le p qui suit <code>[b]</code>. Il garde les 15° de la règle p. Seule sa taille change.</p></div>
+<div class="cap" data-t="46" data-step="Une couleur par variable"><h3>7. Une couleur par variable</h3><p>La règle p met du jaune dans <code>--b</code>, et <code>[b]</code> y met du bleu. html et body n'ont pas de <code>--b</code>&nbsp;: ils prennent la valeur de repli, le brun.</p></div>
+<div class="cap" data-t="54" data-step="Résultat" data-live="160 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 160 caractères</h3><p>Trois fois la même boîte, au même endroit&nbsp;: une telle quelle, une étirée, une réduite.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three paragraphs"><h3>1. Three paragraphs</h3><p>The three p are empty. Each one is 220 × 200px. Without the -250px margin, they follow each other from top to bottom, 50px apart. The third one starts at y = 550.</p></div>
+<div class="cap" data-t="8" data-step="In the same place"><h3>2. In the same place</h3><p>The bottom margin of -250px and the top margin of 50px combine: -200px. Each p moves up by the full height of the one before. I draw the third one as a dashed outline, because it is on top of the two others.</p></div>
+<div class="cap" data-t="17" data-step="Tilt by 15°"><h3>3. Tilt by 15°</h3><p><code>rotate:15deg</code> is in the p rule. The three boxes turn around their center, which is also the center of the canvas.</p></div>
+<div class="cap" data-t="23" data-step="The second one leans back"><h3>4. The second one leans back</h3><p><code>[b]</code> matches the second p. This rule wins over the p rule, and the box leans 15° the other way.</p></div>
+<div class="cap" data-t="30" data-step="Stretch the second one"><h3>5. Stretch the second one</h3><p><code>1.55.6</code> reads as 1.55 and 0.6. The box gets wider and less high, along its own sides. So it stays a rectangle.</p></div>
+<div class="cap" data-t="38" data-step="Shrink the third one"><h3>6. Shrink the third one</h3><p><code>+p</code> matches the p right after <code>[b]</code>. It keeps the 15° of the p rule. Only its size changes.</p></div>
+<div class="cap" data-t="46" data-step="One color per variable"><h3>7. One color per variable</h3><p>The p rule puts yellow in <code>--b</code>, and <code>[b]</code> puts blue in it. html and body have no <code>--b</code>: they take the fallback, the brown.</p></div>
+<div class="cap" data-t="54" data-step="Result" data-live="160 characters · 100% match"><h3>8. Result: 160 characters</h3><p>The same box three times, in the same place: one as it is, one stretched, one shrunk.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0905 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), dot = fig.querySelector('.scene circle');
+  const R = Object.fromEntries($$('.scene [data-r]').map((e) => [e.dataset.r, e])), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [1, 8], a2: [2, 8], a3: [3, 8], gap: [3.6, 8], pile: [13, 17], r15: [20, 23], rm: [26.4, 30], r1: [26.4, 30], s2: [33.4, 38], s3: [41.4, 46], c1: [48.2, 54], c2: [50.2, 54], c0: [51.6, 54] };
+  /* centers, sizes and angles measured in Chrome: 220 × 200px boxes, scale 1.55 × 0.6 and 0.36 × 0.3 */
+  const put = (e, y, w, h, a) => {
+    e.setAttribute('x', -w / 2); e.setAttribute('y', -h / 2); e.setAttribute('width', w); e.setAttribute('height', h);
+    e.setAttribute('transform', `translate(200 ${y}) rotate(${a})`);
+  };
+  return (t) => {
+    const up = pr(t, 9, 12.4), a = 15 * pr(t, 17.8, 19.8), b = a - 30 * pr(t, 23.8, 26.2);
+    const s2 = pr(t, 30.8, 33.2), s3 = pr(t, 38.8, 41.2), line = 1 - pr(t, 54.4, 55.4);
+    const teach = fig.dataset.teach === '1', ky = teach ? 1 - pr(t, 46.8, 48) : 0, kb = teach ? 1 - pr(t, 48.8, 50) : 0;
+    put(R.a, 150, 220, 200, a);
+    put(R.b, 400 - 250 * up, 220 * (1 + 0.55 * s2), 200 * (1 - 0.4 * s2), b);
+    put(R.c, 650 - 500 * up, 220 * (1 - 0.64 * s3), 200 * (1 - 0.7 * s3), a);
+    R.a.style.fill = mix(ky, '#ff9ec4', '#feff58');
+    R.b.style.fill = mix(kb, '#3fc1e8', '#414b81');
+    R.c.style.fill = mix(ky, '#7ee081', '#feff58');
+    R.c.style.fillOpacity = 0.12 + 0.88 * s3;
+    R.a.style.strokeOpacity = R.b.style.strokeOpacity = R.c.style.strokeOpacity = line;
+    dot.style.transform = 'translate(200px,150px) scale(var(--k, 1))';
+    dot.style.opacity = win(t, 17.2, 38);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × (8 + 82) = 220px'
+      : t < 17 ? '-250 + 50 = -200px'
+      : t < 23 ? 'rotate' + c + Math.round(a) + '°'
+      : t < 30 ? 'rotate' + c + String(Math.round(b)).replace('-', '−') + '°'
+      : t < 38 ? n('220 × 1.55 = 341 · 200 × 0.6 = 120')
+      : t < 46 ? n('220 × 0.36 = 79.2 · 200 × 0.3 = 60')
+      : t < 54 ? 'var(--b,#ca8e75)'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
