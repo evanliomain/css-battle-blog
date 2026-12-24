@@ -1,0 +1,103 @@
+<figure class="anim t0913" data-duration="63" data-scene="t0913" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#f1e1be">
+<style>
+.t0913 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:dashed;outline-width:calc(1.5px * var(--k, 1))}
+.t0913 .scene [data-b="html"]{border:0 solid}
+.t0913 .scene [data-c]{position:absolute;left:200px;top:145px;width:calc(7px * var(--k, 1));height:calc(7px * var(--k, 1));transform:translate(-50%,-50%);border-radius:50%;background:#1b2036;opacity:0}
+.t0913 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0913 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0913 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond beige, six barres verticales foncées disposées en cercle, et deux longues barres horizontales qui touchent les bords gauche et droit{% else %}On a beige background, six dark upright bars arranged in a circle, and two long horizontal bars that touch the left and right edges{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="dt"></div><div data-c></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:124px">html{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}400 × 20px</span>
+<span class="zlab" data-l="l2" style="--x:52px;--y:124px">105px</span>
+<span class="zlab" data-l="m2" style="--x:200px;--y:124px">190px</span>
+<span class="zlab" data-l="r2" style="--x:348px;--y:124px">105px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:104px">body{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}30 × 60px</span>
+<span class="zlab" data-l="s4" style="--x:212px;--y:288px">0 95px</span>
+<span class="zlab" data-l="t4" style="--x:130px;--y:259px">-74q 69q</span>
+<span class="zlab" data-l="u4" style="--x:270px;--y:259px">74q 69q</span>
+<span class="zlab" data-l="d5" style="--x:200px;--y:104px">dt{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}30 × 50px</span>
+<span class="zlab" data-l="c6" style="--x:251px;--y:145px">{% if include.lang == "fr" %}centre{% else %}center{% endif %}</span>
+<span class="zlab" data-l="t6" style="--x:200px;--y:12px">50px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:288px">60px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1c9a66"></i>html</span><span><i style="--c:#e0533d"></i>body</span><span><i style="--c:#7a5cf0"></i>dt</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;dt></span>&lt;stylE>&amp;{<span data-on="3">>*{margin:-20 80}</span><span data-on="1" data-tone="2">background:#F1E1BE</span>;<span data-on="2 4" data-tone="2">color:240D29</span>;<span data-on="1">margin:35%0</span>;<span data-on="2">border-inline:solid 35vh</span>;<span data-on="4 5">*{box-shadow:0 95px,-74q 69q,74q 69q</span>;*{<span data-on="6">scale:-1</span>;<span data-on="5">height:50</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bande de 20px"><h3>1. Une bande de 20px</h3><p>Une marge verticale en % se calcule sur la largeur. 35&nbsp;% de 400px font 140px, en haut et en bas. html ne fait plus que 20px de haut. Son fond couvre quand même tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Deux longues barres"><h3>2. Deux longues barres</h3><p><code>border-inline</code> met une bordure à gauche et à droite. Cette fois, <code>35vh</code> est 35&nbsp;% de la hauteur, soit 105px. La bordure prend la couleur du texte.</p></div>
+<div class="cap" data-t="18" data-step="Le petit body"><h3>3. Le petit body</h3><p>80px de chaque côté laissent 30px de large à body. En hauteur, les marges de -20px l'agrandissent&nbsp;: 60px. Il est transparent, on ne verra que ses ombres.</p></div>
+<div class="cap" data-t="27" data-step="Trois ombres vers le bas"><h3>4. Trois ombres vers le bas</h3><p>Chaque ombre est une copie de body, 30 × 60px, dans la couleur du texte. Une descend tout droit, les deux autres partent sur les côtés.</p></div>
+<div class="cap" data-t="37" data-step="Les mêmes sur dt"><h3>5. Les mêmes sur dt</h3><p>dt est dans body, au même endroit, mais ne fait que 50px de haut. Il a les mêmes trois ombres. Elles tombent sur celles de body.</p></div>
+<div class="cap" data-t="46" data-step="scale:-1 les retourne"><h3>6. <code>scale:-1</code> les retourne</h3><p>Chaque point de dt passe de l'autre côté de son centre, et les ombres suivent. Les trois barres du bas de dt arrivent en haut. Celles de body restent en place.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="156 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 156 caractères</h3><p>html fait les deux longues barres, body les trois barres du bas, et dt les trois du haut.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A 20px band"><h3>1. A 20px band</h3><p>A vertical margin in % is computed from the width. 35% of 400px is 140px, at the top and at the bottom. html is only 20px high now. Its background still covers the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="Two long bars"><h3>2. Two long bars</h3><p><code>border-inline</code> puts a border on the left and on the right. This time, <code>35vh</code> is 35% of the height, so 105px. The border takes the color of the text.</p></div>
+<div class="cap" data-t="18" data-step="A small body"><h3>3. A small body</h3><p>80px on each side leave body a width of 30px. Vertically, the margins of -20px make it larger: 60px. It is see-through, only its shadows will show.</p></div>
+<div class="cap" data-t="27" data-step="Three shadows going down"><h3>4. Three shadows going down</h3><p>Each shadow is a copy of body, 30 × 60px, in the color of the text. One goes straight down, the two others go to the sides.</p></div>
+<div class="cap" data-t="37" data-step="The same ones on dt"><h3>5. The same ones on dt</h3><p>dt is inside body, at the same place, but only 50px high. It has the same three shadows. They land on the ones of body.</p></div>
+<div class="cap" data-t="46" data-step="scale:-1 turns them over"><h3>6. <code>scale:-1</code> turns them over</h3><p>Every point of dt goes to the other side of its center, and the shadows follow. The three bars of dt move from the bottom to the top. The ones of body stay in place.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="156 characters · 100% match"><h3>7. Result: 156 characters</h3><p>html makes the two long bars, body the three bars at the bottom, and dt the three at the top.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0913 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), dot = fig.querySelector('.scene [data-c]');
+  const { html, body, dt } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#240d29', GREEN = '#1c9a66', RED = '#e0533d', LILAC = '#7a5cf0';
+  /* boxes [left, top, width, height], measured in Chrome */
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const put = (e, [x, y, w, h]) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const shadows = (k) => [[0, 95, 'px'], [-74, 69, 'q'], [74, 69, 'q']].map(([x, y, u], i) => `${x * k[i]}${u} ${y * k[i]}${u}`).join(',');
+  const W = { h1: [3.4, 9], l2: [12.2, 18], m2: [12.2, 18], r2: [12.2, 18], b3: [21.4, 27], s4: [29.6, 37], t4: [31.8, 37], u4: [33.8, 37], d5: [39.4, 46], c6: [46.4, 57], t6: [52, 57], b6: [52, 57] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const line = 1 - pr(t, 57.4, 58.6);
+    put(html, lerp([0, 0, 400, 300], [0, 140, 400, 20], pr(t, 1, 3.2)));
+    html.style.borderWidth = `0 ${105 * pr(t, 9.8, 12)}px`;
+    html.style.borderColor = mix(teach, GREEN, INK);
+    put(body, lerp([105, 140, 190, 20], [185, 120, 30, 60], pr(t, 19, 21.2)));
+    put(dt, [185, 120, 30, 50 * pr(t, 37.8, 39.2)]);
+    body.style.color = mix(teach, RED, INK);
+    dt.style.color = mix(teach, LILAC, INK);
+    body.style.boxShadow = shadows([pr(t, 27.8, 29.6), pr(t, 30, 31.8), pr(t, 32, 33.8)]);
+    const kd = pr(t, 40.4, 42.8);
+    dt.style.boxShadow = shadows([kd, kd, kd]);
+    dt.style.scale = 1 - 2 * pr(t, 47.6, 51.6);
+    body.style.opacity = pr(t, 18.2, 18.9);
+    dt.style.opacity = pr(t, 37.2, 37.8);
+    const o = (c) => `color-mix(in srgb, ${c} ${(line * 100).toFixed(1)}%, transparent)`;
+    html.style.outlineColor = o(mix(teach, GREEN, INK));
+    body.style.outlineColor = o(mix(teach, RED, INK));
+    dt.style.outlineColor = o(mix(teach, LILAC, INK));
+    dot.style.opacity = win(t, 46.4, 57);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '35% × 400 = 140px · 300 − 2 × 140 = 20px'.replace('%', fr ? '\u00a0%' : '%')
+      : t < 18 ? '35vh = 105px · 400 − 2 × 105 = 190px'
+      : t < 27 ? '190 − 2 × 80 = 30px · 20 + 2 × 20 = 60px'
+      : t < 37 ? (fr ? '74q = 69,92px · 69q = 65,20px' : '74q = 69.92px · 69q = 65.20px')
+      : t < 46 ? '120 + 95 = 215px · 215 + 50 = 265px'
+      : t < 57 ? '290 − 215 = 75px · 290 − 265 = 25px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
