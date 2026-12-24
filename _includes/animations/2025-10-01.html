@@ -1,0 +1,101 @@
+<figure class="anim t1001" data-duration="70" data-scene="t1001" data-wide="-110 -330 620 960" data-off-label="-104 604" style="--bg:#3f4869">
+<style>
+.t1001 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:dashed;outline-width:calc(1.5px * var(--k, 1))}
+.t1001 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1001 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(var(--ax, -50%),-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1001 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise foncé, trois tiges verticales corail. Celles des côtés ont un demi-disque en haut, celle du milieu un demi-disque en bas{% else %}On a dark slate blue background, three vertical coral stems. The outer ones have a half disc at the top, the middle one a half disc at the bottom{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<span class="zlab" data-l="w1" style="--x:28px;--y:150px;--ax:0%">{% if include.lang == "fr" %}html&nbsp;: 20 × 300px{% else %}html: 20 × 300px{% endif %}</span>
+<span class="zlab" data-l="w2" style="--x:28px;--y:150px;--ax:0%">{% if include.lang == "fr" %}html&nbsp;: 20 × 600px{% else %}html: 20 × 600px{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:28px;--y:-285px;--ax:0%">y = -300</span>
+<span class="zlab" data-l="b2" style="--x:28px;--y:326px;--ax:0%">y = 300</span>
+<span class="zlab" data-l="a3" style="--x:138px;--y:150px;--ax:0%">7em</span>
+<span class="zlab" data-l="c3" style="--x:298px;--y:150px;--ax:0%">288q</span>
+<span class="zlab" data-l="e4" style="--x:216px;--y:150px;--ax:0%">2in</span>
+<span class="zlab" data-l="f4" style="--x:218px;--y:450px;--ax:0%">{% if include.lang == "fr" %}75vw plus bas{% else %}75vw lower{% endif %}</span>
+<span class="zlab" data-l="n5" style="--x:36px;--y:74px">body</span>
+<span class="zlab" data-l="s5" style="--x:8px;--y:-76px">100 × 100px</span>
+<span class="zlab" data-l="a6" style="--x:120px;--y:20px">7em</span>
+<span class="zlab" data-l="c6" style="--x:280px;--y:20px">288q</span>
+<span class="zlab" data-l="e6" style="--x:258px;--y:328px;--ax:0%">2in 75vw</span>
+<span class="zlab" data-l="k7" style="--x:200px;--y:150px">#e25c57</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}html et ses ombres{% else %}html and its shadows{% endif %}</span><span><i style="--c:#b9a5ff"></i>{% if include.lang == "fr" %}body et ses ombres{% else %}body and its shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="7" data-tone="2">background:#3F4869</span>;<span data-on="7">color:E25C57</span>;margin:<span data-on="2">-75%</span><span data-on="1">382 0-2</span>;box-shadow:<span data-on="3 6">7em 0,288q 0</span>,<span data-on="4 6">2in 75vw</span>;*{<span data-on="5">margin:250-40</span>;<span data-on="6" data-tone="2">border-radius:9in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bande étroite"><h3>1. Une bande étroite</h3><p>html laisse 382px à droite et commence 2px à gauche du canevas. Il lui reste 20px de large. Sa marge du haut est encore à 0, ici.</p></div>
+<div class="cap" data-t="8" data-step="600px de haut"><h3>2. 600px de haut</h3><p>Le <code>-75%</code> se compte sur la largeur de la page, même en haut. html commence donc 300px au-dessus du canevas. Il descend toujours jusqu'à y = 300.</p></div>
+<div class="cap" data-t="17" data-step="Deux tiges sur les côtés"><h3>3. Deux tiges sur les côtés</h3><p>Une ombre est une copie de la boîte. La première part 112px à droite, la deuxième environ 272px. Avec les 2px de décalage, elles tombent à x = 110 et x = 270.</p></div>
+<div class="cap" data-t="27" data-step="La troisième descend"><h3>4. La troisième descend</h3><p><code>2in</code> font 192px, <code>75vw</code> font 300px. Cette copie va donc de y = 0 à y = 600. Elle remplit la hauteur du canevas, à x = 190.</p></div>
+<div class="cap" data-t="36" data-step="body, un carré"><h3>5. body, un carré</h3><p>body est dans html. 250px de marge en haut et en bas lui laissent 100px de haut. Les marges de -40px le font dépasser de html de chaque côté.</p></div>
+<div class="cap" data-t="46" data-step="Des disques, trois ombres"><h3>6. Des disques, trois ombres</h3><p><code>9in</code> suffisent pour faire un disque. body a la même liste d'ombres que html. Chaque disque tombe donc au milieu d'une tige, et le troisième descend aussi de 300px.</p></div>
+<div class="cap" data-t="56" data-step="La couleur du texte"><h3>7. La couleur du texte</h3><p>Les ombres n'ont pas de couleur à elles, elles prennent celle du texte. Les deux boîtes ont le bleu du canevas, on ne les voit donc pas.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="126 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 126 caractères</h3><p>html fait les trois tiges, body fait les trois têtes, avec une seule liste d'ombres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A thin strip"><h3>1. A thin strip</h3><p>html leaves 382px on the right and starts 2px to the left of the canvas. A width of 20px is left. Its top margin is still 0 here.</p></div>
+<div class="cap" data-t="8" data-step="600px high"><h3>2. 600px high</h3><p>The <code>-75%</code> is counted on the width of the page, even at the top. So html starts 300px above the canvas. It still goes down to y = 300.</p></div>
+<div class="cap" data-t="17" data-step="Two stems on the sides"><h3>3. Two stems on the sides</h3><p>A shadow is a copy of the box. The first one goes 112px to the right, the second one about 272px. With the 2px shift, they land at x = 110 and x = 270.</p></div>
+<div class="cap" data-t="27" data-step="The third one goes down"><h3>4. The third one goes down</h3><p><code>2in</code> is 192px, <code>75vw</code> is 300px. So this copy goes from y = 0 to y = 600. It fills the height of the canvas, at x = 190.</p></div>
+<div class="cap" data-t="36" data-step="body, a square"><h3>5. body, a square</h3><p>body is inside html. Margins of 250px at the top and at the bottom leave it a height of 100px. The margins of -40px make it stick out of html on each side.</p></div>
+<div class="cap" data-t="46" data-step="Discs, three shadows"><h3>6. Discs, three shadows</h3><p><code>9in</code> is enough to make a disc. body has the same list of shadows as html. So each disc lands in the middle of a stem, and the third one goes down by 300px too.</p></div>
+<div class="cap" data-t="56" data-step="The color of the text"><h3>7. The color of the text</h3><p>The shadows have no color of their own, so they take the one of the text. The two boxes have the blue of the canvas, so they do not show.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="126 characters · 100% match"><h3>8. Result: 126 characters</h3><p>html makes the three stems, body makes the three heads, with a single list of shadows.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1001 = (fig) => {
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries([...fig.querySelectorAll('.scene [data-b]')].map((e) => [e.dataset.b, e]));
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#3f4869', INK = '#e25c57', GREEN = '#45c486', LILAC = '#b9a5ff';
+  /* boxes [left, top, right, bottom] and shadow offsets, measured in Chrome */
+  const put = (e, x, y, x2, y2) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const SH = [[112, 0], [272.126, 0], [192, 300]];
+  /* each shadow: progress to the right, progress down */
+  const shadows = (e, color, k) => { e.style.boxShadow = SH.map(([x, y], i) => `${x * k[i][0]}px ${y * k[i][1]}px 0 0 ${k[i][0] > 0 ? color : 'transparent'}`).join(','); };
+  const W = { w1: [3.6, 8], w2: [11.4, 17], t2: [11.4, 17], b2: [11.4, 17], a3: [20, 27], c3: [23, 27], e4: [29.4, 36], f4: [32, 36], n5: [41, 46], s5: [41, 46], a6: [50, 56], c6: [51.2, 56], e6: [53.4, 56], k7: [59.4, 64] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 56.8, 58.6) : 0;
+    const line = 1 - pr(t, 64.4, 65.6);
+    const { html, body } = E, done = t >= 65.6;
+    SH[1][0] = done ? 272 : 272.126; /* whole pixels in the final picture */
+    const w = pr(t, 1.4, 3.4), h = pr(t, 9, 11.2);
+    put(html, -2 * w, -300 * h, 400 - 382 * w, 300);
+    const v = pr(t, 37.6, 39), s = pr(t, 39.4, 40.8);
+    put(body, -2 - 40 * s, -300 + 250 * v, 18 + 40 * s, 300 - 250 * v);
+    body.style.opacity = pr(t, 36.4, 37.2);
+    body.style.borderRadius = 50 * pr(t, 46.6, 48) + 'px';
+    shadows(html, mix(teach, GREEN, INK), [[pr(t, 17.8, 19.8), 1], [pr(t, 20.6, 22.8), 1], [pr(t, 27.6, 29.4), pr(t, 30, 32)]]);
+    shadows(body, mix(teach, LILAC, INK), [[pr(t, 48.4, 49.8), 1], [pr(t, 49.8, 51.2), 1], [pr(t, 51.2, 52.2), pr(t, 52.2, 53.4)]]);
+    html.style.backgroundColor = mix(teach * 0.4, GREEN, BG);
+    body.style.backgroundColor = done ? 'transparent' : mix(teach * 0.45, LILAC, BG);
+    html.style.outlineColor = body.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 382 + 2 = 20px'
+      : t < 17 ? (fr ? '75\u00a0%' : '75%') + ' × 400 = 300px · 300 + 300 = 600px'
+      : t < 27 ? (fr ? '-2 + 112 = 110 · -2 + 272,1 = 270,1' : '-2 + 112 = 110 · -2 + 272.1 = 270.1')
+      : t < 36 ? '-2 + 192 = 190 · -300 + 300 = 0'
+      : t < 46 ? '600 − 2 × 250 = 100px · 20 + 2 × 40 = 100px'
+      : t < 56 ? '-42 + 112 = 70 · -50 + 300 = 250'
+      : t < 64 ? 'E25C57 = #e25c57'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
