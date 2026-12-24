@@ -1,0 +1,109 @@
+<figure class="anim t1212" data-duration="65" data-scene="t1212" data-wide="-205 -72 650 444" data-off-label="-60 -36" style="--bg:#ffffff">
+<style>
+.t1212 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline:calc(1.6px * var(--k, 1)) solid transparent}
+.t1212 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1212 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1212 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1212 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, un rouleau bleu aux bouts ronds, avec un disque bleu nuit à gauche, et une barre blanche qui dépasse des deux côtés{% else %}On a green background, a blue roller with round ends, with a navy disc on the left, and a white bar sticking out on both sides{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-g="navy"></div><div data-g="blue"></div><div data-g="bar" style="left:175px;top:135px;width:115px;height:30px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:76px">{% if include.lang == "fr" %}html&nbsp;: 240 × 30px{% else %}html: 240 × 30px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:222px">{% if include.lang == "fr" %}body&nbsp;: 180 × 100px{% else %}body: 180 × 100px{% endif %}</span>
+<span class="zlab" data-l="h2" style="--x:58px;--y:118px">15px</span>
+<span class="zlab" data-l="b2" style="--x:304px;--y:92px">50px</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:112px">{% if include.lang == "fr" %}le trou&nbsp;: 240 × 30px{% else %}the hole: 240 × 30px{% endif %}</span>
+<span class="zlab" data-l="n4" style="--x:200px;--y:76px">{% if include.lang == "fr" %}le trou de l'ombre 2{% else %}the hole of shadow 2{% endif %}</span>
+<span class="zlab" data-l="n5" style="--x:120px;--y:76px">{% if include.lang == "fr" %}le trou de l'ombre 1{% else %}the hole of shadow 1{% endif %}</span>
+<span class="zlab" data-l="d5" style="--x:160px;--y:222px">{% if include.lang == "fr" %}il reste un disque{% else %}a disc is left{% endif %}</span>
+<span class="zlab" data-l="l6" style="--x:66px;--y:112px">95px</span>
+<span class="zlab" data-l="m6" style="--x:232px;--y:222px">{% if include.lang == "fr" %}caché&nbsp;: 115px{% else %}hidden: 115px{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:336px;--y:112px">30px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f2b85c"></i>{% if include.lang == "fr" %}ombre de html{% else %}html's shadow{% endif %}</span><span><i style="--c:#ff7a8c"></i>{% if include.lang == "fr" %}body, ombre 1{% else %}body, shadow 1{% endif %}</span><span><i style="--c:#8474f5"></i>{% if include.lang == "fr" %}body, ombre 2{% else %}body, shadow 2{% endif %}</span><span><i style="--c:#ffffff"></i>{% if include.lang == "fr" %}la page nue{% else %}bare page{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:135 80</span>;*{<span data-on="1" data-tone="2">margin:-35 30</span>;--s:<span data-on="5">inset#243D83</span>,<span data-on="4">inset -5em 0 0 37q#000E37</span>}<span data-on="2">border-radius:2in</span>;box-shadow:<span data-on="3 5">-5em 0 </span><span data-on="3 4" data-tone="2">var(--s</span>,<span data-on="3">0 2in#63B476</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes vides"><h3>1. Deux boîtes vides</h3><p>Les marges de html lui laissent 240 × 30px. body perd 30px de chaque côté, et ses marges de -35px le font dépasser en haut et en bas. Rien n'a de fond.</p></div>
+<div class="cap" data-t="10" data-step="Des bouts ronds"><h3>2. Des bouts ronds</h3><p><code>2in</code> est plus grand que les deux boîtes. Le navigateur réduit le rayon à la moitié de leur hauteur&nbsp;: deux pilules.</p></div>
+<div class="cap" data-t="18" data-step="L'ombre de html"><h3>3. L'ombre de html, avec un trou</h3><p>html n'a pas de <code>--s</code>, il prend donc la fin de la liste&nbsp;: une ombre qui s'étend de 192px et couvre le canevas. Une ombre extérieure n'est pas peinte sous sa propre boîte&nbsp;: la page nue reste visible.</p></div>
+<div class="cap" data-t="29" data-step="Une ombre intérieure"><h3>4. body, ombre 2&nbsp;: un second trou</h3><p>Sur body, <code>--s</code> donne deux ombres intérieures. La seconde (<code>#000E37</code>) laisse un trou 80px plus à gauche, réduit de 34,96px sur chaque bord. On voit la barre au travers.</p></div>
+<div class="cap" data-t="41" data-step="L'autre ombre, dessus"><h3>5. body, ombre 1&nbsp;: par-dessus</h3><p>La première (<code>#243D83</code>) laisse un trou de la taille de body, 80px plus à gauche. Elle ne peint que la droite. De l'ombre 2, il reste un disque de 100px.</p></div>
+<div class="cap" data-t="51" data-step="Ce qui reste blanc"><h3>6. Ce qui reste blanc</h3><p>À gauche, la barre se voit jusqu'à x = 175, le bout du second trou. Ensuite, les ombres de body la cachent, jusqu'à x = 290.</p></div>
+<div class="cap" data-t="59" data-step="Résultat" data-live="138 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 138 caractères</h3><p>Une liste d'ombres avec deux fins, et une barre blanche que rien ne peint.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two empty boxes"><h3>1. Two empty boxes</h3><p>The margins of html leave it 240 × 30px. body loses 30px on each side, and its -35px margins make it stick out at the top and at the bottom. Nothing has a background.</p></div>
+<div class="cap" data-t="10" data-step="Round ends"><h3>2. Round ends</h3><p><code>2in</code> is larger than both boxes. The browser cuts the radius down to half of their height: two pills.</p></div>
+<div class="cap" data-t="18" data-step="html's shadow"><h3>3. html's shadow, with a hole</h3><p>html has no <code>--s</code>, so it takes the end of the list: a shadow that spreads by 192px and covers the canvas. An outer shadow is not painted under its own box: the bare page stays visible.</p></div>
+<div class="cap" data-t="29" data-step="An inner shadow"><h3>4. body, shadow 2: a second hole</h3><p>On body, <code>--s</code> gives two inner shadows. The second one (<code>#000E37</code>) leaves a hole 80px further left, 34.96px smaller on every edge. The bar shows through it.</p></div>
+<div class="cap" data-t="41" data-step="The other one, on top"><h3>5. body, shadow 1: on top</h3><p>The first one (<code>#243D83</code>) leaves a hole the size of body, 80px further left. It only paints the right part. What is left of shadow 2 is a 100px disc.</p></div>
+<div class="cap" data-t="51" data-step="What stays white"><h3>6. What stays white</h3><p>On the left, the bar shows up to x = 175, the end of the second hole. Then the shadows of body hide it, up to x = 290.</p></div>
+<div class="cap" data-t="59" data-step="Result" data-live="138 characters · 100% match"><h3>7. Result: 138 characters</h3><p>One shadow list with two endings, and a white bar that nothing paints.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1212 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const Q = 37 * 96 / 101.6; /* 37q in px */
+  const W = { h1: [3.2, 10], b1: [7, 10], h2: [12, 18], b2: [12, 18], h3: [23.4, 29], n4: [35, 41], n5: [44.2, 51], d5: [45.4, 51], l6: [52, 59], m6: [52.6, 59], r6: [53.2, 59] };
+  return (t) => {
+    const m = pr(t, 1, 3), b = pr(t, 4.6, 6.8), round = pr(t, 10.8, 12.4);
+    const off = 1 - pr(t, 59.4, 60.6), teach = fig.dataset.teach === '1' ? off : 0;
+    const { html, body } = E;
+    /* html: the margins, then the outer shadow */
+    put(html, 80 * m, 135 * m, 400 - 160 * m, 300 - 270 * m);
+    html.style.borderRadius = 15 * round + 'px';
+    const hs = pr(t, 19, 20.8), hg = pr(t, 21.2, 23.4);
+    html.style.boxShadow = t > 18.6 ? `${-80 * hs}px 0 0 ${192 * hg}px ${mix(teach, '#f2b85c', '#63b476')}` : 'none';
+    html.style.outlineColor = `color-mix(in srgb, #15803d ${(100 * pr(t, 0.2, 0.8) * off).toFixed(1)}%, transparent)`;
+    /* body: the margins, then the two inner shadows, with the first one on top */
+    put(body, 80 + 30 * b, 135 - 35 * b, 240 - 60 * b, 30 + 70 * b);
+    body.style.borderRadius = 50 * round + 'px';
+    const ns = pr(t, 30.4, 32.2), ng = pr(t, 32.8, 35), bs = pr(t, 42, 44.2);
+    const list = [];
+    if (t > 41.8) list.push(`inset ${-80 * bs}px 0 ${mix(teach, '#ff7a8c', '#243d83')}`);
+    if (t > 30.2) list.push(`inset ${-80 * ns}px 0 0 ${Q * ng}px ${mix(teach, '#8474f5', '#000e37')}`);
+    body.style.boxShadow = list.join(',') || 'none';
+    body.style.outlineColor = `color-mix(in srgb, #c2410c ${(100 * pr(t, 3.8, 4.4) * off).toFixed(1)}%, transparent)`;
+    /* dashed: the holes of the two inner shadows, and the hidden part of the bar */
+    put(G.navy, 110 - 80 * ns + Q * ng, 100 + Q * ng, 180 - 2 * Q * ng, 100 - 2 * Q * ng);
+    G.navy.style.borderRadius = 50 - Q * ng + 'px';
+    G.navy.style.opacity = win(t, 29.6, 41);
+    put(G.blue, 110 - 80 * bs, 100, 180, 100);
+    G.blue.style.borderRadius = '50px';
+    G.blue.style.opacity = win(t, 41.4, 51);
+    G.bar.style.opacity = win(t, 52, 59);
+    G.bar.style.borderColor = '#fff';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 4.4 ? '400 − 2 × 80 = 240px · 300 − 2 × 135 = 30px'
+      : t < 10 ? '240 − 2 × 30 = 180px · 30 + 2 × 35 = 100px'
+      : t < 18 ? '2in = 192px → 15px · 50px'
+      : t < 29 ? '-5em = -80px · 2in = 192px'
+      : t < 41 ? n('37q = 34.96px · 100 − 2 × 34.96 = 30.08px')
+      : t < 51 ? '290 − 80 = 210 · 210 − 110 = 100px'
+      : t < 59 ? '175 − 80 = 95px · 320 − 290 = 30px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
