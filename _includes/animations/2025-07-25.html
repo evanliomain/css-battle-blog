@@ -1,0 +1,125 @@
+<figure class="anim t0725" data-duration="58" data-scene="t0725" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fade8b">
+<style>
+.t0725 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;width:72px;height:72px}
+.t0725 .scene [data-b="page"]{width:400px;height:300px;background:#fff}
+.t0725 .scene [data-b="spread"],.t0725 .scene [data-b="body"]{background:#fade8b}
+.t0725 .scene [data-b="s1"],.t0725 .scene [data-b="s2"],.t0725 .scene [data-b="s3"]{border-radius:20px;opacity:0}
+.t0725 .scene [data-b="line"]{border:calc(2px * var(--k, 1)) dashed #1b2036;z-index:5}
+.t0725 .scene [data-m]{position:absolute;background:#1b2036;opacity:0;z-index:6}
+.t0725 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0725 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0725 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, trois carrés aux coins arrondis : un bleu-gris en haut à gauche, un rouge à droite, un peu plus bas, et un bleu-gris en bas{% else %}On a pale yellow background, three squares with rounded corners: a blue-gray one at the top left, a red one on the right, a little lower, and a blue-gray one at the bottom{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="spread"></div>
+<div data-b="s3"></div><div data-b="s2"></div><div data-b="s1"></div>
+<div data-b="body"></div><div data-b="line"></div>
+<div data-m="ml"></div><div data-m="mr"></div><div data-m="mb"></div>
+<div data-m="h"></div><div data-m="v"></div>
+<span class="zlab" data-l="ml" style="--x:80px;--y:60px">41% = 164px</span>
+<span class="zlab" data-l="mr" style="--x:320px;--y:60px">41% = 164px</span>
+<span class="zlab" data-l="mb" style="--x:200px;--y:190px">232px</span>
+<span class="zlab" data-l="mt" style="--x:264px;--y:14px">-4px</span>
+<span class="zlab" data-l="size" style="--x:200px;--y:88px">72 × 72</span>
+<span class="zlab" data-l="r" style="--x:200px;--y:92px">5vw = 20px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:34px">body</span>
+<span class="zlab" data-l="x1" style="--x:88px;--y:32px">-5vw = -20px</span>
+<span class="zlab" data-l="y1" style="--x:84px;--y:104px">9ch = 72px</span>
+<span class="zlab" data-l="y2" style="--x:306px;--y:196px">41vw = 164px</span>
+<span class="zlab" data-l="x3" style="--x:336px;--y:32px">9ch = 72px</span>
+<span class="zlab" data-l="y3" style="--x:314px;--y:184px">{% if include.lang == "fr" %}97q = 91,65px{% else %}97q = 91.65px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2a9d8f"></i>{% if include.lang == "fr" %}1ʳᵉ ombre{% else %}1st shadow{% endif %}</span><span><i style="--c:#8a63d2"></i>{% if include.lang == "fr" %}2ᵉ ombre{% else %}2nd shadow{% endif %}</span><span><i style="--c:#e8743b"></i>{% if include.lang == "fr" %}3ᵉ ombre{% else %}3rd shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;body <span data-on="3">bgcolor=FADE8B</span> style=<span data-on="1">margin:-4+41%232</span>;<span data-on="2">border-radius:5vw</span>;box-shadow:<span data-on="4">-5vw+9ch</span>,<span data-on="5">0+41vw</span>,<span data-on="6">9ch+97q#D24444</span> <span data-on="4 5" data-tone="2">text=556D8</span>></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un carré en haut"><h3>1. Un carré en haut</h3><p>Les marges laissent à body 400 − 2 × 164 = 72px de large et 300 + 4 − 232 = 72px de haut. Il dépasse de 4px en haut du canevas. Pour le voir, je laisse la page en blanc pour l'instant.</p></div>
+<div class="cap" data-t="12" data-step="Des coins arrondis"><h3>2. Des coins arrondis</h3><p><code>5vw</code> fait 5&nbsp;% des 400px du canevas&nbsp;: 20px. Les ombres auront les mêmes coins.</p></div>
+<div class="cap" data-t="18" data-step="Le fond part sur la page"><h3>3. Le fond part sur la page</h3><p>html n'a pas de fond. Celui de body est donc peint sur tout le canevas, et body n'a plus rien à lui. Seuls les pointillés montrent où il est.</p></div>
+<div class="cap" data-t="27" data-step="Première ombre"><h3>4. Première ombre</h3><p>Une copie de body, 20px à gauche et 72px plus bas. Elle n'a pas de couleur, elle prend donc celle du texte&nbsp;: <code>text=556D8</code> donne #556d80.</p></div>
+<div class="cap" data-t="36" data-step="Deuxième ombre"><h3>5. Deuxième ombre</h3><p>Une copie juste en dessous de body, 164px plus bas. Elle prend aussi la couleur du texte.</p></div>
+<div class="cap" data-t="44" data-step="Troisième ombre"><h3>6. Troisième ombre</h3><p>72px à droite, et 97 quarts de millimètre plus bas, soit 91,65px. Elle a sa propre couleur, le rouge #d24444.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="115 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 115 caractères</h3><p>Une seule balise. body donne son fond à la page, et ses trois ombres font les trois carrés.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A square at the top"><h3>1. A square at the top</h3><p>The margins leave body 400 − 2 × 164 = 72px of width and 300 + 4 − 232 = 72px of height. It sticks out of the top of the canvas by 4px. To make it visible, I leave the page white for now.</p></div>
+<div class="cap" data-t="12" data-step="Rounded corners"><h3>2. Rounded corners</h3><p><code>5vw</code> is 5% of the 400px of the canvas: 20px. The shadows will have the same corners.</p></div>
+<div class="cap" data-t="18" data-step="The background goes to the page"><h3>3. The background goes to the page</h3><p>html has no background. The one of body is painted on the whole canvas instead, and body has nothing left of its own. Only the dashes show where it is.</p></div>
+<div class="cap" data-t="27" data-step="First shadow"><h3>4. First shadow</h3><p>A copy of body, 20px to the left and 72px lower. It has no color, so it takes the one of the text: <code>text=556D8</code> gives #556d80.</p></div>
+<div class="cap" data-t="36" data-step="Second shadow"><h3>5. Second shadow</h3><p>A copy straight below body, 164px lower. It takes the color of the text too.</p></div>
+<div class="cap" data-t="44" data-step="Third shadow"><h3>6. Third shadow</h3><p>72px to the right, and 97 quarters of a millimeter lower, which is 91.65px. It has its own color, the red #d24444.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="115 characters · 100% match"><h3>7. Result: 115 characters</h3><p>One tag. body gives its background to the page, and its three shadows make the three squares.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0725 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const M = Object.fromEntries($$('.scene [data-m]').map((e) => [e.dataset.m, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const bar = (e, x, y, x2, y2, o) => { const s = 2; e.style.left = Math.min(x, x2) - s / 2 + 'px'; e.style.top = Math.min(y, y2) - s / 2 + 'px'; e.style.width = Math.abs(x2 - x) + s + 'px'; e.style.height = Math.abs(y2 - y) + s + 'px'; e.style.opacity = o; };
+  /* measured in Chrome: body 72 × 72 at (164, -4), radius 20px; offsets -20 72, 0 164, 72 91.6535 */
+  const SH = [
+    { e: E.s1, dx: -20, dy: 72, t: 27.4, end: 36, real: '#556d80', teach: '#2a9d8f' },
+    { e: E.s2, dx: 0, dy: 164, t: 36.4, end: 44, real: '#556d80', teach: '#8a63d2' },
+    { e: E.s3, dx: 72, dy: 91.6535, t: 44.4, end: 53, real: '#d24444', teach: '#e8743b' },
+  ];
+  const W = { ml: [2.8, 12], mr: [2.8, 12], mb: [5.6, 12], mt: [8, 12], size: [9, 12], r: [14, 18], b3: [18.4, 27], x1: [29.2, 36], y1: [31.4, 36], y2: [39.4, 44], x3: [46.4, 53], y3: [48.6, 53] };
+  return (t) => {
+    const a = pr(t, 1, 2.8), b = pr(t, 3.8, 5.6), d = pr(t, 7, 8);
+    const x = 164 * a, y = -4 * d, w = 400 - 2 * x, h = 300 - 232 * b - y;
+    const r = 20 * pr(t, 12.6, 14) + 'px', g = pr(t, 20.6, 24), fin = pr(t, 53.4, 54.6);
+    const teach = fig.dataset.teach === '1' ? 1 - fin : 0;
+    put(E.body, x, y, w, h); put(E.line, x, y, w, h);
+    E.body.style.borderRadius = E.line.style.borderRadius = r;
+    E.line.style.opacity = 1 - fin;
+    /* yellow on yellow: cut 1px short, then hidden, so that it never bites the top of the first shadow */
+    E.body.style.clipPath = t >= 27 ? 'inset(0 0 1px 0)' : 'none';
+    E.body.style.opacity = t >= 53 ? 0 : 1;
+    E.page.style.opacity = t < 24 ? 1 : 0;
+    /* the background of body grows to the whole canvas */
+    const top = -4 * (1 - g);
+    put(E.spread, 164 * (1 - g), top, 72 + 328 * g, 72 + 232 * g - 4 * g);
+    E.spread.style.borderRadius = 20 * (1 - g) + 'px';
+    E.spread.style.opacity = t >= 20.6 && t < 24 ? 1 : 0;
+    const o = win(t, 2.8, 12);
+    bar(M.ml, 1, 32, 163, 32, o); bar(M.mr, 237, 32, 399, 32, o); bar(M.mb, 200, 69, 200, 299, win(t, 5.6, 12));
+    let path = null;
+    SH.forEach((s) => {
+      const kx = s.dx ? pr(t, s.t + 0.4, s.t + 1.8) : 1, ky = s.dx ? pr(t, s.t + 2.4, s.t + 4) : pr(t, s.t + 0.6, s.t + 3);
+      s.e.style.transform = `translate(${164 + s.dx * kx}px,${-4 + s.dy * ky}px)`;
+      s.e.style.opacity = t >= s.t ? 1 : 0;
+      s.e.style.background = mix(teach, s.teach, s.real);
+      if (t >= s.t && t < s.end) path = [s, kx, ky];
+    });
+    if (path) {
+      const [s, kx, ky] = path, q = 1 - pr(t, s.end - 0.4, s.end);
+      bar(M.h, 200, 32, 200 + s.dx * kx, 32, s.dx ? q : 0);
+      bar(M.v, 200 + s.dx, 32, 200 + s.dx, 32 + s.dy * ky, ky > 0 ? q : 0);
+    } else M.h.style.opacity = M.v.style.opacity = 0;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 12 ? 'body' + c + Math.round(w) + ' × ' + Math.round(h) + 'px'
+      : t < 18 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px'
+      : t < 27 ? 'body → ' + (fr ? 'canevas' : 'canvas') + c + '#fade8b'
+      : t < 36 ? '556D8 → 556D80 · y' + c + '-4 + 72 = 68'
+      : t < 44 ? 'y' + c + '-4 + 164 = 160'
+      : t < 53 ? (fr ? 'y\u00a0: -4 + 91,65 = 87,65' : 'y: -4 + 91.65 = 87.65')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
