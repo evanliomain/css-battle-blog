@@ -1,0 +1,124 @@
+<figure class="anim t0927" data-duration="62" data-scene="t0927" data-wide="-140 -195 680 655" data-off-label="-134 -190" style="--bg:#fff">
+<style>
+.t0927 .scene [data-e]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0927 .scene [data-e="bg"]{width:400px;height:300px;background:linear-gradient(#e8625f 50%,#333 0) 70px 50px/260px 200px}
+.t0927 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0927 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) solid var(--t0927-c);outline:calc(1.5px * var(--k, 1)) solid rgb(255 255 255 / .9);box-shadow:inset 0 0 0 calc(1px * var(--k, 1)) rgb(255 255 255 / .9)}
+.t0927 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0927 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0927 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune, une forme en blocs, rouge corail en haut et gris très foncé en bas, avec deux blocs qui dépassent en haut et deux en bas{% else %}On a yellow background, a blocky shape, coral red at the top and very dark gray at the bottom, with two blocks sticking out at the top and two at the bottom{% endif %}"><div class="scene">
+<div data-e="bg"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-e="dash"/></svg>
+<div data-e="frame"></div>
+<div data-g="html" style="--t0927-c:#1f8a5b"></div><div data-g="body" style="--t0927-c:#3d66e8"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html 260 × 200px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:100px">{% if include.lang == "fr" %}50 à 150{% else %}50 to 150{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:200px">{% if include.lang == "fr" %}150 à 250{% else %}150 to 250{% endif %}</span>
+<span class="zlab" data-l="r2" style="--x:300px;--y:25px">{% if include.lang == "fr" %}répété{% else %}repeated{% endif %}</span>
+<span class="zlab" data-l="s2" style="--x:300px;--y:275px">{% if include.lang == "fr" %}répété{% else %}repeated{% endif %}</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:-60px">← 660px →</span>
+<span class="zlab" data-l="v3" style="--x:-66px;--y:150px">← 200px →</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}la fenêtre{% else %}the window{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:150px">body 280 × 120px</span>
+<span class="zlab" data-l="a5" style="--x:60px;--y:70px">80px</span>
+<span class="zlab" data-l="g5" style="--x:130px;--y:230px">60px</span>
+<span class="zlab" data-l="m5" style="--x:200px;--y:70px">80px</span>
+<span class="zlab" data-l="n5" style="--x:270px;--y:230px">60px</span>
+<span class="zlab" data-l="z5" style="--x:340px;--y:70px">80px</span>
+<span class="zlab" data-l="g6" style="--x:130px;--y:70px">60px</span>
+<span class="zlab" data-l="n6" style="--x:270px;--y:70px">60px</span>
+<span class="zlab" data-l="o6" style="--x:200px;--y:150px">260 × 120px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}contour de html{% else %}outline of html{% endif %}</span><span><i style="--c:#7c9bff"></i>{% if include.lang == "fr" %}contour de body{% else %}outline of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:50 70</span>;<span data-on="3 5">outline:dashed 50vw#EDDF5A</span>;*{<span data-on="4">margin:200-50</span>;<span data-on="4 5" data-tone="2">zoom:.2</span>;<span data-on="2">background:linear-gradient(#E8625F 50%,#333 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p><code>margin:50 70</code> laisse à html une boîte de 260 × 200px, au centre du canevas.</p></div>
+<div class="cap" data-t="8" data-step="Le fond va au canevas"><h3>2. Le fond va au canevas</h3><p>Seul body a un fond. html n'en a pas, le canevas prend donc celui de body. Le dégradé a la taille de html, et il se répète tout autour.</p></div>
+<div class="cap" data-t="18" data-step="Le contour de html"><h3>3. Le contour de html</h3><p>Il fait 200px d'épaisseur. Chaque côté est trop court pour deux tirets : le contour est plein. Il couvre tout, sauf une fenêtre de la taille de html.</p></div>
+<div class="cap" data-t="28" data-step="body et son zoom"><h3>4. body et son zoom</h3><p><code>zoom:.2</code> divise les marges de body par cinq. body fait 280 × 120px, et dépasse de html de 10px à gauche et à droite.</p></div>
+<div class="cap" data-t="38" data-step="Le contour de body"><h3>5. Le contour de body</h3><p>C'est la même déclaration, cinq fois plus petite : 40px d'épaisseur et des tirets de 80px. En haut et en bas, il y a de la place pour trois tirets et deux trous.</p></div>
+<div class="cap" data-t="48" data-step="Ce qui reste visible"><h3>6. Ce qui reste visible</h3><p>Le contour de html passe par-dessus et cache les côtés de celui de body. Le dégradé se voit au milieu et dans les quatre trous.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="118 caractères · 100 % identique"><h3>7. Résultat : 118 caractères</h3><p>Les deux contours ont le même jaune. La forme est ce qu'ils laissent voir du dégradé.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p><code>margin:50 70</code> leaves html a box of 260 × 200px, in the center of the canvas.</p></div>
+<div class="cap" data-t="8" data-step="The background goes to the canvas"><h3>2. The background goes to the canvas</h3><p>Only body has a background. html has none, so the canvas takes the one of body. The gradient has the size of html, and it repeats all around.</p></div>
+<div class="cap" data-t="18" data-step="The outline of html"><h3>3. The outline of html</h3><p>It is 200px thick. Each side is too short for two dashes, so the outline is solid. It covers everything, except a window the size of html.</p></div>
+<div class="cap" data-t="28" data-step="body and its zoom"><h3>4. body and its zoom</h3><p><code>zoom:.2</code> divides the margins of body by five. body is 280 × 120px, and sticks out of html by 10px on the left and on the right.</p></div>
+<div class="cap" data-t="38" data-step="The outline of body"><h3>5. The outline of body</h3><p>It is the same declaration, five times smaller: 40px thick, with dashes of 80px. The top and the bottom have room for three dashes and two gaps.</p></div>
+<div class="cap" data-t="48" data-step="What stays visible"><h3>6. What stays visible</h3><p>The outline of html goes on top and hides the sides of the one of body. The gradient shows in the middle and in the four gaps.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="118 characters · 100% match"><h3>7. Result: 118 characters</h3><p>Both outlines have the same yellow. The shape is what they let through of the gradient.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0927 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const dec = (x, n) => { const s = x.toFixed(n); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const YELLOW = '#eddf5a', GREEN = '#45c486', BLUE = '#7c9bff';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* dashes of body's outline, w px thick around the box 60..340 × 90..210 (positions measured in Chrome) */
+  const dashes = (w) => {
+    const corner = (sx, sy) => {
+      const X = (v) => (sx ? 400 - v : v), Y = (v) => (sy ? 300 - v : v);
+      return `M${X(60 - w)} ${Y(90 - w)}H${X(100)}V${Y(90)}H${X(60)}V${Y(130)}H${X(60 - w)}Z`;
+    };
+    return corner(0, 0) + corner(1, 0) + corner(0, 1) + corner(1, 1) + `M160 ${90 - w}H240V90H160ZM160 210H240V${210 + w}H160Z`;
+  };
+  const W = { h1: [3.4, 8], c2: [11, 18], d2: [11, 18], r2: [14, 18], s2: [14, 18], w3: [22, 28], v3: [22, 28], h3: [22.6, 28], b4: [33, 38], a5: [41.4, 48], g5: [41.4, 48], m5: [41.4, 48], n5: [41.4, 48], z5: [41.4, 48], g6: [51, 57], n6: [51, 57], o6: [51, 57] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    /* 1. html */
+    const m = pr(t, 1, 3);
+    put(G.html, 70 * m, 50 * m, 400 - 70 * m, 300 - 50 * m);
+    G.html.style.opacity = 1 - pr(t, 48.2, 49);
+    /* 2. one tile the size of html, then the whole canvas */
+    const r = 1 - pr(t, 11.8, 13.8);
+    E.bg.style.opacity = pr(t, 8.6, 9.8);
+    E.bg.style.clipPath = r > 0 ? `inset(${50 * r}px ${70 * r}px)` : 'none';
+    /* 3. the outline of html */
+    const w = 200 * pr(t, 19, 21.6);
+    put(E.frame, 70 - w, 50 - w, 330 + w, 250 + w);
+    E.frame.style.border = `${w}px solid ${mix(teach, GREEN, YELLOW)}`;
+    E.frame.style.opacity = 1 - 0.6 * (pr(t, 28.2, 29.2) - pr(t, 48.4, 50));
+    /* 4. the box of body for a zoom of z */
+    const z = 1 - 0.8 * pr(t, 30.2, 32.6);
+    const top = 50 + 200 * z;
+    put(G.body, 70 - 50 * z, top, 330 + 50 * z, top + Math.max(0, 200 - 400 * z));
+    G.body.style.opacity = pr(t, 29, 29.8) * (1 - pr(t, 48.2, 49));
+    /* 5. the outline of body */
+    const v = 40 * pr(t, 39, 41);
+    /* once the frame is opaque, the dashes go 1px under the frame: no seam along its edge */
+    E.dash.setAttribute('d', dashes(t >= 50 ? 41 : v));
+    E.dash.style.fill = mix(teach, BLUE, YELLOW);
+    E.dash.style.opacity = v > 0 ? 1 : 0;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 70 = 260px · 300 − 2 × 50 = 200px'
+      : t < 18 ? (fr ? '50\u00a0%' : '50%') + ' × 200 = 100px'
+      : t < 28 ? '260 + 2 × 200 = 660px · 660 < 2 × 400'
+      : t < 38 ? 'zoom ' + dec(z, z > 0.2 && z < 1 ? 2 : 1) + ' · margin ' + Math.round(200 * z) + 'px -' + Math.round(50 * z) + 'px'
+      : t < 48 ? '280 + 2 × 40 = 360px · 3 × 80 + 2 × 60 = 360'
+      : t < 57 ? '4 × (60 × 40) + 260 × 120'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
