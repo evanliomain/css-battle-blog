@@ -1,0 +1,140 @@
+<figure class="anim t1104" data-duration="72" data-scene="t1104" data-wide="-130 -50 660 400" data-off-label="-126 -46" style="--bg:#00d47e">
+<style>
+.t1104 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1104 .scene [data-blur]{position:absolute;left:140px;top:90px;width:120px;height:120px;z-index:1;opacity:0}
+.t1104 .scene svg [data-o]{fill:none;stroke:#101528;stroke-width:calc(1.5px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1104 .scene svg [data-o="ray"]{stroke-dasharray:none;stroke-width:calc(2px * var(--k, 1))}
+.t1104[data-step="6"] .scene .off-lab.in-canvas,.t1104[data-step="7"] .scene .off-lab.in-canvas{top:34px!important}
+.t1104 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1104 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1104 .scene .zlab{font-size:9px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert vif, trois anneaux noirs en rangée : une barre noire occupe la moitié gauche du trou du premier, le milieu du deuxième et la moitié droite du troisième{% else %}On a bright green background, three black rings in a row: a black bar fills the left half of the first hole, the middle of the second and the right half of the third{% endif %}"><div class="scene">
+<div data-blur></div>
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<rect data-f="html" x="-37" y="71" width="474" height="158"/><rect data-f="body" x="-74" y="142" width="548" height="16"/>
+<rect data-f="tile" x="135.06" y="-60" width="129.88" height="420"/>
+<g data-f="rings"></g>
+<rect data-f="strip" x="124.92" y="145.75" width="150.15" height="8.5"/>
+<g data-f="bars"></g>
+<path data-o="tiles"/><circle data-o="disc" cx="200" cy="150" r="20"/><path data-o="cells"/>
+<circle data-o="r1" cx="200" cy="150" r="24.97"/><circle data-o="r2" cx="200" cy="150" r="49.94"/><path data-o="ray" d="M200 150H175.03M200 150H249.94"/>
+<g data-f="zoom"><rect x="90" y="206" width="220" height="88" rx="4" fill="#00d47e" stroke="#101528" stroke-width="1"/><path data-z="mid"/><path data-z="all"/><path data-o="zl" d="M90 228.75H310M90 271.25H310"/></g>
+</svg>
+<span class="zlab" data-l="h1" style="--x:200px;--y:86px">html{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}: 474 × 158px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:174px">body{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}: 548 × 16px</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:112px">{% if include.lang == "fr" %}129,88px{% else %}129.88px{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:14px">↑ 2496px</span>
+<span class="zlab" data-l="u2" style="--x:200px;--y:246px">2496px ↓</span>
+<span class="zlab" data-l="p1" style="--x:84px;--y:150px">1{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}% = 25px</span>
+<span class="zlab" data-l="p2" style="--x:318px;--y:150px">2{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}% = 50px</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:222px">{% if include.lang == "fr" %}sans le 0{% else %}without the 0{% endif %}</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:222px">{% if include.lang == "fr" %}avec le 0{% else %}with the 0{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:70px;--y:79px">x = {% if include.lang == "fr" %}70,12{% else %}70.12{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:79px">x = 200</span>
+<span class="zlab" data-l="c3" style="--x:330px;--y:79px">x = {% if include.lang == "fr" %}329,88{% else %}329.88{% endif %}</span>
+<span class="zlab" data-l="s6" style="--x:200px;--y:79px">{% if include.lang == "fr" %}150,15 × 8,5px{% else %}150.15 × 8.5px{% endif %}</span>
+<span class="zlab" data-l="z6" style="--x:334px;--y:250px">× 5</span>
+<span class="zlab" data-l="d1" style="--x:50px;--y:79px">x = {% if include.lang == "fr" %}49,85{% else %}49.85{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:79px">x = 200</span>
+<span class="zlab" data-l="d3" style="--x:350px;--y:79px">x = {% if include.lang == "fr" %}350,15{% else %}350.15{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#4a2bd0"></i>html</span><span><i style="--c:#d8124f"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:71-37</span>;*{<span data-on="6 7">--s:9q</span>}background:radial-gradient(<span data-on="3">circle</span>,<span data-on="3 4 6">#0000 1%</span>,<span data-on="4" data-tone="2">0</span>,<span data-on="3 4 6">#000 2%</span><span data-on="6" data-tone="2">5vw</span>,#0000 0)<span data-on="2 5 7">50%/27.4%</span>var(--s,<span data-on="2" data-tone="2">52in#00D47E</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html et body ont la même marge&nbsp;: 71px en haut et en bas, -37px sur les côtés. html dépasse un peu du canevas. body, à l'intérieur, est plus large et très mince.</p></div>
+<div class="cap" data-t="9" data-step="La grande tuile de html"><h3>2. La grande tuile de html</h3><p><code>--s</code> n'existe pas sur html. <code>var()</code> prend donc la valeur de secours&nbsp;: <code>52in</code> de haut, et le vert du fond. La tuile fait 27,4&nbsp;% de la largeur de html.</p></div>
+<div class="cap" data-t="18" data-step="Des % d'un rayon énorme"><h3>3. Des % d'un rayon énorme</h3><p>Le cercle va jusqu'aux angles de la tuile, à 2496,8px du centre. 1&nbsp;% donne 25px et 2&nbsp;% donne 50px&nbsp;: les deux bords d'un anneau.</p></div>
+<div class="cap" data-t="27" data-step="Un 0 pour un bord net"><h3>4. Un 0 pour un bord net</h3><p>Sans le <code>0</code>, le noir arrive peu à peu entre 25 et 50px. Le <code>0</code> seul déplace le milieu de la transition jusqu'à 25px&nbsp;: le noir commence d'un coup.</p></div>
+<div class="cap" data-t="38" data-step="Trois anneaux"><h3>5. Trois anneaux</h3><p>La tuile se répète tous les 129,88px. Trois anneaux tombent dans le canevas, et les suivants sont dehors.</p></div>
+<div class="cap" data-t="46" data-step="La tuile mince de body"><h3>6. La tuile mince de body</h3><p>Sur body, <code>--s</code> vaut <code>9q</code>. Le rayon n'est plus que de 75,2px. 2&nbsp;% donne 1,5px, et c'est <code>5vw</code> qui compte&nbsp;: un disque de 20px de rayon, coupé en haut et en bas.</p></div>
+<div class="cap" data-t="57" data-step="Trois barres"><h3>7. Trois barres</h3><p>La tuile se répète aussi. En hauteur, elle remplit les 16px de body. En largeur, elle revient tous les 150,15px&nbsp;: les barres de côté ne sont pas au centre des anneaux.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="123 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 123 caractères</h3><p>html fait les anneaux et le fond vert, body fait les barres, avec le même dégradé.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html and body have the same margin: 71px at the top and bottom, -37px on the sides. html goes a little past the canvas. body, inside it, is wider and very thin.</p></div>
+<div class="cap" data-t="9" data-step="The big tile of html"><h3>2. The big tile of html</h3><p><code>--s</code> does not exist on html. So <code>var()</code> takes the fallback: a height of <code>52in</code>, and the green of the background. The tile is 27.4% of the width of html.</p></div>
+<div class="cap" data-t="18" data-step="Percentages of a huge radius"><h3>3. Percentages of a huge radius</h3><p>The circle reaches the corners of the tile, 2496.8px from the center. 1% is 25px and 2% is 50px: the two edges of a ring.</p></div>
+<div class="cap" data-t="27" data-step="A 0 for a sharp edge"><h3>4. A 0 for a sharp edge</h3><p>Without the <code>0</code>, the black comes in slowly between 25 and 50px. The bare <code>0</code> moves the middle of the blend to 25px: the black starts at once.</p></div>
+<div class="cap" data-t="38" data-step="Three rings"><h3>5. Three rings</h3><p>The tile repeats every 129.88px. Three rings land on the canvas, and the next ones are outside.</p></div>
+<div class="cap" data-t="46" data-step="The thin tile of body"><h3>6. The thin tile of body</h3><p>On body, <code>--s</code> is <code>9q</code>. The radius is only 75.2px. 2% is 1.5px, so <code>5vw</code> is what counts: a disc with a radius of 20px, cut at the top and bottom.</p></div>
+<div class="cap" data-t="57" data-step="Three bars"><h3>7. Three bars</h3><p>This tile repeats too. Vertically, it fills the 16px of body. Sideways, it comes back every 150.15px: the side bars are not at the center of the rings.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="123 characters · 100% match"><h3>8. Result: 123 characters</h3><p>html makes the rings and the green background, body makes the bars, with the same gradient.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1104 = (fig) => {
+  const $ = (s) => fig.querySelector(s), NS = 'http://www.w3.org/2000/svg';
+  const F = Object.fromEntries([...fig.querySelectorAll('[data-f]')].map((e) => [e.dataset.f, e]));
+  const O = Object.fromEntries([...fig.querySelectorAll('[data-o]')].map((e) => [e.dataset.o, e]));
+  const Z = { mid: $('[data-z="mid"]'), all: $('[data-z="all"]') };
+  const blur = $('[data-blur]'), live = $('.live'), labels = [...fig.querySelectorAll('[data-l]')];
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const HT = '#4a2bd0', BO = '#d8124f', R1 = 24.968, R2 = 49.937, TH = 129.876, TB = 150.152, HB = 4.252, R = 20, H = 0.752;
+  const add = (g, tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); g.append(e); return e; };
+  /* rings of html, one per tile */
+  const rings = [-2, -1, 0, 1, 2].map((k) => add(F.rings, 'circle', { cx: 200 + k * TH, cy: 150, r: (R1 + R2) / 2, fill: 'none', 'stroke-width': R2 - R1 }));
+  /* slices of the disc of body: [offset of the tile center, top, bottom], from the middle of the bar, with a tiny overlap */
+  const xa = (y) => Math.sqrt(R * R - y * y), xh = Math.sqrt(H * H - (2 * HB - 8) ** 2);
+  const slice = (X, Y, s, c, a, b, dent) => {
+    const p = (x, y) => `${(X + x * s).toFixed(3)} ${(Y + y * s).toFixed(3)}`, A = xa(a - c), B = xa(b - c), r = R * s, h = H * s;
+    const top = dent === 'top' ? `L${p(-xh, a)}A${h} ${h} 0 0 0 ${p(xh, a)}` : '', bot = dent === 'bottom' ? `L${p(xh, b)}A${h} ${h} 0 0 0 ${p(-xh, b)}` : '';
+    const hole = dent === 'hole' ? `M${p(-H, 0)}A${h} ${h} 0 0 0 ${p(H, 0)}A${h} ${h} 0 0 0 ${p(-H, 0)}Z` : '';
+    return `M${p(-A, a)}${top}L${p(A, a)}A${r} ${r} 0 0 1 ${p(B, b)}${bot}L${p(-B, b)}A${r} ${r} 0 0 1 ${p(-A, a)}Z${hole}`;
+  };
+  const mid = (X, Y, s) => slice(X, Y, s, 0, -HB, HB, 'hole');
+  const bar = (X, Y, s) => mid(X, Y, s) + slice(X, Y, s, -2 * HB, -8, -HB + 0.05, 'top') + slice(X, Y, s, 2 * HB, HB - 0.05, 8, 'bottom');
+  const core = add(F.bars, 'path', { d: mid(200, 150, 1) });
+  const full = [-1, 0, 1].map((k) => add(F.bars, 'path', { d: bar(200 + k * TB, 150, 1) }));
+  Z.mid.setAttribute('d', mid(200, 250, 5)); Z.all.setAttribute('d', bar(200, 250, 5));
+  O.tiles.setAttribute('d', [-2.5, -1.5, -0.5, 0.5, 1.5, 2.5].map((k) => `M${200 + k * TH} -60V360`).join(''));
+  O.cells.setAttribute('d', [-1.5, -0.5, 0.5, 1.5].map((k) => `M${200 + k * TB} 134V166`).join(''));
+  const W = { h1: [2, 9], b1: [4, 9], w2: [11.5, 18], t2: [12.5, 18], u2: [12.5, 18], p1: [20.5, 27], p2: [22.5, 27], f1: [28, 32.4], f2: [34.8, 38], c1: [41, 46], c2: [41, 46], c3: [41, 46], s6: [48.4, 57], z6: [51.5, 66], d1: [61, 66], d2: [61, 66], d3: [61, 66] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 66.4, 67.6) : 0;
+    const hc = mix(teach, HT, '#000'), bc = mix(teach, BO, '#000');
+    const box = (e, c, o, f) => { e.style.fill = c; e.style.fillOpacity = f; e.style.stroke = c; e.style.strokeWidth = 'calc(2px * var(--k, 1))'; e.style.opacity = o; };
+    box(F.html, HT, Math.min(pr(t, 0.5, 1.5), 1 - 0.65 * pr(t, 18, 19)) * (1 - pr(t, 46, 47)), 0.18);
+    box(F.body, BO, Math.max(pr(t, 2.5, 3.5) * (1 - pr(t, 9, 10)), win(t, 46.6, 66.3)), t < 40 ? 0.45 : 0.12);
+    box(F.tile, HT, win(t, 9.8, 27.2), 0.16); F.tile.style.stroke = 'none';
+    box(F.strip, BO, win(t, 47.4, 57.4), 0.4); F.strip.style.stroke = 'none';
+    /* the hint goes from the middle of the blend to its start */
+    const q = pr(t, 32.6, 34.6), hint = R1 + (1 - q) * (R2 - R1) / 2, sharp = t >= 34.8;
+    blur.style.background = `radial-gradient(circle,transparent ${R1}px,${hint.toFixed(3)}px,${hc} ${R2}px,transparent 0)`;
+    blur.style.opacity = sharp ? 0 : pr(t, 27.4, 28.4);
+    F.rings.style.stroke = hc;
+    rings.forEach((e, i) => { const d = Math.abs(i - 2); e.style.opacity = d ? pr(t, 38.4 + d * 0.8, 39.4 + d * 0.8) : sharp ? 1 : 0; });
+    F.bars.style.fill = bc;
+    core.style.opacity = t < 57.8 ? pr(t, 49.4, 50.4) : 0;
+    full.forEach((e, i) => { e.style.opacity = i === 1 ? (t >= 57.8 ? 1 : 0) : pr(t, 59.4, 60.4); });
+    F.zoom.style.opacity = win(t, 51, 66.3);
+    Z.mid.style.fill = Z.all.style.fill = bc;
+    Z.all.style.opacity = pr(t, 57.8, 58.8);
+    O.tiles.style.opacity = win(t, 9.8, 46.3);
+    O.r1.style.opacity = win(t, 19.4, 28); O.r2.style.opacity = win(t, 21.4, 28); O.ray.style.opacity = win(t, 19.4, 27);
+    O.disc.style.opacity = win(t, 48.4, 57); O.cells.style.opacity = win(t, 47.4, 66.3); O.zl.style.opacity = 1;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 + 2 × 37 = 474px · 474 + 2 × 37 = 548px'
+      : t < 18 ? n('27.4% × 474 = 129.88px · 52 × 96 = 4992px')
+      : t < 27 ? n('1% × 2496.8 = 25px · 2% × 2496.8 = 49.9px')
+      : t < 38 ? n(t < 33.6 ? '#0000 1%,#000 2%' : '#0000 1%,0,#000 2%').replace(/\u00a0%/g, '%')
+      : t < 46 ? n('200 − 129.88 = 70.12 · 200 + 129.88 = 329.88')
+      : t < 57 ? n('1% × 75.2 = 0.75px · 2% × 75.2 = 1.5px · 5vw = 20px')
+      : t < 66 ? n('27.4% × 548 = 150.15px · 200 − 150.15 = 49.85')
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
