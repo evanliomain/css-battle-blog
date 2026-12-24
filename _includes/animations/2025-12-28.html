@@ -1,0 +1,141 @@
+<figure class="anim t1228" data-duration="54" data-scene="t1228" data-wide="-80 -104 560 494" data-off-label="-76 -100" style="--bg:#74b15c">
+<style>
+.t1228 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1228 .scene svg.t1228-top{z-index:52}
+.t1228 .scene svg .t1228-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1228 .scene svg .t1228-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t1228 .scene svg .t1228-l{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1))}
+.t1228 .scene svg .t1228-h{fill:#101528;stroke:#fff;stroke-width:1px;paint-order:stroke}
+.t1228 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1228 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1228 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert clair, deux colonnes vert sombre : une tige de haut en bas, avec trois blocs plus larges, l'un sous l'autre{% else %}On a light green background, two dark green columns: a stem from top to bottom, with three wider blocks, one under the other{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-f="h"/><path data-f="b"/></svg>
+<svg class="t1228-top" viewBox="0 0 400 300" aria-hidden="true"><g data-g="ho"><path class="t1228-u"/><path class="t1228-o"/></g><g data-g="hi"><path class="t1228-u" d="M150 -52h100v404h-100Z"/><path class="t1228-o" d="M150 -52h100v404h-100Z"/></g><g data-g="bo"><path class="t1228-u"/><path class="t1228-o"/></g><g data-g="gaps"><path class="t1228-u" d="M90 68h60v22h-60ZM250 68h60v22h-60ZM90 210h60v22h-60ZM250 210h60v22h-60Z"/><path class="t1228-o" d="M90 68h60v22h-60ZM250 68h60v22h-60ZM90 210h60v22h-60ZM250 210h60v22h-60Z"/></g><g data-g="dot"><circle class="t1228-h" cx="200" cy="150" r="5"/></g><g data-g="arrows"></g></svg>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3f6ff5"></i>html</span><span><i style="--c:#d9660b"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1 2 3">border-inline:<span data-on="2 3" data-tone="2">dashed</span> 64q#1A552B</span>;<span data-on="1">margin:-52 90</span>;*{<span data-on="6">background:#74B15C</span>;<span data-on="3">margin:-18</span>;<span data-on="4 5">scale:<span data-on="4" data-tone="2">2.5</span><span data-on="5" data-tone="2">.5</span></span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p>Les marges de 90 laissent 220px de large. Celles de −52 font dépasser html de 52px en haut et en bas&nbsp;: il fait 404px de haut. Il a une bordure de 60px à gauche et à droite.</p></div>
+<div class="cap" data-t="9" data-step="Trois tirets par bordure"><h3>2. Trois tirets par bordure</h3><p>Avec dashed, chaque bordure est coupée en trois tirets de 120px, avec deux trous de 22px. Le canevas coupe le premier et le dernier.</p></div>
+<div class="cap" data-t="17" data-step="body, avec la même bordure"><h3>3. body, avec la même bordure</h3><p>body dépasse de 18px, de chaque côté, l'intérieur de html (en pointillés). Il fait 136 × 440px. Ses tirets font aussi 120px, mais ses trous font 40px.</p></div>
+<div class="cap" data-t="27" data-step="Élargir 2,5 fois"><h3>4. Élargir 2,5 fois</h3><p>Le premier nombre de scale élargit body autour de son centre, qui est aussi celui du canevas. Ses bordures passent de 60 à 150px, et l'écart entre elles de 16 à 40px.</p></div>
+<div class="cap" data-t="34" data-step="Aplatir de moitié"><h3>5. Aplatir de moitié</h3><p>Le second nombre divise les hauteurs par deux. Les tirets font 60px et les trous 20px. body rentre dans le canevas, de y = 40 à y = 260.</p></div>
+<div class="cap" data-t="41" data-step="Les blocs et les tiges"><h3>6. Les blocs et les tiges</h3><p>Les blocs de body recouvrent les trous de html (en pointillés). Entre les blocs, on voit html&nbsp;: le fond vert de body est parti sur le canevas, et ne cache rien.</p></div>
+<div class="cap" data-t="48" data-step="Résultat" data-live="98 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 98 caractères</h3><p>html fait les deux tiges, body les six blocs. Une seule bordure est écrite.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p>The margins of 90 leave a width of 220px. Those of −52 make html stick out by 52px at the top and at the bottom: it is 404px high. It has a border of 60px on the left and on the right.</p></div>
+<div class="cap" data-t="9" data-step="Three dashes per border"><h3>2. Three dashes per border</h3><p>With dashed, each border is cut into three dashes of 120px, with two gaps of 22px. The canvas cuts the first and the last one.</p></div>
+<div class="cap" data-t="17" data-step="body, with the same border"><h3>3. body, with the same border</h3><p>body sticks out by 18px, on each side, from the inside of html (dashed outline). It is 136 × 440px. Its dashes are 120px long too, but its gaps are 40px.</p></div>
+<div class="cap" data-t="27" data-step="2.5 times wider"><h3>4. 2.5 times wider</h3><p>The first number of scale widens body around its center, which is also the center of the canvas. Its borders go from 60 to 150px, and the space between them from 16 to 40px.</p></div>
+<div class="cap" data-t="34" data-step="Half as high"><h3>5. Half as high</h3><p>The second number divides the heights by two. The dashes are 60px high and the gaps 20px. body now fits in the canvas, from y = 40 to y = 260.</p></div>
+<div class="cap" data-t="41" data-step="The blocks and the stems"><h3>6. The blocks and the stems</h3><p>The blocks of body cover the gaps of html (dashed outlines). Between the blocks, html shows: the green background of body went to the canvas, and hides nothing.</p></div>
+<div class="cap" data-t="48" data-step="Result" data-live="98 characters · 100% match"><h3>7. Result: 98 characters</h3><p>html makes the two stems, body the six blocks. Only one border is written.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1228 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const F = Object.fromEntries($$('.scene [data-f]').map((e) => [e.dataset.f, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', to = fr ? ' à ' : ' to ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  const label = (text, x, y) => {
+    const s = document.createElement('span');
+    s.className = 'zlab'; s.textContent = text;
+    s.style.setProperty('--x', x + 'px'); s.style.setProperty('--y', y + 'px');
+    scene.append(s);
+    return s;
+  };
+  /* text, x, y, shown from, to */
+  const L = [
+    ['html', 200, 60, 5.4, 17],
+    ['120', 338, 8, 11.6, 17], ['22', 338, 79, 12, 17], ['120', 338, 150, 11.6, 17], ['22', 338, 221, 12, 17], ['120', 338, 292, 11.6, 17],
+    ['body', 200, 60, 22, 41],
+    ['120', 340, -10, 23.2, 27], ['40', 340, 70, 23.6, 27], ['120', 340, 150, 23.2, 27], ['40', 340, 230, 23.6, 27], ['120', 340, 310, 23.2, 27],
+    [fr ? '× 2,5' : '× 2.5', 200, 110, 27.6, 34], ['150', 105, 150, 30.4, 34], ['40', 200, 185, 30.4, 34], ['150', 295, 150, 30.4, 34],
+    [fr ? '× 0,5' : '× 0.5', 200, 110, 34.6, 41],
+    ['60', 385, 70, 37.2, 41], ['20', 385, 110, 37.6, 41], ['60', 385, 150, 37.2, 41], ['20', 385, 190, 37.6, 41], ['60', 385, 230, 37.2, 41],
+    ['html', 200, 20, 42, 48], ['body', 200, 70, 42, 48], ['html', 200, 110, 42, 48], ['body', 200, 150, 42, 48], ['html', 200, 190, 42, 48], ['body', 200, 230, 42, 48], ['html', 216, 280, 42, 48]
+  ].map((a) => ({ a, s: label(...a) }));
+  /* x1, y1, x2, y2, start, end of the move, hidden at, label, label x, label y */
+  const A = [
+    [0, 150, 90, 150, 0.8, 2, 9, '90', 45, 130],
+    [400, 150, 310, 150, 0.8, 2, 9, '90', 355, 130],
+    [200, 0, 200, -52, 2.6, 4, 9, '−52', 200, 18],
+    [200, 300, 200, 352, 2.6, 4, 9, '−52', 200, 252],
+    [150, 150, 132, 150, 18.6, 20, 22.6, '−18', 112, 150],
+    [250, 150, 268, 150, 18.6, 20, 22.6, '−18', 288, 150],
+    [200, -52, 200, -70, 18.6, 20, 22.6, '−18', 200, -34],
+    [200, 352, 200, 370, 18.6, 20, 22.6, '−18', 200, 334]
+  ].map((a) => {
+    const g = document.createElementNS(NS, 'g');
+    const el = (cls) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('class', cls); g.append(p); return p; };
+    const u = el('t1228-u'), l = el('t1228-l'), h = el('t1228-h');
+    h.setAttribute('d', 'M1 0L-9 -5V5Z');
+    G.arrows.append(g);
+    return { a, g, u, l, h, s: label(a[7], a[8], a[9]), r: Math.atan2(a[3] - a[1], a[2] - a[0]) * 180 / Math.PI };
+  });
+  const rect = (l, t, r, b) => `M${l} ${t}H${r}V${b}H${l}Z`;
+  /* two borders of a box centered on the canvas, half sizes w and h, border b, and the dashes as [from, to] */
+  const cols = (w, b, d) => d.map(([p, q]) => rect(200 - w, p, 200 - w + b, q) + rect(200 + w - b, p, 200 + w, q)).join('');
+  const outline = (g, d) => [...g.children].forEach((p) => p.setAttribute('d', d));
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 48.4, 50) : 0;
+    const real = '#1a552b';
+    F.h.style.fill = mix(teach, '#3f6ff5', real);
+    F.b.style.fill = mix(teach, '#d9660b', real);
+    const w = 200 - 90 * pr(t, 0.8, 2), y = -52 * pr(t, 2.6, 4), cut = pr(t, 9.8, 11.4) * 11;
+    outline(G.ho, rect(200 - w, y, 200 + w, 300 - y));
+    G.ho.style.opacity = 1 - pr(t, 8.6, 9);
+    F.h.style.opacity = pr(t, 5, 5.6);
+    F.h.setAttribute('d', cut > 0 ? cols(110, 60, [[-52, 79 - cut], [79 + cut, 221 - cut], [221 + cut, 352]]) : cols(110, 60, [[-52, 352]]));
+    const m = 18 * pr(t, 18.6, 20), sx = lerp(1, 2.5, pr(t, 28, 30.4)), sy = lerp(1, 0.5, pr(t, 35, 37.2));
+    const X = (v) => 200 + (v - 200) * sx, Y = (v) => 150 + (v - 150) * sy;
+    outline(G.bo, rect(X(150 - m), Y(-52 - m), X(250 + m), Y(352 + m)));
+    G.bo.style.opacity = win(t, 18.4, 41);
+    G.hi.style.opacity = win(t, 17.2, 22.6);
+    F.b.style.opacity = pr(t, 20.6, 21.4);
+    F.b.setAttribute('d', cols(68 * sx, 60 * sx, [[Y(-70), Y(50)], [Y(90), Y(210)], [Y(250), Y(370)]]));
+    G.dot.style.opacity = win(t, 27.2, 41);
+    G.gaps.style.opacity = win(t, 41.6, 48);
+    L.forEach((o) => { o.s.style.opacity = win(t, o.a[3], o.a[4]); });
+    A.forEach((o) => {
+      const [x1, y1, x2, y2, s, e, z] = o.a, k = pr(t, s, e), x = lerp(x1, x2, k), yy = lerp(y1, y2, k), v = win(t, s, z);
+      o.g.style.opacity = v; o.s.style.opacity = Math.min(v, pr(t, e - 0.4, e));
+      const d = `M${x1} ${y1}L${x} ${yy}`;
+      o.u.setAttribute('d', d); o.l.setAttribute('d', d);
+      o.h.style.transform = `translate(${x}px,${yy}px) rotate(${o.r}deg) scale(var(--k, 1))`;
+    });
+    const box = (n, a, b, d, e) => n + c + 'x = ' + a + to + b + ', y = ' + d + to + e;
+    live.textContent = t < 2.6 ? '400 − 90 − 90 = 220px'
+      : t < 5 ? '300 + 52 + 52 = 404px'
+      : t < 9 ? box('html', 90, 310, -52, 352).replace('-', '−')
+      : t < 17 ? '3 × 120 + 2 × 22 = 404px'
+      : t < 22.6 ? '100 + 18 + 18 = 136px, 404 + 18 + 18 = 440px'
+      : t < 27 ? '3 × 120 + 2 × 40 = 440px'
+      : t < 34 ? (fr ? '136 × 2,5 = 340px' : '136 × 2.5 = 340px')
+      : t < 37.2 ? (fr ? '440 × 0,5 = 220px' : '440 × 0.5 = 220px')
+      : t < 41 ? box('body', 30, 370, 40, 260)
+      : t < 48 ? (fr ? 'tiges : 60px de large, blocs : 150 × 60px'.replace(/ :/g, '\u00a0:') : 'stems: 60px wide, blocks: 150 × 60px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
