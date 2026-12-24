@@ -1,0 +1,123 @@
+<figure class="anim t0730" data-duration="67" data-scene="t0730" data-wide="-20 -50 700 400" data-off-label="4 312" style="--bg:#48bf7d">
+<style>
+.t0730 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0730 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0730 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0730 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0730[data-view="canvas"] .scene [data-l="e2"]{visibility:hidden}
+@media (max-width:700px){.t0730 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, la moitié gauche d'un anneau jaune, une barre verticale bleue et un L jaune, collés les uns aux autres{% else %}On a green background, the left half of a yellow ring, a blue vertical bar and a yellow L, side by side with no gap{% endif %}"><div class="scene">
+<div data-g="next" style="left:370px;top:0;width:370px;height:300px"></div>
+<div data-g="ring" style="width:400px;height:300px"></div>
+<div data-g="blue" style="left:245px;top:20px;width:60px;height:200px"></div>
+<div data-g="yel" style="left:245px;top:20px;width:60px;height:200px"></div>
+<div data-g="ghost" style="left:245px;top:20px;width:370px;height:200px"></div>
+<div data-g="body" style="left:245px;top:20px;width:60px;height:200px"></div>
+<div data-d="tile" style="left:0;top:0;width:370px;height:300px"></div><div data-d="bt" style="left:245px;top:20px;width:370px;height:200px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}fondu : 69,9px{% else %}blend: 69.9px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:24px">25vw = 100px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}74q = 69,9px{% else %}74q = 69.9px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:185px;--y:150px">{% if include.lang == "fr" %}centre : 185,2{% else %}center: 185.2{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:185px;--y:22px">{% if include.lang == "fr" %}392q = 370,4px{% else %}392q = 370.4px{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:555px;--y:22px">{% if include.lang == "fr" %}carreau suivant{% else %}next tile{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:275px;--y:120px">body</span>
+<span class="zlab" data-l="d2" style="--x:275px;--y:-14px">60 × 200px</span>
+<span class="zlab" data-l="e1" style="--x:275px;--y:120px">body</span>
+<span class="zlab" data-l="e2" style="--x:430px;--y:120px">{% if include.lang == "fr" %}centre : 430,2{% else %}center: 430.2{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:275px;--y:100px">body</span>
+<span class="zlab" data-l="f2" style="--x:350px;--y:240px">{% if include.lang == "fr" %}ombre 1{% else %}shadow 1{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:275px;--y:100px">body</span>
+<span class="zlab" data-l="g2" style="--x:350px;--y:240px">{% if include.lang == "fr" %}ombre 1{% else %}shadow 1{% endif %}</span>
+<span class="zlab" data-l="g3" style="--x:165px;--y:30px">{% if include.lang == "fr" %}ombre 2{% else %}shadow 2{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#feff58"></i>{% if include.lang == "fr" %}anneau{% else %}ring{% endif %}</span><span><i style="--c:#a99bff"></i>body</span><span><i style="--c:#ff9d4d"></i>{% if include.lang == "fr" %}ombre 1{% else %}shadow 1{% endif %}</span><span><i style="--c:#ff6fae"></i>{% if include.lang == "fr" %}ombre 2{% else %}shadow 2{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:<span data-on="1 5">radial-gradient(1q,#48BF7D,</span><span data-on="2 5">74q,</span><span data-on="1 2 5">#FEFF58 0 25vw,</span><span data-on="1 5">#48BF7D)</span><span data-on="3 5">0/392q</span>;<span data-on="4">*{margin:5%95 20%245;</span>box-shadow:<span data-on="6">-32q 32q#FEFF58</span>,<span data-on="7" data-tone="2">-64q 32q#3E5AA9</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Vert, jaune, vert"><h3>1. Vert, jaune, vert</h3><p>Le fond de html est un dégradé en cercles. Ici, je mets d'abord un fondu ordinaire du vert au jaune. Le jaune s'arrête net à 100px, et le vert reprend.</p></div>
+<div class="cap" data-t="9" data-step="Le fondu disparaît"><h3>2. Le fondu disparaît</h3><p><code>74q</code>, seul entre deux couleurs, dit où le mélange est à moitié fait. Le jaune commence au même endroit. Le vert reste donc vert jusque-là, puis le bord est net.</p></div>
+<div class="cap" data-t="19" data-step="Un carreau moins large"><h3>3. Un carreau moins large</h3><p>Le carreau fait 370,4px de large au lieu de 400. L'anneau glisse vers la gauche avec son centre. Le carreau suivant remplit la fin du canevas en vert.</p></div>
+<div class="cap" data-t="29" data-step="body cache la droite"><h3>4. body cache la droite</h3><p>Les marges laissent à body 60 × 200px, de (245 ; 20) à (305 ; 220). Il est vert, comme le canevas. Il cache une partie de la droite de l'anneau.</p></div>
+<div class="cap" data-t="38" data-step="L'anneau de body"><h3>5. L'anneau de body</h3><p>body a le même dégradé, donc son propre anneau. Mais cet anneau ne commence qu'à x = 330,2, et body s'arrête à x = 305. On n'en voit que le vert.</p></div>
+<div class="cap" data-t="47" data-step="L'ombre jaune"><h3>6. L'ombre jaune</h3><p>La première ombre part 30,2px à gauche et 30,2px plus bas. body cache le reste : on voit une bande à gauche et une en bas. C'est le L.</p></div>
+<div class="cap" data-t="55" data-step="L'ombre bleue"><h3>7. L'ombre bleue</h3><p>La seconde part deux fois plus loin à gauche. Elle passe sous la première, et par-dessus l'anneau. Il en reste une barre, et l'anneau devient un demi-anneau.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="144 caractères · 100 % identique"><h3>8. Résultat : 144 caractères</h3><p>html fait l'anneau. body, invisible, le coupe, et ses deux ombres font la barre et le L.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Green, yellow, green"><h3>1. Green, yellow, green</h3><p>The background of html is a gradient made of circles. Here I start with an ordinary blend from green to yellow. The yellow stops sharply at 100px, and green is back.</p></div>
+<div class="cap" data-t="9" data-step="The blend goes away"><h3>2. The blend goes away</h3><p><code>74q</code>, alone between two colors, says where the mix is half done. The yellow starts at the same place. So green stays green up to there, and the edge is sharp.</p></div>
+<div class="cap" data-t="19" data-step="A narrower tile"><h3>3. A narrower tile</h3><p>The tile is 370.4px wide instead of 400. The ring slides to the left with its center. The next tile fills the end of the canvas with green.</p></div>
+<div class="cap" data-t="29" data-step="body hides the right"><h3>4. body hides the right</h3><p>The margins leave 60 × 200px for body, from (245, 20) to (305, 220). It is green, like the canvas. It hides a part of the right side of the ring.</p></div>
+<div class="cap" data-t="38" data-step="The ring of body"><h3>5. The ring of body</h3><p>body has the same gradient, so it has a ring of its own. But this ring only starts at x = 330.2, and body ends at x = 305. Only its green shows.</p></div>
+<div class="cap" data-t="47" data-step="The yellow shadow"><h3>6. The yellow shadow</h3><p>The first shadow goes 30.2px to the left and 30.2px down. body hides the rest: a strip shows on the left, and one at the bottom. That is the L.</p></div>
+<div class="cap" data-t="55" data-step="The blue shadow"><h3>7. The blue shadow</h3><p>The second one goes twice as far to the left. It lies under the first one, and over the ring. A bar of it is left, and the ring becomes a half ring.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="144 characters · 100% match"><h3>8. Result: 144 characters</h3><p>html makes the ring. body, invisible, cuts it, and its two shadows make the bar and the L.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0730 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const G = '#48bf7d', Y = '#feff58', B = '#3e5aa9', LILAC = '#a99bff', ORANGE = '#ff9d4d', PINK = '#ff6fae';
+  /* the same gradient as the code, with the target's round numbers: 70px, 100px, 370px, 30px */
+  const grad = (x, y, hint, r, off) => `radial-gradient(1px at ${x}px ${y}px,${off || G},${hint}px,${Y} 70px ${r}px,${off || G} ${r}px)`;
+  const W = { a1: [4.4, 9], a2: [4.8, 9], b1: [14, 19], c1: [22.6, 29], c2: [23, 29], c3: [24.6, 29], d1: [32, 38], d2: [32.4, 38], e1: [39, 47], e2: [41, 47], f1: [47.6, 55], f2: [50.6, 55], g1: [55.4, 62], g2: [55.4, 62], g3: [58.4, 62] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 62.4, 63.6) : 0;
+    const line = 1 - pr(t, 62.4, 63.6), done = t >= 63.6;
+    const slide = pr(t, 20, 22.4), hint = 35 + 35 * pr(t, 10.4, 13.4), r = Math.max(70.01, 100 * pr(t, 0.4, 2.4));
+    E.ring.style.background = t < 0.4 ? G : grad(200 - 15 * slide, 150, hint, r);
+    E.ring.style.opacity = pr(t, 0.2, 1.6);
+    /* in the final picture, what is covered is cut: no seam along the edges */
+    E.ring.style.clipPath = done ? 'inset(0 214px 0 0)' : 'none';
+    const tile = win(t, 22.4, 29);
+    E.next.style.background = grad(185, 150, 70, 100);
+    E.next.style.opacity = 0.75 * win(t, 24, 29);
+    D.tile.style.opacity = tile;
+    const b = pr(t, 29.8, 31.4), gh = win(t, 39.6, 47);
+    E.body.style.opacity = b;
+    E.body.style.background = `color-mix(in srgb, ${mix(teach * 0.85, LILAC, G)} ${(100 - 25 * teach * (1 - pr(t, 47, 48))).toFixed(1)}%, transparent)`;
+    E.body.style.outline = `calc(1.5px * var(--k, 1)) solid rgb(255 255 255 / ${line.toFixed(3)})`;
+    E.body.style.visibility = done ? 'hidden' : 'visible';
+    E.ghost.style.background = grad(185, 100, 70, 100, 'transparent');
+    E.ghost.style.opacity = 0.8 * gh;
+    D.bt.style.opacity = gh;
+    const s1 = pr(t, 48.4, 50.4), s2 = pr(t, 56, 58.2);
+    E.yel.style.transform = `translate(${-30 * s1}px,${30 * s1}px)`;
+    E.blue.style.transform = `translate(${-60 * s2}px,${30 * s2}px)`;
+    E.yel.style.visibility = t > 48.2 ? 'visible' : 'hidden';
+    E.blue.style.visibility = t > 55.8 ? 'visible' : 'hidden';
+    E.yel.style.background = mix(teach, ORANGE, Y);
+    E.blue.style.background = mix(teach, PINK, B);
+    E.yel.style.clipPath = done ? 'polygon(0 0,30px 0,30px 170px,60px 170px,60px 200px,0 200px)' : 'none';
+    E.blue.style.clipPath = done ? 'inset(0 29px 0 0)' : 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '25vw = 25' + (fr ? '\u00a0%' : '%') + ' × 400 = 100px'
+      : t < 19 ? n('74 × 0.945 = 69.9px')
+      : t < 29 ? n('370.4 / 2 = 185.2px')
+      : t < 38 ? '400 − 245 − 95 = 60px · 300 − 20 − 80 = 200px'
+      : t < 47 ? n('245 + 185.2 = 430.2 · 430.2 − 100 = 330.2')
+      : t < 55 ? n('32 × 0.945 = 30.2px')
+      : t < 62 ? n('64 × 0.945 = 60.5px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
