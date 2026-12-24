@@ -1,0 +1,109 @@
+<figure class="anim t0520" data-duration="58" data-scene="t0520" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#282828">
+<style>
+.t0520 .scene [data-b]{position:absolute;left:80px;top:70px;width:240px;height:160px;box-sizing:border-box;outline:calc(1.5px * var(--k, 1)) solid transparent}
+.t0520 .scene [data-b] i{position:absolute;display:block;width:80px;height:40px}
+.t0520 .scene [data-b] i:nth-child(odd){left:0}
+.t0520 .scene [data-b] i:nth-child(even){right:0}
+.t0520 .scene [data-b] i:nth-child(-n+2){top:0}
+.t0520 .scene [data-b] i:nth-child(n+3){bottom:0}
+.t0520 .scene [data-d]{position:absolute;box-sizing:border-box;width:40px;height:40px;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0520 .scene [data-f]{position:absolute;width:80px;height:80px;background:#f9ddc6;visibility:hidden}
+.t0520 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0520 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0520 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris foncé, quatre L crème disposés en carré, le coin de chacun tourné vers le centre{% else %}On a dark gray background, four cream L shapes arranged in a square, the corner of each one pointing to the center{% endif %}"><div class="scene">
+<div data-b="html"><i></i><i></i><i></i><i></i></div><div data-b="body"><i></i><i></i><i></i><i></i></div>
+<div data-d style="left:120px;top:70px"></div><div data-d style="left:240px;top:70px"></div><div data-d style="left:120px;top:190px"></div><div data-d style="left:240px;top:190px"></div>
+<div data-f style="left:80px;top:30px;clip-path:polygon(50% 0,100% 0,100% 100%,0 100%,0 50%,50% 50%)"></div><div data-f style="left:240px;top:30px;clip-path:polygon(0 0,50% 0,50% 50%,100% 50%,100% 100%,0 100%)"></div><div data-f style="left:80px;top:190px;clip-path:polygon(0 0,100% 0,100% 100%,50% 100%,50% 50%,0 50%)"></div><div data-f style="left:240px;top:190px;clip-path:polygon(0 0,100% 0,100% 50%,50% 50%,50% 100%,0 100%)"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:56px">240px</span>
+<span class="zlab" data-l="c1" style="--x:346px;--y:150px">160px</span>
+<span class="zlab" data-l="a2" style="--x:120px;--y:56px">80px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:56px">80px</span>
+<span class="zlab" data-l="c2" style="--x:280px;--y:56px">80px</span>
+<span class="zlab" data-l="d2" style="--x:346px;--y:90px">40px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 90°{% else %}html: 90°{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:136px">{% if include.lang == "fr" %}html&nbsp;: 90°{% else %}html: 90°{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:164px">{% if include.lang == "fr" %}body&nbsp;: 180°{% else %}body: 180°{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:150px">40 × 40px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">border-block:5ch dashed#F9DDC6</span>;<span data-on="4">margin:-40 0</span>;<span data-on="3 5">rotate:90deg</span>}<span data-on="1">&amp;{margin:70 80</span>;<span data-on="1" data-tone="2">background:#282828</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p><code>&amp;</code> vise html. Ses marges de 70px et 80px laissent une boîte de 240 × 160px au milieu. Son fond va à tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Des tirets en haut et en bas"><h3>2. Des tirets en haut et en bas</h3><p><code>border-block</code> ne peint que le haut et le bas. La bordure fait 40px. Sur 240px, Chrome place deux tirets de 80px, avec un trou de 80px entre les deux.</p></div>
+<div class="cap" data-t="18" data-step="html tourne"><h3>3. html tourne</h3><p>Un quart de tour autour du centre du canevas. Les tirets couchés se retrouvent debout. Ce sont les quatre barres verticales.</p></div>
+<div class="cap" data-t="27" data-step="body recouvre html"><h3>4. body recouvre html</h3><p>body est dans html, il a donc déjà tourné avec lui. Sans marge, il n'aurait que ses deux bordures. Avec <code>-40</code> de chaque côté, il prend la taille de html. Ses tirets tombent sur ceux de html.</p></div>
+<div class="cap" data-t="38" data-step="body tourne une fois de plus"><h3>5. body tourne une fois de plus</h3><p>La même règle fait aussi tourner body. Avec le quart de tour de html, cela fait un demi-tour. Ses tirets sont de nouveau couchés.</p></div>
+<div class="cap" data-t="47" data-step="Les coins des L"><h3>6. Les coins des L</h3><p>Chaque barre de body croise une barre de html sur un carré de 40px (en pointillés). C'est le coin du L.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="99 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 99 caractères</h3><p>html fait les barres verticales, body fait les barres horizontales.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p><code>&amp;</code> matches html. Its margins of 70px and 80px leave a box of 240 × 160px in the middle. Its background goes to the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="Dashes at the top and bottom"><h3>2. Dashes at the top and bottom</h3><p><code>border-block</code> only paints the top and the bottom. The border is 40px thick. Over 240px, Chrome puts two dashes of 80px, with a gap of 80px between them.</p></div>
+<div class="cap" data-t="18" data-step="html turns"><h3>3. html turns</h3><p>A quarter turn around the center of the canvas. The flat dashes now stand up. These are the four vertical bars.</p></div>
+<div class="cap" data-t="27" data-step="body covers html"><h3>4. body covers html</h3><p>body is inside html, so it has already turned with it. With no margin, it would only have its two borders. With <code>-40</code> on each side, it gets the size of html. Its dashes land on the ones of html.</p></div>
+<div class="cap" data-t="38" data-step="body turns once more"><h3>5. body turns once more</h3><p>The same rule turns body too. With the quarter turn of html, that makes a half turn. Its dashes lie flat again.</p></div>
+<div class="cap" data-t="47" data-step="The corners of the Ls"><h3>6. The corners of the Ls</h3><p>Each bar of body crosses one bar of html over a 40px square (in dashes). That is the corner of the L.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="99 characters · 100% match"><h3>7. Result: 99 characters</h3><p>html makes the vertical bars, body makes the horizontal bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0520 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const [html, body] = $$('.scene [data-b]'), dash = $$('.scene [data-d]'), full = $$('.scene [data-f]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f9ddc6', GREEN = '#45c486', RED = '#ff7a66';
+  const W = { a1: [3.4, 9], b1: [3.8, 9], c1: [3.8, 9], a2: [12, 18], b2: [12.3, 18], c2: [12.6, 18], d2: [13, 18], a3: [22, 27], a4: [28.6, 38], a5: [42, 47], b5: [42.4, 47], a6: [48.4, 53] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 53.4, 54.6) : 0;
+    const line = 1 - pr(t, 53.4, 54.6);
+    /* html: the whole canvas, then 240 × 160 at (80, 70), then a quarter turn */
+    const m = pr(t, 0.8, 3);
+    html.style.left = 80 * m + 'px'; html.style.top = 70 * m + 'px';
+    html.style.width = 400 - 160 * m + 'px'; html.style.height = 300 - 140 * m + 'px';
+    const q = 90 * pr(t, 18.8, 21.4);
+    html.style.transform = `rotate(${q}deg)`;
+    html.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const h = pr(t, 9.8, 11.4);
+    [...html.children].forEach((e) => { e.style.opacity = h; e.style.background = mix(teach, GREEN, INK); });
+    /* body, in html's frame: 80px high, then 160px, then a quarter turn of its own */
+    const g = pr(t, 31.6, 34);
+    body.style.top = 110 - 40 * g + 'px'; body.style.height = 80 + 80 * g + 'px';
+    body.style.transform = `rotate(${q + 90 * pr(t, 38.8, 41.4)}deg)`;
+    body.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    body.style.opacity = pr(t, 27.6, 28.6);
+    [...body.children].forEach((e) => { e.style.background = mix(teach, RED, INK); });
+    /* in the final colors, each L is one single shape: no uneven edge where two bars meet */
+    const done = t >= 54.6;
+    full.forEach((e) => { e.style.visibility = done ? 'visible' : 'hidden'; });
+    html.style.visibility = body.style.visibility = done ? 'hidden' : 'visible';
+    const see = win(t, 47.6, 53);
+    dash.forEach((d) => { d.style.opacity = see; d.style.background = teach ? 'repeating-linear-gradient(45deg,#45c486 0 5px,#ff7a66 5px 10px)' : 'none'; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 80 = 240px · 300 − 2 × 70 = 160px'
+      : t < 18 ? '80 + 80 + 80 = 240px'
+      : t < 27 ? 'html' + c + '240 × 160px → 160 × 240px'
+      : t < 38 ? '160 − 2 × 40 = 80px · 80 + 2 × 40 = 160px'
+      : t < 47 ? 'body' + c + '90° + 90° = 180°'
+      : t < 53 ? (fr ? '3\u00a0200 + 3\u00a0200 − 1\u00a0600 = 4\u00a0800 pixels' : '3,200 + 3,200 − 1,600 = 4,800 pixels')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
