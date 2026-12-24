@@ -1,0 +1,108 @@
+<figure class="anim t0125" data-duration="54" data-scene="t0125" data-wide="-60 -45 520 390" data-off-label="-54 309" style="--bg:#ebe77e">
+<style>
+.t0125 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0125 .scene .t0125-t{border:calc(1.5px * var(--k, 1)) dashed #1b2036;z-index:20;opacity:0}
+.t0125 .scene .t0125-m{background:#1b2036;z-index:21;opacity:0;height:calc(2px * var(--k, 1))}
+.t0125 .scene .t0125-m::after{content:"";position:absolute;right:0;top:50%;width:calc(7px * var(--k, 1));height:calc(7px * var(--k, 1));border:solid #1b2036;border-width:calc(2px * var(--k, 1)) calc(2px * var(--k, 1)) 0 0;transform:translateY(-50%) rotate(45deg);box-sizing:border-box}
+.t0125 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0125 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0125 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, deux hautes pilules jaune pâle côte à côte. Une petite barre jaune part de celle de gauche et s'arrête juste avant celle de droite{% else %}On a purple background, two tall pale yellow pills side by side. A small yellow bar leaves the left one and stops just before the right one{% endif %}"><div class="scene">
+<div data-p="w" style="left:0;top:0;width:400px;height:300px;background:#fff"></div>
+<div data-p="y" style="left:0;top:0;width:400px;height:300px;background:#ebe77e"></div>
+<div data-p="h" style="left:95px;top:35px;width:80px;height:230px;border-radius:1in"></div>
+<div data-p="b" style="left:135px;top:130px;width:80px;height:40px"></div>
+<div class="t0125-t" data-p="ho" style="left:95px;top:35px;width:80px;height:230px"></div>
+<div class="t0125-t" data-p="bo" style="left:135px;top:130px;width:80px;height:40px"></div>
+<div class="t0125-m" data-p="m1" style="left:135px;top:100px"></div>
+<span class="zlab" data-l="a1" style="--x:47px;--y:150px">95</span>
+<span class="zlab" data-l="a2" style="--x:135px;--y:17px">35</span>
+<span class="zlab" data-l="a4" style="--x:135px;--y:150px">80 × 230</span>
+<span class="zlab" data-l="b1" style="--x:135px;--y:75px">r = 40</span>
+<span class="zlab" data-l="b2" style="--x:135px;--y:225px">r = 40</span>
+<span class="zlab" data-l="c1" style="--x:135px;--y:150px">{% if include.lang == "fr" %}un trou{% else %}a hole{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:290px;--y:150px">#539 → #7d6391</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:80px">{% if include.lang == "fr" %}+130,39{% else %}+130.39{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:155px;--y:85px">95</span>
+<span class="zlab" data-l="f2" style="--x:114px;--y:150px">40</span>
+<span class="zlab" data-l="f3" style="--x:155px;--y:216px">95</span>
+<span class="zlab" data-l="f4" style="--x:200px;--y:112px">80 × 40</span>
+<span class="zlab" data-l="f5" style="--x:220px;--y:190px">{% if include.lang == "fr" %}vide : 10{% else %}gap: 10{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ebe77e"></i>{% if include.lang == "fr" %}fond de html{% else %}background of html{% endif %}</span><span><i style="--c:#1f9d8b"></i>{% if include.lang == "fr" %}première ombre{% else %}first shadow{% endif %}</span><span><i style="--c:#553399"></i>{% if include.lang == "fr" %}seconde ombre{% else %}second shadow{% endif %}</span><span><i style="--c:#d92f7a"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="1 6">background:#ebe77e</span>;<span data-on="1 6">width:80</span>;<span data-on="6">margin:95 40</span>}&amp;{<span data-on="2">border-radius:1in</span>;<span data-on="1">margin:35 95</span>;box-shadow:<span data-on="5" data-tone="2">138Q 0#ebe77e</span>,<span data-on="3">0 0 0 9in<span data-on="4">#539B</span></span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une page jaune"><h3>1. Une page jaune</h3><p>html fait 80 × 230px, à 95px du bord gauche. Son fond ne reste pas dans sa boîte&nbsp;: il passe sur tout le canevas.</p></div>
+<div class="cap" data-t="8" data-step="Des bouts ronds"><h3>2. Des bouts ronds</h3><p>1in fait 96px. C'est trop pour une boîte de 80px de large&nbsp;: le rayon est réduit à 40px. html est une pilule, jaune sur jaune.</p></div>
+<div class="cap" data-t="14" data-step="Un trou dans l'ombre"><h3>3. Un trou dans l'ombre</h3><p>Une ombre grandit de 864px tout autour de html. Une ombre ne se peint jamais sous sa boîte&nbsp;: il reste un trou, et c'est la pilule de gauche.</p></div>
+<div class="cap" data-t="22" data-step="Un violet transparent"><h3>4. Un violet transparent</h3><p>Le B de #539B rend l'ombre opaque à 73,3&nbsp;%. Le jaune de la page passe au travers, et le violet devient plus gris.</p></div>
+<div class="cap" data-t="29" data-step="La pilule de droite"><h3>5. La pilule de droite</h3><p>L'autre ombre est une copie de html, décalée de 138Q. Elle est écrite en premier&nbsp;: elle passe donc au-dessus de la violette.</p></div>
+<div class="cap" data-t="37" data-step="La barre"><h3>6. La barre est body</h3><p>Ses marges de 95px laissent 40px de haut. Il commence au milieu du trou, dépasse de 40px à droite, et s'arrête 10px avant la seconde pilule.</p></div>
+<div class="cap" data-t="45" data-step="Les couleurs"><h3>7. Les vraies couleurs</h3><p>La page, l'ombre et body ont le même jaune. On ne voit plus où l'un finit et où l'autre commence.</p></div>
+<div class="cap" data-t="49.5" data-step="Résultat" data-live="122 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 122 caractères</h3><p>Un trou, une ombre et une boîte font un H.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A yellow page"><h3>1. A yellow page</h3><p>html is 80 × 230px, 95px from the left edge. Its background doesn't stay in its box: it goes to the whole canvas.</p></div>
+<div class="cap" data-t="8" data-step="Round ends"><h3>2. Round ends</h3><p>1in is 96px. This is too much for a box 80px wide: the radius is reduced to 40px. html is a pill, yellow on yellow.</p></div>
+<div class="cap" data-t="14" data-step="A hole in the shadow"><h3>3. A hole in the shadow</h3><p>A shadow grows by 864px all around html. A shadow is never painted under its box: a hole is left, and this is the left pill.</p></div>
+<div class="cap" data-t="22" data-step="A see-through purple"><h3>4. A see-through purple</h3><p>The B of #539B makes the shadow 73.3% opaque. The yellow of the page comes through, and the purple turns grayer.</p></div>
+<div class="cap" data-t="29" data-step="The right pill"><h3>5. The right pill</h3><p>The other shadow is a copy of html, moved by 138Q. It is written first, so it goes above the purple one.</p></div>
+<div class="cap" data-t="37" data-step="The bar"><h3>6. The bar is body</h3><p>Its 95px margins leave a height of 40px. It starts in the middle of the hole, sticks out by 40px on the right, and stops 10px before the second pill.</p></div>
+<div class="cap" data-t="45" data-step="The colors"><h3>7. The real colors</h3><p>The page, the shadow and body have the same yellow. You can't see where one ends and the other starts.</p></div>
+<div class="cap" data-t="49.5" data-step="Result" data-live="122 characters · 100% match"><h3>8. Result: 122 characters</h3><p>A hole, a shadow and a box make an H.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0125 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const fr = document.documentElement.lang === 'fr';
+  const num = (s) => (fr ? String(s).replace(/\./g, ',') : String(s));
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { ho: [0.4, 15.4], a1: [1, 7.8], a2: [1, 7.8], a4: [1, 7.8], b1: [11, 13.8], b2: [11, 13.8],
+    c1: [17.6, 21.8], d1: [25.4, 28.8], m1: [30, 36.8], e1: [33.2, 36.8],
+    bo: [37.4, 44.8], f1: [38.4, 44.8], f2: [38.4, 44.8], f3: [38.4, 44.8], f4: [38.4, 44.8], f5: [40.6, 44.8] };
+  const labels = $$('.scene [data-l]');
+  const D = 138 * 96 / 101.6;
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 45.3, 47.1));
+    const g = 1 - pr(t, 4, 6.4);
+    P.w.style.opacity = g > 0 ? 1 : 0;
+    P.y.style.clipPath = g > 0 ? `inset(${35 * g}px ${225 * g}px ${35 * g}px ${95 * g}px)` : 'none';
+    const r = 40 * pr(t, 9, 11);
+    P.ho.style.borderRadius = r + 'px';
+    const s = t < 19 ? 340 * lin(t, 15, 19) : 864;
+    const a = 1 - (1 - 187 / 255) * pr(t, 23, 25.2);
+    const d = D * pr(t, 30, 33);
+    P.m1.style.width = Math.max(d, 0.01) + 'px';
+    P.h.style.boxShadow = t < 15 ? 'none' : `${d}px 0 ${mix(k, '#1f9d8b', '#ebe77e')},0 0 0 ${s}px rgb(85 51 153 / ${a})`;
+    P.b.style.opacity = pr(t, 37.4, 38.2);
+    P.b.style.background = mix(k, '#d92f7a', '#ebe77e');
+    for (const n of ['ho', 'bo', 'm1']) P[n].style.opacity = win(t, ...W[n]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '300 - 2 × 35 = 230'
+      : t < 14 ? '96 → 80 / 2 = 40'
+      : t < 22 ? (fr ? 'ombre : ' : 'shadow: ') + (t < 19 ? '+' + Math.round(s) + 'px' : '9in = +864px')
+      : t < 29 ? num((a * 100).toFixed(1)) + (fr ? ' % de #539 sur #ebe77e' : '% of #539 over #ebe77e')
+      : t < 37 ? '138Q = ' + num('130.39') + 'px · 95 + ' + num('130.39') + ' = ' + num('225.39')
+      : t < 45 ? '35 + 95 = 130 · 230 - 2 × 95 = 40'
+      : t < 49.5 ? (fr ? 'cible : pilules à x = 95 et 225' : 'target: pills at x = 95 and 225')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
