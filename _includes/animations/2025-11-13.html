@@ -1,0 +1,106 @@
+<figure class="anim t1113" data-duration="70" data-scene="t1113" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#264629">
+<style>
+.t1113 .scene [data-b]{position:absolute;left:200px;top:150px;width:0;height:0;opacity:0}
+.t1113 .scene [data-dot]{position:absolute;left:200px;top:150px;width:10px;height:10px;margin:-5px 0 0 -5px;box-sizing:border-box;border-radius:50%;background:#fff;border:2px solid #101528;transform:scale(var(--k, 1));opacity:0}
+.t1113 .scene [data-m]{position:absolute;box-sizing:border-box;border:0 dashed #fff;opacity:0}
+.t1113 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t1113 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1113 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1113 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert foncé, un grand carré jaune orangé et un carré brun orangé en son centre, coupés en quatre coins par une croix verte ; un petit carré brun cache le milieu de la croix{% else %}On a dark green background, a large yellow-orange square with a brown-orange square at its center, cut into four corners by a green cross; a small brown square covers the middle of the cross{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="dl"></div><div data-b="p"></div>
+<div data-m="x" style="left:0;top:150px;width:200px;height:0;border-top-width:2px"></div><div data-m="x" style="left:200px;top:150px;width:200px;height:0;border-top-width:2px"></div><div data-m="y" style="left:200px;top:0;width:0;height:150px;border-left-width:2px"></div><div data-m="y" style="left:200px;top:150px;width:0;height:150px;border-left-width:2px"></div>
+<div data-g style="left:189.53px;top:39.53px;width:20.94px;height:80.23px"></div><div data-g style="left:189.53px;top:180.24px;width:20.94px;height:80.23px"></div><div data-g style="left:89.53px;top:139.53px;width:80.23px;height:20.94px"></div><div data-g style="left:230.24px;top:139.53px;width:80.23px;height:20.94px"></div>
+<div data-dot></div>
+<span class="zlab" data-l="m1" style="--x:100px;--y:150px">200px</span>
+<span class="zlab" data-l="m2" style="--x:200px;--y:70px">150px</span>
+<span class="zlab" data-l="m3" style="--x:200px;--y:176px">html 0 × 0px</span>
+<span class="zlab" data-l="n1" style="--x:200px;--y:124px">html · body · dl · p</span>
+<span class="zlab" data-l="n2" style="--x:200px;--y:176px">4 × (0 × 0px)</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:102px">{% if include.lang == "fr" %}60,5px{% else %}60.5px{% endif %}</span>
+<span class="zlab" data-l="s2" style="--x:240px;--y:190px">+40px</span>
+<span class="zlab" data-l="s3" style="--x:286px;--y:276px">{% if include.lang == "fr" %}+60,5px · 100px{% else %}+60.5px · 100px wide{% endif %}</span>
+<span class="zlab" data-l="a1" style="--x:139px;--y:240px">html 90°</span>
+<span class="zlab" data-l="a2" style="--x:139px;--y:60px">body 180°</span>
+<span class="zlab" data-l="a3" style="--x:261px;--y:60px">dl 270°</span>
+<span class="zlab" data-l="a4" style="--x:261px;--y:240px">p 360°</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:24px">{% if include.lang == "fr" %}20,9px{% else %}20.9px{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:150px">p</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff8fa3"></i>html</span><span><i style="--c:#6fd6ff"></i>body</span><span><i style="--c:#b7a1ff"></i>dl</span><span><i style="--c:#f4f1de"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2 6">&lt;dl>&lt;p></span>&lt;style>*{<span data-on="1 2">margin:37.5%50%</span>;box-shadow:<span data-on="3 7">0 0 0 32q#CF6939</span>,<span data-on="4">5ch 5ch 0 32q#b43a</span>,<span data-on="4 7" data-tone="2">64q 64q 0 50px#F8B142</span>;<span data-on="7" data-tone="2">background:#264629</span>;<span data-on="5 6">rotate:90deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html au centre"><h3>1. html au centre</h3><p>Les marges en % se comptent sur la largeur du canevas, 400px. 37,5 % font 150px, 50 % font 200px. Il ne reste plus de place pour html : un point au milieu.</p></div>
+<div class="cap" data-t="9" data-step="Trois boîtes au même point"><h3>2. Trois boîtes au même point</h3><p>body, dl et p ont les mêmes marges, mais en % de la largeur de leur parent, qui est 0. Ces marges font donc 0px. Les quatre boîtes sont sur le même point.</p></div>
+<div class="cap" data-t="18" data-step="Une ombre autour du point"><h3>3. Une ombre autour du point</h3><p>La première ombre n'est pas décalée. Elle s'étend de <code>32q</code>, soit 30,24px, de chaque côté du point : un carré de 60,5px. Ici, la boîte n'est pas encore tournée.</p></div>
+<div class="cap" data-t="27" data-step="Deux ombres en diagonale"><h3>4. Deux ombres en diagonale</h3><p>La troisième ombre, jaune, est un carré de 100px décalé de 60,5px à droite et en bas. La deuxième, rouge translucide, décalée de 40px, passe par-dessus : en vraies couleurs, le mélange est brun.</p></div>
+<div class="cap" data-t="37" data-step="Un quart de tour"><h3>5. Un quart de tour</h3><p><code>rotate:90deg</code> fait tourner html autour de son centre, ce même point. Ses ombres tournent avec la boîte : elles passent en bas à gauche.</p></div>
+<div class="cap" data-t="44" data-step="Les tours s'ajoutent"><h3>6. Les tours s'ajoutent</h3><p>Chaque boîte est dans la précédente. Elle hérite de ses tours et en ajoute un quart : 180° pour body, 270° pour dl, 360° pour p. Chacune a son coin.</p></div>
+<div class="cap" data-t="57" data-step="D'où vient la croix"><h3>7. D'où vient la croix</h3><p>Chaque grand carré commence à 10,47px du centre. Entre deux voisins, on voit le fond du canevas. Au milieu, le carré central de p, peint en dernier, cache la croix.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="132 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 132 caractères</h3><p>Quatre boîtes sans taille, trois ombres chacune, un quart de tour de plus à chaque fois.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html at the center"><h3>1. html at the center</h3><p>Margins in % count from the width of the canvas, 400px. 37.5% is 150px, 50% is 200px. No room is left for html: it is a point in the middle.</p></div>
+<div class="cap" data-t="9" data-step="Three boxes on the same point"><h3>2. Three boxes on the same point</h3><p>body, dl and p have the same margins, but as a % of the width of their parent, which is 0. So these margins are 0px. The four boxes are on the same point.</p></div>
+<div class="cap" data-t="18" data-step="A shadow around the point"><h3>3. A shadow around the point</h3><p>The first shadow has no offset. It spreads by <code>32q</code>, or 30.24px, on each side of the point: a 60.5px square. Here, the box is not turned yet.</p></div>
+<div class="cap" data-t="27" data-step="Two shadows on the diagonal"><h3>4. Two shadows on the diagonal</h3><p>The third shadow, yellow, is a 100px square moved 60.5px right and down. The second one, a see-through red moved by 40px, goes over it: in the real colors, the mix is brown.</p></div>
+<div class="cap" data-t="37" data-step="A quarter turn"><h3>5. A quarter turn</h3><p><code>rotate:90deg</code> turns html around its center, that same point. Its shadows turn with the box: they go to the bottom left.</p></div>
+<div class="cap" data-t="44" data-step="The turns add up"><h3>6. The turns add up</h3><p>Each box is inside the previous one. It gets the turns of its parent and adds a quarter: 180° for body, 270° for dl, 360° for p. Each one has its own corner.</p></div>
+<div class="cap" data-t="57" data-step="Where the cross comes from"><h3>7. Where the cross comes from</h3><p>Each large square starts 10.47px from the center. Between two neighbors, the canvas shows. In the middle, the center square of p, painted last, covers the cross.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="132 characters · 100% match"><h3>8. Result: 132 characters</h3><p>Four boxes with no size, three shadows each, one more quarter turn every time.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1113 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const boxes = $$('.scene [data-b]'), gaps = $$('.scene [data-g]'), lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const dot = fig.querySelector('.scene [data-dot]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replaceAll('.', ',').replaceAll('%', '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const Q = 96 / 101.6;
+  /* per box: [center, middle, outer] teaching colors, then when it shows up and when it turns */
+  const C = [['#a8324a', '#d95f78', '#ff8fa3'], ['#1f7fa8', '#3facd9', '#6fd6ff'], ['#6448c4', '#8b70e6', '#b7a1ff'], ['#8f8a66', '#c4bf9a', '#f4f1de']];
+  const T = [[18, 38, 40.4], [44.4, 45.4, 47.4], [48, 49, 51], [51.6, 52.6, 54.6]];
+  const W = { m1: [1.6, 9], m2: [2.4, 9], m3: [4, 9], n1: [10, 18], n2: [12, 18], s1: [21, 27], s3: [30, 37], s2: [33.6, 37], a1: [40.6, 57], a2: [47.6, 57], a3: [51.2, 57], a4: [54.8, 57], g1: [59, 65], g2: [61, 65] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 65.4, 66.6) : 0;
+    const k1 = pr(t, 18.6, 20.6), k3 = pr(t, 27.8, 29.8), k2 = pr(t, 31.4, 33.4);
+    boxes.forEach((e, i) => {
+      const [show, a, b] = T[i], g = C[i];
+      const s1 = i ? 1 : k1, s2 = i ? 1 : k2, s3 = i ? 1 : k3;
+      const sh = [`0 0 0 ${32 * Q * s1}px ${mix(teach, g[0], '#cf6939')}`];
+      if (s2 > 0) sh.push(`${40 * s2}px ${40 * s2}px 0 ${32 * Q}px ${mix(teach, g[1], '#b43a')}`);
+      if (s3 > 0) sh.push(`${64 * Q * s3}px ${64 * Q * s3}px 0 ${50 * Math.min(1, 0.5 + s3 / 2)}px ${mix(teach, g[2], '#f8b142')}`);
+      e.style.boxShadow = sh.join(',');
+      e.style.transform = `rotate(${90 * (i + pr(t, a, b))}deg)`;
+      e.style.opacity = i ? pr(t, show, show + 0.7) : k1 > 0 ? 1 : 0;
+    });
+    lines.forEach((l) => { l.style.opacity = win(t, l.dataset.m === 'x' ? 1 : 1.8, 9); });
+    gaps.forEach((g) => { g.style.opacity = win(t, 58, 65); });
+    dot.style.opacity = pr(t, 3, 3.6) * (1 - pr(t, 56.6, 57.2));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? n('37.5% × 400 = 150px · 50% × 400 = 200px')
+      : t < 18 ? n('37.5% × 0 = 0px · 50% × 0 = 0px')
+      : t < 27 ? n('32q = 30.24px · 2 × 32q = 60.47px')
+      : t < 37 ? n('5ch = 40px · 64q = 60.47px')
+      : t < 44 ? 'html' + c + '90°'
+      : t < 57 ? 'html 90° · body 180° · dl 270° · p 360°'
+      : t < 65 ? n('60.47 − 50 = 10.47px · 2 × 10.47 = 20.94px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
