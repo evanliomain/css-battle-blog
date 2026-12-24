@@ -1,0 +1,134 @@
+<figure class="anim t0227" data-duration="58" data-scene="t0227" data-wide="-30 -80 740 460" data-off-label="150 336" style="--bg:#fff">
+<style>
+.t0227 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0227 .scene .t0227-w{position:absolute;background:var(--w)}
+.t0227 .scene [data-p=hb],.t0227 .scene [data-p=bb]{background:var(--c);opacity:0}
+.t0227 .scene [data-p=hb]{left:-110px;top:-140px;width:1020px;height:600px}
+.t0227 .scene [data-p=bb]{left:200px;top:150px;width:1950px;height:130px;overflow:hidden}
+.t0227 .scene [data-p=ho],.t0227 .scene [data-p=bo]{border:0 solid var(--c);visibility:hidden}
+.t0227 .scene [data-p=tile]{opacity:0}
+.t0227 .scene .t0227-o{border:calc(2px * var(--k, 1)) dashed #14142a;outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .85);z-index:51;opacity:0}
+.t0227 .scene .t0227-n{background:#14142a;box-shadow:0 0 0 calc(1px * var(--k, 1)) #fff;z-index:51;opacity:0}
+.t0227 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0227 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0227 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html est un carré de 260px, et body une bande de 1950 × 130 qui sort du canevas. Une tuile bleue a un quart rose en haut à droite. Elle se répète sur tout le canevas pour html. Pour body, la même tuile est si large que son quart rose commence après le bord droit de l'image. Le contour rose de html cache tout ce qui dépasse de sa boîte, et celui de body dessine l'espace entre la pellicule et le carré.{% else %}Animation: html is a 260px square, and body is a 1950 × 130 strip that leaves the canvas. A blue tile has one pink quarter at the top right. It repeats over the whole canvas for html. For body, the same tile is so wide that its pink quarter starts past the right edge of the picture. html's pink outline hides everything outside its box, and body's outline draws the gap between the film strip and the square.{% endif %}">
+<div class="scene">
+<div data-p="hb"></div>
+<div data-p="bb"></div>
+<div data-p="ho"></div>
+<div data-p="bo"></div>
+<div data-p="tile"></div>
+<div class="t0227-o" data-p="oh" style="left:70px;top:20px;width:260px;height:260px"></div>
+<div class="t0227-o" data-p="ob" style="left:200px;top:150px;width:1950px;height:130px"></div>
+<div class="t0227-n" data-p="gx"></div><div class="t0227-n" data-p="gy"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:80px">html 260 × 260</span>
+<span class="zlab" data-l="a2" style="--x:300px;--y:215px">body 1950 × 130 →</span>
+<span class="zlab" data-l="b1" style="--x:120px;--y:206px">33%</span>
+<span class="zlab" data-l="b2" style="--x:160px;--y:150px">5ch</span>
+<span class="zlab" data-l="b3" style="--x:240px;--y:80px">0 → 25%</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:250px">{% if include.lang == "fr" %}tuile de html × 4{% else %}html's tile × 4{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}boîte de html{% else %}html's box{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}tout le canevas{% else %}the whole canvas{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:290px;--y:174px">{% if include.lang == "fr" %}bleu : 148,65px{% else %}blue: 148.65px{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:500px;--y:234px">{% if include.lang == "fr" %}fenêtres : 301,8 × 24{% else %}windows: 301.8 × 24{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:-22px">84px</span>
+<span class="zlab" data-l="e2" style="--x:372px;--y:60px">84px</span>
+<span class="zlab" data-l="f1" style="--x:264px;--y:125px">50px</span>
+<span class="zlab" data-l="f2" style="--x:175px;--y:215px">50px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#0e7490"></i>{% if include.lang == "fr" %}fond de html{% else %}html's background{% endif %}</span><span><i style="--c:#6d28d9"></i>{% if include.lang == "fr" %}fond de body{% else %}body's background{% endif %}</span><span><i style="--c:#f59e0b"></i>{% if include.lang == "fr" %}contour de html{% else %}html's outline{% endif %}</span><span><i style="--c:#a3e635"></i>{% if include.lang == "fr" %}contour de body{% else %}body's outline{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1" data-tone="2">&nbsp;</span>&lt;style&gt;*{<span data-on="1">margin:5%70</span>;<span data-on="5 6">outline:solid 89q#DB5EAD</span>;background:<span data-on="2 4">conic-gradient(at 33%5ch,#DB5EAD,25%,#129 0)</span><span data-on="3">0-50%</span>/<span data-on="2 3 4">23.1%60px</span>;*{<span data-on="1 4">margin:50%-700%0 50%</span>;<span data-on="4 6" data-tone="2">zoom:.6</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>Les marges de html laissent un carré de 260px. Dans body, <code>-700%</code> donne une largeur de 1950px. L'espace insécable évite un body vide : html garde ainsi ses 260px de haut.</p></div>
+<div class="cap" data-t="9" data-step="Une tuile, un quart rose"><h3>2. Une tuile, un quart rose</h3><p>La tuile fait 60,06 × 60px. Le dégradé tourne autour d'un point, à <code>33%</code> du bord gauche et <code>5ch</code> du haut. Le premier quart de tour est rose, le reste est bleu.</p></div>
+<div class="cap" data-t="20" data-step="Le fond de html"><h3>3. Le fond de html</h3><p>La tuile se répète depuis la boîte de html. <code>-50%</code> cale les rangées. Le fond de html est peint sur tout le canevas.</p></div>
+<div class="cap" data-t="30" data-step="Le fond de body"><h3>4. Le fond de body</h3><p>Même dégradé, mais <code>23.1%</code> de 1950px font une tuile de 450,45px. Ses 148,65 premiers px sont tout bleus. Les fenêtres roses commencent en x = 348,65.</p></div>
+<div class="cap" data-t="39" data-step="Le contour de html"><h3>5. Le contour de html</h3><p>Les contours sont peints après les fonds. Celui de html cache tout ce qui dépasse de sa boîte, et les fenêtres de body avec.</p></div>
+<div class="cap" data-t="46" data-step="Le contour de body"><h3>6. Le contour de body</h3><p><code>zoom:.6</code> réduit celui de body à 50px. Il sépare le carré de la pellicule et cache les tuiles de html qui restaient autour.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="148 caractères · 100 % identique"><h3>7. Résultat : 148 caractères</h3><p>Une pellicule en L avec sept fenêtres, et un carré plein : deux boîtes, un seul dégradé.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html's margins leave a 260px square. In body, <code>-700%</code> gives a width of 1950px. The no-break space keeps body from being empty, so html stays 260px tall.</p></div>
+<div class="cap" data-t="9" data-step="One tile, one pink quarter"><h3>2. One tile, one pink quarter</h3><p>The tile is 60.06 × 60px. The gradient turns around a point, <code>33%</code> from the left and <code>5ch</code> from the top. The first quarter turn is pink, the rest is blue.</p></div>
+<div class="cap" data-t="20" data-step="html's background"><h3>3. html's background</h3><p>The tile repeats from html's box. <code>-50%</code> sets the rows in place. html's background is painted over the whole canvas.</p></div>
+<div class="cap" data-t="30" data-step="body's background"><h3>4. body's background</h3><p>Same gradient, but <code>23.1%</code> of 1950px makes a 450.45px tile. Its first 148.65px are all blue. The pink windows start at x = 348.65.</p></div>
+<div class="cap" data-t="39" data-step="html's outline"><h3>5. html's outline</h3><p>Outlines are painted after backgrounds. html's hides everything outside its box, and body's windows with it.</p></div>
+<div class="cap" data-t="46" data-step="body's outline"><h3>6. body's outline</h3><p><code>zoom:.6</code> shrinks body's outline to 50px. It separates the square from the film strip and hides the html tiles left around it.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="148 characters · 100% match"><h3>7. Result: 148 characters</h3><p>An L-shaped film strip with seven windows, and a solid square: two boxes, one gradient.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0227 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, x) => a + (b - a) * x;
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const op = (e, o) => { e.style.opacity = o; };
+  const box = (e, l, t, w, h) => { e.style.left = `${l}px`; e.style.top = `${t}px`; e.style.width = `${w}px`; e.style.height = `${h}px`; };
+  const NAVY = '#112299', PINK = '#db5ead';
+  const add = (p, l, t, w, h) => { const e = document.createElement('div'); e.className = 't0227-w'; box(e, l, t, w, h); p.append(e); return e; };
+  const under = [];
+  // The pink windows of html's tiles (every 60px), then of body's first tile (every 36px, from y = -47)
+  for (let i = 0; i < 17; i++) for (let j = 0; j < 10; j++) {
+    const x = 60 * i - 90, y = 60 * j - 140, e = add(P.hb, x + 110, y + 140, 40, 40);
+    // Once an opaque outline covers a window, it is removed: no double edge along the outline
+    if (x >= -14 && x + 40 <= 414 && y >= -64 && y + 40 <= 364 && (x < 70 || x >= 330 || y < 20 || y >= 280)) under.push([e, 41.6]);
+    else if (x >= 150 && y >= 100 && y + 40 <= 330) under.push([e, 48.6]);
+  }
+  for (let y = -47; y < 130; y += 36) add(P.bb, 148.65, y, 301.8, 24);
+  const L = { a1: [1, 8.7], a2: [4.4, 8.7], b1: [11, 17.7], b2: [11.8, 17.7], b3: [15, 17.7], b4: [9.8, 17.7], c1: [23.8, 25.8], c2: [27.6, 29.8], d1: [33, 38.7], d2: [33.8, 38.7], e1: [41.6, 45.7], e2: [41.6, 45.7], f1: [48.6, 52.7], f2: [48.6, 52.7] };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 53.4, 55.2));
+    const set = (e, c, w) => { e.style.setProperty('--c', c); if (w) e.style.setProperty('--w', w); };
+    const hc = mix(k, '#0e7490', NAVY), hw = mix(k, '#a5f3fc', PINK);
+    set(P.hb, hc, hw);
+    set(P.bb, mix(k, '#6d28d9', NAVY), mix(k, '#ddd6fe', PINK));
+    set(P.ho, mix(k, '#f59e0b', PINK));
+    set(P.bo, mix(k, '#a3e635', PINK));
+    // 1. The two boxes
+    op(P.oh, win(t, 0.4, 8.8) + win(t, 20.2, 26.6) + win(t, 39.2, 46));
+    op(P.ob, win(t, 3.8, 8.8) + win(t, 30.2, 39) + win(t, 46.2, 53));
+    // 2. One tile, four times bigger, then at its place in html
+    const s = pr(t, 17.8, 19.6), z = lerp(4, 1, s), x = lerp(80, 70, s), y = lerp(30, 40, s);
+    box(P.tile, x, y, 60 * z, 60 * z);
+    P.tile.style.background = `conic-gradient(at 33.333% 66.667%,${hw} ${90 * pr(t, 12.6, 15)}deg,${hc} 0)`;
+    op(P.tile, t >= 20.3 ? 0 : pr(t, 9.2, 10));
+    box(P.gx, 80, 189.25, 80 * pr(t, 10.4, 11.4), 1.5); box(P.gy, 159.25, 30, 1.5, 160 * pr(t, 11.2, 12.2));
+    op(P.gx, win(t, 10.4, 17.8)); op(P.gy, win(t, 11.2, 17.8));
+    // 3. html's background: across, down, then over the whole canvas (sides of the visible part, in canvas px)
+    const a = pr(t, 20.4, 22), b = pr(t, 22, 23.6), c = pr(t, 25.8, 27.8);
+    const l = lerp(70, -110, c), r = lerp(lerp(130, 330, a), 910, c), u = lerp(lerp(40, 20, b), -140, c), d = lerp(lerp(100, 280, b), 460, c);
+    P.hb.style.clipPath = c >= 1 ? 'none' : `inset(${u + 140}px ${910 - r}px ${460 - d}px ${l + 110}px)`;
+    op(P.hb, t >= 20 ? 1 : 0);
+    // 4. body's background, from left to right
+    const m = pr(t, 30.6, 33);
+    P.bb.style.clipPath = m >= 1 ? 'none' : `inset(0 ${1950 - 700 * m}px 0 0)`;
+    op(P.bb, t >= 30.6 ? 1 : 0);
+    // 5 and 6. The outlines, on top
+    const ow = (e, w, bx, by, bw, bh) => { e.style.visibility = w > 0 ? 'visible' : 'hidden'; e.style.borderWidth = `${w}px`; box(e, bx - w, by - w, bw + 2 * w, bh + 2 * w); };
+    ow(P.ho, 84 * pr(t, 39.6, 41.6), 70, 20, 260, 260);
+    ow(P.bo, 50 * pr(t, 46.6, 48.6), 200, 150, 1950, 130);
+    under.forEach(([e, at]) => { e.style.visibility = t >= at ? 'hidden' : 'visible'; });
+    labs.forEach((e) => op(e, win(t, ...L[e.dataset.l])));
+    live.textContent = t < 3.8 ? '400 - 2 × 70 = 260 · 300 - 2 × 20 = 260' : t < 9 ? '260 - 130 + 1820 = 1950' : t < 12.6 ? (fr ? '33% × 60,06 = 19,82px · 5ch = 40px' : '33% × 60.06 = 19.82px · 5ch = 40px') : t < 20 ? (fr ? 'rose : de 0 à 90°' : 'pink: from 0 to 90°') : t < 22 ? (fr ? '23,1% × 260 = 60,06px' : '23.1% × 260 = 60.06px') : t < 30 ? '-50% × (260 - 60) = -100px'
+      : t < 34 ? (fr ? '23,1% × 1950 = 450,45px' : '23.1% × 1950 = 450.45px') : t < 39 ? (fr ? '33% × 450,45 = 148,65px' : '33% × 450.45 = 148.65px') : t < 46 ? (fr ? '89q = 84,09px → 84px' : '89q = 84.09px → 84px') : t < 53 ? (fr ? '0,6 × 84,09 = 50,46px → 50px' : '0.6 × 84.09 = 50.46px → 50px') : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
