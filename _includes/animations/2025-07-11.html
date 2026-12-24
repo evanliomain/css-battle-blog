@@ -1,0 +1,115 @@
+<figure class="anim t0711" data-duration="62" data-scene="t0711" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#f7bed9">
+<style>
+.t0711 .scene [data-b],.t0711 .scene [data-s]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0711 .scene [data-b]{outline-style:dashed;outline-width:calc(1.5px * var(--k, 1));z-index:2}
+.t0711 .scene [data-s]{z-index:1}
+.t0711 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0711 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0711 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose pâle, deux rangées identiques : un petit disque rose, une pilule fuchsia, un petit disque rose, une pilule fuchsia{% else %}On a pale pink background, two identical rows: a small pink disc, a fuchsia pill, a small pink disc, a fuchsia pill{% endif %}"><div class="scene">
+<div data-s="html"></div><div data-s="html"></div><div data-s="html"></div><div data-s="html"></div>
+<div data-s="body"></div><div data-s="body"></div><div data-s="body"></div><div data-s="body"></div>
+<div data-b="html"></div><div data-b="body"></div>
+<span class="zlab" data-l="a1" style="--x:45px;--y:36px">90px</span>
+<span class="zlab" data-l="a1" style="--x:295px;--y:36px">210px</span>
+<span class="zlab" data-l="a1" style="--x:236px;--y:9px">16px</span>
+<span class="zlab" data-l="a1" style="--x:140px;--y:180px">244px</span>
+<span class="zlab" data-l="a1" style="--x:140px;--y:74px">100 × 40px</span>
+<span class="zlab" data-l="a2" style="--x:140px;--y:74px">html</span>
+<span class="zlab" data-l="a2" style="--x:50px;--y:74px">body</span>
+<span class="zlab" data-l="a3" style="--x:140px;--y:74px">20px</span>
+<span class="zlab" data-l="a3" style="--x:50px;--y:74px">20px</span>
+<span class="zlab" data-l="d1" style="--x:266px;--y:120px">89q = {% if include.lang == "fr" %}84,1px{% else %}84.1px{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:266px;--y:180px">9pc = 144px</span>
+<span class="zlab" data-l="d2" style="--x:320px;--y:82px">10lh = 180px</span>
+<span class="zlab" data-l="e2" style="--x:230px;--y:82px">10lh = 180px</span>
+<span class="zlab" data-l="c1" style="--x:140px;--y:218px">EC0076</span>
+<span class="zlab" data-l="c2" style="--x:50px;--y:218px">F069AB</span>
+<span class="zlab" data-l="g1" style="--x:140px;--y:74px">html</span>
+<span class="zlab" data-l="g1" style="--x:50px;--y:74px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#12966a"></i>html</span><span><i style="--c:#6d5ae6"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="7">background:#F7BED9</span>;<span data-on="6">color:EC0076</span>;<span data-on="3">border-radius:9in</span>;<span data-on="1">margin:4%210 61%90</span>;<span data-on="4 5">box-shadow:0 89q,0 9pc,10lh 89q,10lh 9pc</span>;<span data-on="2 5" data-tone="2">*</span>{<span data-on="6" data-tone="2">color:F069AB</span>;<span data-on="2">margin:0 120 0-60</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p>Les marges de html lui laissent 100px de large et 40px de haut. Les pourcentages comptent sur la largeur du canevas&nbsp;: 4&nbsp;% font 16px, et 61&nbsp;% font 244px.</p></div>
+<div class="cap" data-t="9" data-step="body sort par la gauche"><h3>2. body sort par la gauche</h3><p>Le <code>*</code> imbriqué donne d'autres marges à body. -60px le font commencer à x = 30, et 120px à droite l'arrêtent à x = 70. Il garde les 40px de haut de html&nbsp;: c'est un carré.</p></div>
+<div class="cap" data-t="18" data-step="Une pilule et un disque"><h3>3. Une pilule et un disque</h3><p><code>9in</code> fait 864px, bien trop pour ces boîtes. Le navigateur réduit le rayon à 20px, la moitié de la hauteur. html devient une pilule, body un disque.</p></div>
+<div class="cap" data-t="26" data-step="Quatre ombres pour html"><h3>4. Quatre ombres pour html</h3><p>Deux ombres descendent, l'une de <code>89q</code>, l'autre de <code>9pc</code>. Les deux dernières descendent autant, et partent en plus de <code>10lh</code> vers la droite.</p></div>
+<div class="cap" data-t="36" data-step="Les mêmes pour body"><h3>5. Les mêmes pour body</h3><p>Le premier <code>*</code> vise aussi body. Il a donc les mêmes ombres, avec les mêmes décalages. Ses quatre disques tombent à côté des pilules, sans les toucher.</p></div>
+<div class="cap" data-t="45" data-step="La couleur de chaque boîte"><h3>6. La couleur de chaque boîte</h3><p>Les ombres n'ont pas de couleur à elles&nbsp;: elles prennent la <code>color</code> de leur boîte. Sans <code>color</code>, elles sont noires. Avec, celles de html passent au fuchsia et celles de body au rose.</p></div>
+<div class="cap" data-t="53" data-step="Deux boîtes invisibles"><h3>7. Deux boîtes invisibles</h3><p>Les deux boîtes sont toujours en haut. Le fond de html est passé à tout le canevas. body a la même couleur que ce fond, et ne se voit pas.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="151 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 151 caractères</h3><p>Une liste de quatre ombres, deux boîtes, deux couleurs&nbsp;: quatre pilules et quatre disques.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p>The margins of html leave it 100px wide and 40px high. The percentages count from the width of the canvas: 4% is 16px, and 61% is 244px.</p></div>
+<div class="cap" data-t="9" data-step="body moves out to the left"><h3>2. body moves out to the left</h3><p>The nested <code>*</code> gives body other margins. -60px makes it start at x = 30, and 120px on the right stops it at x = 70. It keeps the 40px height of html: it is a square.</p></div>
+<div class="cap" data-t="18" data-step="A pill and a disc"><h3>3. A pill and a disc</h3><p><code>9in</code> is 864px, far too much for these boxes. The browser reduces the radius to 20px, half of the height. html becomes a pill, body a disc.</p></div>
+<div class="cap" data-t="26" data-step="Four shadows for html"><h3>4. Four shadows for html</h3><p>Two shadows go down, one by <code>89q</code>, the other by <code>9pc</code>. The last two go down by the same amounts, and also move <code>10lh</code> to the right.</p></div>
+<div class="cap" data-t="36" data-step="The same ones for body"><h3>5. The same ones for body</h3><p>The first <code>*</code> matches body too. So it has the same shadows, with the same offsets. Its four discs land next to the pills, without touching them.</p></div>
+<div class="cap" data-t="45" data-step="The color of each box"><h3>6. The color of each box</h3><p>The shadows have no color of their own: they take the <code>color</code> of their box. Without any <code>color</code>, they are black. With it, those of html turn fuchsia and those of body turn pink.</p></div>
+<div class="cap" data-t="53" data-step="Two invisible boxes"><h3>7. Two invisible boxes</h3><p>The two boxes are still at the top. The background of html went to the whole canvas. body has the same color as that background, and can't be seen.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="151 characters · 100% match"><h3>8. Result: 151 characters</h3><p>One list of four shadows, two boxes, two colors: four pills and four discs.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0711 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const B = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const sh = { html: $$('.scene [data-s="html"]'), body: $$('.scene [data-s="body"]') };
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (p, q, k) => p.map((v, j) => v + (q[j] - v) * k);
+  const BG = '#f7bed9', INK = '#241019', INK2 = '#000000', TEACH = { html: '#12966a', body: '#6d5ae6' }, REAL = { html: '#ec0076', body: '#f069ab' };
+  /* boxes [x, y, width, height] and shadow offsets, measured in Chrome (89q = 84.0945px) */
+  const FULL = [0, 0, 400, 300], HTML = [90, 16, 100, 40], BODY = [30, 16, 40, 40];
+  const OFF = [[0, 84.0945], [0, 144], [180, 84.0945], [180, 144]];
+  const put = (e, [x, y, w, h], r) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.borderRadius = r + 'px'; };
+  const W = { a1: [3, 9], a2: [12.6, 18], a3: [20.6, 26], d1: [29, 32], d2: [33.4, 36], e2: [41.4, 45], c1: [48, 53], c2: [50, 53], g1: [53.6, 58] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 : 0;
+    const r = 20 * pr(t, 18.8, 20.6), line = 1 - pr(t, 58.4, 59.4);
+    const box = { html: lerp(FULL, HTML, pr(t, 0.8, 2.8)), body: lerp(HTML, BODY, pr(t, 10.2, 12.4)) };
+    const show = { html: 1, body: pr(t, 9.2, 10) };
+    const down = { html: pr(t, 26.8, 29), body: pr(t, 36.8, 39) }, right = { html: pr(t, 32, 33.4), body: pr(t, 40, 41.4) };
+    const black = pr(t, 45.2, 46), real = { html: pr(t, 47, 48), body: pr(t, 49, 50) };
+    for (const n of ['html', 'body']) {
+      const e = B[n], own = mix(teach, TEACH[n], INK);
+      put(e, box[n], r);
+      e.style.opacity = show[n];
+      e.style.outlineColor = `color-mix(in srgb, ${own} ${(line * 100).toFixed(1)}%, transparent)`;
+      e.style.backgroundColor = mix(0.6 * teach * (1 - pr(t, 54.6, 56)), TEACH[n], BG);
+      const color = real[n] > 0 ? mix(real[n], REAL[n], INK2) : mix(black, INK2, mix(teach, TEACH[n], INK2));
+      sh[n].forEach((s, i) => {
+        const [x, y, w, h] = box[n], k = i > 1 ? right[n] : 1;
+        put(s, [x + OFF[i][0] * k, y + OFF[i][1] * down[n], w, h], r);
+        s.style.backgroundColor = color;
+        s.style.visibility = down[n] > 0 && (i < 2 || right[n] > 0) ? 'visible' : 'hidden';
+      });
+    }
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 210 − 90 = 100px · 300 − 16 − 244 = 40px'
+      : t < 18 ? '90 − 60 = 30px · 100 + 60 − 120 = 40px'
+      : t < 26 ? '9in = 864px → 20px'
+      : t < 36 ? (fr ? '16 + 84,1 = 100,1px · 16 + 144 = 160px' : '16 + 84.1 = 100.1px · 16 + 144 = 160px')
+      : t < 45 ? 'x = 30px · 30 + 180 = 210px'
+      : t < 53 ? 'html' + c + '#ec0076 · body' + c + '#f069ab'
+      : t < 58 ? 'html, body' + c + '#f7bed9'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
