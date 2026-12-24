@@ -1,0 +1,102 @@
+<figure class="anim t0119" data-duration="53" data-scene="t0119" data-wide="-50 -40 500 380" data-off-label="-42 307" style="--bg:#de9473">
+<style>
+.t0119 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0119 .scene svg .t0119-o{fill:none;stroke:#1b2036;stroke-width:calc(1.5px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1));opacity:0}
+.t0119 .scene svg .t0119-m{fill:none;stroke:#1b2036;stroke-width:calc(2px * var(--k, 1));opacity:0}
+.t0119 .scene svg .t0119-w{fill:none;stroke:#fff;stroke-width:calc(2px * var(--k, 1));opacity:0}
+.t0119 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0119 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0119 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond saumon, deux crochets rose pâle face à face, ouverts vers le centre. Dans chacun, deux barres bleu-gris{% else %}On a salmon background, two pale pink brackets face each other, open toward the center. In each one, two blue-gray bars{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#de9473"/><g data-p="h"><rect data-p="hl" x="10" y="80" height="140"/><rect data-p="hr" y="80" height="140"/></g><rect data-p="b"/><g data-p="q"><rect data-p="qa" x="40" y="110" width="320" height="80"/><rect/><rect/><rect/><rect/></g><rect data-p="ho" class="t0119-o" x="10" y="80" width="380" height="140"/><path data-p="hc" class="t0119-m" d="M80 150H320"/><rect data-p="bo" class="t0119-o"/><path data-p="cut" class="t0119-w" d="M200 106V194M36 150H364"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:64px">{% if include.lang == "fr" %}html&nbsp;: 380 × 140{% else %}html: 380 × 140{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:166px">{% if include.lang == "fr" %}intérieur&nbsp;: 240 × 0{% else %}inside: 240 × 0{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:45px;--y:115px">70px</span>
+<span class="zlab" data-l="b1" style="--x:80px;--y:64px">140 × 140</span>
+<span class="zlab" data-l="b2" style="--x:320px;--y:64px">140 × 140</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">100px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:96px">{% if include.lang == "fr" %}body&nbsp;: 320 × 80{% else %}body: 320 × 80{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:80px;--y:236px">30px</span>
+<span class="zlab" data-l="d2" style="--x:320px;--y:236px">30px</span>
+<span class="zlab" data-l="e1" style="--x:120px;--y:130px">160 × 40</span>
+<span class="zlab" data-l="e2" style="--x:280px;--y:130px">160 × 40</span>
+<span class="zlab" data-l="e3" style="--x:120px;--y:170px">160 × 40</span>
+<span class="zlab" data-l="e4" style="--x:280px;--y:170px">160 × 40</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:122px">80 × 25</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:177px">80 × 25</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f7fb8"></i>{% if include.lang == "fr" %}html, bordure{% else %}html, border{% endif %}</span><span><i style="--c:#7fc79a"></i>{% if include.lang == "fr" %}body, fond{% else %}body, background{% endif %}</span><span><i style="--c:#7a3fa8"></i>{% if include.lang == "fr" %}body, image de bordure{% else %}body, border image{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;<span data-on="4">*{background:#DE9473}</span>&amp;{<span data-on="1">margin:80 10</span>;<span data-on="1 2">border:75q <span data-on="2" data-tone="2">dashed</span>#F9EAF1</span>;*{border-image:<span data-on="5">conic-gradient(#394257)50%</span>/<span data-on="6">32%25%</span>;<span data-on="3">margin:-40</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La bordure de html"><h3>1. Une bordure qui remplit html</h3><p>Les marges laissent à html 380 × 140px. La bordure fait 70px de chaque côté, et 70 + 70 = 140&nbsp;: elle remplit toute la hauteur. L'intérieur n'est qu'une ligne, de 240px de large.</p></div>
+<div class="cap" data-t="8" data-step="Les deux tirets"><h3>2. Deux tirets carrés</h3><p>La bordure est en tirets. Un tiret est deux fois plus long que la bordure n'est épaisse&nbsp;: 140px. Il y en a un à chaque bout, avec un trou de 100px entre les deux.</p></div>
+<div class="cap" data-t="16" data-step="La boîte de body"><h3>3. body déborde de 40px</h3><p>body part de la ligne à l'intérieur de html. Sa marge de -40 l'agrandit de 40px de chaque côté. Il fait 320 × 80px, et passe sur les carrés.</p></div>
+<div class="cap" data-t="24" data-step="Le fond de body"><h3>4. body cache une partie des carrés</h3><p>body a le même fond saumon que le canevas. Il est peint devant html&nbsp;: il ne reste des carrés que deux crochets, de 30px d'épaisseur.</p></div>
+<div class="cap" data-t="32" data-step="L'image coupée en quatre"><h3>5. Une image coupée en quatre</h3><p>L'image de border-image est un dégradé d'une seule couleur, de la taille de body. Avec une découpe à 50&nbsp;%, elle donne quatre coins, et rien pour les bords ni pour le milieu.</p></div>
+<div class="cap" data-t="40" data-step="Les quatre barres"><h3>6. Chaque coin devient une barre</h3><p>32%25% donne la taille des coins&nbsp;: 25&nbsp;% de la largeur, soit 80px, et 32&nbsp;% de la hauteur, soit 25,6px. Chrome en peint 25.</p></div>
+<div class="cap" data-t="48" data-step="Résultat" data-live="127 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 127 caractères</h3><p>Une bordure, un fond et une image de bordure, sur deux éléments.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The border of html"><h3>1. A border that fills html</h3><p>The margins leave 380 × 140px to html. The border is 70px on each side, and 70 + 70 = 140: it fills the whole height. The inside is only a line, 240px wide.</p></div>
+<div class="cap" data-t="8" data-step="The two dashes"><h3>2. Two square dashes</h3><p>The border is dashed. A dash is twice as long as the border is thick: 140px. There is one at each end, with a gap of 100px between them.</p></div>
+<div class="cap" data-t="16" data-step="The box of body"><h3>3. body sticks out by 40px</h3><p>body starts from the line inside html. Its margin of -40 makes it 40px larger on each side. It is 320 × 80px, and it goes over the squares.</p></div>
+<div class="cap" data-t="24" data-step="The background of body"><h3>4. body hides a part of the squares</h3><p>body has the same salmon background as the canvas. It is painted in front of html: only two brackets are left of the squares, 30px thick.</p></div>
+<div class="cap" data-t="32" data-step="The image cut in four"><h3>5. An image cut in four</h3><p>The image of border-image is a gradient with a single color, as large as body. With a slice of 50%, it gives four corners, and nothing for the edges or the middle.</p></div>
+<div class="cap" data-t="40" data-step="The four bars"><h3>6. Each corner becomes a bar</h3><p>32%25% gives the size of the corners: 25% of the width, so 80px, and 32% of the height, so 25.6px. Chrome paints 25 of them.</p></div>
+<div class="cap" data-t="48" data-step="Result" data-live="127 characters · 100% match"><h3>7. Result: 127 characters</h3><p>A border, a background and a border image, on two elements.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0119 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labels = $$('.scene [data-l]'), Q = [...P.q.children].slice(1);
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const set = (e, o) => { for (const i in o) e.setAttribute(i, o[i]); };
+  const W = { ho: [0.2, 7.8], hc: [3.6, 19], a1: [0.6, 7.8], a3: [2.8, 7.8], a2: [4, 7.8], b1: [11, 15.8], b2: [11, 15.8], b3: [11, 15.8],
+    bo: [17, 47.6], c1: [19.6, 23.8], d1: [27, 31.8], d2: [27, 31.8], cut: [34.4, 40.4], e1: [35, 39.8], e2: [35, 39.8], e3: [35, 39.8], e4: [35, 39.8], f1: [43.4, 47.6], f2: [43.4, 47.6] };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 47.6, 49.4));
+    P.h.style.fill = mix(k, '#2f7fb8', '#f9eaf1');
+    P.b.style.fill = mix(k, '#7fc79a', '#de9473');
+    P.q.style.fill = mix(k, '#7a3fa8', '#394257');
+    /* the border: whole, then cut into two dashes */
+    const w = 190.5 - 50.5 * pr(t, 8.6, 10.8);
+    P.h.style.opacity = pr(t, 1.4, 2.8);
+    P.hl.setAttribute('width', w); set(P.hr, { x: 390 - w, width: w });
+    /* body: from the line inside html to its margins of -40 */
+    const g = 40 * pr(t, 17.4, 19.4), box = { x: 80 - g, y: 150 - g, width: 240 + 2 * g, height: 2 * g };
+    set(P.bo, box); set(P.b, box);
+    P.b.style.opacity = pr(t, 24.4, 26.4);
+    /* the image: four quarters, each one squeezed into its corner */
+    const c = pr(t, 40.6, 42.8), qw = 160 - 80 * c, qh = 40 - 15 * c;
+    P.q.style.opacity = pr(t, 32.6, 34);
+    P.qa.style.opacity = c > 0 ? 0 : 1;
+    Q.forEach((e, i) => set(e, { x: i % 2 ? 360 - qw : 40, y: i > 1 ? 190 - qh : 110, width: qw, height: qh }));
+    for (const i of ['ho', 'hc', 'bo', 'cut']) P[i].style.opacity = win(t, ...W[i]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? (fr ? 'bordure\u00a0: 70 + 70 = 140' : 'border: 70 + 70 = 140')
+      : t < 16 ? '140 + 100 + 140 = 380'
+      : t < 24 ? (fr ? 'body\u00a0: ' : 'body: ') + Math.round(240 + 2 * g) + ' × ' + Math.round(2 * g)
+      : t < 32 ? (fr ? '110 − 80 = 30px en haut\u00a0· 40 − 10 = 30px à gauche' : '110 − 80 = 30px at the top · 40 − 10 = 30px on the left')
+      : t < 40 ? (fr ? '50\u00a0% + 50\u00a0% = toute l\'image' : '50% + 50% = the whole image')
+      : t < 48 ? (fr ? 'coin\u00a0: ' : 'corner: ') + Math.round(qw) + ' × ' + Math.round(qh)
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
