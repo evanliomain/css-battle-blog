@@ -1,0 +1,105 @@
+<figure class="anim t1020" data-duration="55" data-scene="t1020" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#d8bec4">
+<style>
+.t1020 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1020 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;border-style:solid;border-width:calc(1.5px * var(--k, 1));opacity:0}
+.t1020 .scene [data-o=hole],.t1020 .scene [data-o^=c]{border-style:dashed;border-color:#101528}
+.t1020 .scene [data-o^=c]{width:160px;height:160px;border-radius:50%}
+.t1020 .scene [data-p]{position:absolute;width:7px;height:7px;border-radius:50%;background:#101528;transform:translate(-50%,-50%) scale(var(--k, 1));opacity:0}
+.t1020 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1020 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1020 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose pâle, une bande courbe rose foncé à gauche et un pétale plus large de la même couleur à droite{% else %}On a pale pink background, a dark pink curved band on the left and a wider petal of the same color on the right{% endif %}"><div class="scene">
+<div data-b></div>
+<div data-o="body"></div><div data-o="hole"></div>
+<div data-o="c1" style="left:40px;top:80px"></div><div data-o="c2" style="left:120px;top:60px"></div>
+<i data-p style="left:160px;top:90.7px"></i><i data-p style="left:200px;top:209.3px"></i>
+<span class="zlab" data-l="t1" style="--x:160px;--y:40px">80</span>
+<span class="zlab" data-l="r1" style="--x:300px;--y:150px">{% if include.lang == "fr" %}50&nbsp;% = 200{% else %}50% = 200{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:160px;--y:260px">80</span>
+<span class="zlab" data-l="l1" style="--x:60px;--y:150px">120</span>
+<span class="zlab" data-l="n1" style="--x:160px;--y:150px">body</span>
+<span class="zlab" data-l="a2" style="--x:228px;--y:92px">80px</span>
+<span class="zlab" data-l="b2" style="--x:92px;--y:208px">80px</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}trou{% else %}hole{% endif %}</span>
+<span class="zlab" data-l="m3" style="--x:140px;--y:64px">40px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:64px">{% if include.lang == "fr" %}y = 90,7{% else %}y = 90.7{% endif %}</span>
+<span class="zlab" data-l="q4" style="--x:240px;--y:236px">{% if include.lang == "fr" %}y = 209,3{% else %}y = 209.3{% endif %}</span>
+<span class="zlab" data-l="m5" style="--x:240px;--y:64px">80px</span>
+<span class="zlab" data-l="g5" style="--x:180px;--y:150px">{% if include.lang == "fr" %}vide{% else %}empty{% endif %}</span>
+<span class="zlab" data-l="c6" style="--x:200px;--y:246px">A34D6 → A34D60</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e6b"></i>body</span><span><i style="--c:#d9501e"></i>{% if include.lang == "fr" %}ombre intérieure{% else %}inner shadow{% endif %}</span><span><i style="--c:#3f5bd6"></i>{% if include.lang == "fr" %}ombre extérieure{% else %}outer shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;body bgcolor=D8BEC4 <span data-on="6">text=A34D6</span> style=<span data-on="1">margin:80+50%80+120</span>;<span data-on="2">border-radius:0+9in</span>;box-shadow:<span data-on="3 4">inset+5ch+0</span>,<span data-on="5" data-tone="2">5em+0</span>></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de body"><h3>1. Les marges de body</h3><p>Les quatre marges laissent un rectangle de 80 × 140px. body est vide, et sa couleur de fond va à tout le canevas. On ne voit donc pas la boîte.</p></div>
+<div class="cap" data-t="9" data-step="Deux coins ronds"><h3>2. Deux coins ronds</h3><p><code>0+9in</code> arrondit le coin en haut à droite et le coin en bas à gauche. 9in font 864px, bien trop pour la boîte : le navigateur les réduit à 80px, la largeur de body.</p></div>
+<div class="cap" data-t="18" data-step="Une ombre dedans"><h3>3. Une ombre dedans</h3><p>Une ombre <code>inset</code> remplit la boîte, sauf un trou qui a la même forme que la boîte. Sans décalage, on ne voit rien. <code>5ch</code> pousse le trou de 40px vers la droite : une bande apparaît à gauche.</p></div>
+<div class="cap" data-t="28" data-step="Les bouts de la bande"><h3>4. Les bouts de la bande</h3><p>En haut, l'arrondi de body coupe la bande jusqu'au point où x = 160. En bas, l'arrondi du trou la coupe jusqu'au bord droit de body, à x = 200.</p></div>
+<div class="cap" data-t="35" data-step="Une ombre dehors"><h3>5. Une ombre dehors</h3><p>La seconde ombre a la forme entière de body. Elle n'est jamais peinte sous la boîte. <code>5em</code> la pousse de 80px, la largeur de body : elle en sort tout entière.</p></div>
+<div class="cap" data-t="44" data-step="Une seule couleur"><h3>6. Une seule couleur</h3><p>Les ombres n'ont pas de couleur, elles prennent donc celle du texte. <code>text</code> n'a que cinq chiffres : le navigateur ajoute un 0 à la fin.</p></div>
+<div class="cap" data-t="50" data-step="Résultat" data-live="107 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 107 caractères</h3><p>Une boîte vide, une ombre dedans et une ombre dehors.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of body"><h3>1. The margins of body</h3><p>The four margins leave a rectangle of 80 × 140px. body is empty, and its background color goes to the whole canvas. So the box does not show.</p></div>
+<div class="cap" data-t="9" data-step="Two round corners"><h3>2. Two round corners</h3><p><code>0+9in</code> rounds the top right corner and the bottom left one. 9in is 864px, far too much for the box: the browser reduces it to 80px, the width of body.</p></div>
+<div class="cap" data-t="18" data-step="A shadow inside"><h3>3. A shadow inside</h3><p>An <code>inset</code> shadow fills the box, except for a hole with the same shape as the box. With no offset, nothing shows. <code>5ch</code> pushes the hole 40px to the right: a band appears on the left.</p></div>
+<div class="cap" data-t="28" data-step="The ends of the band"><h3>4. The ends of the band</h3><p>At the top, the round corner of body cuts the band down to the point where x = 160. At the bottom, the round corner of the hole cuts it as far as the right edge of body, at x = 200.</p></div>
+<div class="cap" data-t="35" data-step="A shadow outside"><h3>5. A shadow outside</h3><p>The second shadow has the full shape of body. It is never painted under the box. <code>5em</code> pushes it by 80px, the width of body: all of it comes out.</p></div>
+<div class="cap" data-t="44" data-step="A single color"><h3>6. A single color</h3><p>The shadows have no color, so they take the one of the text. <code>text</code> only has five digits: the browser adds a 0 at the end.</p></div>
+<div class="cap" data-t="50" data-step="Result" data-live="107 characters · 100% match"><h3>7. Result: 107 characters</h3><p>An empty box, one shadow inside and one shadow outside.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1020 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), box = fig.querySelector('.scene [data-b]');
+  const O = Object.fromEntries($$('.scene [data-o]').map((e) => [e.dataset.o, e]));
+  const dots = $$('.scene [data-p]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#a34d60', GREEN = '#2f9e6b', RED = '#d9501e', BLUE = '#3f5bd6';
+  /* body [left, top, right, bottom], measured in Chrome without its margin, then with it */
+  const A = [8, 8, 392, 292], Z = [120, 80, 200, 220];
+  const W = { t1: [4.4, 9], r1: [4.4, 9], d1: [4.4, 9], l1: [4.4, 9], n1: [1.4, 9], a2: [13, 18], b2: [13, 18], h3: [19.4, 28], m3: [23.4, 28], p4: [29, 35], q4: [30.4, 35], m5: [40.4, 44], g5: [40.8, 44], c6: [45.4, 50] };
+  const put = (e, x, y, w, h, r) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.borderRadius = `0 ${r}px`; };
+  return (t) => {
+    const m = pr(t, 2, 4.2), r = 80 * pr(t, 10, 12.6), a = 40 * pr(t, 20.6, 23), b = 80 * pr(t, 36.4, 40);
+    const [x, y, x2, y2] = A.map((v, j) => v + (Z[j] - v) * m);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 45.6, 47.4) : 0;
+    const line = 1 - pr(t, 50, 51);
+    put(box, x, y, x2 - x, y2 - y, r); put(O.body, x, y, x2 - x, y2 - y, r); put(O.hole, 120 + a, 80, 80, 140, r);
+    /* the same two shadows as in the solution, painted by the browser */
+    const sh = [];
+    if (a > 0) sh.push(`inset ${a}px 0 ${mix(teach, RED, INK)}`);
+    if (b > 0) sh.push(`${b}px 0 ${mix(teach, BLUE, INK)}`);
+    box.style.boxShadow = sh.join(',') || 'none';
+    box.style.backgroundColor = mix(0.22 * teach * pr(t, 0.6, 1.4), GREEN, 'transparent');
+    O.body.style.borderColor = GREEN;
+    O.body.style.opacity = pr(t, 0.6, 1.4) * line;
+    O.hole.style.opacity = win(t, 18.8, 35);
+    O.c1.style.opacity = O.c2.style.opacity = win(t, 12.4, 18);
+    dots.forEach((d, i) => { d.style.opacity = win(t, 28.8 + i * 1.4, 35); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 200 − 120 = 80px · 300 − 80 − 80 = 140px'
+      : t < 18 ? '9in = 864px → 80px'
+      : t < 28 ? '5ch = 40px'
+      : t < 35 ? (fr ? '160 − √(80² − 40²) = 90,7 · 140 + √(80² − 40²) = 209,3' : '160 − √(80² − 40²) = 90.7 · 140 + √(80² − 40²) = 209.3')
+      : t < 44 ? '5em = 80px · 120 + 80 = 200'
+      : t < 50 ? 'A34D6 → A3 4D 60 → #a34d60'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
