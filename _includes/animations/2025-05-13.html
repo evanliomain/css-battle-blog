@@ -1,0 +1,130 @@
+<figure class="anim t0513" data-duration="62" data-scene="t0513" data-wide="-70 -45 540 390" data-off-label="-66 -41" style="--bg:#e3cc9e">
+<style>
+.t0513 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0513 .scene [data-o]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #3a2414;opacity:0}
+.t0513 .scene [data-b="sl"],.t0513 .scene [data-b="sr"],.t0513 .scene [data-b="st"]{overflow:hidden}
+.t0513 .scene [data-b] i{position:absolute;display:block;border-radius:50%}
+.t0513 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0513 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0513 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond sable, un champignon rouge corail : un grand dôme, un lobe rond de chaque côté, et un pied vertical qui descend jusqu'en bas{% else %}On a sand background, a coral red mushroom: a big dome, a round lobe on each side, and a vertical stem that goes down to the bottom{% endif %}"><div class="scene">
+<div data-b="low"><i></i></div><div data-b="arch"></div><div data-b="row"></div>
+<div data-b="st"><i></i></div><div data-b="sr"><i></i></div><div data-b="sl"><i></i></div>
+<div data-b="p1"></div><div data-b="p2"></div>
+<div data-o="rad"></div><div data-o="cut"></div><div data-o="box"></div><div data-o="img"></div><div data-o="pl"></div><div data-o="pr"></div>
+<span class="zlab" data-l="r1" style="--x:260px;--y:136px">120px</span>
+<span class="zlab" data-l="a2" style="--x:362px;--y:150px">{% if include.lang == "fr" %}49,9&nbsp;%{% else %}49.9%{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:225px">{% if include.lang == "fr" %}0,6px&nbsp;→ 150px{% else %}0.6px → 150px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:89px">body</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:214px">{% if include.lang == "fr" %}rayons&nbsp;: 58,8 × 39,8px{% else %}radii: 58.8 × 39.8px{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:80px">{% if include.lang == "fr" %}découpe 0{% else %}slice 0{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:235px">{% if include.lang == "fr" %}découpe 50&nbsp;%{% else %}slice 50%{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:68px;--y:245px">× 0{% if include.lang == "fr" %},{% else %}.{% endif %}677</span>
+<span class="zlab" data-l="b5" style="--x:332px;--y:245px">× 0{% if include.lang == "fr" %},{% else %}.{% endif %}677</span>
+<span class="zlab" data-l="c5" style="--x:120px;--y:208px">40px</span>
+<span class="zlab" data-l="d5" style="--x:280px;--y:208px">40px</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:90px">html</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:240px">html</span>
+<span class="zlab" data-l="c6" style="--x:80px;--y:240px">body</span>
+<span class="zlab" data-l="d6" style="--x:320px;--y:240px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2a9d8f"></i>html</span><span><i style="--c:#7a4fc9"></i>{% if include.lang == "fr" %}body, disque{% else %}body, disc{% endif %}</span><span><i style="--c:#d3c3ee"></i>{% if include.lang == "fr" %}body, sable{% else %}body, sand{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{--p:<span data-on="4 5">0 68%50%</span>/<span data-on="5" data-tone="2">76%70%</span>/<span data-on="3">332q</span>;<span data-on="3">scale:.49.332</span>}border-image:<span data-on="1 3">radial-gradient(1q,#D95F5B 127q,#E3CC9E)</span>var(--p,<span data-on="2 6">49.9%/50%50%0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un dégradé, un disque"><h3>1. Un dégradé, un disque</h3><p>Le rouge s'arrête à <code>127q</code>, soit 120px, et le sable commence au même endroit. Le bord est net. html, qui remplit le canevas, montre ce disque au centre.</p></div>
+<div class="cap" data-t="8" data-step="Une rangée étirée"><h3>2. Une rangée étirée</h3><p>html garde le haut du disque. La bordure du bas a une largeur de 0. Entre les deux, la découpe de 49,9&nbsp;% laisse 0,6px de l'image, étirés sur 150px. Le disque devient une arche.</p></div>
+<div class="cap" data-t="19" data-step="Le même disque sur body"><h3>3. Le même disque sur body</h3><p><code>332q</code> fait sortir l'image de body de 314px de chaque côté. Puis <code>scale</code> réduit le tout, plus en hauteur qu'en largeur. Le disque est maintenant aplati.</p></div>
+<div class="cap" data-t="30" data-step="Rien en haut"><h3>4. Rien en haut</h3><p>La découpe du haut est de 0, la moitié haute de body n'est donc pas peinte. La moitié basse cache le bas de l'arche.</p></div>
+<div class="cap" data-t="38" data-step="Deux morceaux resserrés"><h3>5. Deux morceaux resserrés</h3><p>Chaque côté prend 68&nbsp;% de l'image, donc le demi-disque entier. Les largeurs n'en laissent que 46&nbsp;% à chacun. Les morceaux se resserrent, et les demi-disques redeviennent ronds.</p></div>
+<div class="cap" data-t="49" data-step="Le pied est html"><h3>6. Le pied est html</h3><p>body ne peint rien entre ses deux morceaux. On y voit l'arche de html, qui fait le pied. Le dôme est aussi à html.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="124 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 124 caractères</h3><p>html fait le dôme et le pied, body fait les deux lobes et le sable autour du pied.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One gradient, one disc"><h3>1. One gradient, one disc</h3><p>The red stops at <code>127q</code>, which is 120px, and the sand starts at the same place. The edge is sharp. html fills the canvas and shows this disc in the center.</p></div>
+<div class="cap" data-t="8" data-step="One row, stretched"><h3>2. One row, stretched</h3><p>html keeps the top of the disc. The bottom border has a width of 0. Between the two, the slice of 49.9% leaves 0.6px of the image, stretched over 150px. The disc becomes an arch.</p></div>
+<div class="cap" data-t="19" data-step="The same disc on body"><h3>3. The same disc on body</h3><p><code>332q</code> makes the image of body stick out by 314px on each side. Then <code>scale</code> shrinks it all, more in height than in width. The disc is now flattened.</p></div>
+<div class="cap" data-t="30" data-step="Nothing at the top"><h3>4. Nothing at the top</h3><p>The top slice is 0, so the top half of body is not painted. The bottom half hides the bottom of the arch.</p></div>
+<div class="cap" data-t="38" data-step="Two squeezed pieces"><h3>5. Two squeezed pieces</h3><p>Each side takes 68% of the image, so the whole half disc. The widths only leave 46% to each of them. The pieces are squeezed, and the half discs are round again.</p></div>
+<div class="cap" data-t="49" data-step="The stem is html"><h3>6. The stem is html</h3><p>body paints nothing between its two pieces. The arch of html shows there, and makes the stem. The dome is html too.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="124 characters · 100% match"><h3>7. Result: 124 characters</h3><p>html makes the dome and the stem, body makes the two lobes and the sand around the stem.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0513 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const O = Object.fromEntries($$('.scene [data-o]').map((e) => [e.dataset.o, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (v, d) => v.toFixed(d).replace('.', fr ? ',' : '.');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const SAND = '#e3cc9e', RED = '#d95f5b', TEAL = '#2a9d8f', VIOLET = '#7a4fc9', LILAC = '#d3c3ee';
+  /* body: 384 x 284 around (200, 150); 332q = 313.7px; widths 76% / 70% brought down by 1 / 1.52 */
+  const Q = 96 / 101.6, IW = 384 + 664 * Q, IH = 284 + 664 * Q, R = 127 * Q, SX = 0.49, SY = 0.332;
+  const K = 0.7 / 1.52 / 0.68;
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { r1: [2.6, 8], a2: [9, 13], b2: [15.4, 19], a3: [26, 30], b3: [26, 30], a4: [33, 38], b4: [33, 38], a5: [44, 49], b5: [44, 49], c5: [44.6, 49], d5: [44.6, 49], a6: [50, 56], b6: [50, 56], c6: [50.6, 56], d6: [50.6, 56] };
+  return (t) => {
+    const end = pr(t, 56.4, 57.6), done = t >= 57.6;
+    const teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const H = mix(teach, TEAL, RED), B = mix(teach, VIOLET, RED), S = mix(teach, LILAC, SAND);
+    const disc = pr(t, 0.4, 1.6), cut = pr(t, 10, 11.6), grow = pr(t, 12.4, 15);
+    /* html: the top of the disc, then the row under it */
+    put(E.arch, 80, 30, 240, 120 + 150 * grow); E.arch.style.borderRadius = '120px 120px 0 0';
+    E.arch.style.background = H; E.arch.style.opacity = disc;
+    put(E.low, 80, 149, 240, 121); E.low.style.overflow = 'hidden';
+    put(E.low.firstElementChild, 0, -119, 240, 240); E.low.firstElementChild.style.background = H;
+    E.low.style.opacity = disc * (1 - cut);
+    put(E.row, 80, 149.7, 240, 0.6 + 149.7 * grow); E.row.style.background = '#fff';
+    E.row.style.opacity = 0.45 * win(t, 11.4, 16);
+    /* body: scale, then the top goes, then the two pieces */
+    const on = pr(t, 20, 21.2), sc = pr(t, 22.6, 25.4), top = pr(t, 31, 32.6), sq = pr(t, 39.6, 43.4);
+    const sx = 1 + (SX - 1) * sc, sy = 1 + (SY - 1) * sc;
+    const w = IW * sx, h = IH * sy, L = 200 - w / 2, k = 1 + (K - 1) * sq;
+    const rx = R * sx, ry = R * sy;
+    const solid = 0.3 * pr(t, 24.6, 25.8) + 0.7 * pr(t, 31.4, 32.8);
+    const sheet = `color-mix(in srgb, ${S} ${(solid * 100).toFixed(1)}%, transparent)`;
+    const pw = 0.68 * w * k;
+    /* before the split, a single sheet on the whole bottom half */
+    const split = t >= 39.4, whole = t < 31; /* whole: one sheet for the two halves, so that no line shows between them */
+    put(E.sl, L, 150, split ? pw : w, h / 2); put(E.sr, L + w - pw, 150, pw, h / 2); put(E.st, L, 150 - h / 2, w, whole ? h : h / 2);
+    put(E.sl.firstElementChild, (w / 2 - R * sx) * (split ? k : 1), -ry, 2 * rx * (split ? k : 1), 2 * ry);
+    put(E.sr.firstElementChild, pw - (w / 2 + rx) * k, -ry, 2 * rx * k, 2 * ry);
+    put(E.st.firstElementChild, w / 2 - rx, h / 2 - ry, 2 * rx, 2 * ry);
+    [E.sl, E.sr, E.st].forEach((e) => { e.style.background = sheet; e.firstElementChild.style.background = B; });
+    E.sl.style.opacity = whole ? 0 : 1; E.sr.style.opacity = split ? 1 : 0; E.st.style.opacity = on * (1 - top);
+    /* real colors: a strip over the line where the dome meets the lobes, so that no seam shows */
+    put(E.p1, 80.5, 149, 79, 2); put(E.p2, 240.5, 149, 79, 2);
+    [E.p1, E.p2].forEach((e) => { e.style.background = RED; e.style.opacity = done ? 1 : 0; });
+    /* outlines */
+    put(O.rad, 200, 150, 120, 0); O.rad.style.borderWidth = 'calc(2px * var(--k, 1)) 0 0'; O.rad.style.opacity = win(t, 2.2, 8);
+    put(O.cut, 0, 150, 400, 0); O.cut.style.borderWidth = 'calc(2px * var(--k, 1)) 0 0'; O.cut.style.opacity = win(t, 8.8, 12.6);
+    put(O.box, 200 - 192 * sx, 150 - 142 * sy, 384 * sx, 284 * sy); O.box.style.opacity = win(t, 19.8, 30);
+    put(O.img, L, 150 - h / 2, w, h); O.img.style.opacity = win(t, 23.6, 31.6);
+    put(O.pl, L, 150, split ? pw : w, h / 2); put(O.pr, L + w - pw, 150, pw, h / 2);
+    O.pl.style.opacity = win(t, 31.6, 56.6); O.pr.style.opacity = split ? 1 - pr(t, 56.3, 56.6) : 0;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '127q = 120px'
+      : t < 19 ? `${num(0.2, 1)}${fr ? '\u00a0' : ''}% × 300 = ${num(0.6, 1)}px`
+      : t < 30 ? `scale ${num(sx, 2)} · ${num(sy, 3)}${c}${num(rx, 1)} × ${num(ry, 1)}px`
+      : t < 38 ? (fr ? 'y < 150' + c + 'body ne peint rien' : 'y < 150: body paints nothing')
+      : t < 49 ? `${num(SX * R, 1)} × ${num(split ? k : 1, 3)} = ${num(rx * (split ? k : 1), 1)}px`
+      : t < 56 ? `${fr ? 'fente' : 'gap'}${c}${num(IW * (1 - 1.4 / 1.52), 1)} × ${num(0.49, 2)} = ${num(IW * (1 - 1.4 / 1.52) * 0.49, 1)}px`
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
