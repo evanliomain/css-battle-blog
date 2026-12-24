@@ -1,0 +1,95 @@
+<figure class="anim t1204" data-duration="62" data-scene="t1204" data-wide="-60 -110 520 520" data-off-label="-54 -104" style="--bg:#e8ad6d">
+<style>
+.t1204 .scene .t1204-page{position:absolute;left:0;top:0;width:400px;height:300px;transform-origin:200px 150px}
+.t1204 .scene [data-b]{position:absolute;box-sizing:border-box;border:87px solid #d66e}
+.t1204 .scene [data-b=html]{left:0;top:0;width:400px;height:300px}
+.t1204 .scene [data-b=body]{left:85px;top:-87px;width:230px;height:474px;border-color:#257e}
+.t1204 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1204 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1204 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1204 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange sable, un carré bleu foncé avec une fente verticale au milieu, entre deux rectangles roses{% else %}On a sandy orange background, a dark blue square with a vertical slit in the middle, between two pink rectangles{% endif %}"><div class="scene">
+<div class="t1204-page"><div data-b="html"></div><div data-b="body"></div></div>
+<div data-d></div>
+<span class="zlab" data-l="a1" style="--x:43px;--y:150px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:43px">87px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">226 × 126px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:150px">230 × 474px</span>
+<span class="zlab" data-l="b2" style="--x:128px;--y:225px">body</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:150px">56 × 300px</span>
+<span class="zlab" data-l="a4" style="--x:90px;--y:20px">html{% if include.lang == "fr" %}&nbsp;: 279,2px{% else %}: 279.2px{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:262px;--y:275px">body{% if include.lang == "fr" %}&nbsp;: 160,5px{% else %}: 160.5px{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:72px;--y:150px">{% if include.lang == "fr" %}100,8px{% else %}100.8px{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:85px">{% if include.lang == "fr" %}29,2px{% else %}29.2px{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:250px">body{% if include.lang == "fr" %}&nbsp;: 160,5 × 159,3px{% else %}: 160.5 × 159.3px{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:88px;--y:84px">#de6b66</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:250px">#305b76</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9d8a"></i>{% if include.lang == "fr" %}bordure de html{% else %}html border{% endif %}</span><span><i style="--c:#7a4fd0"></i>{% if include.lang == "fr" %}bordure de body{% else %}body border{% endif %}</span><span><i style="--c:#d9c8f5"></i>{% if include.lang == "fr" %}fond de body{% else %}body background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="4 5">scale:.698.336</span>}*{<span data-on="3">background:#e8ad6d</span>;<span data-on="6">color:#d66e</span>;<span data-on="1" data-tone="2">border:93Q solid</span>;*{<span data-on="2">margin:-174-2</span>;<span data-on="6">color:#257e</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La bordure de html"><h3>1. La bordure de html</h3><p><code>93Q</code> donne 87px de bordure sur chaque côté. html remplit les 400 × 300px du canevas, bordures comprises. L'échelle n'est pas encore appliquée.</p></div>
+<div class="cap" data-t="9" data-step="body sort de html"><h3>2. body sort de html</h3><p>body part de l'intérieur de html (en pointillés). Ses marges de -174px et -2px l'agrandissent&nbsp;: il dépasse du canevas de 87px en haut et en bas. Il a la même bordure de 87px.</p></div>
+<div class="cap" data-t="19" data-step="Le fond fait la fente"><h3>3. Le fond fait la fente</h3><p>Il reste 56 × 300px dans body. Son fond, de la couleur du canevas, cache le milieu des bordures de html. C'est la future fente.</p></div>
+<div class="cap" data-t="28" data-step="L'échelle en largeur"><h3>4. L'échelle en largeur</h3><p>Le premier nombre de <code>scale</code>, 0,698, resserre html autour de son centre. body est dans html, il suit. Les bordures des côtés passent de 87px à 60,7px.</p></div>
+<div class="cap" data-t="37" data-step="L'échelle en hauteur"><h3>5. L'échelle en hauteur</h3><p>Le second nombre, 0,336, écrase la hauteur. Les bordures du haut et du bas passent de 87px à 29,2px. body devient presque carré.</p></div>
+<div class="cap" data-t="47" data-step="Des couleurs translucides"><h3>6. Des couleurs translucides</h3><p>Le <code>e</code> à la fin des deux couleurs les rend un peu transparentes. Sur l'orange, <code>#d66e</code> donne ce rose, et <code>#257e</code> ce bleu.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="101 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 101 caractères</h3><p>Une seule bordure, écrasée par l'échelle, dessine le carré fendu et les deux rectangles.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The border of html"><h3>1. The border of html</h3><p><code>93Q</code> gives a border of 87px on each side. html fills the 400 × 300px of the canvas, borders included. The scale is not applied yet.</p></div>
+<div class="cap" data-t="9" data-step="body leaves html"><h3>2. body leaves html</h3><p>body starts from the inside of html (dashed). Its margins of -174px and -2px make it bigger: it goes 87px past the canvas at the top and at the bottom. It has the same 87px border.</p></div>
+<div class="cap" data-t="19" data-step="The background makes the slit"><h3>3. The background makes the slit</h3><p>56 × 300px are left inside body. Its background has the color of the canvas, and hides the middle of the borders of html. This is the future slit.</p></div>
+<div class="cap" data-t="28" data-step="The scale, in width"><h3>4. The scale, in width</h3><p>The first number of <code>scale</code>, 0.698, squeezes html around its center. body is inside html, so it follows. The side borders go from 87px to 60.7px.</p></div>
+<div class="cap" data-t="37" data-step="The scale, in height"><h3>5. The scale, in height</h3><p>The second number, 0.336, squashes the height. The top and bottom borders go from 87px to 29.2px. body becomes almost square.</p></div>
+<div class="cap" data-t="47" data-step="See-through colors"><h3>6. See-through colors</h3><p>The <code>e</code> at the end of both colors makes them slightly transparent. Over the orange, <code>#d66e</code> gives this pink, and <code>#257e</code> this blue.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="101 characters · 100% match"><h3>7. Result: 101 characters</h3><p>A single border, squashed by the scale, draws the slotted square and the two rectangles.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1204 = (fig) => {
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live'), page = $('.t1204-page'), html = $('[data-b=html]'), body = $('[data-b=body]'), dash = $('[data-d]');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const n = (x, d) => { const s = x.toFixed(d); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [2, 9], b1: [3, 9], c1: [4, 9], a2: [15.6, 19], b2: [15.6, 19], a3: [22.4, 28], a4: [31.6, 37], b4: [31.6, 37], a5: [41, 47], b5: [41, 47], c5: [41, 47], a6: [49.4, 56], b6: [49.4, 56] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 47.4, 49) : 0;
+    /* the real boxes of the code, measured in Chrome without the scale, then the same scale on top */
+    page.style.transform = `scale(${1 - 0.302 * pr(t, 28.8, 31.4)},${1 - 0.664 * pr(t, 37.8, 40.6)})`;
+    html.style.opacity = pr(t, 0.4, 1.4);
+    html.style.borderColor = mix(teach, '#1f9d8a', '#d66e');
+    body.style.opacity = pr(t, 13.6, 15.2);
+    body.style.borderColor = mix(teach, '#7a4fd0', '#257e');
+    const see = pr(t, 19.8, 21.8), bg = mix(teach, '#d9c8f5', '#e8ad6d');
+    body.style.backgroundColor = see >= 1 ? bg : `color-mix(in srgb, ${bg} ${(see * 100).toFixed(1)}%, transparent)`;
+    const g = pr(t, 10.6, 13.2);
+    dash.style.left = 87 - 2 * g + 'px'; dash.style.top = 87 - 174 * g + 'px';
+    dash.style.width = 226 + 4 * g + 'px'; dash.style.height = 126 + 348 * g + 'px';
+    dash.style.opacity = win(t, 9.2, 19);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 87 = 226px · 300 − 2 × 87 = 126px'
+      : t < 19 ? '226 + 2 × 2 = 230px · 126 + 2 × 174 = 474px'
+      : t < 28 ? '230 − 2 × 87 = 56px · 474 − 2 × 87 = 300px'
+      : t < 37 ? `87 × ${n(0.698, 3)} = ${n(60.7, 1)}px`
+      : t < 47 ? `87 × ${n(0.336, 3)} = ${n(29.2, 1)}px`
+      : t < 56 ? '#d66e = #dd6666ee · #257e = #225577ee'
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
