@@ -1,0 +1,98 @@
+<figure class="anim t0511" data-duration="60" data-scene="t0511" data-wide="-60 -75 520 420" data-off-label="-56 -71" style="--bg:#4c6b4f">
+<style>
+.t0511 .scene [data-b]{position:absolute;box-sizing:border-box;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0511 .scene [data-b="html"]{left:0;top:0;width:400px;height:300px;outline:0}
+.t0511 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0511 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0511 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un canevas coupé en deux, vert foncé à gauche et jaune pâle à droite, avec deux rectangles emboîtés au centre qui échangent chacun les deux couleurs{% else %}A canvas split in two, dark green on the left and pale yellow on the right, with two nested rectangles in the center that each swap the two colors{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"><div data-b="p"></div></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:16px">{% if include.lang == "fr" %}0&nbsp;%{% else %}0%{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:256px">{% if include.lang == "fr" %}50&nbsp;%{% else %}50%{% endif %}</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:15px">html</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="m2" style="--x:29px;--y:150px">60px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:75px">body</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:150px">p</span>
+<span class="zlab" data-l="m3" style="--x:90px;--y:150px">60px</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:15px">html</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:75px">body</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:135px">p</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:256px">{% if include.lang == "fr" %}body&nbsp;: 1 demi-tour{% else %}body: 1 half turn{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:210px">{% if include.lang == "fr" %}p&nbsp;: 2 demi-tours{% else %}p: 2 half turns{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3f9a68"></i>html</span><span><i style="--c:#d9573f"></i>body</span><span><i style="--c:#7a64e0"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span>&lt;style>*{*{<span data-on="2 3">margin:30</span>;<span data-on="5 6" data-tone="2">scale:-1</span>}<span data-on="2 3">padding:30</span>;<span data-on="1 4">background:conic-gradient(#F7EC7D 50%,#4C6B4F 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un dégradé en deux moitiés"><h3>1. Un dégradé en deux moitiés</h3><p>Le dégradé conique part du haut et tourne dans le sens des aiguilles d'une montre. À 50&nbsp;%, il passe d'un coup du jaune au vert. Le jaune prend la moitié droite de html. En couleurs pédagogiques, le jaune est la teinte claire, le vert la teinte foncée.</p></div>
+<div class="cap" data-t="10" data-step="body, 60px plus loin"><h3>2. body, 60px plus loin</h3><p>body a son propre dégradé. Le padding de html l'écarte de 30px, puis sa marge ajoute 30px. Il fait 280 × 180px.</p></div>
+<div class="cap" data-t="20" data-step="p, encore 60px plus loin"><h3>3. p, encore 60px plus loin</h3><p>Même chose pour p dans body&nbsp;: 30px de padding, 30px de marge. p est vide, son propre padding lui donne 60px de haut.</p></div>
+<div class="cap" data-t="30" data-step="Rien ne se voit"><h3>4. Rien ne se voit</h3><p>Dans les vraies couleurs, les trois dégradés tombent juste l'un sur l'autre. On ne voit que deux moitiés.</p></div>
+<div class="cap" data-t="37" data-step="body fait un demi-tour"><h3>5. body fait un demi-tour</h3><p><code>scale:-1</code> retourne body dans les deux sens, comme un demi-tour. Ses couleurs changent de côté. p est dedans, il tourne avec lui.</p></div>
+<div class="cap" data-t="46" data-step="p tourne une fois de plus"><h3>6. p tourne une fois de plus</h3><p>p a aussi son <code>scale:-1</code>. Avec celui de body, cela fait deux demi-tours. Il retrouve le jaune à droite, comme html.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="91 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 91 caractères</h3><p>Trois boîtes, un seul dégradé, et un demi-tour de plus à chaque niveau.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A gradient in two halves"><h3>1. A gradient in two halves</h3><p>The conic gradient starts at the top and turns clockwise. At 50%, it goes from yellow to green at once. Yellow takes the right half of html. In teaching colors, yellow is the light shade and green the dark one.</p></div>
+<div class="cap" data-t="10" data-step="body, 60px further in"><h3>2. body, 60px further in</h3><p>body has its own gradient. The padding of html moves it in by 30px, then its margin adds 30px. It is 280 × 180px.</p></div>
+<div class="cap" data-t="20" data-step="p, another 60px in"><h3>3. p, another 60px in</h3><p>The same goes for p inside body: 30px of padding, 30px of margin. p is empty, and its own padding makes it 60px high.</p></div>
+<div class="cap" data-t="30" data-step="Nothing shows"><h3>4. Nothing shows</h3><p>In the real colors, the three gradients fall exactly on each other. Only two halves can be seen.</p></div>
+<div class="cap" data-t="37" data-step="body makes a half turn"><h3>5. body makes a half turn</h3><p><code>scale:-1</code> flips body both ways, like a half turn. Its colors change sides. p is inside, so it turns too.</p></div>
+<div class="cap" data-t="46" data-step="p turns once more"><h3>6. p turns once more</h3><p>p has its own <code>scale:-1</code> too. With the one of body, that makes two half turns. Its yellow is back on the right, like on html.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="91 characters · 100% match"><h3>7. Result: 91 characters</h3><p>Three boxes, one gradient, and one more half turn at each level.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0511 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  /* light and dark teaching colors of each box, in the roles of #f7ec7d and #4c6b4f */
+  const C = { html: ['#bfe8cf', '#3f9a68'], body: ['#ffc9bd', '#d9573f'], p: ['#d6ceff', '#7a64e0'] };
+  const paint = (n, k) => { E[n].style.background = `conic-gradient(${mix(k, C[n][0], '#f7ec7d')} 50%,${mix(k, C[n][1], '#4c6b4f')} 0)`; };
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const turn = (e, k) => { e.style.transform = k <= 0 ? 'none' : k >= 1 ? 'scale(-1)' : `rotate(${(180 * k).toFixed(2)}deg)`; };
+  const W = { a1: [1, 10], b1: [4.6, 10], h2: [11, 20], b2: [12, 20], m2: [16.4, 20], b3: [20.4, 30], p3: [22, 30], m3: [26.4, 30], h4: [32, 37], b4: [32, 37], p4: [32, 37], b5: [41, 46], p6: [50, 55] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? Math.min(1, 1 - pr(t, 30.4, 31.6) + pr(t, 37, 37.8) - pr(t, 55.4, 56.6)) : 0;
+    const line = `rgb(255 255 255 / ${(1 - pr(t, 55.4, 56.6)).toFixed(3)})`;
+    const { html, body, p } = E;
+    const a = pr(t, 1.4, 4.6), b = pr(t, 5, 8.2); /* the gradient of html is drawn like a clock hand */
+    const l = mix(teach, C.html[0], '#f7ec7d'), d = mix(teach, C.html[1], '#4c6b4f');
+    if (t < 8.2) html.style.background = `conic-gradient(${l} ${(180 * a).toFixed(2)}deg,${d} 0 ${(180 * a + 180 * b).toFixed(2)}deg,#e9ebf0 0)`;
+    else paint('html', teach);
+    paint('body', teach); paint('p', teach);
+    /* measured in Chrome: body without, then with its margin; p the same, placed from the corner of body */
+    const m = 30 * pr(t, 14, 16), n = 30 * pr(t, 24, 26);
+    put(body, 30 + m, 30 + m, 340 - 2 * m, 240 - 2 * m);
+    put(p, 30 + n, 30 + n, 220 - 2 * n, 60);
+    turn(body, pr(t, 38.4, 41)); turn(p, pr(t, 47.4, 50));
+    body.style.outlineColor = p.style.outlineColor = line;
+    body.style.opacity = pr(t, 10.6, 11.6); p.style.opacity = pr(t, 20.8, 21.8);
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 10 ? (fr ? '50\u00a0% de 360° = 180°' : '50% of 360° = 180°')
+      : t < 20 ? '30 + 30 = 60px · 400 − 2 × 60 = 280px'
+      : t < 30 ? '280 − 2 × 60 = 160px · 2 × 30 = 60px'
+      : t < 37 ? (fr ? '3 dégradés, 1 image' : '3 gradients, 1 picture')
+      : t < 46 ? 'body' + c + '1 × 180°'
+      : t < 55 ? 'p' + c + '2 × 180° = 360°'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
