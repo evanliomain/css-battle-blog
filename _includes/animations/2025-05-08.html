@@ -1,0 +1,91 @@
+<figure class="anim t0508" data-duration="52" data-scene="t0508" data-wide="-80 -60 560 420" data-off-label="-76 -56" style="--bg:#0a4756">
+<style>
+.t0508 .scene [data-b]{position:absolute;box-sizing:border-box;--in:#5a9f48;--out:#0a4756}
+.t0508 .scene [data-b=page]{left:-80px;top:-60px;width:560px;height:420px;background:radial-gradient(1px,var(--in) 120px,var(--out)) 108px 63px/344px 294px}
+.t0508 .scene [data-b=html]{left:28px;top:3px;width:344px;height:294px;outline:calc(2px * var(--k, 1) / var(--s, 1)) solid #ffd54a}
+.t0508 .scene [data-b=body]{left:56px;top:6px;width:288px;height:288px;outline:0 solid #ff8f6b}
+.t0508 .scene [data-b=fill]{inset:0;background:radial-gradient(1px,var(--in) 120px,var(--out))}
+.t0508 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0508 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0508 .scene .zlab[data-c=h]{border-left:5px solid #ffc400}
+.t0508 .scene .zlab[data-c=b]{border-left:5px solid #ff8f6b}
+.t0508 .scene .zlab[data-c=g]{border-left:5px solid #5a9f48}
+@media (max-width:700px){.t0508 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu pétrole, un grand disque vert, avec au centre un carré de la couleur du fond et un disque vert plus petit dedans{% else %}On a petrol blue background, a large green disc, with a square of the background color in its center and a smaller green disc inside{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="body"><div data-b="fill"></div></div><div data-b="html"></div>
+<span class="zlab" data-c="h" data-l="h1" style="--x:200px;--y:42px">{% if include.lang == "fr" %}html&nbsp;: 344 × 294px{% else %}html: 344 × 294px{% endif %}</span>
+<span class="zlab" data-c="b" data-l="b1" style="--x:236px;--y:240px">{% if include.lang == "fr" %}body&nbsp;: 288 × 288px{% else %}body: 288 × 288px{% endif %}</span>
+<span class="zlab" data-c="g" data-l="g2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 120px{% else %}radius: 120px{% endif %}</span>
+<span class="zlab" data-c="b" data-l="b3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}le disque de body{% else %}the disc of body{% endif %}</span>
+<span class="zlab" data-c="h" data-l="h4" style="--x:200px;--y:38px">html{% if include.lang == "fr" %}&nbsp;: 221,9 × 189,6px{% else %}: 221.9 × 189.6px{% endif %}</span>
+<span class="zlab" data-c="b" data-l="b4" style="--x:200px;--y:150px">body{% if include.lang == "fr" %}&nbsp;: 185,8px{% else %}: 185.8px{% endif %}</span>
+<span class="zlab" data-c="g" data-l="g4" style="--x:262px;--y:262px">{% if include.lang == "fr" %}rayon&nbsp;: toujours 120px{% else %}radius: still 120px{% endif %}</span>
+<span class="zlab" data-c="b" data-l="b5" style="--x:200px;--y:228px">body{% if include.lang == "fr" %}&nbsp;: 119,8px{% else %}: 119.8px{% endif %}</span>
+<span class="zlab" data-c="b" data-l="r5" style="--x:200px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 49,9px{% else %}radius: 49.9px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#5a9f48"></i>{% if include.lang == "fr" %}fond de html{% else %}background of html{% endif %}</span><span><i style="--c:#ffd54a"></i>{% if include.lang == "fr" %}boîte de html{% else %}box of html{% endif %}</span><span><i style="--c:#ff8f6b"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 3">*</span>{<span data-on="4 5">scale:.645</span>;<span data-on="1">margin:3 28</span>;<span data-on="2 3" data-tone="2">background:radial-gradient(1q,#5A9F48 30vw,#0A4756</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p><code>*</code> donne les mêmes marges à html et à body. html fait 344 × 294px. body est dedans, avec les mêmes marges en moins : c'est un carré de 288px.</p></div>
+<div class="cap" data-t="9" data-step="Un dégradé au bord net"><h3>2. Un dégradé au bord net</h3><p>Le vert va jusqu'à <code>30vw</code>, soit 120px. Le bleu commence au même endroit. Le fond de html va à tout le canevas. Il se répète, mais les autres disques sont hors du canevas.</p></div>
+<div class="cap" data-t="18" data-step="Le même fond sur body"><h3>3. Le même fond sur body</h3><p>body a le même disque, au même endroit. Sans <code>scale</code>, il recouvre exactement celui de html : on ne verrait qu'un seul disque.</p></div>
+<div class="cap" data-t="26" data-step="html rétrécit"><h3>4. html rétrécit</h3><p>La boîte de html est réduite à 0,645 fois sa taille, et body avec elle. Le grand disque ne bouge pas : dans mon Chrome, le fond du canevas ne suit pas <code>scale</code>.</p></div>
+<div class="cap" data-t="36" data-step="body rétrécit encore"><h3>5. body rétrécit encore</h3><p>body a aussi son propre <code>scale</code>. Les deux se multiplient. Son carré fait maintenant 119,8px de côté, et son disque 49,9px de rayon.</p></div>
+<div class="cap" data-t="46" data-step="Résultat" data-live="82 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 82 caractères</h3><p>html fait le fond et le grand disque. body fait le carré et le petit disque.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p><code>*</code> gives the same margins to html and to body. html is 344 × 294px. body is inside, with the same margins taken off again: it is a 288px square.</p></div>
+<div class="cap" data-t="9" data-step="A gradient with a hard edge"><h3>2. A gradient with a hard edge</h3><p>The green goes up to <code>30vw</code>, which is 120px. The blue starts at the same place. The background of html goes to the whole canvas. It repeats, but the other discs are off canvas.</p></div>
+<div class="cap" data-t="18" data-step="The same background on body"><h3>3. The same background on body</h3><p>body has the same disc, in the same place. Without <code>scale</code>, it covers the one of html exactly: only one disc would be visible.</p></div>
+<div class="cap" data-t="26" data-step="html shrinks"><h3>4. html shrinks</h3><p>The box of html goes down to 0.645 times its size, and body with it. The large disc does not move: in my Chrome, the background of the canvas does not follow <code>scale</code>.</p></div>
+<div class="cap" data-t="36" data-step="body shrinks again"><h3>5. body shrinks again</h3><p>body has its own <code>scale</code> too. The two are multiplied. Its square is now 119.8px wide, and its disc has a radius of 49.9px.</p></div>
+<div class="cap" data-t="46" data-step="Result" data-live="82 characters · 100% match"><h3>6. Result: 82 characters</h3><p>html makes the background and the large disc. body makes the square and the small disc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0508 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { page, html, body, fill } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const num = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#0a4756', GREEN = '#5a9f48';
+  const W = { h1: [1.4, 9], b1: [3.6, 9], g2: [12, 18], b3: [21, 26], h4: [30, 36], b4: [30, 36], g4: [31, 36], b5: [40, 46], r5: [40.6, 46] };
+  return (t) => {
+    const s1 = 1 - 0.355 * pr(t, 27, 29.6), s2 = 1 - 0.355 * pr(t, 37, 39.6);
+    const end = 1 - pr(t, 46.4, 47.6), teach = fig.dataset.teach === '1' ? end : 0;
+    page.style.setProperty('--in', mix(1 - pr(t, 9.6, 11), BLUE, GREEN));
+    html.style.transform = `scale(${s1})`; html.style.setProperty('--s', s1);
+    html.style.opacity = pr(t, 0.4, 1.2) * end;
+    body.style.transform = `scale(${s1 * s2})`;
+    body.style.opacity = pr(t, 2.6, 3.4);
+    body.style.outlineColor = `rgb(255 143 107 / ${end.toFixed(3)})`;
+    body.style.outlineWidth = end > 0 ? `calc(${(2 / (s1 * s2)).toFixed(3)}px * var(--k, 1))` : '0';
+    fill.style.opacity = pr(t, 18.6, 20);
+    fill.style.setProperty('--in', mix(teach, '#ff8f6b', GREEN));
+    fill.style.setProperty('--out', mix(teach, '#7a3b52', BLUE));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '344 − 2 × 28 = 288px · 294 − 2 × 3 = 288px'
+      : t < 18 ? num('30vw = 0.3 × 400 = 120px')
+      : t < 26 ? (fr ? '2 disques de 120px de rayon, superposés' : '2 discs with a radius of 120px, stacked')
+      : t < 36 ? num('344 × 0.645 = 221.9px · 288 × 0.645 = 185.8px')
+      : t < 46 ? num('0.645 × 0.645 ≈ 0.416 · 288 × 0.416 ≈ 119.8px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
