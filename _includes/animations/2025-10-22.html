@@ -1,0 +1,106 @@
+<figure class="anim t1022" data-duration="67" data-scene="t1022" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#d62e65">
+<style>
+.t1022 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #eee}
+.t1022 .scene [data-d]{position:absolute;box-sizing:border-box;left:140px;top:60px;width:120px;height:180px;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1022 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1022 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1022 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose fuchsia, une lettre a gris clair en trait épais, avec une boucle fermée en bas{% else %}On a fuchsia background, a light grey letter a in a thick line, with a closed loop at the bottom{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="sh"></div><div data-b="body"></div><div data-d></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:254px">120 × 180px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:75px">30px</span>
+<span class="zlab" data-l="r3" style="--x:122px;--y:72px">60px</span>
+<span class="zlab" data-l="i3" style="--x:200px;--y:116px">30px</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:75px">html</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:175px">body</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:254px">120 × 80px</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:254px">{% if include.lang == "fr" %}coins de html{% else %}corners of html{% endif %}</span>
+<span class="zlab" data-l="f5" style="--x:200px;--y:254px">{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span>
+<span class="zlab" data-l="o6" style="--x:150px;--y:135px">{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span>
+<span class="zlab" data-l="d6" style="--x:215px;--y:254px">{% if include.lang == "fr" %}-50,08px -50,08px{% else %}-50.08px -50.08px{% endif %}</span>
+<span class="zlab" data-l="y7" style="--x:92px;--y:100px">y = 110</span>
+<span class="zlab" data-l="o7" style="--x:116px;--y:135px">{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ffc24b"></i>body</span><span><i style="--c:#5b2a86"></i>{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span><span><i style="--c:#8fb8ff"></i>{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:60 140</span>;<span data-on="2 4">border:32q solid#EEE</span>;<span data-on="3 4">border-radius:1in</span>;<span data-on="1 5">background:#D62E65</span>;*{<span data-on="4">margin:70-30-30</span>;<span data-on="6">box-shadow:-53q -53q</span><span data-on="7" data-tone="2">#D62E65</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>60px en haut et en bas, 140px sur les côtés : html fait 120 × 180px. Son fond va à tout le canevas. La boîte elle-même ne se voit pas.</p></div>
+<div class="cap" data-t="8" data-step="Une bordure épaisse"><h3>2. Une bordure épaisse</h3><p><code>32q</code> fait 30,24px, et Chrome dessine 30px. html devient un cadre gris clair.</p></div>
+<div class="cap" data-t="15" data-step="Des coins trop grands"><h3>3. Des coins trop grands</h3><p><code>1in</code> fait 96px. Deux coins de 96px demandent 192px, mais html n'en a que 120 de large. Le navigateur les réduit tous à 60px : le haut et le bas deviennent des demi-cercles.</p></div>
+<div class="cap" data-t="26" data-step="Le même trait pour body"><h3>4. Le même trait pour body</h3><p>body reçoit la même bordure et le même arrondi. Ses marges négatives le font passer par-dessus les bordures de html. Il fait 80px de haut, ses coins sont donc réduits à 40px.</p></div>
+<div class="cap" data-t="37" data-step="Un fond dans la boucle"><h3>5. Un fond dans la boucle</h3><p>Dans la boucle, on verrait deux coins de html. Le fond de body les cache. Il reste une pilule rose de 60 × 20px.</p></div>
+<div class="cap" data-t="46" data-step="L'ombre de body"><h3>6. L'ombre de body</h3><p>Une copie nette de body, 50,08px plus à gauche et 50,08px plus haut. Elle est peinte par-dessus html, mais sous body.</p></div>
+<div class="cap" data-t="55" data-step="Le cadre s'ouvre"><h3>7. Le cadre s'ouvre</h3><p>L'ombre a la couleur du canevas. On ne la voit pas, mais elle efface la barre gauche de html, de y = 110 jusqu'à body. La barre droite est trop loin pour être touchée.</p></div>
+<div class="cap" data-t="62.5" data-step="Résultat" data-live="126 caractères · 100 % identique"><h3>8. Résultat : 126 caractères</h3><p>html fait l'arche et la jambe droite, body fait la boucle, et son ombre invisible ouvre la lettre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>60px at the top and at the bottom, 140px on the sides: html is 120 × 180px. Its background goes to the whole canvas. The box itself does not show.</p></div>
+<div class="cap" data-t="8" data-step="A thick border"><h3>2. A thick border</h3><p><code>32q</code> is 30.24px, and Chrome draws 30px. html becomes a light grey frame.</p></div>
+<div class="cap" data-t="15" data-step="Corners that are too big"><h3>3. Corners that are too big</h3><p><code>1in</code> is 96px. Two corners of 96px need 192px, but html is only 120px wide. The browser shrinks them all to 60px: the top and the bottom become half circles.</p></div>
+<div class="cap" data-t="26" data-step="The same line for body"><h3>4. The same line for body</h3><p>body gets the same border and the same radius. Its negative margins put it over the borders of html. It is 80px high, so its corners shrink to 40px.</p></div>
+<div class="cap" data-t="37" data-step="A background in the loop"><h3>5. A background in the loop</h3><p>Two corners of html would show inside the loop. The background of body hides them. A pink pill of 60 × 20px is left.</p></div>
+<div class="cap" data-t="46" data-step="The shadow of body"><h3>6. The shadow of body</h3><p>A sharp copy of body, 50.08px to the left and 50.08px up. It is painted over html, but under body.</p></div>
+<div class="cap" data-t="55" data-step="The frame opens"><h3>7. The frame opens</h3><p>The shadow has the color of the canvas. It does not show, but it erases the left bar of html, from y = 110 down to body. The right bar is too far away to be touched.</p></div>
+<div class="cap" data-t="62.5" data-step="Result" data-live="126 characters · 100% match"><h3>8. Result: 126 characters</h3><p>html makes the arch and the right leg, body makes the loop, and its invisible shadow opens the letter.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1022 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { html, body, sh } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = fig.querySelector('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replaceAll('.', ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#d62e65', INK = '#eee', GREEN = '#45c486', GOLD = '#ffc24b', PLUM = '#5b2a86', BLUE = '#8fb8ff';
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* body [left, top, right, bottom] without its own margins, then with them */
+  const B0 = [170, 90, 230, 210], B1 = [140, 160, 260, 240], OFF = 50.0787;
+  const W = { h1: [1.6, 8], s1: [3, 8], b2: [10.6, 15], r3: [19, 26], i3: [19.6, 26], h4: [27, 37], b4: [31.4, 37], s4: [32, 37], c5: [37.8, 40.8], f5: [42, 46], o6: [50, 55], d6: [50.4, 55], o7: [55.2, 57.4], y7: [59, 62.5] };
+  return (t) => {
+    const end = pr(t, 62.8, 64), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const go = pr(t, 28.2, 31), up = pr(t, 46.8, 49.8), hide = pr(t, 57, 58.8);
+    put(html, [140, 60, 260, 240]);
+    html.style.borderWidth = 30 * pr(t, 8.8, 10.4) + 'px';
+    html.style.borderColor = mix(teach, GREEN, INK);
+    html.style.borderRadius = 60 * pr(t, 16.4, 18.8) + 'px';
+    const box = B0.map((v, i) => v + (B1[i] - v) * go);
+    put(body, box);
+    body.style.opacity = pr(t, 26.6, 27.8);
+    body.style.borderWidth = '30px';
+    body.style.borderColor = mix(teach, GOLD, INK);
+    /* 96px corners, reduced to half of the shorter side */
+    body.style.borderRadius = Math.min(box[2] - box[0], box[3] - box[1]) / 2 + 'px';
+    /* see-through until step 5, to show the corners of html */
+    body.style.backgroundColor = `color-mix(in srgb, ${mix(teach, PLUM, BG)} ${(100 * pr(t, 41, 42.6)).toFixed(1)}%, transparent)`;
+    put(sh, B1.map((v) => v - OFF * up));
+    sh.style.borderRadius = '40px';
+    sh.style.visibility = up > 0 ? 'visible' : 'hidden';
+    sh.style.backgroundColor = mix(teach * (1 - hide), BLUE, BG);
+    dash.style.opacity = Math.min(pr(t, 0.4, 1.4), 1 - pr(t, 8.8, 10.4));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 140 = 120px · 300 − 2 × 60 = 180px'
+      : t < 15 ? n('32q = 32 × 0.945 = 30.24px')
+      : t < 26 ? n('96 × 120 / 192 = 60px')
+      : t < 37 ? '60 + 2 × 30 = 120px · 120 − 70 + 30 = 80px'
+      : t < 46 ? '120 − 2 × 30 = 60px · 80 − 2 × 30 = 20px'
+      : t < 55 ? n('53q = 50.08px · 160 − 50.08 = 109.92')
+      : t < 62.5 ? n('140 + 120 − 50.08 = 209.92 < 230')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
