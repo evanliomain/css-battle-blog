@@ -1,0 +1,118 @@
+<figure class="anim t0519" data-duration="58" data-scene="t0519" data-wide="-120 -50 620 400" data-off-label="-116 -46" style="--bg:#bde4c1">
+<style>
+.t0519 .scene [data-s],.t0519 .scene [data-g],.t0519 .scene [data-d]{position:absolute;box-sizing:border-box}
+.t0519 .scene [data-s=h],.t0519 .scene [data-g=html]{left:40px;top:60px;width:80px;height:80px}
+.t0519 .scene [data-s=b],.t0519 .scene [data-g=body]{left:-80px;top:0;width:80px;height:200px}
+.t0519 .scene [data-g]{z-index:52;border:calc(2px * var(--k, 1)) solid #101528;outline:calc(1px * var(--k, 1)) solid #fff}
+.t0519 .scene [data-g=body]{border-style:dashed}
+.t0519 .scene [data-d]{width:80px;height:80px;border:calc(2px * var(--k, 1)) dashed #fff;border-radius:50%;opacity:0}
+.t0519 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0519 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0519[data-view="canvas"] .scene [data-out]{visibility:hidden}
+@media (max-width:700px){.t0519 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert menthe, trois colonnes verticales : à gauche et à droite, violet foncé avec un bout rouge arrondi en bas ; au centre, rouge avec un bout violet foncé arrondi en haut{% else %}On a mint green background, three vertical columns: on the left and on the right, dark purple with a round red end at the bottom; in the center, red with a round dark purple end at the top{% endif %}"><div class="scene">
+<div data-s="h"></div><div data-s="h"></div><div data-s="h"></div><div data-s="h"></div>
+<div data-s="b" data-out></div><div data-s="b"></div><div data-s="b"></div><div data-s="b"></div>
+<div data-d style="left:40px;top:160px"></div><div data-d style="left:160px;top:60px"></div><div data-d style="left:280px;top:160px"></div>
+<div data-g="html"></div><div data-g="body" data-out></div>
+<span class="zlab" data-l="a1" style="--x:80px;--y:86px">html</span>
+<span class="zlab" data-l="a2" style="--x:80px;--y:114px">80 × 80px</span>
+<span class="zlab" data-l="b1" data-out style="--x:-40px;--y:36px">body</span>
+<span class="zlab" data-l="b2" data-out style="--x:-40px;--y:166px">80 × 200px</span>
+<span class="zlab" data-l="h1" style="--x:80px;--y:200px">1</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:100px">2</span>
+<span class="zlab" data-l="h3" style="--x:320px;--y:200px">3</span>
+<span class="zlab" data-l="h4" style="--x:440px;--y:100px">4</span>
+<span class="zlab" data-l="r1" style="--x:200px;--y:40px">{% if include.lang == "fr" %}rayon 40px{% else %}radius 40px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:-40px;--y:250px">1</span>
+<span class="zlab" data-l="c2" style="--x:80px;--y:50px">2</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:250px">3</span>
+<span class="zlab" data-l="c4" style="--x:320px;--y:50px">4</span>
+<span class="zlab" data-l="e1" style="--x:80px;--y:256px">html</span>
+<span class="zlab" data-l="e2" style="--x:200px;--y:44px">html</span>
+<span class="zlab" data-l="e3" style="--x:320px;--y:256px">html</span>
+<span class="zlab" data-l="e4" style="--x:80px;--y:100px">body</span>
+<span class="zlab" data-l="e5" style="--x:200px;--y:220px">body</span>
+<span class="zlab" data-l="e6" style="--x:320px;--y:100px">body</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ffb04a"></i>html, ombres rouges</span><span><i style="--c:#3f8fe0"></i>html, ombres violettes</span><span><i style="--c:#d95f5c"></i>body, ombres rouges</span><span><i style="--c:#4c455b"></i>body, ombres violettes</span>{% else %}<span><i style="--c:#ffb04a"></i>html, red shadows</span><span><i style="--c:#3f8fe0"></i>html, purple shadows</span><span><i style="--c:#d95f5c"></i>body, red shadows</span><span><i style="--c:#4c455b"></i>body, purple shadows</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1 4" data-tone="2">margin:-60 120-60-120</span>;<span data-on="2 4">color:D95F5C;box-shadow:0 25vw,30vw 0#4C455B,60vw 25vw,90vw 0#4C455B</span>}&amp;{<span data-on="1">margin:15%70%40%40</span>;<span data-on="1">background:#BDE4C1</span>;<span data-on="3 5">border-radius:1in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes côte à côte"><h3>1. Deux boîtes côte à côte</h3><p>html (trait plein) fait 80 × 80px. body (pointillés) sort par la gauche, 120px plus loin, et fait 200px de haut. Le fond vert de html va à tout le canevas : on ne voit aucune des deux boîtes.</p></div>
+<div class="cap" data-t="9" data-step="Les quatre ombres de html"><h3>2. Les quatre ombres de html</h3><p>Chaque ombre est une copie de la boîte. Elles se suivent tous les 120px, une fois 100px plus bas, une fois à la même hauteur. Les ombres 1 et 3 prennent la couleur du texte, le rouge. La 4 tombe hors du canevas.</p></div>
+<div class="cap" data-t="20" data-step="html devient un disque"><h3>3. html devient un disque</h3><p><code>1in</code> fait 96px, trop pour une boîte de 80px. Le navigateur réduit le rayon à 40px, et les ombres suivent. Cette règle ne vise que html.</p></div>
+<div class="cap" data-t="27" data-step="Les mêmes ombres pour body"><h3>4. Les mêmes ombres pour body</h3><p>body lance la même liste, mais part une colonne plus à gauche. Là où html a mis du rouge, body met du violet, et l'inverse. Ses copies ont des angles droits et passent par-dessus.</p></div>
+<div class="cap" data-t="39" data-step="Une moitié de disque par colonne"><h3>5. Une moitié de disque par colonne</h3><p>Les copies de body couvrent la moitié de chaque disque (en pointillés). L'autre moitié dépasse de 40px : c'est le bout arrondi de la colonne.</p></div>
+<div class="cap" data-t="50" data-step="Résultat" data-live="157 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 157 caractères</h3><p>Une seule liste d'ombres et deux boîtes décalées d'une colonne donnent les trois colonnes et l'échange des couleurs.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes side by side"><h3>1. Two boxes side by side</h3><p>html (solid line) is 80 × 80px. body (dashed) goes off to the left, 120px away, and is 200px high. The green background of html goes to the whole canvas: neither box can be seen.</p></div>
+<div class="cap" data-t="9" data-step="The four shadows of html"><h3>2. The four shadows of html</h3><p>Each shadow is a copy of the box. They land every 120px, in turn 100px lower and at the same height. Shadows 1 and 3 take the color of the text, red. Number 4 lands outside the canvas.</p></div>
+<div class="cap" data-t="20" data-step="html becomes a disc"><h3>3. html becomes a disc</h3><p><code>1in</code> is 96px, too much for an 80px box. The browser brings the radius down to 40px, and the shadows follow. This rule only matches html.</p></div>
+<div class="cap" data-t="27" data-step="The same shadows for body"><h3>4. The same shadows for body</h3><p>body throws the same list, but starts one column to the left. Where html put red, body puts purple, and the other way around. Its copies have square corners and go on top.</p></div>
+<div class="cap" data-t="39" data-step="Half a disc per column"><h3>5. Half a disc per column</h3><p>The copies of body cover half of each disc (dashed). The other half sticks out by 40px: it is the round end of the column.</p></div>
+<div class="cap" data-t="50" data-step="Result" data-live="157 characters · 100% match"><h3>6. Result: 157 characters</h3><p>One list of shadows and two boxes one column apart give the three columns and the swap of the colors.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0519 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const H = $$('.scene [data-s=h]'), B = $$('.scene [data-s=b]'), G = $$('.scene [data-g]'), dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const RED = '#d95f5c', DARK = '#4c455b', ORANGE = '#ffb04a', BLUE = '#3f8fe0';
+  /* the four shadow offsets, in px */
+  const OFF = [[0, 100], [120, 0], [240, 100], [360, 0]];
+  const W = { a1: [1.2, 9], a2: [1.8, 9], b1: [3.4, 9], b2: [4, 9], r1: [22, 27],
+    h1: [11.4, 27], h2: [13, 20], h3: [14.6, 27], h4: [16.2, 27], c1: [30.4, 39], c2: [32, 39], c3: [33.6, 39], c4: [35.2, 39],
+    e1: [42, 50], e2: [42, 50], e3: [42, 50], e4: [42.8, 50], e5: [42.8, 50], e6: [42.8, 50] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 50.4, 51.6) : 0;
+    const see = win(t, 39.8, 50); /* the covered halves show through */
+    const line = 1 - pr(t, 50.2, 51.2), r = 40 * pr(t, 20.8, 23);
+    const done = t >= 51.6;
+    const fly = (e, i, t0) => {
+      const k = pr(t, t0 + i * 1.6, t0 + 1.6 + i * 1.6);
+      e.style.transform = `translate(${OFF[i][0] * k}px,${OFF[i][1] * k}px)`;
+      e.style.opacity = k > 0 ? 1 : 0;
+    };
+    H.forEach((e, i) => {
+      fly(e, i, 9.8);
+      e.style.background = i % 2 ? mix(teach, BLUE, DARK) : mix(teach, ORANGE, RED);
+      e.style.borderRadius = r + 'px';
+      /* in the final colors, the covered halves are cut under body: no seam along the edges */
+      e.style.clipPath = !done || i === 3 ? 'none' : i % 2 ? 'inset(0 0 39px 0)' : 'inset(39px 0 0 0)';
+    });
+    /* canvas only: the fourth copy is gone once it has landed past the edge */
+    H[3].style.visibility = fig.dataset.view === 'canvas' && t >= 16.4 ? 'hidden' : 'visible';
+    B.forEach((e, i) => {
+      fly(e, i, 28.8);
+      e.style.background = `color-mix(in srgb, ${i % 2 ? DARK : RED} ${(100 - 35 * see).toFixed(1)}%, transparent)`;
+    });
+    G[0].style.opacity = pr(t, 0.4, 1.2) * (1 - pr(t, 39, 39.8)); G[1].style.opacity = pr(t, 2.6, 3.4) * line;
+    G[0].style.borderRadius = r + 'px';
+    dash.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? 'html' + c + '400 − 280 − 40 = 80px · body' + c + '80 − 120 + 120 = 80px'
+      : t < 20 ? '30vw = 120px · 60vw = 240px · 90vw = 360px · 25vw = 100px'
+      : t < 27 ? '1in = 96px → 40px'
+      : t < 39 ? '-80 + 120 = 40 · -80 + 240 = 160 · -80 + 360 = 280'
+      : t < 50 ? '80 / 2 = 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
