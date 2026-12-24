@@ -1,0 +1,111 @@
+<figure class="anim t0528" data-duration="60" data-scene="t0528" data-wide="-60 -110 520 430" data-off-label="-56 -106" style="--bg:#6592cf">
+<style>
+.t0528 .scene [data-p],.t0528 .scene [data-b],.t0528 .scene [data-s],.t0528 .scene [data-g]{position:absolute;box-sizing:border-box}
+.t0528 .scene [data-p]{left:-60px;top:-110px;width:520px;height:430px;background:#fff}
+.t0528 .scene [data-b=html],.t0528 .scene [data-s=h],.t0528 .scene [data-g=html]{left:165px;top:-82px;width:70px;height:80px}
+.t0528 .scene [data-b=body],.t0528 .scene [data-s=b],.t0528 .scene [data-g=body]{left:110px;top:-77px;width:180px;height:70px}
+.t0528 .scene [data-g]{z-index:52;border:calc(2px * var(--k, 1)) solid}
+.t0528 .scene [data-g=body]{border-style:dashed}
+.t0528 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0528 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0528 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, trois blocs jaune orangé empilés en colonne : celui du haut et celui du bas dépassent un peu au centre, celui du milieu dépasse un peu sur les côtés{% else %}On a blue background, three yellow-orange blocks stacked in a column: the top and bottom ones stick out a little in the center, the middle one sticks out a little on the sides{% endif %}"><div class="scene">
+<div data-p></div><div data-b="html"></div>
+<div data-s="h"></div><div data-s="h"></div><div data-s="h"></div><div data-s="h"></div>
+<div data-b="body"></div>
+<div data-s="b"></div><div data-s="b"></div><div data-s="b"></div><div data-s="b"></div>
+<div data-g="html"></div><div data-g="body"></div>
+<span class="zlab" data-l="a1" style="--x:25px;--y:-42px">html 70 × 80px</span>
+<span class="zlab" data-l="a2" style="--x:375px;--y:-42px">body 180 × 70px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:50px">{% if include.lang == "fr" %}91,7px ↓{% else %}91.7px ↓{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:145px;--y:150px">{% if include.lang == "fr" %}← 55,2px{% else %}← 55.2px{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:255px;--y:150px">{% if include.lang == "fr" %}55,2px →{% else %}55.2px →{% endif %}</span>
+<span class="zlab" data-l="c4" style="--x:200px;--y:250px">292px ↓</span>
+<span class="zlab" data-l="d1" style="--x:60px;--y:150px">1584px</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}290,4px{% else %}290.4px{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:150px">0px</span>
+<span class="zlab" data-l="g1" style="--x:342px;--y:50px">html 80px</span>
+<span class="zlab" data-l="g2" style="--x:58px;--y:50px">body 70px</span>
+<span class="zlab" data-l="g3" style="--x:145px;--y:150px">70px</span>
+<span class="zlab" data-l="g4" style="--x:200px;--y:150px">40px</span>
+<span class="zlab" data-l="g5" style="--x:255px;--y:150px">70px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7a66"></i>html</span><span><i style="--c:#45c486"></i>body</span><span><i style="--c:#48699b"></i>{% if include.lang == "fr" %}le bleu de body{% else %}the blue of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{color:EEB850;<span data-on="1">margin:-82 165 302</span>;box-shadow:<span data-on="2 4 6">0 97q</span>,<span data-on="2 4 5 6">-6.9ch 2in,6.9ch 2in</span>,<span data-on="2 4 6">0 309q</span>,<span data-on="3 4 5" data-tone="2">0 0 0 99em#6592CF</span>;*{<span data-on="1">margin:5-55</span>;<span data-on="5">font:0'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes au-dessus du canevas"><h3>1. Deux boîtes au-dessus du canevas</h3><p>La marge de -82px fait sortir html par le haut. La boîte fait 70 × 80px. <code>5-55</code> donne à body 110px de plus en largeur et 10px de moins en hauteur. Les deux boîtes sont transparentes.</p></div>
+<div class="cap" data-t="8" data-step="html lance quatre ombres"><h3>2. html lance quatre ombres</h3><p>Sans flou ni agrandissement, une ombre est une copie exacte de sa boîte. Une copie descend en haut du canevas, une en bas. Les deux autres se placent côte à côte au milieu.</p></div>
+<div class="cap" data-t="17" data-step="La dernière ombre fait le fond"><h3>3. La dernière ombre fait le fond</h3><p>Elle ne bouge pas, elle grandit. Avec une police de 16px, <code>99em</code> fait 1584px de chaque côté. Écrite en dernier, elle est peinte sous les quatre autres.</p></div>
+<div class="cap" data-t="25" data-step="body copie tout"><h3>4. body copie tout</h3><p>Sans <code>font:0'</code>, body lance les cinq mêmes ombres, par-dessus celles de html. Son bleu cache les copies de html, et le bloc du milieu est trop large.</p></div>
+<div class="cap" data-t="35" data-step="Une police de taille 0"><h3>5. Une police de taille 0</h3><p><code>font:0'</code> met <code>ch</code> et <code>em</code> à 0 sur body. Ses deux ombres du milieu se rejoignent au centre. Son bleu disparaît, et les copies de html reviennent.</p></div>
+<div class="cap" data-t="45" data-step="Trois blocs, deux tailles de copies"><h3>6. Trois blocs, deux tailles de copies</h3><p>Les copies de html font 10px de plus en hauteur, elles dépassent donc de 5px en haut et en bas. Les blocs du haut et du bas en ont une, au centre. Celui du milieu en a deux, une à chaque bout, avec 40px entre elles.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="125 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 125 caractères</h3><p>html et body ont les mêmes ombres. Sur body, la police de taille 0 en change trois sur cinq.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes above the canvas"><h3>1. Two boxes above the canvas</h3><p>The -82px margin pushes html out through the top. The box is 70 × 80px. <code>5-55</code> makes body 110px wider and 10px less high. Both boxes are transparent.</p></div>
+<div class="cap" data-t="8" data-step="html throws four shadows"><h3>2. html throws four shadows</h3><p>With no blur and no spread, a shadow is an exact copy of its box. One copy goes down to the top of the canvas, one to the bottom. The two others land side by side in the middle.</p></div>
+<div class="cap" data-t="17" data-step="The last shadow is the background"><h3>3. The last shadow is the background</h3><p>It doesn't move, it grows. With a 16px font, <code>99em</code> is 1584px on each side. It is written last, so it is painted under the four others.</p></div>
+<div class="cap" data-t="25" data-step="body copies everything"><h3>4. body copies everything</h3><p>Without <code>font:0'</code>, body throws the same five shadows, on top of those of html. Its blue hides the copies of html, and the middle block is too wide.</p></div>
+<div class="cap" data-t="35" data-step="A font size of 0"><h3>5. A font size of 0</h3><p><code>font:0'</code> turns <code>ch</code> and <code>em</code> into 0 on body. Its two middle shadows meet in the center. Its blue is gone, and the copies of html are back.</p></div>
+<div class="cap" data-t="45" data-step="Three blocks, two sizes of copies"><h3>6. Three blocks, two sizes of copies</h3><p>The copies of html are 10px taller, so they stick out by 5px above and below. The top and bottom blocks have one, in the center. The middle block has two, one at each end, with 40px between them.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="125 characters · 100% match"><h3>7. Result: 125 characters</h3><p>html and body have the same shadows. The font size of 0 changes three out of five on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0528 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll('.scene ' + s)];
+  const live = fig.querySelector('.live');
+  const [html, body] = $$('[data-b]'), hs = $$('[data-s=h]'), bs = $$('[data-s=b]'), [gh, gb] = $$('[data-g]'), labels = $$('[data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#6592cf', INK = '#eeb850', RED = '#ff7a66', GREEN = '#45c486', DARK = '#48699b';
+  /* where the four yellow shadows go, on the whole pixels of the target */
+  const TO = [[0, 92], [-55, 192], [55, 192], [0, 292]];
+  /* the spread of a blue shadow: past 400px, nothing more changes in the frame, so it jumps to its real size */
+  const blue = (e, k, color) => { e.style.boxShadow = k <= 0 ? 'none' : `0 0 0 ${k >= 1 ? 1584 : 400 * k}px ${color}`; };
+  const W = { a1: [1.4, 8], a2: [3.6, 8], c1: [10.4, 17], c4: [11.6, 17], c2: [13.6, 17], c3: [13.6, 17], d1: [20.4, 25], e1: [31, 35], f1: [38.4, 45], g1: [46, 55], g2: [46, 55], g3: [48, 55], g4: [48, 55], g5: [48, 55] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.4, 56.6) : 0, line = 1 - pr(t, 55.4, 56.6);
+    const zero = pr(t, 36, 38.2); /* font:0 */
+    const HT = [[8.8, 10.2], [12, 13.4], [12, 13.4], [10.2, 11.6]], BT = [[27.6, 29], [28.8, 30.4], [28.8, 30.4], [28.2, 29.6]];
+    hs.forEach((e, i) => {
+      const k = pr(t, ...HT[i]);
+      e.style.transform = `translate(${TO[i][0] * k}px,${TO[i][1] * k}px)`;
+      e.style.opacity = k > 0 ? 1 : 0;
+      e.style.background = mix(teach, RED, INK);
+    });
+    bs.forEach((e, i) => {
+      const k = pr(t, ...BT[i]);
+      e.style.transform = `translate(${TO[i][0] * k * (1 - zero)}px,${TO[i][1] * k}px)`;
+      e.style.opacity = k > 0 ? 1 : 0;
+      e.style.background = mix(teach, GREEN, INK);
+    });
+    blue(html, pr(t, 17.8, 20.4), BLUE);
+    blue(body, Math.min(pr(t, 25.6, 27.8), 1 - zero), mix(teach, DARK, BLUE));
+    gh.style.opacity = pr(t, 0.4, 1.4) * line; gb.style.opacity = pr(t, 2.4, 3.4) * line;
+    gh.style.borderColor = mix(teach, '#e2402b', INK); gb.style.borderColor = mix(teach, '#178a52', INK);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '300 + 82 − 302 = 80px'
+      : t < 17 ? n('97q = 91.7px · 2in = 192px · 309q = 292px')
+      : t < 25 ? '99 × 16 = 1584px'
+      : t < 35 ? n('180 + 2 × 55.2 = 290.4px')
+      : t < 45 ? n('6.9 × 0 = 0px') + ' · 99 × 0 = 0px'
+      : t < 55 ? '80 − 70 = 2 × 5px · 180 − 2 × 70 = 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
