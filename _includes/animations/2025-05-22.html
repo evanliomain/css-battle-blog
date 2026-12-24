@@ -1,0 +1,117 @@
+<figure class="anim t0522" data-duration="62" data-scene="t0522" data-wide="-150 -145 700 590" data-off-label="-143 408" style="--bg:#243d83">
+<style>
+.t0522 .scene div{position:absolute;box-sizing:border-box}
+.t0522 .scene [data-e="page"]{left:0;top:0;width:400px;height:300px;background:#fff}
+.t0522 .scene [data-e="html"]{left:0;top:0;width:400px;height:300px;background:#e3ddd2}
+.t0522 .scene [data-e="tile"]{left:65px;top:0;width:135px;height:300px;overflow:hidden}
+.t0522 .scene [data-e="disc"]{left:30px;top:112.5px;width:75px;height:75px;border-radius:50%;background:#e3ddd2}
+.t0522 .scene [data-e="ghost"]{left:95px;top:112.5px;width:75px;height:75px;border-radius:50%;border:calc(1.5px * var(--k, 1)) dashed #101528}
+.t0522 .scene [data-e="body"]{overflow:hidden}
+.t0522 .scene [data-e="edge"]{border:calc(2px * var(--k, 1)) solid #ffb3a3;box-shadow:0 0 0 calc(1px * var(--k, 1)) #101528}
+.t0522 .scene [data-s]{top:0;bottom:0;width:60px}
+.t0522 .scene [data-m]{background:#101528;box-shadow:0 0 0 calc(1px * var(--k, 1)) #fff;opacity:0}
+.t0522 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0522 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0522 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu marine, des parallélogrammes beiges répétés en diagonale, aux côtés verticaux et aux bords inclinés à 45 degrés{% else %}On a navy background, beige parallelograms repeated along diagonals, with upright sides and edges slanted at 45 degrees{% endif %}"><div class="scene">
+<div data-e="page"></div>
+<div data-e="html"><div data-s="h" style="left:35px"></div><div data-s="h" style="left:170px"></div><div data-s="h" style="left:305px"></div></div>
+<div data-e="tile"><div data-e="disc"></div></div>
+<div data-e="ghost"></div>
+<div data-e="body"><div data-s="b" style="left:35px"></div><div data-s="b" style="left:170px"></div><div data-s="b" style="left:305px"></div><div data-s="b" style="left:440px"></div><div data-s="b" style="left:575px"></div></div>
+<div data-e="edge"></div>
+<div data-m style="left:95px;top:78px;width:75px;height:3px"></div><div data-m style="left:85px;top:87.4px;width:3px;height:106.1px"></div>
+<span class="zlab" data-l="w1" style="--x:132.5px;--y:36px">135 × 300px</span>
+<span class="zlab" data-l="d1" style="--x:132.5px;--y:150px">75px</span>
+<span class="zlab" data-l="w2" style="--x:132.5px;--y:84px">135 × 3px</span>
+<span class="zlab" data-l="a3" style="--x:132.5px;--y:150px">75px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:210px">60px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:90px">body</span>
+<span class="zlab" data-l="h4" style="--x:267.5px;--y:180px">html</span>
+<span class="zlab" data-l="l5" style="--x:-67px;--y:150px">135px</span>
+<span class="zlab" data-l="r5" style="--x:467px;--y:150px">135px</span>
+<span class="zlab" data-l="s5" style="--x:200px;--y:-67px">{% if include.lang == "fr" %}body&nbsp;: 670 × 570px{% else %}body: 670 × 570px{% endif %}</span>
+<span class="zlab" data-l="t6" style="--x:200px;--y:150px">-45deg</span>
+<span class="zlab" data-l="w7" style="--x:132.5px;--y:58px">75px</span>
+<span class="zlab" data-l="h7" style="--x:50px;--y:140px">106px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9270"></i>{% if include.lang == "fr" %}bandes de html{% else %}bands of html{% endif %}</span><span><i style="--c:#ee7462"></i>{% if include.lang == "fr" %}bandes de body{% else %}bands of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{<span data-on="6">rotate:-45deg</span>;<span data-on="4">--x:#0000</span>;<span data-on="5">margin:-135</span>}background:<span data-on="3">69q</span>/<span data-on="1 3">45vh</span> <span data-on="2">1%</span><span data-on="1">radial-gradient(9q,<span data-on="4" data-tone="2">var(--x,#A975)</span>440%,#243D83</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un disque dans un carreau"><h3>1. Un disque dans un carreau</h3><p>Le carreau fait 135px de large. Sans le <code>1%</code>, il prendrait toute la hauteur de html, et le dégradé y peindrait un disque beige sur fond bleu marine.</p></div>
+<div class="cap" data-t="9" data-step="Un carreau de 3px de haut"><h3>2. Un carreau de 3px de haut</h3><p><code>1%</code> donne la hauteur du carreau&nbsp;: 1&nbsp;% de 300px. Il ne reste qu'une tranche du milieu du disque&nbsp;: 75px de beige entre deux bouts de bleu.</p></div>
+<div class="cap" data-t="18" data-step="Des colonnes sur html"><h3>3. Des colonnes sur html</h3><p>Le carreau se répète vers le haut et vers le bas&nbsp;: la tranche devient une colonne. Il se répète aussi sur les côtés, tous les 135px.</p></div>
+<div class="cap" data-t="27" data-step="Des fenêtres dans body"><h3>4. Des fenêtres dans body</h3><p>body reçoit le même fond, et ses bandes couvrent celles de html. Mais <code>--x</code> y vaut <code>#0000</code>&nbsp;: ses colonnes sont transparentes et laissent voir html.</p></div>
+<div class="cap" data-t="36" data-step="Un carreau de plus par côté"><h3>5. Un carreau de plus par côté</h3><p>La marge de -135px agrandit body. À gauche, il gagne juste la largeur d'un carreau&nbsp;: ses bandes glissent, puis retombent sur celles de html.</p></div>
+<div class="cap" data-t="44" data-step="body tourne"><h3>6. body tourne</h3><p>body tourne de 45° vers la gauche, autour du centre du canevas. Ses bandes deviennent des diagonales. html ne tourne pas.</p></div>
+<div class="cap" data-t="51" data-step="Ce qui reste du beige"><h3>7. Ce qui reste du beige</h3><p>Le beige ne se voit que là où une colonne de html croise une fenêtre de body. html donne les côtés verticaux, body donne les bords inclinés.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="114 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 114 caractères</h3><p>Un seul fond, peint deux fois&nbsp;: droit sur html, tourné et ajouré sur body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A disc in a tile"><h3>1. A disc in a tile</h3><p>The tile is 135px wide. Without the <code>1%</code>, it would take the full height of html, and the gradient would paint a beige disc on navy in it.</p></div>
+<div class="cap" data-t="9" data-step="A tile 3px high"><h3>2. A tile 3px high</h3><p><code>1%</code> is the height of the tile: 1% of 300px. Only a slice from the middle of the disc is left: 75px of beige between two bits of navy.</p></div>
+<div class="cap" data-t="18" data-step="Columns on html"><h3>3. Columns on html</h3><p>The tile repeats up and down: the slice becomes a column. It repeats sideways too, every 135px.</p></div>
+<div class="cap" data-t="27" data-step="Windows in body"><h3>4. Windows in body</h3><p>body gets the same background, and its bands cover those of html. But there, <code>--x</code> is <code>#0000</code>: its columns are transparent and let html show.</p></div>
+<div class="cap" data-t="36" data-step="One more tile per side"><h3>5. One more tile per side</h3><p>The margin of -135px makes body bigger. On the left, it gains exactly the width of a tile: its bands slide, then land on those of html again.</p></div>
+<div class="cap" data-t="44" data-step="body turns"><h3>6. body turns</h3><p>body turns 45° to the left, around the center of the canvas. Its bands become diagonals. html does not turn.</p></div>
+<div class="cap" data-t="51" data-step="What is left of the beige"><h3>7. What is left of the beige</h3><p>Beige only shows where a column of html crosses a window of body. html gives the upright sides, body gives the slanted edges.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="114 characters · 100% match"><h3>8. Result: 114 characters</h3><p>One background, painted twice: upright on html, turned and full of windows on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0522 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const hs = $$('.scene [data-s="h"]'), bs = $$('.scene [data-s="b"]'), marks = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#243d83', GREEN = '#2f9270', CORAL = '#ee7462';
+  const W = { w1: [1.4, 9], d1: [2, 9], w2: [12.4, 18], a3: [24, 27], b3: [24.4, 27], b4: [30, 36], h4: [30.6, 36], l5: [39.6, 44], r5: [39.6, 44], s5: [40, 44], t6: [48, 51], w7: [52.4, 57], h7: [53, 57] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.3, 58.5) : 0;
+    const flat = pr(t, 9.8, 12); /* the tile goes from 300px to 3px high */
+    const up = pr(t, 18.8, 21), side = pr(t, 21.6, 23.6);
+    const inn = pr(t, 27.8, 29.4), m = 135 * pr(t, 36.8, 39.4), turn = -45 * pr(t, 44.8, 47.6);
+    const green = mix(teach, GREEN, NAVY);
+    E.page.style.opacity = t < 24 ? 1 : 0;
+    E.tile.style.background = green;
+    E.tile.style.opacity = t < 18.8 ? pr(t, 0.3, 1.1) : 0;
+    E.tile.style.clipPath = `inset(${148.5 * flat}px 0)`;
+    E.ghost.style.opacity = Math.min(pr(t, 9.8, 10.4), 1 - pr(t, 18, 18.6));
+    E.html.style.opacity = t < 18.8 ? 0 : 1;
+    E.html.style.clipPath = side >= 1 ? 'none' : `inset(${148.5 * (1 - up)}px ${200 * (1 - side)}px ${148.5 * (1 - up)}px ${65 * (1 - side)}px)`;
+    hs.forEach((e) => { e.style.background = green; });
+    E.body.style.opacity = inn;
+    bs.forEach((e) => { e.style.background = mix(teach, CORAL, NAVY); e.style.opacity = 1 - 0.14 * teach; });
+    for (const e of [E.body, E.edge]) {
+      e.style.left = e.style.top = -m + 'px'; e.style.width = 400 + 2 * m + 'px'; e.style.height = 300 + 2 * m + 'px';
+      e.style.transform = `rotate(${turn}deg)`;
+    }
+    E.edge.style.opacity = inn * (1 - pr(t, 57.3, 58.5));
+    marks.forEach((e) => { e.style.opacity = win(t, 52, 57); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '45vh = 0' + (fr ? ',' : '.') + '45 × 300 = 135px'
+      : t < 18 ? (fr ? '1\u00a0%' : '1%') + ' × 300 = 3px'
+      : t < 27 ? '75 + 60 = 135px'
+      : t < 36 ? 'html' + c + '#A975 · body' + c + '#0000'
+      : t < 44 ? '400 + 2 × 135 = 670px'
+      : t < 51 ? 'body' + c + Math.round(turn) + '°'
+      : t < 57 ? '75 × √2 = 106px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
