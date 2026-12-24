@@ -1,0 +1,116 @@
+<figure class="anim t0509" data-duration="74" data-scene="t0509" data-wide="-60 -40 520 430" data-off-label="-56 -36" style="--bg:#4f77ff">
+<style>
+.t0509 .scene [data-b],.t0509 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0509 .scene [data-b]{border:0 solid #4f77ff}
+.t0509 .scene [data-b="html"]{width:400px;height:300px}
+.t0509 .scene [data-d]{border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0509 .scene [data-d="ring"]{border-radius:50%;border-color:#fff}
+.t0509 .scene [data-d="ray"]{left:200px;top:180px;width:60px;height:0;border-width:0 0 calc(2px * var(--k, 1))}
+.t0509 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0509 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0509 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, deux barres blanches horizontales, une tige blanche sous la seconde, et un disque blanc entaillé autour du bas de la tige{% else %}On a blue background, two horizontal white bars, a white stem under the second one, and a white disc notched around the bottom of the stem{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div>
+<div data-d="ray"></div><div data-d="ring"></div><div data-d="gap"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:98px">html</span>
+<span class="zlab" data-l="r1" style="--x:230px;--y:200px">60px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:60px">#25fc</span>
+<span class="zlab" data-l="l3" style="--x:90px;--y:130px">180px</span>
+<span class="zlab" data-l="m3" style="--x:310px;--y:130px">180px</span>
+<span class="zlab" data-l="t3" style="--x:200px;--y:40px">80px</span>
+<span class="zlab" data-l="b3" style="--x:240px;--y:262px">120px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:60px">body</span>
+<span class="zlab" data-l="w4" style="--x:248px;--y:176px">10px</span>
+<span class="zlab" data-l="p5" style="--x:128px;--y:89px">p, p</span>
+<span class="zlab" data-l="s5" style="--x:282px;--y:89px">44 × 4px</span>
+<span class="zlab" data-l="s6" style="--x:338px;--y:70px">140 × 20px</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:350px">{% if include.lang == "fr" %}rayon : 300px{% else %}radius: 300px{% endif %}</span>
+<span class="zlab" data-l="g7" style="--x:302px;--y:100px">40px</span>
+<span class="zlab" data-l="g8" style="--x:302px;--y:85px">10px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffd35c"></i>html</span><span><i style="--c:#5fe0a0"></i>body</span><span><i style="--c:#1d2f7a"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span><span><i style="--c:#ff9db0"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p>&lt;p></span>&lt;style>&amp;>*{<span data-on="3">margin:80 45%120</span>;<span data-on="4">border:11q solid#4F77FF</span>}p{<span data-on="6">zoom:5</span>;<span data-on="5 7">margin:-6-12 8</span>;<span data-on="5">height:4</span>}*{background:<span data-on="1">radial-gradient(1q at 50%60%,#FFF </span><span data-on="1 6" data-tone="2">60px</span>,<span data-on="2">#25fc</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Le disque de html"><h3>1. Le disque de html</h3><p>Le dégradé est blanc jusqu'à 60px de son centre, et bleu tout de suite après. Sur html, cela donne un disque, centré à 50 % de la largeur et 60 % de la hauteur.</p></div>
+<div class="cap" data-t="9" data-step="Un bleu translucide"><h3>2. Un bleu translucide</h3><p><code>#25fc</code> est un bleu vif, opaque à 80 %. Le canevas blanc passe au travers et l'éclaircit : on obtient le bleu de la cible.</p></div>
+<div class="cap" data-t="17" data-step="body devient une tige"><h3>3. body devient une tige</h3><p>45 % de marge de chaque côté : il reste 10 % de la largeur. body est si petit que son propre dégradé n'y montre que du blanc.</p></div>
+<div class="cap" data-t="27" data-step="La bordure coupe le disque"><h3>4. La bordure coupe le disque</h3><p>body a une bordure de 10px, de la couleur du fond. Elle creuse l'entaille du disque et laisse une tige blanche de 20px au milieu.</p></div>
+<div class="cap" data-t="36" data-step="Deux p vides"><h3>5. Deux p vides</h3><p>Les voici sans leur zoom. Leurs marges négatives les font dépasser de 12px de chaque côté de la tige. En pointillés, le disque du dégradé du premier p.</p></div>
+<div class="cap" data-t="46" data-step="Tout fois cinq"><h3>6. Tout fois cinq</h3><p><code>zoom:5</code> multiplie la hauteur et les marges des p, mais aussi les 60px du dégradé. Le disque de 300px couvre toute la barre : elle est blanche d'un bout à l'autre.</p></div>
+<div class="cap" data-t="57" data-step="L'écart entre les barres"><h3>7. L'écart entre les barres</h3><p>Sous le premier p, une marge de 40px. Au-dessus du second, une marge de -30px. Elles fusionnent et s'additionnent : il reste 10px.</p></div>
+<div class="cap" data-t="68" data-step="Résultat" data-live="148 caractères · 100 % identique"><h3>8. Résultat : 148 caractères</h3><p>Un seul dégradé peint le fond et le disque sur html, la tige sur body et les deux barres sur les p. La bordure de body fait l'entaille.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The disc of html"><h3>1. The disc of html</h3><p>The gradient is white up to 60px from its center, and blue right after. On html, this gives a disc, centered at 50% of the width and 60% of the height.</p></div>
+<div class="cap" data-t="9" data-step="A see-through blue"><h3>2. A see-through blue</h3><p><code>#25fc</code> is a strong blue, 80% opaque. The white canvas shows through and makes it lighter: this is the blue of the target.</p></div>
+<div class="cap" data-t="17" data-step="body becomes a stem"><h3>3. body becomes a stem</h3><p>A 45% margin on each side leaves 10% of the width. body is so small that its own gradient only shows white.</p></div>
+<div class="cap" data-t="27" data-step="The border cuts the disc"><h3>4. The border cuts the disc</h3><p>body has a 10px border in the color of the background. It cuts the notch in the disc, and leaves a white stem of 20px in the middle.</p></div>
+<div class="cap" data-t="36" data-step="Two empty p"><h3>5. Two empty p</h3><p>Here they are without their zoom. Their negative margins make them stick out by 12px on each side of the stem. Dashed: the gradient disc of the first p.</p></div>
+<div class="cap" data-t="46" data-step="Everything times five"><h3>6. Everything times five</h3><p><code>zoom:5</code> multiplies the height and the margins of the p, but also the 60px of the gradient. The 300px disc covers the whole bar: it is white from end to end.</p></div>
+<div class="cap" data-t="57" data-step="The gap between the bars"><h3>7. The gap between the bars</h3><p>Under the first p, a margin of 40px. Above the second one, a margin of -30px. They collapse and add up: 10px are left.</p></div>
+<div class="cap" data-t="68" data-step="Result" data-live="148 characters · 100% match"><h3>8. Result: 148 characters</h3><p>One gradient paints the background and the disc on html, the stem on body and the two bars on the p. The border of body makes the notch.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0509 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', pc = fr ? '\u00a0%' : '%';
+  const num = (x) => { const s = String(Math.round(x * 10) / 10); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#4f77ff', INK = '#ffffff', YELLOW = '#ffd35c', GREEN = '#5fe0a0', NAVY = '#1d2f7a', PINK = '#ff9db0';
+  /* left, top, right, bottom */
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.6, 9], r1: [3, 9], c2: [10, 17], l3: [21.6, 27], m3: [21.6, 27], t3: [21.6, 27], b3: [21.6, 27], b4: [27.4, 36], w4: [30.4, 36], p5: [38, 46], s5: [38.6, 46], s6: [51.4, 57], d6: [51.8, 57], g7: [59, 63], g8: [65.2, 68] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 68.4, 69.6) : 0;
+    const { html, body, p1, p2 } = E;
+    html.style.background = `radial-gradient(1px at 50% 60%, ${mix(teach, YELLOW, INK)} 60px, ${mix(1 - pr(t, 11, 13.6), '#2255ff', BG)} 60px)`;
+    /* body: the margins go from 0 to 80 45% 120 */
+    const m = pr(t, 18.8, 21.4), w = 10 * pr(t, 28.4, 30.2);
+    put(body, 180 * m, 80 * m, 400 - 180 * m, 300 - 120 * m);
+    body.style.opacity = pr(t, 17.4, 18.4) * (0.45 + 0.55 * m);
+    body.style.backgroundColor = mix(teach, GREEN, INK);
+    body.style.backgroundClip = 'padding-box';
+    body.style.borderWidth = w + 'px';
+    body.style.borderColor = mix(teach, NAVY, BG);
+    /* the two p, from zoom 1 to zoom 5 (both ends measured in Chrome) */
+    const z = 1 + 4 * pr(t, 47.6, 51);
+    put(p1, 190 - 12 * z, 90 - 6 * z, 210 + 12 * z, 90 - 2 * z);
+    put(p2, 190 - 12 * z, 90, 210 + 12 * z, 90 + 4 * z);
+    p1.style.opacity = pr(t, 36.6, 37.4); p2.style.opacity = pr(t, 37, 37.8);
+    p1.style.backgroundColor = p2.style.backgroundColor = mix(teach, PINK, INK);
+    const cy = 90 - 6 * z + 2.4 * z;
+    put(D.ring, 200 - 60 * z, cy - 60 * z, 200 + 60 * z, cy + 60 * z);
+    D.ring.style.opacity = win(t, 39.4, 57);
+    D.ray.style.opacity = win(t, 2.6, 9);
+    put(D.gap, 130, 80, 270, 120 - 30 * pr(t, 63, 65));
+    D.gap.style.opacity = win(t, 58.4, 68);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? `50${pc} × 400 = 200px · 60${pc} × 300 = 180px`
+      : t < 17 ? `80${pc} #2255ff + 20${pc} #fff`
+      : t < 27 ? `10${pc} × 400 = 40px · 300 − 80 − 120 = 100px`
+      : t < 36 ? '40 − 2 × 10 = 20px'
+      : t < 46 ? '20 + 2 × 12 = 44px'
+      : t < 57 ? `zoom${c}${num(z)} · ${num(20 + 24 * z)} × ${num(4 * z)}px · ${fr ? 'rayon' : 'radius'}${c}${num(60 * z)}px`
+      : t < 68 ? '5 × 8 − 5 × 6 = 10px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
