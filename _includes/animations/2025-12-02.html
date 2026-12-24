@@ -1,0 +1,110 @@
+<figure class="anim t1202" data-duration="60" data-scene="t1202" data-wide="-50 -40 500 380" style="--bg:#ffffff">
+<style>
+.t1202 .scene [data-s]{position:absolute;width:80px;height:80px;top:110px;border-radius:40px;visibility:hidden}
+.t1202 .scene [data-o]{position:absolute;width:80px;height:80px;top:110px;border-radius:40px;outline:30px solid #222;opacity:0}
+.t1202 .scene [data-b]{position:absolute;box-sizing:border-box;width:80px;height:80px;top:110px;border:calc(2px * var(--k, 1)) solid #000;opacity:0}
+.t1202 .scene [data-g]{position:absolute;background:#1b2036;opacity:0}
+.t1202 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1202 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1202 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert olive, deux anneaux noirs côte à côte se chevauchent, avec une petite amande blanche au centre{% else %}On an olive background, two black rings side by side overlap, with a small white almond in the center{% endif %}"><div class="scene">
+<div data-s="html" style="left:190px"></div><div data-s="body" style="left:130px"></div>
+<div data-o="body" style="left:130px"></div><div data-o="html" style="left:190px"></div>
+<div data-b="html" style="left:190px"></div><div data-b="body" style="left:190px"></div>
+<div data-g="w1" style="left:0;top:149.5px;width:190px;height:1px"></div><div data-g="w1" style="left:270px;top:149.5px;width:130px;height:1px"></div>
+<div data-g="w1" style="left:229.5px;top:0;width:1px;height:110px"></div><div data-g="w1" style="left:229.5px;top:190px;width:1px;height:110px"></div>
+<div data-g="w5" style="left:199.5px;top:170px;width:1px;height:56px"></div>
+<span class="zlab" data-l="a1" style="--x:230px;--y:150px">html</span>
+<span class="zlab" data-l="a1" style="--x:95px;--y:150px">190px</span>
+<span class="zlab" data-l="a1" style="--x:335px;--y:150px">130px</span>
+<span class="zlab" data-l="a1" style="--x:230px;--y:55px">110px</span>
+<span class="zlab" data-l="a1" style="--x:230px;--y:245px">110px</span>
+<span class="zlab" data-l="a2" style="--x:158px;--y:150px">body</span>
+<span class="zlab" data-l="a2" style="--x:242px;--y:150px">html</span>
+<span class="zlab" data-l="a2" style="--x:160px;--y:92px">-60px</span>
+<span class="zlab" data-l="a3" style="--x:158px;--y:150px">body</span>
+<span class="zlab" data-l="a3" style="--x:242px;--y:150px">html</span>
+<span class="zlab" data-l="a4" style="--x:240px;--y:150px">{% if include.lang == "fr" %}trou{% else %}hole{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:50px">{% if include.lang == "fr" %}ombre de html{% else %}html's shadow{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:50px">{% if include.lang == "fr" %}ombre de body{% else %}body's shadow{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:66px;--y:150px">{% if include.lang == "fr" %}ombre de html →{% else %}html's shadow →{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:232px">{% if include.lang == "fr" %}amande blanche{% else %}white almond{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:230px;--y:240px">html</span>
+<span class="zlab" data-l="a6" style="--x:285px;--y:150px">30px</span>
+<span class="zlab" data-l="b6" style="--x:170px;--y:240px">body</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#a8d59a"></i>ombre de html</span><span><i style="--c:#f4b3a1"></i>ombre de body</span><span><i style="--c:#23824a"></i>contour de html</span><span><i style="--c:#c4432c"></i>contour de body</span>{% else %}<span><i style="--c:#a8d59a"></i>html's shadow</span><span><i style="--c:#f4b3a1"></i>body's shadow</span><span><i style="--c:#23824a"></i>html's outline</span><span><i style="--c:#c4432c"></i>body's outline</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="6">outline:solid 32q#222</span>;<span data-on="1">margin:110 130 110 190</span>;<span data-on="3">border-radius:9in</span>;<span data-on="4 5" data-tone="2">box-shadow:0 0 0 9in#696448</span>;<span data-on="2">*{margin:0 60 0-60</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte pour html"><h3>1. Une boîte pour html</h3><p>Les quatre marges laissent à html un carré de 80px. Il n'a pas de fond : la page est blanche.</p></div>
+<div class="cap" data-t="8" data-step="body, 60px à gauche"><h3>2. body, 60px à gauche</h3><p>60px à droite et -60px à gauche s'annulent : body garde la taille de html. Il est juste décalé de 60px vers la gauche.</p></div>
+<div class="cap" data-t="16" data-step="Deux disques"><h3>3. Deux disques</h3><p><code>9in</code> fait 864px, bien plus que la boîte. Le rayon est ramené à la moitié du côté, 40px : les carrés deviennent des disques.</p></div>
+<div class="cap" data-t="23" data-step="L'ombre de html"><h3>4. L'ombre de html</h3><p>L'ombre déborde de 864px tout autour et couvre le canevas. Mais elle n'est jamais peinte sous sa propre boîte : il reste un trou rond.</p></div>
+<div class="cap" data-t="33" data-step="L'ombre de body"><h3>5. L'ombre de body</h3><p>Elle couvre tout, sauf le disque de body. Elle rebouche donc le trou de html, sauf là où les deux disques se croisent : une amande blanche.</p></div>
+<div class="cap" data-t="44" data-step="Les deux contours"><h3>6. Les deux contours</h3><p>Chaque contour fait un anneau de 30px autour de sa boîte. Les deux sont peints après les ombres. Celui de html passe au-dessus.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="118 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 118 caractères</h3><p>Deux boîtes, une ombre et un contour chacune. Le blanc de l'amande est celui de la page.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box for html"><h3>1. A box for html</h3><p>The four margins leave html a square of 80px. It has no background: the page is white.</p></div>
+<div class="cap" data-t="8" data-step="body, 60px to the left"><h3>2. body, 60px to the left</h3><p>60px on the right and -60px on the left cancel out: body keeps the size of html. It is just moved 60px to the left.</p></div>
+<div class="cap" data-t="16" data-step="Two discs"><h3>3. Two discs</h3><p><code>9in</code> is 864px, far more than the box. The radius is cut down to half the side, 40px: the squares become discs.</p></div>
+<div class="cap" data-t="23" data-step="html's shadow"><h3>4. html's shadow</h3><p>The shadow spreads 864px all around and covers the canvas. But it is never painted under its own box: a round hole is left.</p></div>
+<div class="cap" data-t="33" data-step="body's shadow"><h3>5. body's shadow</h3><p>It covers everything except body's disc. So it fills html's hole, except where the two discs overlap: a white almond.</p></div>
+<div class="cap" data-t="44" data-step="The two outlines"><h3>6. The two outlines</h3><p>Each outline makes a 30px ring around its box. Both are painted after the shadows. The one of html goes on top.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="118 characters · 100% match"><h3>7. Result: 118 characters</h3><p>Two boxes, with one shadow and one outline each. The white of the almond is the bare page.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1202 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.dataset[a], e]));
+  const S = by('s'), O = by('o'), B = by('b'), guides = $$('.scene [data-g]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const OLIVE = '#696448', INK = '#222222';
+  const SH = { html: '#a8d59a', body: '#f4b3a1' }, OUT = { html: '#23824a', body: '#c4432c' };
+  const W = { a1: [1.6, 8], a2: [11.4, 16], a3: [18.8, 23], a4: [26.6, 33], a5: [36.6, 44], b5: [38, 44], a6: [47, 55], b6: [50.6, 55] };
+  const G = { w1: [1.2, 8], w5: [38, 44] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.4, 56.6) : 0;
+    const line = 1 - pr(t, 44, 45), r = 40 * pr(t, 16.8, 18.6) + 'px';
+    const grow = { html: pr(t, 23.8, 26.4), body: pr(t, 33.8, 36.4) };
+    const ring = { html: pr(t, 44.8, 46.8), body: pr(t, 48.4, 50.4) };
+    for (const n of ['html', 'body']) {
+      S[n].style.visibility = grow[n] > 0 ? 'visible' : 'hidden';
+      S[n].style.boxShadow = `0 0 0 ${(864 * grow[n]).toFixed(2)}px ${mix(teach, SH[n], OLIVE)}`;
+      O[n].style.opacity = ring[n] > 0 ? 1 : 0;
+      O[n].style.outlineWidth = (30 * ring[n]).toFixed(2) + 'px';
+      O[n].style.outlineColor = mix(teach, OUT[n], INK);
+      B[n].style.borderColor = OUT[n];
+      B[n].style.borderRadius = r;
+    }
+    B.html.style.opacity = Math.min(line, pr(t, 0.3, 1.2));
+    B.body.style.opacity = Math.min(line, pr(t, 8.4, 9));
+    B.body.style.transform = `translateX(${-60 * pr(t, 9.4, 11.2)}px)`;
+    guides.forEach((g) => { g.style.opacity = win(t, ...G[g.dataset.g]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 190 − 130 = 80px · 300 − 2 × 110 = 80px'
+      : t < 16 ? '190 − 60 = 130px · 80 − 60 + 60 = 80px'
+      : t < 23 ? '9in = 9 × 96 = 864px · 80 / 2 = 40px'
+      : t < 33 ? '9in = 864px'
+      : t < 44 ? '2 × 40 − 60 = 20px'
+      : t < 55 ? (fr ? '32q = 30,24px → 30px' : '32q = 30.24px → 30px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
