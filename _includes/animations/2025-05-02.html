@@ -1,0 +1,112 @@
+<figure class="anim t0502" data-duration="66" data-scene="t0502" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fefaed">
+<style>
+.t0502 .scene [data-b]{position:absolute;box-sizing:border-box;outline-style:solid;outline-width:calc(2px * var(--k, 1))}
+.t0502 .scene [data-b="html"]{left:152px;top:62px;width:96px;height:176px;outline-offset:calc(-2px * var(--k, 1));opacity:0}
+.t0502 .scene [data-b="body"]{left:160px;top:70px;width:80px;height:80px;opacity:0}
+.t0502 .scene [data-b="p"]{left:0;top:0;width:80px;height:80px;outline-offset:calc(-2px * var(--k, 1))}
+.t0502 .scene [data-a]{position:absolute;width:0;border-left:calc(2px * var(--k, 1)) dashed #1b2036;margin-left:calc(-1px * var(--k, 1));opacity:0;z-index:20}
+.t0502 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0502 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0502 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, trois carrés violets avec deux coins arrondis chacun : un en haut au centre, et deux plus bas, un de chaque côté, qui le touchent par un coin{% else %}On a cream background, three purple squares with two round corners each: one at the top center, and two lower, one on each side, that touch it by a corner{% endif %}"><div class="scene">
+<div data-b="html"></div>
+<div data-b="body"><div data-b="p"></div></div>
+<div data-a="mid" style="left:200px;top:50px;height:200px"></div>
+<div data-a="half" style="left:200px;top:62px;height:98px"></div><div data-a="hook" style="left:180px;top:62px;height:98px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:206px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:110px">body + p</span>
+<span class="zlab" data-l="s1" style="--x:290px;--y:110px">80 × 80px</span>
+<span class="zlab" data-l="r2" style="--x:266px;--y:62px">20px</span>
+<span class="zlab" data-l="q2" style="--x:134px;--y:158px">20px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:110px">body + p</span>
+<span class="zlab" data-l="w3" style="--x:220px;--y:54px">40px</span>
+<span class="zlab" data-l="b3" style="--x:284px;--y:110px">body + p</span>
+<span class="zlab" data-l="b4" style="--x:280px;--y:190px">body + p</span>
+<span class="zlab" data-l="s4" style="--x:280px;--y:246px">80px, 80px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:36px">x = 200</span>
+<span class="zlab" data-l="b5" style="--x:120px;--y:190px">body + p</span>
+<span class="zlab" data-l="b6" style="--x:120px;--y:190px">body</span>
+<span class="zlab" data-l="p6" style="--x:280px;--y:190px">p</span>
+<span class="zlab" data-l="b7" style="--x:130px;--y:110px">body</span>
+<span class="zlab" data-l="p7" style="--x:260px;--y:110px">p</span>
+<span class="zlab" data-l="w7" style="--x:190px;--y:48px">20px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9d63"></i>html</span><span><i style="--c:#ff8a5c"></i>body</span><span><i style="--c:#4f8cff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p></span>&lt;style>&amp;{background:#fefaed;<span data-on="1">margin:62 152</span>;*{<span data-on="1">height:80</span>;<span data-on="3 4" data-tone="2">color:9a5dcb</span>;<span data-on="2 7">border-radius:0 25%</span>;box-shadow:<span data-on="3 7">inset -5ch 0</span>,<span data-on="4">5pc 5pc</span>;<span data-on="5 6">scale:-1 1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes au même endroit"><h3>1. Deux boîtes au même endroit</h3><p>body garde sa marge de 8px à l'intérieur de html. Il fait 80px de large, et <code>height:80</code> en fait un carré. p est dans body, exactement au même endroit.</p></div>
+<div class="cap" data-t="9" data-step="Deux coins opposés"><h3>2. Deux coins opposés</h3><p><code>0 25%</code> arrondit le coin en haut à droite et le coin en bas à gauche, de 20px. Les deux autres restent à angle droit.</p></div>
+<div class="cap" data-t="17" data-step="La moitié de la boîte"><h3>3. La moitié de la boîte</h3><p>L'ombre <code>inset</code> peint l'intérieur, sauf un trou de la forme de la boîte. Le trou part de 40px vers la gauche, et la moitié droite est peinte. Les deux boîtes peignent la même chose.</p></div>
+<div class="cap" data-t="27" data-step="Un carré du bas"><h3>4. Un carré du bas</h3><p>La deuxième ombre est une copie de la boîte, 80px à droite et 80px plus bas. Elle touche la boîte par un coin.</p></div>
+<div class="cap" data-t="36" data-step="body se retourne"><h3>5. body se retourne</h3><p><code>scale:-1 1</code> est un miroir gauche-droite, autour de x = 200. p est dans body, il se retourne avec lui. Les deux ombres passent à gauche.</p></div>
+<div class="cap" data-t="45" data-step="p se retourne encore"><h3>6. p se retourne encore</h3><p>p a aussi son propre miroir. Deux miroirs s'annulent&nbsp;: ses ombres reviennent à droite. On voit maintenant celles de body, à gauche.</p></div>
+<div class="cap" data-t="54" data-step="Une moitié chacun"><h3>7. Une moitié chacun</h3><p>body arrondit le coin en haut à gauche, p celui en haut à droite. Les deux coins du bas restent à angle droit. En haut, l'ombre de p dépasse le milieu de 20px au plus, sur la moitié de body.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="132 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 132 caractères</h3><p>Deux boîtes, deux ombres écrites une seule fois, et trois carrés.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes in the same place"><h3>1. Two boxes in the same place</h3><p>body keeps its margin of 8px inside html. It is 80px wide, and <code>height:80</code> makes it a square. p is inside body, exactly in the same place.</p></div>
+<div class="cap" data-t="9" data-step="Two opposite corners"><h3>2. Two opposite corners</h3><p><code>0 25%</code> rounds the top right corner and the bottom left corner, by 20px. The two others stay square.</p></div>
+<div class="cap" data-t="17" data-step="Half of the box"><h3>3. Half of the box</h3><p>The <code>inset</code> shadow paints the inside, except a hole in the shape of the box. The hole moves 40px to the left, and the right half is painted. Both boxes paint the same thing.</p></div>
+<div class="cap" data-t="27" data-step="A lower square"><h3>4. A lower square</h3><p>The second shadow is a copy of the box, 80px to the right and 80px down. It touches the box by a corner.</p></div>
+<div class="cap" data-t="36" data-step="body flips"><h3>5. body flips</h3><p><code>scale:-1 1</code> is a left-right mirror, around x = 200. p is inside body and flips with it. Both shadows go to the left.</p></div>
+<div class="cap" data-t="45" data-step="p flips again"><h3>6. p flips again</h3><p>p has its own mirror too. Two mirrors cancel out: its shadows come back to the right. The ones of body now show, on the left.</p></div>
+<div class="cap" data-t="54" data-step="One half each"><h3>7. One half each</h3><p>body rounds the top left corner, p rounds the top right one. The two bottom corners stay square. At the top, the shadow of p goes up to 20px past the middle, onto the half of body.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="132 characters · 100% match"><h3>8. Result: 132 characters</h3><p>Two boxes, two shadows written only once, and three squares.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0502 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const axes = Object.fromEntries($$('.scene [data-a]').map((e) => [e.dataset.a, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#9a5dcb', GREEN = '#1f9d63', ORANGE = '#ff8a5c', BLUE = '#4f8cff';
+  const W = { h1: [1, 9], b1: [4, 9], s1: [4.4, 9], r2: [11.6, 17], q2: [11.6, 17], b2: [10, 17], w3: [21, 27], b3: [21, 27], b4: [30.6, 36], s4: [30.6, 36], a5: [36.6, 54], b5: [40.6, 45], b6: [49.6, 54], p6: [49.6, 54], b7: [55, 61], p7: [55, 61], w7: [55.6, 61] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const line = 1 - pr(t, 54.2, 55.2), r = 20 * pr(t, 9.8, 11.4), out = 80 * pr(t, 27.8, 30.2);
+    /* one color: the two halves overlap by 1px each, so no seam shows along x = 200 */
+    const inn = 40 * pr(t, 18, 20.6) + (teach === 0 && t >= 50 ? 1 : 0);
+    const { html, body, p } = E;
+    html.style.opacity = pr(t, 0.3, 1.2) * (1 - pr(t, 16.4, 17.4));
+    html.style.outlineColor = mix(fig.dataset.teach === '1' ? 1 : 0, GREEN, '#1b2036');
+    body.style.opacity = pr(t, 2.4, 3.4);
+    body.style.transform = `scaleX(${1 - 2 * pr(t, 37.4, 40.2)})`;
+    p.style.transform = `scaleX(${1 - 2 * pr(t, 46.4, 49.2)})`;
+    [[body, ORANGE], [p, BLUE]].forEach(([e, col]) => {
+      const k = mix(teach, col, INK);
+      e.style.borderRadius = `0 ${r}px`;
+      e.style.boxShadow = `inset ${-inn}px 0 ${k}, ${out}px ${out}px ${out ? k : 'transparent'}`;
+      e.style.outlineColor = `color-mix(in srgb, ${k} ${(100 * line).toFixed(1)}%, transparent)`;
+      e.style.outlineWidth = line ? '' : '0';
+    });
+    axes.mid.style.opacity = win(t, 36.4, 54);
+    axes.half.style.opacity = axes.hook.style.opacity = win(t, 55, 61);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? 'x = 152 + 8 = 160 · y = 62 + 8 = 70'
+      : t < 17 ? (fr ? '25\u00a0% de 80px = 20px' : '25% of 80px = 20px')
+      : t < 27 ? '5ch = 40px'
+      : t < 36 ? '5pc = 5 × 16 = 80px'
+      : t < 45 ? 'body' + c + (fr ? '1 miroir' : '1 mirror')
+      : t < 54 ? 'body' + c + (fr ? '1 miroir' : '1 mirror') + ' · p' + c + (fr ? '2 miroirs' : '2 mirrors')
+      : t < 61 ? '40 + 40 = 80px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
