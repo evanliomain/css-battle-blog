@@ -1,0 +1,129 @@
+<figure class="anim t0928" data-duration="72" data-scene="t0928" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#ffffff">
+<style>
+.t0928 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0928 .scene [data-h]{fill:#ea9a52;fill-rule:evenodd}
+.t0928 .scene [data-g]{fill:none;stroke:#1b2036;stroke-dasharray:5 4;stroke-width:calc(1.5px * var(--k, 1))}
+.t0928 .scene [data-pen]{fill:none;stroke:#1b2036;stroke-width:calc(2.5px * var(--k, 1));stroke-linejoin:round}
+.t0928 .scene [data-dot]{fill:#fff;stroke:#1b2036;stroke-width:calc(2px * var(--k, 1))}
+.t0928 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0928 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0928 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange, un nœud papillon blanc entre quatre triangles violets : un en haut, un en bas et un de chaque côté{% else %}On an orange background, a white bow tie between four purple triangles: one above, one below and one on each side{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-h></path><path data-p="1"></path><path data-p="3"></path><path data-p="2"></path><path data-r></path><path data-g></path><path data-pen></path><circle data-dot r="4"></circle></svg>
+<span class="zlab" data-l="b1" style="--x:70px;--y:150px">140px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:124px">120 × 20px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:226px">120 × 120px</span>
+<span class="zlab" data-l="y2" style="--x:200px;--y:22px">{% if include.lang == "fr" %}html : y de -750 à 1050{% else %}html: y from -750 to 1050{% endif %}</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:228px">104px</span>
+<span class="zlab" data-l="v3" style="--x:200px;--y:228px">300 × 120px</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}p et p{% else %}p and p{% endif %}</span>
+<span class="zlab" data-l="n1" style="--x:124px;--y:74px">1</span>
+<span class="zlab" data-l="n2" style="--x:276px;--y:74px">2</span>
+<span class="zlab" data-l="n3" style="--x:200px;--y:148px">3</span>
+<span class="zlab" data-l="n4" style="--x:116px;--y:74px">1 = 4</span>
+<span class="zlab" data-l="n5" style="--x:140px;--y:223px">5</span>
+<span class="zlab" data-l="n6" style="--x:46px;--y:150px">6</span>
+<span class="zlab" data-l="q6" style="--x:92px;--y:226px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:308px;--y:226px">{% if include.lang == "fr" %}second p{% else %}second p{% endif %}</span>
+<span class="zlab" data-l="w7" style="--x:200px;--y:150px">{% if include.lang == "fr" %}page nue{% else %}bare page{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ea9a52"></i>html</span><span><i style="--c:#1fa08a"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#c93f7f"></i>{% if include.lang == "fr" %}second p{% else %}second p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 6">&lt;p>&lt;p></span>&lt;style>&amp;{<span data-on="1 7">border:35vw solid#EA9A52</span>;<span data-on="2" data-tone="2">scale:1 6</span>}p{<span data-on="6">+p{scale:-1}</span><span data-on="3">border:11q solid#6255AA;margin:-8-98-20</span>;<span data-on="4 5">clip-path:polygon(</span><span data-on="4 5" data-tone="2">30%0</span><span data-on="4">,70%0,50%8q</span>,<span data-on="4 5" data-tone="2">30%0</span><span data-on="5">,30%5vw,3%50%</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La bordure de html"><h3>1. La bordure de html</h3><p><code>35vw</code> fait 35 % de 400px, donc 140px. html fait 400 × 300px. À l'intérieur de sa bordure orange, il reste 120 × 20px.</p></div>
+<div class="cap" data-t="9" data-step="Six fois plus haut"><h3>2. Six fois plus haut</h3><p><code>scale:1 6</code> étire html en hauteur, depuis son centre. Le trou passe de 20 à 120px de haut. La bordure dépasse loin du canevas.</p></div>
+<div class="cap" data-t="18" data-step="Deux p faits de bordures"><h3>3. Deux p faits de bordures</h3><p>Les p sont vides : on ne voit que leurs bordures, étirées elles aussi. Les marges de -98px les élargissent de 104 à 300px. Celle de -20px met le second à la place du premier.</p></div>
+<div class="cap" data-t="28" data-step="Le premier triangle"><h3>4. Le premier triangle</h3><p><code>clip-path</code> découpe chaque p. Voici le premier. Le tracé part de 1, va en 2, puis en 3, et revient à son départ : le point 4 est écrit comme le point 1.</p></div>
+<div class="cap" data-t="39" data-step="Le deuxième triangle"><h3>5. Le deuxième triangle</h3><p>Du même point, le tracé descend en 5, va en 6, et se ferme tout seul. Un seul polygone donne deux triangles, qui se touchent par un coin.</p></div>
+<div class="cap" data-t="49" data-step="Un demi-tour"><h3>6. Un demi-tour</h3><p>Le second p a la même découpe, au même endroit. <code>scale:-1</code> le retourne de gauche à droite et de haut en bas, autour de son centre. Il donne les deux autres triangles.</p></div>
+<div class="cap" data-t="59" data-step="Le blanc n'est pas peint"><h3>7. Le blanc n'est pas peint</h3><p>Aucune boîte n'a de fond. Dans le trou de html, entre les triangles, c'est la page nue qu'on voit. Elle est blanche.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="155 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 155 caractères</h3><p>html fait l'orange et le trou, les deux p font les quatre triangles, et la page fait le nœud papillon.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The border of html"><h3>1. The border of html</h3><p><code>35vw</code> is 35% of 400px, so 140px. html is 400 × 300px. Inside its orange border, 120 × 20px are left.</p></div>
+<div class="cap" data-t="9" data-step="Six times taller"><h3>2. Six times taller</h3><p><code>scale:1 6</code> stretches html vertically, from its center. The hole goes from 20 to 120px high. The border goes far past the canvas.</p></div>
+<div class="cap" data-t="18" data-step="Two p made of borders"><h3>3. Two p made of borders</h3><p>The p are empty: only their borders show, stretched too. The margins of -98px widen them from 104 to 300px. The one of -20px puts the second p in the place of the first.</p></div>
+<div class="cap" data-t="28" data-step="The first triangle"><h3>4. The first triangle</h3><p><code>clip-path</code> cuts each p. This is the first one. The outline starts at 1, goes to 2, then to 3, and comes back to its start: point 4 is written like point 1.</p></div>
+<div class="cap" data-t="39" data-step="The second triangle"><h3>5. The second triangle</h3><p>From that same point, the outline goes down to 5, then to 6, and closes by itself. One polygon gives two triangles that touch at a corner.</p></div>
+<div class="cap" data-t="49" data-step="Half a turn"><h3>6. Half a turn</h3><p>The second p has the same cut, in the same place. <code>scale:-1</code> flips it left to right and top to bottom, around its center. It gives the two other triangles.</p></div>
+<div class="cap" data-t="59" data-step="Nobody paints the white"><h3>7. Nobody paints the white</h3><p>No box has a background. In the hole of html, between the triangles, the bare page shows. It is white.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="155 characters · 100% match"><h3>8. Result: 155 characters</h3><p>html makes the orange and the hole, the two p make the four triangles, and the page makes the bow tie.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0928 = (fig) => {
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live'), H = $('.scene [data-h]'), P1 = $('.scene [data-p="1"]'), P2 = $('.scene [data-p="2"]'), P3 = $('.scene [data-p="3"]');
+  const box = $('.scene [data-r]'), dash = $('.scene [data-g]'), pen = $('.scene [data-pen]'), dot = $('.scene [data-dot]');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const VIOLET = '#6255aa', TEAL = '#1fa08a', PINK = '#c93f7f';
+  /* the six points of the polygon, on the canvas: p goes from (50, 90) to (350, 210) */
+  const PT = [[140, 90], [260, 90], [200, 135.35], [140, 90], [140, 210], [59, 150]];
+  const T1 = 'M140 90L260 90L200 135.35Z', T2 = 'M140 90L140 210L59 150Z';
+  const rect = (x, y, x2, y2) => `M${x} ${y}H${x2}V${y2}H${x}Z`;
+  /* the pen: [time, point] */
+  const K = [[29.4, 0], [31.2, 1], [33, 2], [34.8, 3], [40.6, 3], [42.2, 4], [43.8, 5], [45.4, 6]];
+  const W = { b1: [3.4, 9], c1: [3.8, 9], c2: [12.6, 18], y2: [12.6, 18], w3: [20, 22.6], v3: [25, 28], p3: [20, 28],
+    n1: [29.2, 34.8], n2: [31.2, 39], n3: [33, 39], n4: [34.8, 49], n5: [42.2, 49], n6: [43.8, 49], q6: [50.4, 59], r6: [55.6, 59], w7: [60, 66] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 66.2, 67.4) : 0, done = t >= 67.4;
+    const b = 140 * pr(t, 0.8, 3.2), s = 1 + 5 * pr(t, 10, 12.4), half = (150 - b) * s;
+    /* at the end, the hole is a little smaller along the top and the bottom, and a little wider on the sides,
+       always under the triangles: no seam along the shared edges */
+    H.setAttribute('d', rect(0, 150 - 150 * s, 400, 150 + 150 * s) + (done
+      ? 'M140 90L146 92H254L260 90L262 95V205L260 210L254 208H146L140 210L138 205V95Z'
+      : rect(b, 150 - half, 400 - b, 150 + half)));
+    const c1 = mix(teach, TEAL, VIOLET), c2 = mix(teach, PINK, VIOLET);
+    /* the two p, before the cut: same place, one block */
+    const x = 148 - 98 * pr(t, 22.6, 24.8);
+    box.setAttribute('d', rect(x, 90, 400 - x, 210)); box.setAttribute('fill', c1);
+    box.style.opacity = pr(t, 18.8, 19.8) * (1 - 0.72 * pr(t, 28.2, 29.2)) * (1 - pr(t, 46.4, 47.6));
+    const hole = win(t, 60, 66.4);
+    dash.setAttribute('d', hole > 0 ? rect(140, 90, 260, 210) : rect(x, 90, 400 - x, 210));
+    dash.style.stroke = hole > 0 ? '#1b2036' : mix(teach, '#8c1f52', '#1b2036');
+    dash.style.opacity = Math.max(hole, win(t, 19, 47.6));
+    /* the outline */
+    let q = 0; K.forEach(([a, v], i) => { if (i && t > K[i - 1][0]) q = K[i - 1][1] + (v - K[i - 1][1]) * lin(t, K[i - 1][0], a); });
+    const at = (v) => { const i = Math.min(5, Math.floor(v)), f = v - i, A = PT[i], Z = PT[(i + 1) % 6]; return [A[0] + (Z[0] - A[0]) * f, A[1] + (Z[1] - A[1]) * f]; };
+    const line = PT.slice(0, Math.floor(q) + 1); line.push(at(q));
+    pen.setAttribute('d', 'M' + line.map((p) => p.map((v) => v.toFixed(2)).join(' ')).join('L'));
+    const [dx, dy] = at(q); dot.setAttribute('cx', dx); dot.setAttribute('cy', dy);
+    pen.style.opacity = dot.style.opacity = win(t, 29, 47.6);
+    dot.style.r = `calc(4px * var(--k, 1))`;
+    /* the first p, cut */
+    const f1 = pr(t, 35, 36.2), f2 = pr(t, 45.6, 46.8);
+    P1.setAttribute('d', f2 < 1 ? T1 : T1 + T2); P1.setAttribute('fill', c1); P1.style.opacity = f1;
+    P3.setAttribute('d', T2); P3.setAttribute('fill', c1); P3.style.opacity = f2 < 1 ? f2 : 0;
+    /* the second p, flipped around the center (200, 150) */
+    const sx = 1 - 2 * pr(t, 51.8, 53.4), sy = 1 - 2 * pr(t, 53.8, 55.4);
+    P2.setAttribute('d', T1 + T2); P2.setAttribute('fill', c2);
+    P2.setAttribute('transform', `translate(200 150) scale(${sx.toFixed(4)} ${sy.toFixed(4)}) translate(-200 -150)`);
+    P2.style.opacity = pr(t, 50, 51) * (t < 55.4 ? 0.85 : 0.85 + 0.15 * pr(t, 55.4, 56));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 140 = 120px · 300 − 2 × 140 = 20px'
+      : t < 18 ? '20 × 6 = 120px · 300 × 6 = 1800px'
+      : t < 28 ? '104 + 2 × 98 = 300px · 2 × 10 × 6 = 120px'
+      : t < 39 ? n('30% × 300 = 90px · 8q × 6 = 45.35px')
+      : t < 49 ? n('5vw × 6 = 120px · 3% × 300 = 9px')
+      : t < 59 ? 'x → 400 − x · y → 300 − y'
+      : t < 66 ? '120 × 120px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
