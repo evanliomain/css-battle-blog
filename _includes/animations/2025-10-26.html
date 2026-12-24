@@ -1,0 +1,106 @@
+<figure class="anim t1026" data-duration="64" data-scene="t1026" data-wide="-80 -165 560 630" data-off-label="-76 -161" style="--bg:#de6b67">
+<style>
+.t1026 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #3f4869;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1026 .scene [data-d]{position:absolute;box-sizing:border-box;left:95px;width:210px;height:210px;border:calc(1.5px * var(--k, 1)) dashed #fff;border-radius:50%;opacity:0}
+.t1026 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1026 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1026 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, trois tranches corail d'un même disque, l'une au-dessus de l'autre, séparées par deux fentes{% else %}On a slate blue background, three coral slices of one disc, one above the other, with two slits between them{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d style="top:45px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:120px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:180px">498 × 578px</span>
+<span class="zlab" data-l="a2" style="--x:23px;--y:150px">144px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">210 × 290px</span>
+<span class="zlab" data-l="a3" style="--x:42px;--y:-48px">249px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:60px">105px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:25px">body</span>
+<span class="zlab" data-l="b4" style="--x:115px;--y:150px">40px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:95px">body</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:150px">290 × 150px</span>
+<span class="zlab" data-l="a6" style="--x:48px;--y:62px">{% if include.lang == "fr" %}48,2 × 75px{% else %}48.2 × 75px{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:150px">{% if include.lang == "fr" %}8,2 × 35px{% else %}8.2 × 35px{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:40px">70px</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:95px">40px</span>
+<span class="zlab" data-l="c7" style="--x:200px;--y:150px">70px</span>
+<span class="zlab" data-l="d7" style="--x:200px;--y:205px">40px</span>
+<span class="zlab" data-l="e7" style="--x:200px;--y:260px">70px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#1f9d84"></i>bordure de html</span><span><i style="--c:#7a68e8"></i>bordure de body</span><span><i style="--c:#ffd166"></i>fond de body</span>{% else %}<span><i style="--c:#1f9d84"></i>border of html</span><span><i style="--c:#7a68e8"></i>border of body</span><span><i style="--c:#ffd166"></i>background of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="7" data-tone="2">background:#DE6B67</span>;<span data-on="2 4">border:9em solid#3F4869</span>;<span data-on="1">margin:-139-49</span>;<span data-on="3 6">border-radius:16lh/18em</span>;*{<span data-on="5">margin:70-40</span>;<span data-on="4 6" data-tone="2">font:28%/54%'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html dépasse du canevas"><h3>1. html dépasse du canevas</h3><p>Les marges sont négatives. html gagne 49px à gauche et à droite, 139px en haut et en bas. Son fond corail remplit tout.</p></div>
+<div class="cap" data-t="9" data-step="Un cadre géant"><h3>2. Un cadre géant</h3><p><code>9em</code> fait 144px avec le texte de 16px de html. La bordure ardoise recouvre le canevas, sauf un rectangle au milieu.</p></div>
+<div class="cap" data-t="17" data-step="De grands arrondis"><h3>3. De grands arrondis</h3><p>Le code demande des rayons de 288px. Il n'y a pas la place : ils passent à 249px. À l'intérieur du cadre, il en reste 105. Le haut et le bas deviennent des demi-cercles.</p></div>
+<div class="cap" data-t="27" data-step="La même bordure, en petit"><h3>4. La même bordure, en petit</h3><p>body reçoit aussi <code>9em</code>. Mais son texte fait 28 % de celui de html, sa bordure ne fait donc que 40px. Ses marges et ses arrondis sont encore à 0.</p></div>
+<div class="cap" data-t="36" data-step="body se couche"><h3>5. body se couche</h3><p><code>70</code> enlève 70px en haut et en bas. <code>-40</code> ajoute 40px de chaque côté. Les bordures du haut et du bas font les deux fentes.</p></div>
+<div class="cap" data-t="44" data-step="Des côtés un peu bombés"><h3>6. Des côtés un peu bombés</h3><p>La même ligne d'arrondis donne ici 48,2 × 75px. Moins les 40px de bordure, il reste 8,2 × 35px à l'intérieur : une courbe haute et peu profonde.</p></div>
+<div class="cap" data-t="52" data-step="Trois tranches d'un disque"><h3>7. Trois tranches d'un disque</h3><p>Le fond corail de body fait la bande du milieu. Chaque bande fait 70px de haut, chaque fente 40px. En pointillés, le disque de la bande du milieu. Les deux autres bandes sont ses tranches du haut et du bas, écartées de 40px.</p></div>
+<div class="cap" data-t="59" data-step="Résultat" data-live="119 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 119 caractères</h3><p>Deux boîtes, une seule bordure, une seule ligne d'arrondis.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html outgrows the canvas"><h3>1. html outgrows the canvas</h3><p>The margins are negative. html gains 49px on the left and right, 139px at the top and bottom. Its coral background fills everything.</p></div>
+<div class="cap" data-t="9" data-step="A giant frame"><h3>2. A giant frame</h3><p><code>9em</code> is 144px with the 16px text of html. The slate border covers the canvas, except a rectangle in the middle.</p></div>
+<div class="cap" data-t="17" data-step="Large round corners"><h3>3. Large round corners</h3><p>The code asks for radii of 288px. There is no room for them: they go down to 249px. Inside the frame, 105 are left. The top and the bottom become half circles.</p></div>
+<div class="cap" data-t="27" data-step="The same border, smaller"><h3>4. The same border, smaller</h3><p>body gets <code>9em</code> too. But its text is 28% of the size on html, so its border is only 40px. Its margins and its radii are still 0.</p></div>
+<div class="cap" data-t="36" data-step="body lies down"><h3>5. body lies down</h3><p><code>70</code> takes 70px off the top and the bottom. <code>-40</code> adds 40px on each side. The top and bottom borders make the two slits.</p></div>
+<div class="cap" data-t="44" data-step="Sides that bulge a little"><h3>6. Sides that bulge a little</h3><p>The same radius line gives 48.2 × 75px here. Minus the 40px of border, 8.2 × 35px are left inside: a tall, shallow curve.</p></div>
+<div class="cap" data-t="52" data-step="Three slices of a disc"><h3>7. Three slices of a disc</h3><p>The coral background of body makes the middle band. Each band is 70px high, each slit 40px. Dashed: the disc of the middle band. The two other bands are its top and bottom slices, moved 40px away.</p></div>
+<div class="cap" data-t="59" data-step="Result" data-live="119 characters · 100% match"><h3>8. Result: 119 characters</h3><p>Two boxes, one border, one line of radii.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1026 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), stage = fig.querySelector('.stage');
+  const { html, body } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const CORAL = '#de6b67', SLATE = '#3f4869', GREEN = '#1f9d84', LILAC = '#7a68e8', YELLOW = '#ffd166';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { a1: [3.6, 9], b1: [3.6, 9], a2: [12.4, 17], b2: [12.4, 17], a3: [20.6, 27], b3: [20.6, 27], a4: [29, 36], b4: [29, 36], a5: [39.6, 44], b5: [39.6, 44], a6: [47, 52], b6: [47, 52], a7: [54, 59], b7: [54, 59], c7: [54, 59], d7: [54, 59], e7: [54, 59] };
+  return (t) => {
+    const g = pr(t, 1.2, 3.4), h = pr(t, 9.8, 12.2), r = pr(t, 17.8, 20.4), m = pr(t, 36.8, 39.4), q = pr(t, 44.8, 46.8);
+    const end = pr(t, 59.2, 60.4), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const white = `rgb(255 255 255 / ${(1 - end).toFixed(3)})`;
+    put(html, -49 * g, -139 * g, 400 + 98 * g, 300 + 278 * g);
+    html.style.borderWidth = 144 * h + 'px';
+    html.style.borderRadius = 249 * r + 'px';
+    html.style.backgroundColor = CORAL;
+    html.style.borderColor = mix(teach, GREEN, SLATE);
+    put(body, 95 - 40 * m, 5 + 70 * m, 210 + 80 * m, 290 - 140 * m);
+    body.style.borderWidth = '40px';
+    body.style.borderRadius = `${51.84 * q}px / ${80.64 * q}px`;
+    body.style.backgroundColor = mix(teach, YELLOW, CORAL);
+    body.style.borderColor = mix(teach, LILAC, SLATE);
+    body.style.opacity = pr(t, 27.6, 28.8);
+    html.style.outlineColor = body.style.outlineColor = white;
+    /* final colors: no coral in the round corners of the stage */
+    stage.style.backgroundColor = t >= 60.4 && fig.dataset.view === 'canvas' ? SLATE : '';
+    dash.forEach((d) => { d.style.opacity = win(t, 53, 59.4); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 + 2 × 49 = 498px · 300 + 2 × 139 = 578px'
+      : t < 17 ? '9 × 16 = 144px · 498 − 2 × 144 = 210px'
+      : t < 27 ? '288px → 249px · 249 − 144 = 105px'
+      : t < 36 ? (fr ? '28\u00a0% × 16 = 4,48px · 9 × 4,48 = 40,32px' : '28% × 16 = 4.48px · 9 × 4.48 = 40.32px')
+      : t < 44 ? '210 + 2 × 40 = 290px · 290 − 2 × 70 = 150px'
+      : t < 52 ? (fr ? '48,2 − 40 = 8,2px · 75 − 40 = 35px' : '48.2 − 40 = 8.2px · 75 − 40 = 35px')
+      : t < 59 ? '3 × 70 + 2 × 40 = 290px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
