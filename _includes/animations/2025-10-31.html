@@ -1,0 +1,102 @@
+<figure class="anim t1031" data-duration="63" data-scene="t1031" data-wide="-350 -400 940 940" data-off-label="-340 505" style="--bg:#37a76f">
+<style>
+.t1031 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #000;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1031 .scene [data-g]{position:absolute;left:0;top:0;clip-path:inset(3px)}
+.t1031 .scene [data-d]{position:absolute;box-sizing:border-box;left:111px;top:61px;width:298px;height:298px;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1031 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;opacity:0}
+.t1031 .scene svg path.t1031-a{fill:none;stroke:#fff;stroke-width:calc(2.2px * var(--k, 1))}
+.t1031 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1031 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1031 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, une croix noire coupe le cadre en quatre, avec un anneau noir en haut à gauche et un autre en bas à droite, tous deux collés à la croix{% else %}On a green background, a black cross cuts the frame in four, with one black ring at the top left and one at the bottom right, both joined to the cross{% endif %}"><div class="scene">
+<div data-g="html"></div><div data-b="html"></div><div data-g="body"></div><div data-b="body"></div><div data-d></div>
+<svg data-a="shift" viewBox="0 0 400 300" aria-hidden="true"><defs><marker id="t1031-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs><path class="t1031-a" marker-end="url(#t1031-m)" d="M-49 -99L140 90"/><path class="t1031-a" marker-end="url(#t1031-m)" d="M369 319L558 508"/></svg>
+<svg data-a="wrap" viewBox="0 0 400 300" aria-hidden="true"><path class="t1031-a" marker-end="url(#t1031-m)" d="M558 508L260 210"/></svg>
+<span class="zlab" data-l="h1" style="--x:-49px;--y:-99px">html 538 × 538px</span>
+<span class="zlab" data-l="r2" style="--x:90px;--y:-200px">{% if include.lang == "fr" %}à droite{% else %}right{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:-150px;--y:95px">{% if include.lang == "fr" %}en bas{% else %}bottom{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:390px;--y:340px">body 378 × 378px</span>
+<span class="zlab" data-l="h4" style="--x:-49px;--y:10px">458 × 458px</span>
+<span class="zlab" data-l="b4" style="--x:380px;--y:425px">298 × 298px</span>
+<span class="zlab" data-l="h5" style="--x:110px;--y:-50px">5cm 5cm</span>
+<span class="zlab" data-l="b5" style="--x:400px;--y:450px">5cm 5cm</span>
+<span class="zlab" data-l="b6" style="--x:440px;--y:335px">−298px −298px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff9a6b"></i>{% if include.lang == "fr" %}html, bordure{% else %}html, border{% endif %}</span><span><i style="--c:#8f2f12"></i>{% if include.lang == "fr" %}html, dégradé{% else %}html, gradient{% endif %}</span><span><i style="--c:#8cc4ff"></i>{% if include.lang == "fr" %}body, bordure{% else %}body, border{% endif %}</span><span><i style="--c:#1d4aa0"></i>{% if include.lang == "fr" %}body, dégradé{% else %}body, gradient{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{background:<span data-on="4">radial-gradient(#37A76F,32q,#000 0 74q,#37A76F 0)</span><span data-on="5 6">5cm 5cm</span>;<span data-on="1">margin:-92%45%130-318</span>;<span data-on="2">border:solid 5ch</span>;*{<span data-on="3" data-tone="2">margin:458-378-378 458</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html devient un grand carré"><h3>1. html devient un grand carré</h3><p>Deux marges négatives, -92% en haut et -318 à gauche, agrandissent html au-delà du canevas. Il fait 538px de côté, et son coin en bas à droite arrive en (220 ; 170).</p></div>
+<div class="cap" data-t="9" data-step="Deux bordures, une demi-croix"><h3>2. Deux bordures, une demi-croix</h3><p><code>5ch</code> fait 40px dans mon Chrome. Seules les bordures de droite et du bas de html passent dans le canevas : deux bras de la croix.</p></div>
+<div class="cap" data-t="18" data-step="body prend l'autre coin"><h3>3. body prend l'autre coin</h3><p>Ses marges de 458px le font commencer en (180 ; 130), là où les deux bordures de html se croisent. Ses bordures du haut et de gauche font les deux autres bras.</p></div>
+<div class="cap" data-t="27" data-step="Un anneau par boîte"><h3>4. Un anneau par boîte</h3><p>Le dégradé est vert, puis noir, puis vert, sans fondu. Il est au centre de chaque boîte. Les boîtes sont carrées, l'ellipse est donc un cercle.</p></div>
+<div class="cap" data-t="37" data-step="Le même décalage"><h3>5. Le même décalage</h3><p><code>5cm</code> pousse les deux dégradés de 189px vers la droite et vers le bas. L'anneau de html est à sa place. Celui de body part hors du canevas.</p></div>
+<div class="cap" data-t="47" data-step="Le fond se répète"><h3>6. Le fond se répète</h3><p>Le motif de body se répète tous les 298px. L'anneau qui sort en bas à droite a donc une copie 298px plus tôt, centrée en (260 ; 210).</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="140 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 140 caractères</h3><p>Deux boîtes, une bordure et un dégradé pour les deux. Seules leurs marges changent.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html becomes a big square"><h3>1. html becomes a big square</h3><p>Two negative margins, -92% at the top and -318 on the left, stretch html past the canvas. Each side is 538px long, and its bottom right corner lands on (220, 170).</p></div>
+<div class="cap" data-t="9" data-step="Two borders, half a cross"><h3>2. Two borders, half a cross</h3><p><code>5ch</code> is 40px in my Chrome. Only the right and bottom borders of html cross the canvas: two arms of the cross.</p></div>
+<div class="cap" data-t="18" data-step="body takes the other corner"><h3>3. body takes the other corner</h3><p>Its margins of 458px make it start at (180, 130), where the two borders of html meet. Its top and left borders make the two other arms.</p></div>
+<div class="cap" data-t="27" data-step="One ring per box"><h3>4. One ring per box</h3><p>The gradient is green, then black, then green, with no fade. It sits at the center of each box. The boxes are square, so its ellipse is a circle.</p></div>
+<div class="cap" data-t="37" data-step="The same shift"><h3>5. The same shift</h3><p><code>5cm</code> pushes both gradients 189px to the right and down. The ring of html is in place. The one of body leaves the canvas.</p></div>
+<div class="cap" data-t="47" data-step="The background repeats"><h3>6. The background repeats</h3><p>The tile of body repeats every 298px. The ring that goes out at the bottom right has a copy 298px earlier, centered on (260, 210).</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="140 characters · 100% match"><h3>7. Result: 140 characters</h3><p>Two boxes, one border and one gradient for both. Only their margins differ.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1031 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const A = Object.fromEntries($$('.scene [data-a]').map((e) => [e.dataset.a, e]));
+  const tile = fig.querySelector('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#37a76f', INK = '#000';
+  /* boxes [left, top, right, bottom], measured in Chrome: margins at 0, then the official ones */
+  const S = { html: [[0, 0, 400, 300], [-318, -368, 220, 170]], body: [[-278, -328, 180, 130], [180, 130, 558, 508]] };
+  const put = (e, [a, b], k) => { const [x, y, x2, y2] = a.map((v, j) => v + (b[j] - v) * k); e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [4.4, 9], r2: [12, 18], b2: [12, 18], b3: [22.4, 27], h4: [30.6, 37], b4: [30.6, 37], h5: [41, 47], b5: [41, 47], b6: [50.4, 56.6] };
+  const Q = 0.944882; /* 1q in px */
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const line = 1 - pr(t, 57.4, 58.6), white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const grow = pr(t, 27.8, 30.2), pos = (40 + 188.976 * pr(t, 38, 41)).toFixed(3) + 'px';
+    const { html, body } = E;
+    /* the gradient has its own element under the border, to leave no seam between a ring and the cross */
+    [E, G].forEach((o) => { put(o.html, S.html, pr(t, 1.6, 4.2)); put(o.body, S.body, pr(t, 19.6, 22.2)); });
+    html.style.borderWidth = 40 * pr(t, 9.8, 11.6) + 'px';
+    body.style.borderWidth = '40px';
+    html.style.borderColor = mix(teach, '#ff9a6b', INK);
+    body.style.borderColor = mix(teach, '#8cc4ff', INK);
+    [['html', '#8f2f12', BG, 458], ['body', '#1d4aa0', mix(teach * 0.22, '#8cc4ff', BG), 298]].forEach(([name, ring, bg, size]) => {
+      G[name].style.background = grow > 0 ? `radial-gradient(${bg} ${(32 * Q * grow).toFixed(3)}px,${mix(teach, ring, INK)} 0 ${(74 * Q * grow).toFixed(3)}px,${bg} 0) ${pos} ${pos} / ${size}px ${size}px` : bg;
+      E[name].style.outlineColor = white;
+    });
+    html.style.opacity = G.html.style.opacity = pr(t, 0.2, 1); body.style.opacity = G.body.style.opacity = pr(t, 18.4, 19.4);
+    A.shift.style.opacity = win(t, 40.4, 47); A.wrap.style.opacity = win(t, 49.6, 56.6); tile.style.opacity = win(t, 48, 56.6);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 180 + 318 = 538 · 300 + 368 − 130 = 538'
+      : t < 18 ? '220 − 40 = 180 · 170 − 40 = 130'
+      : t < 27 ? '-278 + 458 = 180 · -328 + 458 = 130'
+      : t < 37 ? n('32q = 30.24px · 74q = 69.92px')
+      : t < 47 ? n('5cm = 188.98px') + ' · html' + c + (fr ? '(140\u00a0; 90)' : '(140, 90)')
+      : t < 57 ? '558 − 298 = 260 · 508 − 298 = 210'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
