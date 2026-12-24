@@ -1,0 +1,104 @@
+<figure class="anim t0609" data-duration="70" data-scene="t0609" data-wide="-100 -90 600 575" data-off-label="-60 440" style="--bg:#dcc6a8">
+<style>
+.t0609 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;background:#dcc6a8;border-radius:32q}
+.t0609 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0;z-index:20}
+.t0609 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0609 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0609 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-violet, un rectangle beige aux coins du bas arrondis et aux coins du haut creusés, avec une petite pilule verticale beige au-dessus de chaque creux{% else %}On a blue-violet background, a beige rectangle with rounded bottom corners and hollowed top corners, with a small beige vertical pill above each hollow{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="i1"></div><div data-b="i2"></div>
+<div data-d="html" style="border-radius:32q"></div><div data-d="body" style="border-radius:32q"></div>
+<span class="zlab" data-l="c1" style="--x:200px;--y:26px">{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span>
+<span class="zlab" data-l="h1" style="--x:200px;--y:180px">html · 310 × 285px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:28px">128px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:180px">html</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:198px">190 × 95px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:198px">body</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:86px">128px</span>
+<span class="zlab" data-l="w5" style="--x:295px;--y:62px">30 × 80px</span>
+<span class="zlab" data-l="n5" style="--x:200px;--y:112px">← 190px</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:198px">8em = 128px</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:46px">{% if include.lang == "fr" %}8em = 10,24px{% else %}8em = 10.24px{% endif %}</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:205px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span><span><i style="--c:#ff6f5e"></i>{% if include.lang == "fr" %}ombre des images{% else %}shadow of the images{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;img>&lt;img></span>&lt;style>*{<span data-on="3 5">padding:40 15</span>;<span data-on="1">background:#DCC6A8</span>;<span data-on="4">border-radius:32q</span>;<span data-on="2 4 6 7">box-shadow:0 0 0 8em#4F55A2</span>;<span data-on="1 3">margin:55 45</span>;* *{<span data-on="5">margin:-105-380 40 160</span>;<span data-on="6" data-tone="2">font:8%a</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un canevas beige"><h3>1. Un canevas beige</h3><p>Le fond de html va à tout le canevas. La boîte de html (en pointillés) laisse 45px de chaque côté et 55px en haut. body et les images la font descendre jusqu'à y = 340.</p></div>
+<div class="cap" data-t="9" data-step="L'ombre de html"><h3>2. L'ombre de html</h3><p><code>8em</code> fait 8 × 16 = 128px. L'ombre entoure html et couvre les bords du canevas. Elle n'est pas peinte sous html&nbsp;: sa boîte reste beige.</p></div>
+<div class="cap" data-t="18" data-step="body"><h3>3. body</h3><p>Les mêmes marges s'ajoutent au padding de html&nbsp;: body commence à x = 105 et y = 150. Il est beige sur beige, donc encore invisible.</p></div>
+<div class="cap" data-t="26" data-step="L'ombre de body"><h3>4. L'ombre de body</h3><p>La même ombre, autour de body cette fois. Elle couvre la boîte de html. Il reste un rectangle beige aux quatre coins arrondis.</p></div>
+<div class="cap" data-t="35" data-step="Deux images vides"><h3>5. Deux images vides</h3><p>Le padding fait une boîte de 30 × 80px. Les marges décalent la première de 160px vers la droite et de 105px vers le haut. La seconde atterrit 190px plus à gauche.</p></div>
+<div class="cap" data-t="46" data-step="Une ombre qui rétrécit"><h3>6. Une ombre qui rétrécit</h3><p>À 128px, l'ombre des images cacherait body. <code>font:8%a</code> réduit la police à 1,28px, et <code>8em</code> ne fait plus que 10,24px.</p></div>
+<div class="cap" data-t="57" data-step="Deux coins grignotés"><h3>7. Deux coins grignotés</h3><p>Les images sont peintes après body. Leur ombre passe donc par-dessus ses deux coins du haut (en pointillés) et y creuse un quart de disque.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="146 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 146 caractères</h3><p>Trois ombres de la même couleur&nbsp;: deux font le fond, la dernière sépare les pilules du rectangle.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A beige canvas"><h3>1. A beige canvas</h3><p>The background of html goes to the whole canvas. The box of html (dashed) leaves 45px on each side and 55px at the top. body and the images push it down to y = 340.</p></div>
+<div class="cap" data-t="9" data-step="The shadow of html"><h3>2. The shadow of html</h3><p><code>8em</code> is 8 × 16 = 128px. The shadow goes around html and covers the edges of the canvas. It is not painted under html: its box stays beige.</p></div>
+<div class="cap" data-t="18" data-step="body"><h3>3. body</h3><p>The same margins add up with the padding of html: body starts at x = 105 and y = 150. It is beige on beige, so still invisible.</p></div>
+<div class="cap" data-t="26" data-step="The shadow of body"><h3>4. The shadow of body</h3><p>The same shadow, around body this time. It covers the box of html. What is left is a beige rectangle with four round corners.</p></div>
+<div class="cap" data-t="35" data-step="Two empty images"><h3>5. Two empty images</h3><p>The padding makes a box of 30 × 80px. The margins move the first one 160px to the right and 105px up. The second one lands 190px further left.</p></div>
+<div class="cap" data-t="46" data-step="A shadow that shrinks"><h3>6. A shadow that shrinks</h3><p>At 128px, the shadow of the images would hide body. <code>font:8%a</code> brings the font down to 1.28px, and <code>8em</code> is only 10.24px.</p></div>
+<div class="cap" data-t="57" data-step="Two bitten corners"><h3>7. Two bitten corners</h3><p>The images are painted after body. So their shadow goes over its two top corners (dashed) and cuts a quarter disc out of each.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="146 characters · 100% match"><h3>8. Result: 146 characters</h3><p>Three shadows of the same color: two make the background, the last one parts the pills from the rectangle.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0609 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const num = (v) => { const s = String(Math.round(v * 100) / 100); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#4f55a2', LILAC = '#a99bff', GREEN = '#45c486', RED = '#ff6f5e';
+  /* boxes [x, y, w, h], measured in Chrome (getBoundingClientRect) */
+  const BOX = { html: [45, 55, 310, 285], body: [105, 150, 190, 95], i1: [280, 85, 30, 80], i2: [90, 85, 30, 80] };
+  const put = (e, [x, y, w, h]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  put(E.html, BOX.html); put(E.body, BOX.body); put(D.html, BOX.html); put(D.body, BOX.body);
+  const shade = (e, s, c) => { e.style.boxShadow = s > 0 ? `0 0 0 ${s.toFixed(2)}px ${c}` : 'none'; };
+  const W = { c1: [0.6, 9], h1: [1.6, 9], s2: [12.4, 18], h2: [9.4, 18], b3: [19.4, 26], b4: [26.4, 35], s4: [30, 35], w5: [38.6, 46], n5: [42.4, 46], a6: [47.8, 50.2], r6: [53.4, 57], p7: [58, 64] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 65.6) : 0;
+    shade(E.html, 128 * pr(t, 9.8, 12.2), mix(teach, LILAC, INK));
+    shade(E.body, 128 * pr(t, 27, 29.8), mix(teach, GREEN, INK));
+    E.body.style.opacity = t < 18.4 ? 0 : 1;
+    /* the first image leaves the top left corner of the content of body, (120,190) */
+    const k = pr(t, 36.8, 38.6), j = pr(t, 40, 42.2);
+    put(E.i1, [120 + 160 * k, 190 - 105 * k, 30, 80]);
+    put(E.i2, [280 - 190 * j, 85, 30, 80]);
+    E.i1.style.opacity = pr(t, 35.4, 36.2); E.i2.style.opacity = t < 40 ? 0 : 1;
+    const em = 16 - 14.72 * pr(t, 50.4, 53), s = 8 * em * pr(t, 46.4, 47.8);
+    shade(E.i1, s, mix(teach, RED, INK)); shade(E.i2, s, mix(teach, RED, INK));
+    /* outline of the images while they pass over the beige of body */
+    const o = win(t, 35.4, 47.4);
+    E.i1.style.outline = E.i2.style.outline = o > 0 ? `calc(1.5px * var(--k, 1)) solid rgb(16 21 40 / ${o.toFixed(3)})` : 'none';
+    D.html.style.opacity = win(t, 1, 30); D.body.style.opacity = Math.max(win(t, 18.8, 30.4), win(t, 57.6, 64));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 45 = 310px'
+      : t < 18 ? '8 × 16 = 128px'
+      : t < 26 ? 'x' + (fr ? '\u00a0: ' : ': ') + '45 + 15 + 45 = 105 · y' + (fr ? '\u00a0: ' : ': ') + '55 + 40 + 55 = 150'
+      : t < 35 ? '8 × 16 = 128px'
+      : t < 46 ? '160 + 30 − 380 = -190px'
+      : t < 57 ? `8 × ${num(em)} = ${num(8 * em)}px`
+      : t < 64 ? (fr ? '15 + 10,24 = 25,24px de rayon' : 'radius: 15 + 10.24 = 25.24px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
