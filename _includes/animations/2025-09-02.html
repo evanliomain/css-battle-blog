@@ -1,0 +1,109 @@
+<figure class="anim t0902" data-duration="62" data-scene="t0902" data-wide="-60 -60 520 420" data-off-label="-56 -56" style="--bg:#5dbcf9">
+<style>
+.t0902 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #ffc}
+.t0902 .scene [data-b="page"]{width:400px;height:300px}
+.t0902 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0902 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0902 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0902 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ciel, une barre verticale jaune pâle entre deux parenthèses courbes, coupées net en haut et en bas{% else %}On a sky blue background, a pale yellow vertical bar between two curved parentheses, cut straight at the top and at the bottom{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="ghost"></div><div data-b="html"></div><div data-b="disc"></div><div data-b="body"></div>
+<div data-d="in" style="left:199px;top:85px;width:2px;height:130px"></div><div data-d="box" style="left:60px;top:-19px;width:280px;height:338px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:40px">{% if include.lang == "fr" %}html&nbsp;: 50 × 180px{% else %}html: 50 × 180px{% endif %}</span>
+<span class="zlab" data-l="i1" style="--x:274px;--y:150px">0 × 130px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:14px">{% if include.lang == "fr" %}body&nbsp;: 140 × 234px{% else %}body: 140 × 234px{% endif %}</span>
+<span class="zlab" data-l="x2" style="--x:308px;--y:150px">+70px</span>
+<span class="zlab" data-l="y2" style="--x:236px;--y:284px">+52px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:17px">{% if include.lang == "fr" %}body&nbsp;: 280 × 338px{% else %}body: 280 × 338px{% endif %}</span>
+<span class="zlab" data-l="w3" style="--x:85px;--y:150px">50px</span>
+<span class="zlab" data-l="x4" style="--x:270px;--y:336px">140px</span>
+<span class="zlab" data-l="y4" style="--x:30px;--y:66px">169px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:22px">{% if include.lang == "fr" %}79,37px{% else %}79.37px{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:232px;--y:278px">{% if include.lang == "fr" %}79,37px{% else %}79.37px{% endif %}</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:150px">{% if include.lang == "fr" %}barre cachée{% else %}bar hidden{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:28px">{% if include.lang == "fr" %}le fond de body va au canevas{% else %}body's background goes to the canvas{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e63"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}fond de body{% else %}body's background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1 2">border:solid 25px#FFC</span>;<span data-on="1">margin:60 175</span>;*{<span data-on="6">background:#5DBCF9</span>;<span data-on="2">margin:-52-70</span>;<span data-on="3">zoom:2</span>;<span data-on="4">border-radius:50%</span>;<span data-on="5">clip-path:inset(42q 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte tout en bordure"><h3>1. Une boîte tout en bordure</h3><p>Les marges laissent 50px de large à html. Ses deux bordures de 25px prennent tout. Il ne reste rien au milieu (en pointillés) : html est la barre.</p></div>
+<div class="cap" data-t="9" data-step="body sort de html"><h3>2. body sort de html</h3><p>body reçoit la même bordure. Ses marges négatives le font grandir autour de l'intérieur de html : 70px de chaque côté, 52px en haut et en bas.</p></div>
+<div class="cap" data-t="19" data-step="Tout double"><h3>3. Tout double</h3><p><code>zoom:2</code> double la bordure et les marges de body. La bordure passe à 50px, la largeur de la barre. body dépasse maintenant du canevas.</p></div>
+<div class="cap" data-t="29" data-step="Un anneau ovale"><h3>4. Un anneau ovale</h3><p><code>50%</code> prend la moitié de chaque côté de la boîte : 140px en largeur, 169px en hauteur. body devient un anneau ovale.</p></div>
+<div class="cap" data-t="38" data-step="Le haut et le bas coupés"><h3>5. Le haut et le bas coupés</h3><p><code>42q</code> fait 39,69px, et le zoom double aussi cette valeur. 79,37px partent en haut et en bas. Il reste deux parenthèses.</p></div>
+<div class="cap" data-t="47" data-step="Un fond qui s'en va"><h3>6. Un fond qui s'en va</h3><p>Un fond peint par body cacherait la barre. Mais html n'a pas de fond, alors le canevas prend celui de body, et body reste transparent.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="126 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 126 caractères</h3><p>html fait la barre, body fait les deux parenthèses et la couleur du canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box that is all border"><h3>1. A box that is all border</h3><p>The margins leave a width of 50px for html. Its two 25px borders take all of it. Nothing is left in the middle (dashed): html is the bar.</p></div>
+<div class="cap" data-t="9" data-step="body leaves html"><h3>2. body leaves html</h3><p>body gets the same border. Its negative margins make it grow around the inside of html: 70px on each side, 52px at the top and at the bottom.</p></div>
+<div class="cap" data-t="19" data-step="Everything doubles"><h3>3. Everything doubles</h3><p><code>zoom:2</code> doubles the border and the margins of body. The border is now 50px, the width of the bar. body goes past the canvas.</p></div>
+<div class="cap" data-t="29" data-step="An oval ring"><h3>4. An oval ring</h3><p><code>50%</code> takes half of each side of the box: 140px across, 169px down. body becomes an oval ring.</p></div>
+<div class="cap" data-t="38" data-step="Top and bottom cut"><h3>5. Top and bottom cut</h3><p><code>42q</code> is 39.69px, and the zoom doubles this value too. 79.37px go away at the top and at the bottom. Two parentheses are left.</p></div>
+<div class="cap" data-t="47" data-step="A background that leaves"><h3>6. A background that leaves</h3><p>A background painted by body would hide the bar. But html has no background, so the canvas takes the one of body, and body stays see-through.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="126 characters · 100% match"><h3>7. Result: 126 characters</h3><p>html makes the bar, body makes the two parentheses and the color of the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0902 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#5dbcf9', INK = '#ffffcc', GREEN = '#2f9e63', RED = '#ff7a66', LILAC = '#a99bff', CUT = 2 * 42 * 96 / 101.6;
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const B = [[200, 85, 200, 215], [130, 33, 270, 267], [60, -19, 340, 319]];
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [2, 9], i1: [3.4, 9], b2: [13, 19], x2: [13.6, 19], y2: [13.6, 19], b3: [22.4, 29], w3: [23, 29], x4: [32.4, 38], y4: [32.4, 38], a5: [41.4, 47], c5: [41.4, 47], d6: [49, 51.4], p6: [53, 57] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const grow = pr(t, 10, 12.6), z = pr(t, 19.8, 22), r = pr(t, 29.8, 32), cut = pr(t, 38.8, 41);
+    const { html, body, ghost, disc, page } = E;
+    const box = B[0].map((v, j) => v + (B[1][j] - v) * grow + (B[2][j] - B[1][j]) * z);
+    put(html, [175, 60, 225, 240]);
+    html.style.borderWidth = '25px'; html.style.borderColor = mix(teach, GREEN, INK);
+    html.style.opacity = pr(t, 0.4, 1.4);
+    for (const e of [body, ghost]) {
+      put(e, box);
+      e.style.borderWidth = 25 * grow + 25 * z + 'px';
+      e.style.borderColor = mix(teach, RED, INK);
+      e.style.borderRadius = 50 * r + '%';
+    }
+    body.style.opacity = pr(t, 9.8, 10.4);
+    body.style.clipPath = cut > 0 ? `inset(${CUT * cut}px 0)` : 'none';
+    ghost.style.opacity = t < 38.8 ? 0 : 0.35 * (1 - pr(t, 46.2, 47));
+    /* the background: what body would paint, then what the canvas takes */
+    put(disc, B[2]); disc.style.borderRadius = '50%'; disc.style.clipPath = `inset(${CUT}px 0)`;
+    disc.style.backgroundColor = mix(teach, LILAC, BG);
+    disc.style.opacity = Math.min(pr(t, 47.6, 48.6), 1 - pr(t, 51.4, 52.6));
+    page.style.backgroundColor = mix(teach, LILAC, BG);
+    page.style.opacity = Math.min(pr(t, 51.4, 52.6), 1 - pr(t, 57.4, 58.6));
+    D.in.style.opacity = win(t, 3, 9);
+    D.box.style.opacity = win(t, 29.4, 47);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 175 = 50px = 2 × 25px'
+      : t < 19 ? '0 + 2 × 70 = 140px · 130 + 2 × 52 = 234px'
+      : t < 29 ? '0 + 4 × 70 = 280px · 130 + 4 × 52 = 338px'
+      : t < 38 ? '280 ÷ 2 = 140px · 338 ÷ 2 = 169px'
+      : t < 47 ? n('2 × 42q = 79.37px')
+      : t < 57 ? (fr ? 'body → canevas' : 'body → canvas')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
