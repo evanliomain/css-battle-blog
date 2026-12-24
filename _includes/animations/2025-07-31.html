@@ -1,0 +1,107 @@
+<figure class="anim t0731" data-duration="68" data-scene="t0731" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#23384c">
+<style>
+.t0731 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #f0cd48;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0731 .scene [data-m]{position:absolute;box-sizing:border-box;border:0 dashed #101528;opacity:0}
+.t0731 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0731 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0731 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0731 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, un grand 4 jaune&nbsp;: un bâton court à gauche, un bâton long à droite, et une barre entre les deux{% else %}On a night blue background, a big yellow 4: a short stick on the left, a long one on the right, and a bar between them{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="img"></div>
+<div data-m="html" style="left:135px;top:150px;width:130px;border-top-width:calc(2px * var(--k, 1))"></div><div data-m="body" style="left:265px;top:45px;height:210px;border-left-width:calc(2px * var(--k, 1))"></div>
+<div data-d style="left:110px;top:125px;width:50px;height:50px"></div><div data-d style="left:240px;top:125px;width:50px;height:50px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:98px">180 × 50px</span>
+<span class="zlab" data-l="i1" style="--x:200px;--y:202px">{% if include.lang == "fr" %}intérieur&nbsp;: 130 × 0px{% else %}inside: 130 × 0px{% endif %}</span>
+<span class="zlab" data-l="m2" style="--x:187px;--y:150px">105px</span>
+<span class="zlab" data-l="b2" style="--x:324px;--y:60px">50px</span>
+<span class="zlab" data-l="v2" style="--x:324px;--y:236px">260px</span>
+<span class="zlab" data-l="r3" style="--x:324px;--y:34px">25px</span>
+<span class="zlab" data-l="g4" style="--x:346px;--y:70px">img</span>
+<span class="zlab" data-l="x5" style="--x:200px;--y:22px">-155px</span>
+<span class="zlab" data-l="y5" style="--x:80px;--y:32px">-25px</span>
+<span class="zlab" data-l="g6" style="--x:80px;--y:94px">149px</span>
+<span class="zlab" data-l="g7" style="--x:135px;--y:78px">img</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="b7" style="--x:265px;--y:222px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#a99bff"></i>img</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;img></span>&lt;style>*{<span data-on="1">margin:125 110</span>;background:#23384C;<span data-on="1 2 4" data-tone="2">border:solid 27q#F0CD48</span>;*{<span data-on="2">margin:-130 105</span>;<span data-on="3 4">border-radius:1in</span>;*{<span data-on="5">margin:-25-155</span>;<span data-on="6">height:99</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html devient une barre"><h3>1. html devient une barre</h3><p>Chaque boîte a une bordure de 25px. Les marges de html ne laissent que 50px de haut, juste assez pour la bordure du haut et celle du bas. Elles se touchent, et la barre est pleine.</p></div>
+<div class="cap" data-t="10" data-step="body fait le grand bâton"><h3>2. body fait le grand bâton</h3><p>La marge de 105px place body à x = 240. Il ne lui reste aucune largeur&nbsp;: seules ses bordures sont là, sur 50px. Les -130px le font monter à y = 20 et descendre à y = 280.</p></div>
+<div class="cap" data-t="21" data-step="Des bouts ronds"><h3>3. Des bouts ronds</h3><p><code>1in</code> fait 96px, bien trop pour une boîte de 50px de large. Le navigateur réduit l'arrondi à 25px, et chaque bout devient un demi-disque.</p></div>
+<div class="cap" data-t="29" data-step="Une image vide"><h3>4. Une image vide</h3><p>img est dans body. Elle n'a rien à afficher, il ne reste que sa bordure et son arrondi&nbsp;: un disque de 50px. Sans marge, elle est à x = 265 et y = 45.</p></div>
+<div class="cap" data-t="38" data-step="img passe à gauche"><h3>5. img passe à gauche</h3><p>Dans <code>margin:-25-155</code>, le second signe moins sépare les deux valeurs. img recule de 155px, jusqu'à x = 110, et monte de 25px, jusqu'à y = 20.</p></div>
+<div class="cap" data-t="48" data-step="img prend de la hauteur"><h3>6. img prend de la hauteur</h3><p><code>height:99</code> écarte les deux bouts du disque. Avec les bordures, img fait 149px de haut et s'arrête à y = 169, dans la barre.</p></div>
+<div class="cap" data-t="56" data-step="Ce qui se recouvre"><h3>7. Ce qui se recouvre</h3><p>Le bout rond du bas de img est posé sur la barre. Il a le même jaune, on ne le verra plus. Le coin carré, en bas à gauche du 4, est celui de html.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="134 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 134 caractères</h3><p>html fait la barre, body le bâton de droite, et img celui de gauche.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html becomes a bar"><h3>1. html becomes a bar</h3><p>Each box has a 25px border. The margins of html leave a height of only 50px, just enough for the top border and the bottom one. They touch, and the bar is solid.</p></div>
+<div class="cap" data-t="10" data-step="body makes the long stick"><h3>2. body makes the long stick</h3><p>The 105px margin puts body at x = 240. It has no width left: only its borders are there, over 50px. The -130px take it up to y = 20 and down to y = 280.</p></div>
+<div class="cap" data-t="21" data-step="Round ends"><h3>3. Round ends</h3><p><code>1in</code> is 96px, far too much for a box 50px wide. The browser cuts the radius down to 25px, and each end becomes a half disc.</p></div>
+<div class="cap" data-t="29" data-step="An empty image"><h3>4. An empty image</h3><p>img is inside body. It has nothing to show, so only its border and its round corners are left: a 50px disc. Without a margin, it is at x = 265 and y = 45.</p></div>
+<div class="cap" data-t="38" data-step="img goes to the left"><h3>5. img goes to the left</h3><p>In <code>margin:-25-155</code>, the second minus sign separates the two values. img moves back by 155px, to x = 110, and up by 25px, to y = 20.</p></div>
+<div class="cap" data-t="48" data-step="img gets taller"><h3>6. img gets taller</h3><p><code>height:99</code> pulls the two ends of the disc apart. With the borders, img is 149px high and stops at y = 169, inside the bar.</p></div>
+<div class="cap" data-t="56" data-step="What overlaps"><h3>7. What overlaps</h3><p>The round bottom end of img lies on the bar. It has the same yellow, so it will not show. The square corner, at the bottom left of the 4, is the one of html.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="134 characters · 100% match"><h3>8. Result: 134 characters</h3><p>html makes the bar, body the right stick, and img the left one.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0731 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const M = Object.fromEntries($$('.scene [data-m]').map((e) => [e.dataset.m, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f0cd48', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [4.6, 10], i1: [5.4, 10], m2: [11.4, 21], b2: [16.6, 21], v2: [17, 21], r3: [24.4, 29], g4: [31, 38], x5: [41.4, 48], y5: [44.4, 48], g6: [51.4, 56], g7: [56.8, 63], h7: [56.8, 63], b7: [56.8, 63] };
+  return (t) => {
+    const kh = pr(t, 1.6, 4.4), kb = pr(t, 14, 16.8), kr = pr(t, 22.2, 24.2);
+    const kx = pr(t, 39, 41.2), ky = pr(t, 42.4, 44.2), kg = pr(t, 49, 51.2);
+    const on = 1 - pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? on : 0;
+    const { html, body, img } = E;
+    /* end boxes measured in Chrome: html 110,125 180×50 · body 240,20 50×260 · img 110,20 50×149 (265,45 50×50 without margin and height) */
+    put(html, 110 * kh, 125 * kh, 400 - 220 * kh, 300 - 250 * kh);
+    put(body, 240, 125 - 105 * kb, 50, 50 + 210 * kb);
+    put(img, 265 - 155 * kx, 45 - 25 * ky, 50, 50 + 99 * kg);
+    html.style.borderWidth = body.style.borderWidth = img.style.borderWidth = '25px';
+    html.style.borderColor = mix(teach, GREEN, INK);
+    html.style.backgroundColor = kh >= 1 ? mix(teach, GREEN, INK) : 'transparent';
+    body.style.backgroundColor = body.style.borderColor = mix(teach, RED, INK); body.style.borderRadius = 25 * kr + 'px';
+    img.style.backgroundColor = img.style.borderColor = mix(teach, LILAC, INK); img.style.borderRadius = '25px';
+    html.style.outlineColor = body.style.outlineColor = img.style.outlineColor = `rgb(255 255 255 / ${on.toFixed(3)})`;
+    /* in the final colors, each outer edge is painted by one box only: no step where the bar meets the sticks */
+    const done = t >= 64.6;
+    html.style.clipPath = done ? 'inset(0 10px 0 0)' : 'none';
+    img.style.clipPath = done ? 'inset(0 0 41px 0)' : 'none';
+    html.style.opacity = pr(t, 0.2, 1); body.style.opacity = pr(t, 10.6, 11.4); img.style.opacity = pr(t, 29.8, 30.8);
+    M.html.style.opacity = win(t, 4.4, 21); M.body.style.opacity = win(t, 17, 29);
+    dash.forEach((d) => { d.style.opacity = win(t, 56.6, 63); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 110 = 180px · 300 − 2 × 125 = 50px'
+      : t < 21 ? '110 + 25 + 105 = 240 · 0 + 2 × 130 = 260px'
+      : t < 29 ? '96px → 25px'
+      : t < 38 ? '25 + 0 + 25 = 50px'
+      : t < 48 ? '265 − 155 = 110 · 45 − 25 = 20'
+      : t < 56 ? '25 + 99 + 25 = 149px · 20 + 149 = 169'
+      : t < 63 ? 'html < body < img'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
