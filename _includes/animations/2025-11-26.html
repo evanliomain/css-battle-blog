@@ -1,0 +1,130 @@
+<figure class="anim t1126" data-duration="63" data-scene="t1126" data-wide="-70 -125 540 500" data-off-label="-66 -121" style="--bg:#62306d">
+<style>
+.t1126 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1126 .scene svg [data-s]{fill:none;stroke-width:calc(1.5px * var(--k, 1));opacity:0}
+.t1126 .scene svg [data-dash]{stroke-dasharray:6 4}
+.t1126 .t1126-arch{position:absolute;left:0;top:0;width:400px;height:170px;background:radial-gradient(circle at 50% 100%,#62306d 39.7px,#fff 40.3px 139.7px,#62306d 140.3px);opacity:0}
+.t1126 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1126 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1126 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet foncé, une arche blanche avec un petit demi-disque violet, au-dessus d'une route bordée de deux lignes blanches coudées{% else %}On a dark purple background, a white arch with a small purple half disc in it, above a road with a bent white line on each side{% endif %}"><div class="scene">
+<div class="t1126-arch"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<g data-g="arch2"><path d="M-140 0A140 140 0 0 1 140 0H40A40 40 0 0 0-40 0Z"/></g>
+<g data-g="arch"><path d="M-140 0A140 140 0 0 1 140 0H40A40 40 0 0 0-40 0Z"/></g>
+<rect data-s="tile" data-dash x="0" y="0" width="400" height="282" stroke="#fff"/>
+<rect data-s="tile2" data-dash x="0" y="0" width="400" height="282" stroke="#fff"/>
+<path data-g="join" fill="#fff" d="M320.5 168H339V172H323.5ZM79.5 168H61V172H76.5Z" opacity="0"/>
+<rect data-g="o1"/><rect data-g="o2"/>
+<path data-g="p1"/><path data-g="p2"/>
+<path data-s="cut" stroke="#101528" d="M1319 169.57H319.04L1136.75 1190.36M1319 190.36H361.28L1162.4 1190.36"/>
+<path data-s="axis" data-dash stroke="#fff" d="M200-125V375"/>
+<path data-s="line1" d="M8 8H392"/><path data-s="line2" d="M8 8H392"/>
+<circle data-s="c1" cx="319.04" cy="169.57" r="4"/><circle data-s="c2" cx="361.28" cy="190.36" r="4"/>
+</svg>
+<span class="zlab" data-l="p" style="--x:200px;--y:30px">{% if include.lang == "fr" %}deux p : 384 × 0px{% else %}two p: 384 × 0px{% endif %}</span>
+<span class="zlab" data-l="r1" style="--x:200px;--y:224px">r = 40px</span>
+<span class="zlab" data-l="r2" style="--x:108px;--y:262px">r = 140px</span>
+<span class="zlab" data-l="t" style="--x:200px;--y:60px">400 × 282px</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:186px">y = 170</span>
+<span class="zlab" data-l="n" style="--x:200px;--y:346px">{% if include.lang == "fr" %}carreau suivant{% else %}next tile{% endif %}</span>
+<span class="zlab" data-l="o" style="--x:200px;--y:120px">{% if include.lang == "fr" %}864px de blanc{% else %}864px of white{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:268px;--y:190px">81% 171q</span>
+<span class="zlab" data-l="c2" style="--x:352px;--y:214px">92% 193q</span>
+<span class="zlab" data-l="f1" style="--x:362px;--y:150px">1e8% 0 →</span>
+<span class="zlab" data-l="f2" style="--x:350px;--y:278px">7e6% 1e8q ↘</span>
+<span class="zlab" data-l="m" style="--x:200px;--y:240px">x = 200</span>
+<span class="zlab" data-l="a" style="--x:52px;--y:150px">{% if include.lang == "fr" %}les deux p{% else %}both p{% endif %}</span>
+<span class="zlab" data-l="q1" style="--x:46px;--y:150px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="q2" style="--x:350px;--y:150px">{% if include.lang == "fr" %}second p{% else %}second p{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffc857"></i>{% if include.lang == "fr" %}dégradé de body{% else %}gradient of body{% endif %}</span><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#7fc4ff"></i>{% if include.lang == "fr" %}second p{% else %}second p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;p></span>&lt;style><span data-on="7">*+*</span>{background:<span data-on="2">radial-gradient(1q at bottom,#62306D 5ch,#FFF 0 35vw,#62306D)</span><span data-on="3">0-7em</span>/<span data-on="2" data-tone="2">100%94%</span>;<span data-on="6 7">scale:-1 1</span>}p{<span data-on="4">outline:9in solid#FFF</span>;<span data-on="5">clip-path:polygon(81%171q,1e8%0,92%193q,7e6%1e8q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux p vides"><h3>1. Deux p vides</h3><p>Les deux paragraphes n'ont pas de texte. Ils font 384px de large et 0px de haut, tous les deux au même endroit, à y&nbsp;=&nbsp;8.</p></div>
+<div class="cap" data-t="7" data-step="Un dégradé à bords nets"><h3>2. Un dégradé à bords nets</h3><p>Le fond de body va au canevas. Le cercle est centré en bas d'un carreau de 282px de haut : violet jusqu'à 40px, blanc jusqu'à 140px, puis violet. Le bas du carreau le coupe en deux.</p></div>
+<div class="cap" data-t="16" data-step="L'arche monte"><h3>3. L'arche monte</h3><p><code>-7em</code> remonte le carreau de 112px. Son bas arrive à y&nbsp;=&nbsp;170. Le carreau suivant est violet dans le canevas : son arche commence à y&nbsp;=&nbsp;312.</p></div>
+<div class="cap" data-t="24" data-step="Du blanc partout"><h3>4. Du blanc partout</h3><p>Chaque p a un contour de 9 pouces, donc 864px de tous les côtés. À lui seul, il couvre tout le canevas.</p></div>
+<div class="cap" data-t="31" data-step="Deux coins très loin"><h3>5. Deux coins très loin</h3><p><code>clip-path</code> ne garde qu'un polygone à quatre coins. Deux sont dans le canevas, deux à des millions de pixels. Il reste une ligne coudée, la même pour les deux p.</p></div>
+<div class="cap" data-t="42" data-step="body se retourne"><h3>6. body se retourne</h3><p><code>scale:-1 1</code> sur body fait un miroir autour de x&nbsp;=&nbsp;200. Les deux p passent à gauche. Le fond, lui, est peint sur le canevas : il ne se retourne pas.</p></div>
+<div class="cap" data-t="50" data-step="Le second p revient"><h3>7. Le second p revient</h3><p><code>*+*</code> vise aussi le second p. Il est retourné une fois de plus que le premier, et revient à droite.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="186 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 186 caractères</h3><p>Un dégradé pour l'arche, deux contours géants découpés pour les lignes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two empty p"><h3>1. Two empty p</h3><p>The two paragraphs have no text. They are 384px wide and 0px high, both in the same place, at y&nbsp;=&nbsp;8.</p></div>
+<div class="cap" data-t="7" data-step="A gradient with hard edges"><h3>2. A gradient with hard edges</h3><p>The background of body goes to the canvas. The circle is centered at the bottom of a tile 282px high: purple up to 40px, white up to 140px, then purple. The bottom of the tile cuts it in half.</p></div>
+<div class="cap" data-t="16" data-step="The arch goes up"><h3>3. The arch goes up</h3><p><code>-7em</code> moves the tile up by 112px. Its bottom lands at y&nbsp;=&nbsp;170. The next tile is purple inside the canvas: its arch starts at y&nbsp;=&nbsp;312.</p></div>
+<div class="cap" data-t="24" data-step="White everywhere"><h3>4. White everywhere</h3><p>Each p has an outline of 9 inches, so 864px on every side. Each one covers the whole canvas on its own.</p></div>
+<div class="cap" data-t="31" data-step="Two corners far away"><h3>5. Two corners far away</h3><p><code>clip-path</code> only keeps a polygon with four corners. Two are in the canvas, two are millions of pixels away. What is left is a bent line, the same one for both p.</p></div>
+<div class="cap" data-t="42" data-step="body is flipped"><h3>6. body is flipped</h3><p><code>scale:-1 1</code> on body is a mirror around x&nbsp;=&nbsp;200. Both p go to the left. The background is painted on the canvas: it is not flipped.</p></div>
+<div class="cap" data-t="50" data-step="The second p comes back"><h3>7. The second p comes back</h3><p><code>*+*</code> also matches the second p. It is flipped one more time than the first one, and goes back to the right.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="186 characters · 100% match"><h3>8. Result: 186 characters</h3><p>One gradient for the arch, two giant outlines cut down for the lines.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1126 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const S = Object.fromEntries($$('.scene [data-s]').map((e) => [e.dataset.s, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', num = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GOLD = '#ffc857', GREEN = '#45c486', BLUE = '#7fc4ff', W = '#fff';
+  /* the part of the polygon near the canvas: its two far corners are replaced by points on the same edges, 1000px further */
+  const BENT = 'M319.04 169.57H1319V190.36H361.28L1162.4 1190.36H1136.75Z';
+  const LAST = 'M320 170H1319V190H361.6L1161.6 1190H1136Z', arch = fig.querySelector('.t1126-arch');
+  const mirror = (k) => `translate(200 0) scale(${k} 1) translate(-200 0)`;
+  const T = { p: [2, 7], t: [8, 15.6], r1: [10.4, 15.6], r2: [11, 15.6], b: [19.2, 24], n: [20, 24], o: [27, 31], c1: [32.4, 42], c2: [33.2, 42], f1: [34.4, 42], f2: [35.2, 42], m: [42.8, 57.8], a: [45.6, 50], q1: [53, 57.8], q2: [53, 57.8] };
+  return (t) => {
+    const done = t >= 59.6; /* final picture: the edges measured on the target */
+    G.p1.setAttribute('d', done ? LAST : BENT); G.p2.setAttribute('d', done ? LAST : BENT);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 58.4, 59.6) : 0;
+    const base = 282 - 112 * pr(t, 16.8, 18.8);
+    const grow = pr(t, 25, 26.8) * 864, cut = pr(t, 36.6, 38.2);
+    const f1 = 1 - 2 * pr(t, 43.2, 45.4), f2 = f1 * (1 - 2 * pr(t, 50.8, 52.8));
+    G.arch.setAttribute('transform', `translate(200 ${base})`); G.arch2.setAttribute('transform', `translate(200 ${base + 282})`);
+    G.arch.style.fill = G.arch2.style.fill = mix(teach, GOLD, W);
+    G.arch.style.opacity = done ? 0 : pr(t, 9, 10.2); arch.style.opacity = done ? 1 : 0; G.arch2.style.opacity = pr(t, 19, 20);
+    S.tile.setAttribute('y', base - 282); S.tile2.setAttribute('y', base);
+    S.tile.style.opacity = win(t, 7.6, 24); S.tile2.style.opacity = win(t, 19.2, 24);
+    [['o1', GREEN], ['o2', BLUE]].forEach(([n, c]) => {
+      const r = G[n]; r.setAttribute('x', 8 - grow); r.setAttribute('y', 8 - grow); r.setAttribute('width', 384 + 2 * grow); r.setAttribute('height', 2 * grow);
+      r.style.fill = mix(teach, c, W); r.style.opacity = (n === 'o1' ? 0.75 : 0.85) * pr(t, 25, 25.4) * (1 - cut);
+    });
+    G.p1.style.fill = mix(teach, GREEN, W); G.p2.style.fill = mix(teach, BLUE, W);
+    G.p1.style.opacity = G.p2.style.opacity = t < 31.6 ? 0 : cut;
+    G.p1.setAttribute('transform', mirror(f1)); G.p2.setAttribute('transform', mirror(f2));
+    S.cut.style.opacity = win(t, 31.8, 42);
+    S.line1.style.stroke = mix(teach, GREEN, W); S.line2.style.stroke = mix(teach, BLUE, W);
+    S.line1.style.strokeWidth = 'calc(6px * var(--k, 1))'; S.line2.style.strokeWidth = 'calc(2.5px * var(--k, 1))';
+    S.line1.style.opacity = S.line2.style.opacity = win(t, 0.6, 26);
+    S.c1.style.opacity = win(t, 32.2, 42); S.c2.style.opacity = win(t, 33, 42);
+    S.c1.style.fill = S.c2.style.fill = '#101528';
+    S.axis.style.opacity = win(t, 42.6, 58);
+    G.join.style.opacity = done ? 1 : 0; /* under the arch and the lines, so that no seam shows between them */
+    labels.forEach((l) => { l.style.opacity = win(t, ...T[l.dataset.l]); });
+    live.textContent = t < 7 ? '400 − 2 × 8 = 384px'
+      : t < 16 ? (fr ? '94\u00a0%' : '94%') + ' × 300 = 282px · 5ch = 40px · 35vw = 140px'
+      : t < 24 ? '7 × 16 = 112px · 282 − 112 = 170px'
+      : t < 31 ? '9 × 96 = 864px'
+      : t < 42 ? num('81% × 384 = 311.04px · 171q = 161.57px').replace('%', fr ? '\u00a0%' : '%')
+      : t < 50 ? '8 + 384 ÷ 2 = 200px'
+      : t < 58 ? '-1 × -1 = 1'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
