@@ -1,0 +1,117 @@
+<figure class="anim t0618" data-duration="75" data-scene="t0618" data-wide="-60 -45 590 450" data-off-label="-56 -41" style="--bg:#fade8b">
+<style>
+.t0618 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:20px solid #d24444;background:#fade8b;outline:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t0618 .scene [data-c]{position:absolute;left:0;top:0;background:#fff;opacity:0}
+.t0618 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0618 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0618 .scene .zlab{left:0;top:0;transform:translate(var(--x),var(--y)) scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0618 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, un E rouge à l'envers&nbsp;: une barre verticale à droite, trois barres courtes vers la gauche{% else %}On a pale yellow background, a red backwards E: a vertical bar on the right, three short bars going left{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-c="body"></div>
+<div data-b="p1"></div><div data-c="p1"></div><div data-b="p2"></div><div data-c="p2"></div><div data-b="p3"></div><div data-c="p3"></div>
+<div data-g="prev"></div><div data-g="long"></div>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:40px">20px</span>
+<span class="zlab" data-l="l2" style="--x:107px;--y:150px">215px</span>
+<span class="zlab" data-l="r2" style="--x:328px;--y:150px">215px</span>
+<span class="zlab" data-l="w2" style="--x:235px;--y:18px">20 + 0 + 20px</span>
+<span class="zlab" data-l="m3" style="--x:352px;--y:180px">215px</span>
+<span class="zlab" data-l="p3" style="--x:470px;--y:76px">p × 3</span>
+<span class="zlab" data-l="w4" style="--x:78px;--y:120px">90 × 40px</span>
+<span class="zlab" data-l="m5" style="--x:166px;--y:140px">160px</span>
+<span class="zlab" data-l="p5" style="--x:112px;--y:240px">1</span>
+<span class="zlab" data-l="a6" style="--x:112px;--y:240px">1</span>
+<span class="zlab" data-l="b6" style="--x:112px;--y:150px">2</span>
+<span class="zlab" data-l="c6" style="--x:112px;--y:60px">3</span>
+<span class="zlab" data-l="u6" style="--x:302px;--y:195px">-130px</span>
+<span class="zlab" data-l="v6" style="--x:302px;--y:105px">-130px</span>
+<span class="zlab" data-l="s7" style="--x:308px;--y:252px">y = 260</span>
+<span class="zlab" data-l="t7" style="--x:308px;--y:340px">y = 350</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e6e"></i>body</span><span><i style="--c:#3b78e7"></i>{% if include.lang == "fr" %}1er p{% else %}1st p{% endif %}</span><span><i style="--c:#8b55e6"></i>{% if include.lang == "fr" %}2e p{% else %}2nd p{% endif %}</span><span><i style="--c:#e0792b"></i>{% if include.lang == "fr" %}3e p{% else %}3rd p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 6">&lt;p>&lt;p>&lt;p></span>&lt;style><span data-on="1">*>*</span>{<span data-on="1" data-tone="2">background:#FADE8B</span>;<span data-on="1 2">border:solid+5vw#D24444</span>;<span data-on="2 3">margin:40 215</span>;p{margin:<span data-on="5 6">160</span> <span data-on="4">0</span><span data-on="6 7">-290</span><span data-on="4">-90</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une règle, sans html"><h3>1. Une règle, sans html</h3><p><code>*>*</code> vise tout élément qui a un parent&nbsp;: body et les p, mais pas html. Ils ont une bordure de 20px. Le fond de body va aussi à tout le canevas, car html n'en a pas. Les marges sont encore à 0.</p></div>
+<div class="cap" data-t="9" data-step="body se referme"><h3>2. body se referme</h3><p>Avec 215px de chaque côté, il ne reste rien pour l'intérieur de body. Ses bordures gauche et droite se touchent&nbsp;: c'est la barre verticale, 40 × 220px.</p></div>
+<div class="cap" data-t="19" data-step="Les p trop loin"><h3>3. Les p trop loin</h3><p>Les trois p reçoivent la même règle. Avec ces marges, ils commencent à x = 450, hors du canevas (<b>Vue large</b>), et ils allongent body.</p></div>
+<div class="cap" data-t="29" data-step="90px vers la gauche"><h3>4. 90px vers la gauche</h3><p>La règle de p remplace les marges. À gauche, <code>-90</code> élargit chaque p&nbsp;: de 40 à 90px, à partir de x = 145. L'intérieur fait 0px de haut, on ne voit donc que des bordures.</p></div>
+<div class="cap" data-t="39" data-step="Le premier p en bas"><h3>5. Le premier p en bas</h3><p>L'intérieur de body commence à y = 60. Une marge de 160px met le premier p à y = 220. C'est la barre du bas du E.</p></div>
+<div class="cap" data-t="47" data-step="Chacun au-dessus"><h3>6. Chacun au-dessus</h3><p>Entre deux p, les marges 160 et -290 fusionnent&nbsp;: 160 − 290 = -130px. Chaque p commence 130px plus haut que le bas du précédent (en pointillés).</p></div>
+<div class="cap" data-t="58" data-step="Pourquoi monter"><h3>7. Pourquoi monter</h3><p>Le dernier p est en haut&nbsp;: sa marge du bas ne pousse rien. Avec les barres de haut en bas (<code>-20 0 70-90</code>), les 70px sous la dernière allongent body jusqu'à y = 350.</p></div>
+<div class="cap" data-t="69" data-step="Résultat" data-live="98 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 98 caractères</h3><p>Quatre boîtes, et on n'en voit que les bordures&nbsp;: body fait la barre verticale, les trois p font les branches.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One rule, without html"><h3>1. One rule, without html</h3><p><code>*>*</code> matches every element that has a parent: body and the p, but not html. They get a 20px border. The background of body also goes to the whole canvas, as html has none. The margins are still 0.</p></div>
+<div class="cap" data-t="9" data-step="body closes up"><h3>2. body closes up</h3><p>With 215px on each side, nothing is left for the inside of body. Its left and right borders touch: that is the vertical bar, 40 × 220px.</p></div>
+<div class="cap" data-t="19" data-step="The p, too far away"><h3>3. The p, too far away</h3><p>The three p get the same rule. With these margins, they start at x = 450, outside the canvas (<b>Wide view</b>), and they make body longer.</p></div>
+<div class="cap" data-t="29" data-step="90px to the left"><h3>4. 90px to the left</h3><p>The rule for p replaces the margins. On the left, <code>-90</code> makes each p wider: from 40 to 90px, starting at x = 145. The inside is 0px high, so only borders show.</p></div>
+<div class="cap" data-t="39" data-step="The first p at the bottom"><h3>5. The first p at the bottom</h3><p>The inside of body starts at y = 60. A margin of 160px puts the first p at y = 220. It is the bottom bar of the E.</p></div>
+<div class="cap" data-t="47" data-step="Each one higher"><h3>6. Each one higher</h3><p>Between two p, the margins 160 and -290 collapse: 160 − 290 = -130px. Each p starts 130px above the bottom of the one before (dashed).</p></div>
+<div class="cap" data-t="58" data-step="Why go up"><h3>7. Why go up</h3><p>The last p is at the top: its bottom margin pushes nothing. With the bars from top to bottom (<code>-20 0 70-90</code>), the 70px under the last one stretch body down to y = 350.</p></div>
+<div class="cap" data-t="69" data-step="Result" data-live="98 characters · 100% match"><h3>8. Result: 98 characters</h3><p>Four boxes, and only their borders show: body makes the vertical bar, the three p make the arms.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0618 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.dataset[a], e]));
+  const E = by('b'), C = by('c'), G = by('g'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#fade8b', INK = '#d24444', HUE = { body: '#2f9e6e', p1: '#3b78e7', p2: '#8b55e6', p3: '#e0792b' };
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* boxes [left, top, right, bottom], measured in Chrome */
+  const FAR = { p1: [450, 100, 490, 140], p2: [450, 180, 490, 220], p3: [450, 260, 490, 300] };
+  const NEAR = { p1: [145, 100, 235, 140], p2: [145, 180, 235, 220], p3: [145, 260, 235, 300] };
+  const END = { p1: [145, 220, 235, 260], p2: [145, 130, 235, 170], p3: [145, 40, 235, 80] };
+  const W = { b1: [2, 9], e1: [2.8, 9], l2: [13.4, 19], r2: [13.4, 19], w2: [14.4, 19], m3: [22.4, 29], p3: [21.8, 29], w4: [33.2, 39], m5: [42.6, 47], p5: [42, 47], a6: [47, 58], b6: [51, 58], c6: [55, 58], u6: [51, 54.4], v6: [55, 58], s7: [60, 69], t7: [62.4, 69] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 69.4, 70.6) : 0, line = 1 - pr(t, 69.4, 70.6);
+    let b = lerp([0, 0, 400, 300], [215, 40, 255, 260], pr(t, 10, 13));
+    b = lerp(b, [215, 40, 255, 360], pr(t, 20, 21.4)); b = lerp(b, [215, 40, 255, 260], pr(t, 40, 42));
+    const box = { body: b, p1: lerp(lerp(FAR.p1, NEAR.p1, pr(t, 30, 33)), END.p1, pr(t, 40, 42)) };
+    if (t < 47) { box.p2 = lerp(FAR.p2, NEAR.p2, pr(t, 30, 33)); box.p3 = lerp(FAR.p3, NEAR.p3, pr(t, 30, 33)); }
+    else { box.p2 = lerp(END.p1, END.p2, pr(t, 48.6, 51)); box.p3 = lerp(END.p2, END.p3, pr(t, 52.6, 55)); }
+    const off = 1 - pr(t, 39.2, 40);
+    const op = { body: pr(t, 0.4, 1.4), p1: pr(t, 20.4, 21.4), p2: t < 47 ? pr(t, 20.8, 21.8) * off : pr(t, 47.6, 48.4), p3: t < 47 ? pr(t, 21.2, 22.2) * off : pr(t, 51.8, 52.6) };
+    for (const n in E) {
+      const e = E[n], r = box[n], col = mix(teach, HUE[n], INK), w = r[2] - r[0] - 40, h = r[3] - r[1] - 40;
+      put(e, r); e.style.borderColor = col; e.style.opacity = op[n];
+      /* no inside left: a plain block, without a seam between the borders that touch */
+      e.style.backgroundColor = w < 0.01 || h < 0.01 ? col : BG;
+      e.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+      /* white line: the empty inside */
+      const z = C[n], k = 1.5 / 2;
+      put(z, n === 'body' ? [r[0] + 20 - k, r[1] + 20, r[2] - 20 + k, r[3] - 20] : [r[0] + 20 - k, r[1] + 20 - k, r[2] - 20 + k, r[3] - 20 + k]);
+      z.style.opacity = n === 'body' ? win(t, 13, 19) : Math.min(op[n], win(t, 33, 39));
+    }
+    const third = t >= 52;
+    put(G.prev, third ? END.p2 : END.p1); G.prev.style.opacity = Math.max(win(t, 49, 52), win(t, 53, 57.6));
+    put(G.long, [215, 260, 255, 350]); G.long.style.opacity = win(t, 61.6, 69);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px'
+      : t < 19 ? '2 × 215 = 430px > 400px · 300 − 2 × 40 = 220px'
+      : t < 29 ? '235 + 215 = 450'
+      : t < 39 ? '235 − 90 = 145 · 20 + 50 + 20 = 90px'
+      : t < 47 ? '60 + 160 = 220'
+      : t < 58 ? (t < 52 ? '260 − 130 = 130' : '170 − 130 = 40')
+      : t < 69 ? 'body' + c + (t < 62 ? '260' : '260 + 70 + 20 = 350')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
