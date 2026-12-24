@@ -1,0 +1,129 @@
+<figure class="anim t0709" data-duration="62" data-scene="t0709" data-wide="-740 -230 1880 760" data-off-label="-734 -224" style="--bg:#dadada">
+<style>
+.t0709 .scene [data-white]{left:0;top:0;width:400px;height:300px;background:#fff}
+.t0709 .scene [data-p]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0709 .scene [data-g]{box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #14171c;pointer-events:none;opacity:0;z-index:52}
+.t0709 .scene [data-lens]{left:-724px;top:0;width:708px;height:300px;background:#fff;overflow:hidden;z-index:53;box-shadow:0 0 0 calc(2px * var(--k, 1)) #14171c;opacity:0}
+.t0709[data-view="canvas"] .scene [data-lens]{display:none}
+.t0709 .scene [data-lens] > div{position:absolute;left:0;top:0;transform-origin:0 0;transform:scale(3) translate(-82px,-100px)}
+.t0709 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0709 .scene .zlab{left:0;top:0;transform:translate(var(--x),var(--y)) scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60}
+@media (max-width:700px){.t0709 .scene .zlab{font-size:9.5px;padding:0 3px}}
+@media (min-width:701px){.t0709{container-type:inline-size}.t0709 .anim-col{grid-template-columns:minmax(0,1fr)}.t0709[data-view="wide"] .stage{width:100cqw}.t0709[data-view="wide"] .anim-side{margin-top:calc(100cqw * 760 / 1880 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris clair, quatre blocs sombres dans les coins, séparés par une croix claire, et au centre un carré vert olive avec un petit carré sombre à l'intérieur{% else %}On a light gray background, four dark blocks in the corners, separated by a light cross, and in the center an olive green square with a small dark square inside{% endif %}"><div class="scene">
+<div data-white></div><div data-all></div>
+<div data-g style="left:160px;top:-50px;width:80px;height:160px"></div><div data-g style="left:160px;top:190px;width:80px;height:160px"></div>
+<div data-lens><div></div></div>
+<span class="zlab" data-l="lens">{% if include.lang == "fr" %}loupe{% else %}magnified{% endif %} × 3</span>
+<span class="zlab" data-l="h1">html · 40 × 40px</span>
+<span class="zlab" data-l="h2">{% if include.lang == "fr" %}avec l'outline{% else %}with the outline{% endif %} · 80 × 80px</span>
+<span class="zlab" data-l="b3">body · 190 × 50px</span>
+<span class="zlab" data-l="b4">body · 1520 × 400px</span>
+<span class="zlab" data-l="d5">{% if include.lang == "fr" %}tiret{% else %}dash{% endif %} · 320px</span>
+<span class="zlab" data-l="g5">80px</span>
+<span class="zlab" data-l="v5">80px</span>
+<span class="zlab" data-l="o6">outline · 160px</span>
+<span class="zlab" data-l="c7">#4443 → #dadada</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#d6457f"></i>{% if include.lang == "fr" %}bordure de html{% else %}border of html{% endif %}</span><span><i style="--c:#f0a92e"></i>{% if include.lang == "fr" %}outline de html{% else %}outline of html{% endif %}</span><span><i style="--c:#3b6fc9"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span><span><i style="--c:#8fd3e8"></i>{% if include.lang == "fr" %}outline de body{% else %}outline of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1 3 5">border:5vw dashed#2E312B</span>;<span data-on="1">margin:130 180</span>;<span data-on="2 3 6">outline:5vw solid#7AA70A</span>;*{<span data-on="7" data-tone="2">background:#4443</span>;<span data-on="3">margin:-25-95</span>;<span data-on="4 5 6">zoom:8</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html n'est qu'une bordure"><h3>1. html n'est qu'une bordure</h3><p>Les marges de 130 et 180 laissent 40 × 40px à html. Ses bordures de 20px prennent toute la place. Elles sont en tirets, mais les côtés sont trop courts pour un trou. Je vois un carré plein.</p></div>
+<div class="cap" data-t="8.5" data-step="L'outline de html"><h3>2. L'outline de html</h3><p>L'outline se dessine à l'extérieur de la bordure, sans prendre de place. 20px de chaque côté donnent un carré de 80 × 80px autour du petit.</p></div>
+<div class="cap" data-t="17" data-step="body, avant le zoom"><h3>3. body, avant le zoom</h3><p>body reçoit la même bordure et le même outline. Ses marges négatives le font sortir de html. Sans <code>zoom</code>, il fait 190 × 50px, et sa bordure montre des trous de 10px.</p></div>
+<div class="cap" data-t="26" data-step="Huit fois plus grand"><h3>4. Huit fois plus grand</h3><p><code>zoom:8</code> multiplie tout ce qui est à body&nbsp;: les marges, la bordure, l'outline. body passe à 1520 × 400px, avec une bordure de 160px. Son centre reste au centre du canevas.</p></div>
+<div class="cap" data-t="35.5" data-step="Les trous font la croix"><h3>5. Les trous font la croix</h3><p>En haut et en bas, quatre tirets de 320px laissent trois trous de 80px. Celui du milieu tombe au centre du canevas. Entre les deux bordures, il reste aussi 80px.</p></div>
+<div class="cap" data-t="45" data-step="Un outline hors du canevas"><h3>6. Un outline hors du canevas</h3><p>L'outline de body fait 160px de large, lui aussi. Il commence à 50px du canevas en haut et en bas, et à 560px sur les côtés. Il ne se voit donc jamais.</p></div>
+<div class="cap" data-t="52" data-step="Le fond passe au canevas"><h3>7. Le fond passe au canevas</h3><p>html n'a pas de fond, celui de body va donc à tout le canevas. <code>#4443</code> est un gris foncé à 20&nbsp;%. Sur du blanc, il donne le gris clair <code>#dadada</code>.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 113 caractères</h3><p>html fait le carré du centre, body fait les quatre blocs, et ses trous font la croix.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html is just a border"><h3>1. html is just a border</h3><p>The margins of 130 and 180 leave 40 × 40px for html. Its 20px borders take all the room. They are dashed, but the sides are too short for a gap. I see a solid square.</p></div>
+<div class="cap" data-t="8.5" data-step="The outline of html"><h3>2. The outline of html</h3><p>The outline is drawn outside the border, and takes no room. 20px on each side make a square of 80 × 80px around the small one.</p></div>
+<div class="cap" data-t="17" data-step="body, before the zoom"><h3>3. body, before the zoom</h3><p>body gets the same border and the same outline. Its negative margins make it stick out of html. Without <code>zoom</code>, it is 190 × 50px, and its border shows gaps of 10px.</p></div>
+<div class="cap" data-t="26" data-step="Eight times bigger"><h3>4. Eight times bigger</h3><p><code>zoom:8</code> multiplies everything body has: the margins, the border, the outline. body grows to 1520 × 400px, with a border of 160px. Its center stays at the center of the canvas.</p></div>
+<div class="cap" data-t="35.5" data-step="The gaps make the cross"><h3>5. The gaps make the cross</h3><p>At the top and at the bottom, four dashes of 320px leave three gaps of 80px. The middle one lands at the center of the canvas. Between the two borders, 80px are left too.</p></div>
+<div class="cap" data-t="45" data-step="An outline off the canvas"><h3>6. An outline off the canvas</h3><p>The outline of body is 160px wide too. It starts 50px away from the canvas at the top and at the bottom, and 560px away on the sides. So it never shows.</p></div>
+<div class="cap" data-t="52" data-step="The background goes to the canvas"><h3>7. The background goes to the canvas</h3><p>html has no background, so the one of body goes to the whole canvas. <code>#4443</code> is a dark gray at 20%. Over white, it gives the light gray <code>#dadada</code>.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="113 characters · 100% match"><h3>8. Result: 113 characters</h3><p>html makes the square in the center, body makes the four blocks, and its gaps make the cross.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0709 = (fig) => {
+  const $ = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live'), white = $('.scene [data-white]'), lens = $('.scene [data-lens]'), guides = $$('.scene [data-g]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.4, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#2e312b', OLIVE = '#7aa70a';
+  /* the same parts twice: on the canvas, and in the magnifier of the wide view */
+  const parts = [$('.scene [data-all]'), lens.firstElementChild].map((root) => {
+    const add = () => { const e = document.createElement('div'); e.dataset.p = ''; root.append(e); return e; };
+    return { hb: add(), bb: Array.from({ length: 10 }, add), bo: add(), ho: add() };
+  });
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  /* labels: [from, to, x and y in the canvas view, x and y in the wide view] */
+  const W = {
+    lens: [0.8, 25.6, null, [-370, -34]],
+    h1: [2.4, 8.5, [200, 95], [-370, 336]], h2: [10.6, 17, [200, 84], [-370, 336]], b3: [19.4, 25.6, [200, 84], [-370, 336]],
+    b4: [30.6, 35.5, [320, 150], [600, 150]],
+    d5: [36.4, 45, [80, 55], [0, 430]], g5: [37.6, 45, [200, 55], [200, -96]], v5: [39, 45, [80, 150], [600, 150]],
+    o6: [46, 52, null, [200, -96]], c7: [54, 58, [80, 150], [-170, 150]],
+  };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 58.2, 59.2) : 0;
+    const wide = fig.dataset.view === 'wide';
+    const z = 1 + 7 * pr(t, 26.6, 30.4);
+    /* body around (200, 150): 190 × 50 before the zoom, all of it multiplied by z */
+    const x = 200 - 95 * z, y = 150 - 25 * z;
+    /* 1px more under the outlines, once they are opaque: no seam along the edges */
+    const u = t >= 10.2 ? 1 : 0, v = t >= 19.8 ? 1 : 0;
+    parts.forEach(({ hb, bb, bo, ho }) => {
+      put(hb, 180 - u, 130 - u, 40 + 2 * u, 40 + 2 * u);
+      hb.style.background = mix(teach, '#d6457f', DARK);
+      hb.style.opacity = pr(t, 0.6, 1.8);
+      put(ho, 160, 110, 80, 80);
+      ho.style.border = '20px solid ' + mix(teach, '#f0a92e', OLIVE);
+      ho.style.opacity = pr(t, 9, 10.2);
+      bb.forEach((e, i) => {
+        if (i < 8) put(e, x + 50 * z * (i % 4), i < 4 ? y - v : y + 30 * z, 40 * z, 20 * z + v);
+        else put(e, i < 9 ? x - v : x + 170 * z, y - v, 20 * z + v, 50 * z + 2 * v);
+        e.style.background = mix(teach, '#3b6fc9', DARK);
+        e.style.opacity = t < 17.6 ? 0 : 1;
+        e.style.clipPath = `inset(0 ${(100 - 100 * pr(t, 17.6, 18.6)).toFixed(1)}% 0 0)`;
+      });
+      put(bo, x - 20 * z, y - 20 * z, 230 * z, 90 * z);
+      bo.style.border = `${20 * z}px solid ` + mix(teach, '#8fd3e8', OLIVE);
+      bo.style.opacity = pr(t, 18.8, 19.8);
+    });
+    white.style.opacity = 1 - pr(t, 52.6, 54);
+    lens.style.opacity = 1 - pr(t, 25, 26);
+    guides.forEach((g) => { g.style.opacity = win(t, 37.2, 45); });
+    labels.forEach((l) => {
+      const [a, b, cv, wd] = W[l.dataset.l], p = wide ? wd : cv;
+      l.style.opacity = p ? win(t, a, b) : 0;
+      if (p) { l.style.setProperty('--x', p[0] + 'px'); l.style.setProperty('--y', p[1] + 'px'); }
+    });
+    live.textContent = t < 8.5 ? '400 − 2 × 180 = 40px · 300 − 2 × 130 = 40px'
+      : t < 17 ? '40 + 2 × 20 = 80px'
+      : t < 26 ? '2 × 95 = 190px · 2 × 25 = 50px'
+      : t < 35.5 ? `zoom${c}190 × 8 = 1520px · 50 × 8 = 400px`
+      : t < 45 ? '4 × 320 + 3 × 80 = 1520px'
+      : t < 52 ? `outline${c}20 × 8 = 160px`
+      : t < 58 ? (fr ? '20\u00a0% × 68 + 80\u00a0% × 255 ≈ 218 = #da' : '20% × 68 + 80% × 255 ≈ 218 = #da')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
