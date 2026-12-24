@@ -1,0 +1,105 @@
+<figure class="anim t1130" data-duration="54" data-scene="t1130" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#e38f66">
+<style>
+.t1130 .scene [data-i]{position:absolute;box-sizing:border-box;left:0;top:0;width:70px;height:70px;border:35px solid #f7f3d7}
+.t1130 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1130 .scene [data-b="html"]{border-style:solid;border-color:#fff}
+.t1130 .scene [data-d]{position:absolute;box-sizing:border-box;left:60px;top:115px;width:70px;height:70px;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1130 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1130 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1130 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond saumon, une chaîne crème : un grand carré au centre, un losange de chaque côté, et un petit carré coupé à chaque bord{% else %}On a salmon background, a cream chain: a large square in the center, a diamond on each side, and a small square cut off at each edge{% endif %}"><div class="scene">
+<div data-i="0"></div><div data-i="5"></div><div data-i="1"></div><div data-i="2"></div><div data-i="3"></div><div data-i="4"></div>
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d></div><div data-d style="left:270px"></div>
+<span class="zlab" data-l="a1" style="--x:43px;--y:92px">70 × 70px</span>
+<span class="zlab" data-l="b2" style="--x:260px;--y:235px">{% if include.lang == "fr" %}body : 384px{% else %}body: 384px{% endif %}</span>
+<span class="zlab" data-l="s2" style="--x:128px;--y:113px">{% if include.lang == "fr" %}la sixième{% else %}the sixth{% endif %}</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:92px">{% if include.lang == "fr" %}html : 436px{% else %}html: 436px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:208px">{% if include.lang == "fr" %}body : 420px{% else %}body: 420px{% endif %}</span>
+<span class="zlab" data-l="y4" style="--x:200px;--y:62px">140 × 140px</span>
+<span class="zlab" data-l="x5" style="--x:95px;--y:222px">99px</span>
+<span class="zlab" data-l="z5" style="--x:305px;--y:222px">99px</span>
+<span class="zlab" data-l="c6" style="--x:95px;--y:82px">{% if include.lang == "fr" %}14,5px{% else %}14.5px{% endif %}</span>
+<span class="zlab" data-l="e6" style="--x:305px;--y:222px">{% if include.lang == "fr" %}place d'origine{% else %}original place{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>img</span><span><i style="--c:#a99bff"></i>img x</span><span><i style="--c:#ffd84d"></i>img y</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 2">&lt;img></span><span data-on="2 5 6">&lt;img x></span><span data-on="2 4">&lt;img y>&lt;img y></span><span data-on="2 5 6">&lt;img x></span><span data-on="2">&lt;img></span>&lt;stYle>&amp;{background:#e38f66;<span data-on="3">margin:107-18</span>;*{*{<span data-on="1" data-tone="2">border:38Q solid#f7f3d7</span>}<span data-on="4" data-tone="2">[y]{scale:1 2}</span><span data-on="5 6" data-tone="2">[x]{rotate:45deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une image vide"><h3>1. Une image vide</h3><p>Sans <code>src</code>, l'image n'a aucun contenu : 0 × 0. Il ne reste que sa bordure. Quatre côtés de 35px, dessinés ici en deux teintes, font un carré plein de 70px.</p></div>
+<div class="cap" data-t="8" data-step="Cinq sur la ligne"><h3>2. Cinq sur la ligne</h3><p>Les images se suivent comme les lettres d'un mot. Avec les marges par défaut, body fait 384px de large. Cinq carrés tiennent, le sixième passe à la ligne.</p></div>
+<div class="cap" data-t="17" data-step="Six sur la ligne"><h3>3. Six sur la ligne</h3><p>Les -18px élargissent html des deux côtés. body passe à 420px, soit pile six carrés. Les 107px descendent la ligne. Elle dépasse du canevas de 10px à chaque bout.</p></div>
+<div class="cap" data-t="27" data-step="Le grand carré"><h3>4. Le grand carré</h3><p><code>scale:1 2</code> garde la largeur et double la hauteur, autour du centre. Les deux images <code>y</code>, côte à côte, font un carré de 140px.</p></div>
+<div class="cap" data-t="34" data-step="Les losanges"><h3>5. Les losanges</h3><p>Un huitième de tour, autour du centre. D'une pointe à l'autre, chaque losange mesure 99px. Les voisins ne bougent pas.</p></div>
+<div class="cap" data-t="41" data-step="Les pointes cachées"><h3>6. Les pointes cachées</h3><p>En pointillés, la place d'origine des images <code>x</code>. Sur les côtés, chaque pointe entre de 14,5px dans le carré voisin. Tout est de la même couleur, donc cela ne se voit pas.</p></div>
+<div class="cap" data-t="49" data-step="Résultat" data-live="138 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 138 caractères</h3><p>Six carrés sur une ligne : deux étirés, deux tournés, deux coupés par le canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="An empty image"><h3>1. An empty image</h3><p>Without a <code>src</code>, the image has no content: 0 × 0. Only its border is left. Four sides of 35px, drawn here in two shades, make a solid 70px square.</p></div>
+<div class="cap" data-t="8" data-step="Five on the line"><h3>2. Five on the line</h3><p>The images follow each other like the letters of a word. With the default margins, body is 384px wide. Five squares fit, the sixth goes to the next line.</p></div>
+<div class="cap" data-t="17" data-step="Six on the line"><h3>3. Six on the line</h3><p>The -18px make html wider on both sides. body gets to 420px, exactly six squares. The 107px move the line down. It goes 10px past the canvas at each end.</p></div>
+<div class="cap" data-t="27" data-step="The large square"><h3>4. The large square</h3><p><code>scale:1 2</code> keeps the width and doubles the height, around the center. The two <code>y</code> images, side by side, make a 140px square.</p></div>
+<div class="cap" data-t="34" data-step="The diamonds"><h3>5. The diamonds</h3><p>An eighth of a turn, around the center. From one tip to the other, each diamond measures 99px. The neighbors do not move.</p></div>
+<div class="cap" data-t="41" data-step="The hidden tips"><h3>6. The hidden tips</h3><p>The dashed squares are the original place of the <code>x</code> images. On the sides, each tip goes 14.5px into the next square. Everything has the same color, so it does not show.</p></div>
+<div class="cap" data-t="49" data-step="Result" data-live="138 characters · 100% match"><h3>7. Result: 138 characters</h3><p>Six squares on one line: two stretched, two turned, two cut off by the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1130 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const I = $$('.scene [data-i]').sort((a, b) => a.dataset.i - b.dataset.i);
+  const B = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f7f3d7', GREEN = '#45c486', LILAC = '#a99bff', YELLOW = '#ffd84d';
+  const COL = [GREEN, LILAC, YELLOW, YELLOW, LILAC, GREEN];
+  /* top left corners of the six images, measured in Chrome without and with the margin of html */
+  const P0 = [[8, 8], [78, 8], [148, 8], [218, 8], [288, 8], [8, 78]];
+  const P1 = [[-10, 115], [60, 115], [130, 115], [200, 115], [270, 115], [340, 115]];
+  const BOX = { html: [[0, 0, 400, 300], [-18, 107, 436, 86]], body: [[8, 8, 384, 284], [-10, 115, 420, 70]] };
+  const W = { a1: [3.4, 8], b2: [13, 17], s2: [13, 17], h3: [21.6, 27], b3: [21.6, 27], y4: [30, 34], x5: [37, 41], z5: [37, 41], c6: [42.6, 49], e6: [42.6, 49] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 49.4, 50.6) : 0;
+    const m = pr(t, 18, 21), grow = pr(t, 0.6, 3), sy = 1 + pr(t, 27.8, 29.8), rot = 45 * pr(t, 34.8, 36.8);
+    const sides = 1 - pr(t, 7, 8); /* the four sides in two shades, step 1 only */
+    I.forEach((e, i) => {
+      const x = P0[i][0] + (P1[i][0] - P0[i][0]) * m, y = P0[i][1] + (P1[i][1] - P0[i][1]) * m;
+      const isY = i === 2 || i === 3, isX = i === 1 || i === 4;
+      const c = mix(teach, COL[i], INK);
+      e.style.transform = `translate(${x}px,${y}px)` + (isY ? ` scale(1,${sy})` : '') + (isX ? ` rotate(${rot}deg)` : '') + (i ? '' : ` scale(${grow})`);
+      e.style.borderColor = i || !sides ? c : `${c} ${mix(1 - 0.22 * sides, c, '#101528')}`;
+      e.style.opacity = i ? pr(t, 8.4 + i * 0.7, 9 + i * 0.7) : 1;
+    });
+    for (const k in B) {
+      const [a, b] = BOX[k], v = a.map((q, j) => q + (b[j] - q) * m), e = B[k];
+      e.style.transform = `translate(${v[0]}px,${v[1]}px)`; e.style.width = v[2] + 'px'; e.style.height = v[3] + 'px';
+      e.style.opacity = k === 'body' ? win(t, 8.6, 27) : win(t, 17.2, 27);
+    }
+    /* final colors: one box for the two y images, no seam between them */
+    I[2].style.width = t >= 50.6 ? '140px' : '70px'; if (t >= 50.6) I[3].style.opacity = 0;
+    dash.forEach((d) => { d.style.opacity = win(t, 41.4, 49); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? n('38Q = 35.9px → 35px · 2 × 35 = 70px')
+      : t < 17 ? '400 − 2 × 8 = 384px · 384 < 6 × 70'
+      : t < 27 ? '400 + 2 × 18 − 2 × 8 = 420px = 6 × 70'
+      : t < 34 ? '2 × 70 = 140px'
+      : t < 41 ? '70 × √2 ≈ 99px'
+      : t < 49 ? n('(99 − 70) ÷ 2 = 14.5px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
