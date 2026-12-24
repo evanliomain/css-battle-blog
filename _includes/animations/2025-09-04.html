@@ -1,0 +1,111 @@
+<figure class="anim t0904" data-duration="62" data-scene="t0904" data-wide="-50 -85 500 420" data-off-label="-46 -81" style="--bg:#ffffff">
+<style>
+.t0904 .scene .t0904-turn{position:absolute;left:40px;top:60px;width:100px;height:100px}
+.t0904 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;width:100px;height:100px}
+.t0904 .scene [data-m]{position:absolute;border:0 dashed #5b6484}
+.t0904 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0904 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0904 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-vert, quatre carrés blancs penchés à 45 degrés&nbsp;: deux l'un sous l'autre à gauche, deux côte à côte à droite, et ceux d'une même paire se chevauchent{% else %}On a teal background, four white squares tilted by 45 degrees: two on top of each other on the left, two side by side on the right, and the squares of each pair overlap{% endif %}"><div class="scene">
+<div data-m="v" style="left:90px;top:0;height:60px"></div><div data-m="v" style="left:90px;top:160px;height:140px"></div><div data-m="h" style="left:0;top:110px;width:40px"></div><div data-m="h" style="left:140px;top:110px;width:260px"></div>
+<div class="t0904-turn"><div data-b="teal"></div><div data-b="s3"></div><div data-b="s2"></div><div data-b="s1"></div><div data-b="over"></div><div data-b="html"></div></div>
+<span class="zlab" data-l="h1" style="--x:90px;--y:110px">html</span>
+<span class="zlab" data-l="mt" style="--x:90px;--y:30px">60px</span>
+<span class="zlab" data-l="mr" style="--x:270px;--y:110px">260px</span>
+<span class="zlab" data-l="mb" style="--x:90px;--y:230px">140px</span>
+<span class="zlab" data-l="ml" style="--x:20px;--y:110px">40px</span>
+<span class="zlab" data-l="a1" style="--x:148px;--y:190px">→ 56px<br>↓ 56px</span>
+<span class="zlab" data-l="a2" style="--x:197px;--y:62px">→ 120px<br>↑ 64px</span>
+<span class="zlab" data-l="a3" style="--x:286px;--y:17px">→ 184px<br>↑ 128px</span>
+<span class="zlab" data-l="r0" style="--x:90px;--y:100px">45°</span>
+<span class="zlab" data-l="r1" style="--x:90px;--y:210px">{% if include.lang == "fr" %}↓ 79,2px{% else %}↓ 79.2px{% endif %}</span>
+<span class="zlab" data-l="r2" style="--x:212px;--y:150px">{% if include.lang == "fr" %}→ 130,1px<br>↓ 39,6px{% else %}→ 130.1px<br>↓ 39.6px{% endif %}</span>
+<span class="zlab" data-l="r3" style="--x:322px;--y:150px">{% if include.lang == "fr" %}→ 220,6px<br>↓ 39,6px{% else %}→ 220.6px<br>↓ 39.6px{% endif %}</span>
+<span class="zlab" data-l="t4" style="--x:240px;--y:35px">{% if include.lang == "fr" %}+864px de chaque côté{% else %}+864px on each side{% endif %}</span>
+<span class="zlab" data-l="p5" style="--x:90px;--y:98px">{% if include.lang == "fr" %}la page{% else %}the page{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:90px;--y:222px">{% if include.lang == "fr" %}ombre coupée{% else %}cut shadow{% endif %}</span>
+<span class="zlab" data-l="o1" style="--x:90px;--y:215px">1</span>
+<span class="zlab" data-l="o2" style="--x:210px;--y:150px">2</span>
+<span class="zlab" data-l="o3" style="--x:325px;--y:150px">3</span>
+<span class="zlab" data-l="o4" style="--x:240px;--y:35px">4</span>
+<span class="zlab" data-l="x4" style="--x:240px;--y:35px">{% if include.lang == "fr" %}en premier{% else %}first in the list{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:transparent"></i>html</span><span><i style="--c:#ffb84d"></i>7ch 7ch</span><span><i style="--c:#ff7a66"></i>15ch -4em</span><span><i style="--c:#a99bff"></i>23ch -8em</span><span><i style="--c:#51a495"></i>0 0 0 9in</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="1">margin:15%65%35%40</span>;<span data-on="3">rotate:45deg</span>;<span data-on="2">color:fff</span>;box-shadow:<span data-on="2 5 6">7ch 7ch</span>,<span data-on="2 6">15ch -4em</span>,<span data-on="2 6">23ch -8em</span>,<span data-on="4 6" data-tone="2">0 0 0 9in#51A495</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>Tout se passe sur html. Ses marges lui laissent un carré de 100 × 100px. Il n'a pas de fond&nbsp;: on voit la page, qui est blanche.</p></div>
+<div class="cap" data-t="9" data-step="Trois ombres blanches"><h3>2. Trois ombres blanches</h3><p>Chaque ombre est une copie du carré, décalée. Sans couleur écrite, elle prend celle du texte, <code>color:fff</code>. Ici, html est encore droit.</p></div>
+<div class="cap" data-t="19" data-step="Tout tourne ensemble"><h3>3. Tout tourne ensemble</h3><p>html tourne de 45° autour de son centre, et ses ombres tournent avec lui. Celle qui était en bas à droite est maintenant juste en dessous. Les deux autres sont à la même hauteur.</p></div>
+<div class="cap" data-t="30" data-step="Le fond est une ombre"><h3>4. Le fond est une ombre</h3><p>La dernière ombre ne bouge pas&nbsp;: elle grandit de <code>9in</code>, soit 864px, de chaque côté. Elle dépasse largement du canevas.</p></div>
+<div class="cap" data-t="39" data-step="Le premier carré est un trou"><h3>5. Le premier carré est un trou</h3><p>Une ombre n'est jamais peinte sous sa propre boîte. À la place de html, on voit donc encore la page blanche. L'ombre du bas est coupée au même endroit.</p></div>
+<div class="cap" data-t="48" data-step="L'ordre de la liste"><h3>6. L'ordre de la liste</h3><p>La première ombre de la liste est au-dessus, la dernière tout en dessous. Avec l'ombre bleu-vert en premier, les trois autres seraient cachées.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="106 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 106 caractères</h3><p>Un trou, trois ombres blanches et une ombre géante, le tout sur une seule boîte.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>Everything happens on html. Its margins leave it a square of 100 × 100px. It has no background: the page shows through, and it is white.</p></div>
+<div class="cap" data-t="9" data-step="Three white shadows"><h3>2. Three white shadows</h3><p>Each shadow is a copy of the square, moved away. With no color of its own, it takes the one of the text, <code>color:fff</code>. Here, html is still upright.</p></div>
+<div class="cap" data-t="19" data-step="Everything turns together"><h3>3. Everything turns together</h3><p>html turns by 45° around its center, and its shadows turn with it. The one at the bottom right is now straight below. The two others are at the same height.</p></div>
+<div class="cap" data-t="30" data-step="The background is a shadow"><h3>4. The background is a shadow</h3><p>The last shadow does not move: it grows by <code>9in</code>, or 864px, on each side. It goes far beyond the canvas.</p></div>
+<div class="cap" data-t="39" data-step="The first square is a hole"><h3>5. The first square is a hole</h3><p>A shadow is never painted under its own box. So where html is, the white page still shows. The shadow below is cut at the same place.</p></div>
+<div class="cap" data-t="48" data-step="The order of the list"><h3>6. The order of the list</h3><p>The first shadow of the list is on top, the last one at the very bottom. With the teal shadow first, the three others would be hidden.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="106 characters · 100% match"><h3>7. Result: 106 characters</h3><p>One hole, three white shadows and one giant shadow, all on a single box.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0904 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), turn = fig.querySelector('.t0904-turn');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const TEAL = '#51a495';
+  /* offsets of the three white shadows, in px, before the rotation: computed values read in Chrome */
+  const S = [['s1', 56, 56, '#ffb84d', 9.8], ['s2', 120, -64, '#ff7a66', 12], ['s3', 184, -128, '#a99bff', 14.2]];
+  const W = { h1: [1, 9], mt: [2, 9], mr: [2.6, 9], mb: [3.2, 9], ml: [3.8, 9], a1: [11.4, 19], a2: [13.6, 19], a3: [15.8, 19], r0: [19.4, 30], r1: [24.4, 30], r2: [25, 30], r3: [25.6, 30], t4: [34, 39], p5: [40, 48], c5: [41.4, 48], o1: [48.6, 52], o2: [49, 52], o3: [49.4, 52], o4: [49.8, 52], x4: [53, 55.6] };
+  return (t) => {
+    const end = pr(t, 58.4, 59.6), teach = fig.dataset.teach === '1' ? 1 - end : 0, done = t >= 59.6;
+    turn.style.transform = `rotate(${45 * pr(t, 20.4, 23.8)}deg)`;
+    for (const [id, x, y, col, a] of S) {
+      const p = pr(t, a, a + 1.6), e = E[id];
+      e.style.transform = `translate(${x * p}px,${y * p}px)`;
+      e.style.opacity = t < a ? 0 : 1;
+      e.style.background = mix(teach, col, '#ffffff');
+      e.style.border = done ? '0' : `calc(1.5px * var(--k, 1)) solid rgb(27 32 54 / ${(0.75 * (1 - end)).toFixed(3)})`;
+      /* a shadow is not painted under its box: cut the part that html covers */
+      const cx = Math.max(0, 100 - Math.abs(x * p)), cy = Math.max(0, 100 - Math.abs(y * p));
+      e.style.clipPath = done || !cx || !cy ? 'none'
+        : y > 0 ? `polygon(${cx}px 0,100px 0,100px 100px,0 100px,0 ${cy}px,${cx}px ${cy}px)`
+        : `polygon(0 0,100px 0,100px 100px,${cx}px 100px,${cx}px ${100 - cy}px,0 ${100 - cy}px)`;
+    }
+    E.teal.style.boxShadow = t < 30.8 ? 'none' : `0 0 0 ${864 * pr(t, 30.8, 35)}px ${TEAL}`;
+    const over = Math.min(pr(t, 52, 53), 1 - pr(t, 55.4, 56.4));
+    E.over.style.boxShadow = over > 0 ? `0 0 0 864px ${TEAL}` : 'none';
+    E.over.style.opacity = over;
+    E.html.style.outline = done ? '0' : `calc(2px * var(--k, 1)) dashed rgb(27 32 54 / ${(1 - end).toFixed(3)})`;
+    E.html.style.opacity = pr(t, 0.2, 1);
+    lines.forEach((l) => { l.style.opacity = win(t, 1.8, 9); l.style[l.dataset.m === 'v' ? 'borderLeftWidth' : 'borderTopWidth'] = 'calc(1.5px * var(--k, 1))'; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 40 − 260 = 100px · 300 − 60 − 140 = 100px'
+      : t < 19 ? '7ch = 56px · 15ch = 120px · 23ch = 184px · 4em = 64px'
+      : t < 30 ? n('56 × √2 = 79.2px')
+      : t < 39 ? '9in = 9 × 96 = 864px'
+      : t < 48 ? '100 × 100px'
+      : t < 58 ? '1 → 2 → 3 → 4'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>

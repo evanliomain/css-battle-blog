@@ -111,3 +111,12 @@ deleted:
 pinpal:
   name: "PINPAL"
   avatar: /assets/avatars/pinpal.webp
+velmurugan:
+  name: "Velmurugan Sivaprakasam"
+  avatar: /assets/avatars/velmurugan.webp
+cbolson:
+  name: "cbolson"
+  avatar: /assets/avatars/cbolson.webp
+mabster:
+  name: "Matt Hamilton"
+  avatar: /assets/avatars/mabster.webp
