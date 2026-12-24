@@ -1,0 +1,125 @@
+<figure class="anim t0126" data-duration="50" data-scene="t0126" data-wide="-80 -36 520 388" data-off-label="-74 318" style="--bg:#e3ddd2">
+<style>
+.t0126 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0126 .scene .t0126-t{border:calc(1.5px * var(--k, 1)) dashed #1b2036;z-index:20;opacity:0}
+.t0126 .scene .t0126-m{background:#1b2036;z-index:21;opacity:0;height:calc(2px * var(--k, 1))}
+.t0126 .scene .t0126-m::after{content:"";position:absolute;right:0;top:50%;width:calc(7px * var(--k, 1));height:calc(7px * var(--k, 1));border:solid #1b2036;border-width:calc(2px * var(--k, 1)) calc(2px * var(--k, 1)) 0 0;transform:translateY(-50%) rotate(45deg);box-sizing:border-box}
+.t0126 .scene .t0126-m.t0126-b::after{right:auto;left:0;transform:translateY(-50%) rotate(-135deg)}
+.t0126 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0126 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0126 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond beige, un trident bleu : trois dents posées sur une base, celle du milieu deux fois plus large, et une petite barre bleue de chaque côté, en haut{% else %}On a beige background, a blue trident: three prongs on a base, the middle one twice as wide, and a small blue bar on each side, at the top{% endif %}"><div class="scene">
+<div data-p="w" style="left:0;top:0;width:400px;height:300px;background:#fff"></div>
+<div data-p="g" style="left:0;top:0;width:400px;height:300px;border:solid #9cc9be;border-width:50px 120px"></div>
+<div data-p="h" style="left:120px;top:50px;width:160px;height:200px"></div>
+<div data-p="b" style="top:50px;height:170px"></div>
+<div data-p="i1"></div>
+<div data-p="i2"></div>
+<div class="t0126-t" data-p="c" style="left:150px;top:50px;width:100px;height:170px"></div>
+<div class="t0126-t" data-p="l" style="left:160px;top:80px;width:220px;height:0;border-width:calc(1.5px * var(--k, 1)) 0 0"></div>
+<div class="t0126-m" data-p="m1" style="left:200px;top:98px;width:100px"></div>
+<div class="t0126-m t0126-b" data-p="m2" style="left:-60px;top:140px;width:420px"></div>
+<div class="t0126-m" data-p="m3" style="left:-60px;top:98px;width:100px"></div>
+<span class="zlab" data-l="a1" style="--x:60px;--y:150px">120</span>
+<span class="zlab" data-l="a2" style="--x:340px;--y:150px">120</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:25px">50</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:275px">50</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:130px">100 × 170</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:235px">30</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:120px">40</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:120px">60 × 170</span>
+<span class="zlab" data-l="b3" style="--x:160px;--y:170px">20</span>
+<span class="zlab" data-l="b4" style="--x:240px;--y:170px">20</span>
+<span class="zlab" data-l="c1" style="--x:330px;--y:34px">60 × 30</span>
+<span class="zlab" data-l="c2" style="--x:330px;--y:94px">{% if include.lang == "fr" %}ligne de base{% else %}baseline{% endif %}</span>
+<span class="zlab" data-l="d0" style="--x:200px;--y:78px">x = 200</span>
+<span class="zlab" data-l="d1" style="--x:256px;--y:119px">+100</span>
+<span class="zlab" data-l="d2" style="--x:150px;--y:158px">-420</span>
+<span class="zlab" data-l="d3" style="--x:-14px;--y:119px">+100</span>
+<span class="zlab" data-l="e1" style="--x:75px;--y:150px">#e3ddd2</span>
+<span class="zlab" data-l="e2" style="--x:200px;--y:130px">{% if include.lang == "fr" %}fond de body{% else %}body's own tint{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f08a24"></i>html</span><span><i style="--c:#d92f7a"></i>body</span><span><i style="--c:#1f9d6b"></i>image 1</span><span><i style="--c:#8a4fd0"></i>image 2</span><span><i style="--c:#9cc9be"></i>{% if include.lang == "fr" %}marges de html{% else %}margins of html{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 4">&lt;img&gt;&lt;img&gt;</span>&lt;style&gt;*{<span data-on="1">margin:50 120</span>;<span data-on="5" data-tone="2">background:#A975</span>;<span data-on="1 2 3 6">border:solid 32q#5370D9;border-top:0</span>;*{<span data-on="2">margin:0 20</span>;*{<span data-on="4">margin:0-420 0 100</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un U sur html"><h3>1. html porte un U</h3><p>Ses marges laissent 160 × 200px. Trois bordures de 30px, aucune en haut&nbsp;: c'est un U. Il reste 100 × 170px au milieu.</p></div>
+<div class="cap" data-t="8" data-step="body se referme"><h3>2. Le U de body se referme</h3><p>Même bordure, dans les 100px de html. Sans marge, il resterait un vide de 40px. Les deux marges de 20px le prennent&nbsp;: les côtés se touchent.</p></div>
+<div class="cap" data-t="16" data-step="Une image vide"><h3>3. Une image vide</h3><p>Elle n'a pas de fichier&nbsp;: son contenu fait 0 × 0. Le U n'a plus de vide du tout, c'est une barre de 60 × 30px, posée sur la ligne de base.</p></div>
+<div class="cap" data-t="22.5" data-step="Une marge, deux places"><h3>4. Une marge, deux places</h3><p>body fait 0px de large à l'intérieur&nbsp;: la ligne part de x = 200. +100, et la première image se pose à droite. -420 ramène la ligne à x = -60. +100, et la seconde se pose à gauche.</p></div>
+<div class="cap" data-t="33" data-step="Un fond transparent"><h3>5. Un fond transparent</h3><p>Le fond de html passe sur tout le canevas&nbsp;: un brun à un tiers sur le blanc de la page. body et les images ont aussi le leur, plus foncé par-dessus. Leurs bordures opaques le cachent.</p></div>
+<div class="cap" data-t="41.5" data-step="Les couleurs"><h3>6. Les vraies couleurs</h3><p>Une seule bordure bleue pour les quatre boîtes. Le U de html et la colonne de body font un trident.</p></div>
+<div class="cap" data-t="46" data-step="Résultat" data-live="121 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 121 caractères</h3><p>Quatre fois le même U&nbsp;: un ouvert, trois refermés.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A U on html"><h3>1. html wears a U</h3><p>Its margins leave 160 × 200px. Three borders of 30px, none at the top: this is a U. 100 × 170px are left in the middle.</p></div>
+<div class="cap" data-t="8" data-step="body shuts"><h3>2. The U of body shuts</h3><p>Same border, inside the 100px of html. With no margin, a gap of 40px would be left. The two 20px margins take it: the sides touch.</p></div>
+<div class="cap" data-t="16" data-step="An empty image"><h3>3. An empty image</h3><p>It has no file: its content is 0 × 0. The U has no gap at all, it is a bar of 60 × 30px, resting on the baseline.</p></div>
+<div class="cap" data-t="22.5" data-step="One margin, two places"><h3>4. One margin, two places</h3><p>body is 0px wide inside: the line starts at x = 200. +100, and the first image lands on the right. -420 takes the line back to x = -60. +100, and the second one lands on the left.</p></div>
+<div class="cap" data-t="33" data-step="A see-through tint"><h3>5. A see-through tint</h3><p>The background of html goes to the whole canvas: a brown at one third over the white page. body and the images have their own, darker on top of it. Their opaque borders hide it.</p></div>
+<div class="cap" data-t="41.5" data-step="The colors"><h3>6. The real colors</h3><p>One blue border for all four boxes. The U of html and the column of body make a trident.</p></div>
+<div class="cap" data-t="46" data-step="Result" data-live="121 characters · 100% match"><h3>7. Result: 121 characters</h3><p>Four times the same U: one open, three shut.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0126 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [1, 7.8], a2: [1, 7.8], a3: [1, 7.8], a4: [1, 7.8], a5: [4.4, 7.8], a6: [4.4, 7.8],
+    c: [8.2, 15.8], b1: [9.4, 11.6], b2: [13.6, 15.8], b3: [13.6, 15.8], b4: [13.6, 15.8],
+    l: [16.3, 22.3], c1: [19.6, 22.3], c2: [16.6, 22.3],
+    d0: [22.8, 32.8], m1: [23.6, 32.8], d1: [23.6, 32.8], m2: [26.4, 32.8], d2: [26.4, 32.8], m3: [28.8, 32.8], d3: [28.8, 32.8],
+    e1: [35.2, 41.3], e2: [37.6, 40.6] };
+  const labels = $$('.scene [data-l]');
+  const cut = (w, h, b) => (w - 2 * b < 0.02 ? 'none' : `polygon(-1px -1px,${b}px -1px,${b}px ${h - b}px,${w - b}px ${h - b}px,${w - b}px -1px,${w + 1}px -1px,${w + 1}px ${h + 1}px,-1px ${h + 1}px)`);
+  const img = (e, x, b) => {
+    const S = e.style;
+    S.left = x + 30 - b + 'px'; S.top = 80 - b + 'px'; S.width = 2 * b + 'px'; S.height = b + 'px';
+  };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 41.8, 43.6));
+    const peel = Math.min(pr(t, 36.6, 37.6), 1 - pr(t, 40.4, 41.3));
+    const see = (c) => mix(1 - 0.8 * peel, c, '#d0c6b4');
+    P.w.style.opacity = 1 - pr(t, 33.4, 35);
+    P.g.style.opacity = win(t, 0.5, 7.9);
+    const hb = 30 * pr(t, 2.4, 4.2);
+    P.h.style.clipPath = cut(160, 200, hb);
+    P.h.style.background = mix(k, '#f08a24', '#5370d9');
+    const m = 20 * pr(t, 11.4, 13.4);
+    P.b.style.left = 150 + m + 'px'; P.b.style.width = 100 - 2 * m + 'px';
+    P.b.style.opacity = pr(t, 8.4, 9.2);
+    P.b.style.clipPath = cut(100 - 2 * m, 170, 30);
+    P.b.style.background = see(mix(k, '#d92f7a', '#5370d9'));
+    img(P.i1, 300, 30 * pr(t, 17.4, 19.4));
+    P.i1.style.background = see(mix(k, '#1f9d6b', '#5370d9'));
+    img(P.i2, 40, 30);
+    P.i2.style.opacity = pr(t, 30, 31);
+    P.i2.style.background = see(mix(k, '#8a4fd0', '#5370d9'));
+    P.b.style.height = k <= 0 && peel <= 0 && m > 19.99 ? '175px' : '170px';
+    for (const n of ['c', 'l', 'm1', 'm2', 'm3']) P[n].style.opacity = win(t, ...W[n]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 - 2 × 120 = 160 · 300 - 2 × 50 = 200'
+      : t < 16 ? (m > 19.99 ? '100 - 2 × 20 - 2 × 30 = 0' : m < 0.01 ? '100 - 2 × 30 = 40' : `100 - 2 × ${Math.round(m)} - 2 × 30 = ${40 - 2 * Math.round(m)}`)
+      : t < 22.5 ? '30 + 0 + 30 = 60 · 0 + 30 = 30'
+      : t < 33 ? (t < 26.4 ? '200 + 100 = 300' : t < 28.8 ? '300 + 60 - 420 = -60' : '-60 + 100 = 40')
+      : t < 41.5 ? (fr ? '#A975 à 1/3 sur blanc → #e3ddd2' : '#A975 at 1/3 over white → #e3ddd2')
+      : t < 46 ? (fr ? 'cible : dents de 30, 60 et 30px' : 'target: prongs of 30, 60 and 30px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
