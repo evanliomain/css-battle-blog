@@ -1,0 +1,106 @@
+<figure class="anim t1015" data-duration="66" data-scene="t1015" data-wide="-60 -60 520 420" data-off-label="-56 -56" style="--bg:#8e2c88">
+<style>
+.t1015 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #eec8ea}
+.t1015 .scene [data-w]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1015 .scene [data-o]{position:absolute;left:0;top:0;border-radius:50%;background:#000}
+.t1015 .scene [data-g]{position:absolute;box-sizing:border-box;left:90px;top:-60px;width:15px;height:420px;border:calc(2px * var(--k, 1)) dashed #101528;background:rgb(143 180 255 / .75);opacity:0}
+.t1015 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1015 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1015 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose lavande, une barre verticale violette à gauche et un grand E violet retourné à droite{% else %}On a lavender pink background, a purple vertical bar on the left and a large backwards purple E on the right{% endif %}"><div class="scene">
+<div data-w></div><div data-b="html"></div><div data-b="body"></div><div data-b="a"></div><div data-o></div><div data-g></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:130px">html</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:160px">400 × 300px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:55px">body</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:150px">250 × 150px</span>
+<span class="zlab" data-l="t4" style="--x:200px;--y:97px">45px</span>
+<span class="zlab" data-l="m4" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="u4" style="--x:200px;--y:203px">45px</span>
+<span class="zlab" data-l="a5" style="--x:106px;--y:12px">a</span>
+<span class="zlab" data-l="l5" style="--x:44px;--y:170px">15px</span>
+<span class="zlab" data-l="r5" style="--x:168px;--y:170px">15px</span>
+<span class="zlab" data-l="w5" style="--x:200px;--y:225px">62 × 177px</span>
+<span class="zlab" data-l="l6" style="--x:44px;--y:150px">a</span>
+<span class="zlab" data-l="g7" style="--x:210px;--y:150px">{% if include.lang == "fr" %}sans le point{% else %}without the period{% endif %}</span>
+<span class="zlab" data-l="l7" style="--x:44px;--y:150px">a</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#8fb4ff"></i>a</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;a&gt;</span><span data-on="5 7" data-tone="2">.</span>&lt;style&gt;*{<span data-on="1">border:solid 5vh#EEC8EA</span>;<span data-on="2">+*{background:#8E2C88</span>;<span data-on="3">margin:60</span>;<span data-on="4">border-width:45 0</span>}<span data-on="6">font:9em/0'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure pour toutes les balises"><h3>1. Une bordure pour toutes les balises</h3><p><code>*</code> vise toutes les balises. La bordure fait 5&nbsp;% de la hauteur du canevas&nbsp;: 15px. html remplit le canevas, sa bordure fait donc un cadre.</p></div>
+<div class="cap" data-t="8.5" data-step="+* trouve body"><h3>2. +* trouve body</h3><p><code>+*</code> vise une balise qui en suit une autre. body vient juste après head. Son fond violet va à tout le canevas, car html n'en a pas.</p></div>
+<div class="cap" data-t="18" data-step="Une marge autour de body"><h3>3. Une marge autour de body</h3><p>60px de chaque côté, à l'intérieur du cadre de html&nbsp;: body fait 250&nbsp;×&nbsp;150px. Il a encore la bordure de 15px.</p></div>
+<div class="cap" data-t="26" data-step="Plus épais, et sans côtés"><h3>4. Plus épais, et sans côtés</h3><p><code>45 0</code> donne 45px aux bordures du haut et du bas, et retire les deux côtés. Entre les deux barres, il reste 60px de violet.</p></div>
+<div class="cap" data-t="34" data-step="Une balise a avec un point"><h3>5. Une balise a avec un point</h3><p>a garde la première bordure, 15px sur quatre côtés, autour du point. Ici, je lui donne une police de 128px&nbsp;: sa boîte fait 62 × 177px.</p></div>
+<div class="cap" data-t="43" data-step="Trois fois 9em"><h3>6. Trois fois 9em</h3><p>Chaque niveau multiplie la taille de police par 9, et Chrome s'arrête à 10&nbsp;000px. La boîte de a devient énorme. Seule sa bordure gauche traverse encore le canevas.</p></div>
+<div class="cap" data-t="53" data-step="À quoi sert le point"><h3>7. À quoi sert le point</h3><p>Le point fait 2&nbsp;500px de large dans mon Chrome. Il repousse la bordure droite très loin. Sans lui, les deux bordures se touchent, et le trait fait 30px de large.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="98 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 98 caractères</h3><p>html fait le cadre, body fait les deux fentes, et a fait le trait vertical.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One border for every tag"><h3>1. One border for every tag</h3><p><code>*</code> matches every tag. The border is 5% of the canvas height: 15px. html fills the canvas, so its border makes a frame.</p></div>
+<div class="cap" data-t="8.5" data-step="+* finds body"><h3>2. +* finds body</h3><p><code>+*</code> matches a tag that comes right after another one. body comes right after head. Its purple background goes to the whole canvas, because html has none.</p></div>
+<div class="cap" data-t="18" data-step="A margin around body"><h3>3. A margin around body</h3><p>60px on each side, inside the frame of html: body is 250 × 150px. It still has the border of 15px.</p></div>
+<div class="cap" data-t="26" data-step="Thicker, and no sides"><h3>4. Thicker, and no sides</h3><p><code>45 0</code> makes the top and bottom borders 45px thick, and removes the two sides. Between the two bars, 60px of purple are left.</p></div>
+<div class="cap" data-t="34" data-step="An a tag with a period"><h3>5. An a tag with a period</h3><p>a has the first border, 15px on four sides, around the period. Here, I give it a font size of 128px: its box is 62 × 177px.</p></div>
+<div class="cap" data-t="43" data-step="9em, three times"><h3>6. 9em, three times</h3><p>Each level multiplies the font size by 9, and Chrome stops at 10,000px. The box of a gets huge. Only its left border still crosses the canvas.</p></div>
+<div class="cap" data-t="53" data-step="What the period does"><h3>7. What the period does</h3><p>The period is 2,500px wide in my Chrome. It pushes the right border far away. Without it, the two borders touch, and the line is 30px wide.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="98 characters · 100% match"><h3>8. Result: 98 characters</h3><p>html makes the frame, body makes the two slits, and a makes the vertical line.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1015 = (fig) => {
+  const q = (s) => fig.querySelector('.scene ' + s), live = fig.querySelector('.live');
+  const html = q('[data-b=html]'), body = q('[data-b=body]'), a = q('[data-b=a]'), white = q('[data-w]'), dot = q('[data-o]'), ghost = q('[data-g]');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', n = (s) => s.replace(/,/g, fr ? '\u00a0' : ',');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#eec8ea', GREEN = '#45c486', RED = '#ff7a66', BLUE = '#8fb4ff';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [2, 8.5], s1: [2, 8.5], b2: [12.4, 18], b3: [21, 26], s3: [21, 26], t4: [28.8, 34], m4: [28.8, 34], u4: [28.8, 34], a5: [36, 43], l5: [36.6, 43], r5: [36.6, 43], w5: [37.2, 43], l6: [49.6, 53], g7: [55, 61], l7: [55, 61] };
+  put(html, 0, 0, 400, 300); html.style.borderWidth = '15px';
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    html.style.borderColor = mix(teach, GREEN, INK); body.style.borderColor = mix(teach, RED, INK); a.style.borderColor = mix(teach, BLUE, INK);
+    html.style.opacity = pr(t, 0.4, 1.4);
+    white.style.opacity = 1 - pr(t, 11, 12.2);
+    /* body, measured in Chrome: 354 × 254px at 23, 23 without the margin, then 250 × 150px at 75, 75 */
+    const m = 23 + 52 * pr(t, 18.8, 20.8), w = pr(t, 26.8, 28.6);
+    put(body, m, m, 400 - m, 300 - m);
+    body.style.borderWidth = `${15 + 30 * w}px ${15 * (1 - w)}px`;
+    body.style.opacity = pr(t, 9.3, 10.3);
+    /* a: 15px of border around a line of text, 0.25em wide and 1.15em high, centered on y = 120 */
+    /* a covers the left end of the bars: cut it under a, so that the two edges do not add up */
+    body.style.clipPath = t >= 49.4 ? 'inset(0 0 0 6px)' : 'none';
+    const F = 128 * Math.pow(10000 / 128, pr(t, 44, 49.4));
+    put(a, 75, Math.max(-400, 105 - 0.575 * F), Math.min(900, 105 + 0.25 * F), Math.min(700, 135 + 0.575 * F));
+    a.style.borderWidth = '15px';
+    a.style.opacity = pr(t, 34.6, 35.6);
+    put(dot, 90 + 0.1074 * F, 120 + 0.2259 * F, 90 + 0.2135 * F, 120 + 0.3367 * F);
+    dot.style.opacity = F > 3000 ? 0 : pr(t, 34.6, 35.6);
+    ghost.style.opacity = win(t, 54, 61);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8.5 ? '5vh = ' + (fr ? '5\u00a0%' : '5%') + ' × 300 = 15px'
+      : t < 18 ? 'head + body'
+      : t < 26 ? '400 − 2 × 15 − 2 × 60 = 250px'
+      : t < 34 ? '45 + 60 + 45 = 150px'
+      : t < 43 ? '15 + 32 + 15 = 62px'
+      : t < 53 ? n('144px → 1,296px → 10,000px')
+      : t < 61 ? n('90 + 2,500 = 2,590px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
