@@ -1,0 +1,111 @@
+<figure class="anim t0723" data-duration="68" data-scene="t0723" data-wide="-45 -25 490 535" data-off-label="-41 480" style="--bg:#f1eba7">
+<style>
+.t0723 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:30px solid #c05f6a;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));opacity:0}
+.t0723 .scene [data-white]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t0723 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0723 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0723 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vieux rose, douze barres jaune pâle en quatre rangées de trois ; celles de gauche et de droite raccourcissent vers le bas{% else %}On a dusty pink background, twelve pale yellow bars in four rows of three; the left and right ones get shorter towards the bottom{% endif %}"><div class="scene">
+<div data-white></div>
+<div data-b="html"></div><div data-b="body"></div><div data-b="dl1"></div><div data-b="dl2"></div><div data-b="p"></div>
+<span class="zlab" data-l="h2" style="--x:200px;--y:22px">html</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:150px">270 × 210px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:90px">body</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:60px">270px</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:150px">dl 1</span>
+<span class="zlab" data-l="v4" style="--x:200px;--y:120px">230px</span>
+<span class="zlab" data-l="e4" style="--x:200px;--y:210px">dl 2</span>
+<span class="zlab" data-l="u4" style="--x:200px;--y:180px">190px</span>
+<span class="zlab" data-l="x4" style="--x:200px;--y:240px">150px</span>
+<span class="zlab" data-l="y5" style="--x:200px;--y:330px">y = 345</span>
+<span class="zlab" data-l="y6" style="--x:200px;--y:390px">y = 405</span>
+<span class="zlab" data-l="y7" style="--x:200px;--y:450px">y = 465</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:30px">p</span>
+<span class="zlab" data-l="q6" style="--x:200px;--y:270px">130 × 270px</span>
+<span class="zlab" data-l="c7" style="--x:200px;--y:60px">70px</span>
+<span class="zlab" data-l="r1" style="--x:366px;--y:60px">70px</span>
+<span class="zlab" data-l="r2" style="--x:366px;--y:120px">50px</span>
+<span class="zlab" data-l="r3" style="--x:366px;--y:180px">30px</span>
+<span class="zlab" data-l="r4" style="--x:366px;--y:240px">10px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3fa679"></i>html</span><span><i style="--c:#e8644e"></i>body</span><span><i style="--c:#3f86d8"></i>dl 1</span><span><i style="--c:#d98a1c"></i>dl 2</span><span><i style="--c:#8f70e6"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;dl>&lt;dl></span><span data-on="6">&lt;p></span>&lt;style>*{<span data-on="2 3 7">border:32q solid#C05F6A</span>;<span data-on="2 5" data-tone="2">height:210</span>}&amp;{<span data-on="2">border-width:45 65</span>;<span data-on="1">background:#DC26</span>;*{<span data-on="3 4">margin:30-10</span>}p{<span data-on="6 7">margin:-210 10</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un canevas pâle"><h3>1. Un canevas pâle</h3><p><code>#DC26</code> est un jaune à 40&nbsp;%. Sur le blanc de la page, il donne un jaune pâle. Les douze barres sont toutes des morceaux de ce fond.</p></div>
+<div class="cap" data-t="7" data-step="Un cadre"><h3>2. Un cadre</h3><p>html a une bordure de 45px en haut et en bas, et de 65px sur les côtés. Il reste une fenêtre jaune pâle de 270 × 210px.</p></div>
+<div class="cap" data-t="16" data-step="body glisse vers le bas"><h3>3. body glisse vers le bas</h3><p>body a une bordure de 30px et un intérieur transparent. Sa marge le descend de 30px, il dépasse donc de html. Au-dessus, 30px du fond restent visibles&nbsp;: la première rangée.</p></div>
+<div class="cap" data-t="26" data-step="Encore deux fois"><h3>4. Encore deux fois</h3><p>Chaque dl fait pareil dans son parent. Chacun commence 60px plus bas et perd 20px de chaque côté. Il reste quatre bandes, de plus en plus courtes.</p></div>
+<div class="cap" data-t="37" data-step="Les bas sortent du canevas"><h3>5. Les bas sortent du canevas</h3><p>Toutes les boîtes ont la même hauteur, elles finissent donc de plus en plus bas. Les bordures du bas de body et des deux dl tombent sous le canevas.</p></div>
+<div class="cap" data-t="44" data-step="p remonte"><h3>6. p remonte</h3><p>p commence tout en bas, dans le dernier dl. Sa marge de -210px le remonte par-dessus les quatre bandes. Il est transparent aussi&nbsp;: seule sa bordure cache quelque chose.</p></div>
+<div class="cap" data-t="54" data-step="Deux coupes"><h3>7. Deux coupes</h3><p>Les bordures gauche et droite de p coupent chaque bande en trois. La barre du milieu fait toujours 70px. Les barres des côtés perdent 20px à chaque rangée.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="124 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 124 caractères</h3><p>Cinq boîtes, une bordure rose chacune, sur un seul fond pâle.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A pale canvas"><h3>1. A pale canvas</h3><p><code>#DC26</code> is a yellow at 40%. Over the white page, it gives a pale yellow. The twelve bars are all pieces of this background.</p></div>
+<div class="cap" data-t="7" data-step="A frame"><h3>2. A frame</h3><p>html has a border of 45px at the top and bottom, and 65px on the sides. A 270 × 210px window of pale yellow is left.</p></div>
+<div class="cap" data-t="16" data-step="body slides down"><h3>3. body slides down</h3><p>body has a 30px border and a see-through inside. Its margin moves it 30px down, so it sticks out of html. Above it, 30px of the background stay visible: the first row.</p></div>
+<div class="cap" data-t="26" data-step="Twice more"><h3>4. Twice more</h3><p>Each dl does the same inside its parent. Each one starts 60px lower and is 20px narrower on each side. Four strips are left, shorter and shorter.</p></div>
+<div class="cap" data-t="37" data-step="The bottoms are off canvas"><h3>5. The bottoms are off canvas</h3><p>All the boxes have the same height, so they end lower and lower. The bottom borders of body and of the two dl fall below the canvas.</p></div>
+<div class="cap" data-t="44" data-step="p goes back up"><h3>6. p goes back up</h3><p>p starts at the bottom, inside the last dl. Its margin of -210px pulls it up over the four strips. It is see-through too: only its border hides something.</p></div>
+<div class="cap" data-t="54" data-step="Two cuts"><h3>7. Two cuts</h3><p>The left and right borders of p cut each strip in three. The bar in the middle is always 70px wide. The side bars lose 20px in each row.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="124 characters · 100% match"><h3>8. Result: 124 characters</h3><p>Five boxes, one pink border each, over one pale background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0723 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), blank = fig.querySelector('[data-white]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PINK = '#c05f6a', C = { html: '#3fa679', body: '#e8644e', dl1: '#3f86d8', dl2: '#d98a1c', p: '#8f70e6' };
+  /* boxes [left, top, right, bottom], measured in Chrome with the margins added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300]],
+    body: [[65, 45, 335, 315], [55, 75, 345, 345]],
+    dl1: [[85, 105, 315, 375], [75, 135, 325, 405]],
+    dl2: [[105, 165, 295, 435], [95, 195, 305, 465]],
+    p: [[125, 225, 275, 495], [135, 225, 265, 495], [135, 15, 265, 285]],
+  };
+  const IN = { html: 8, body: 17, dl1: 27, dl2: 31.4, p: 45 };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h2: [9.4, 16], s2: [10.2, 16], b3: [22, 26], w3: [22, 26], d4: [30.8, 36], v4: [30.8, 36], e4: [35, 37], u4: [35, 37], x4: [35, 37], y5: [38, 44], y6: [38.6, 44], y7: [39.2, 44], p6: [51.8, 54], q6: [51.8, 54], c7: [55, 63], r1: [55.6, 63], r2: [56.2, 63], r3: [56.8, 63], r4: [57.4, 63] };
+  return (t) => {
+    const K = { html: [], body: [pr(t, 19.4, 21.4)], dl1: [pr(t, 28.6, 30.4)], dl2: [pr(t, 33, 34.8)], p: [pr(t, 46.6, 47.8), pr(t, 48.8, 51.4)] };
+    const line = 1 - pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? line : 0;
+    blank.style.opacity = 1 - pr(t, 1.6, 3.6);
+    for (const n in E) {
+      const e = E[n];
+      put(e, at(S[n], K[n]));
+      e.style.opacity = pr(t, IN[n], IN[n] + 1);
+      e.style.borderColor = mix(teach, C[n], PINK);
+      e.style.outlineColor = `rgb(255 255 255 / ${(0.9 * line).toFixed(3)})`;
+    }
+    E.html.style.borderWidth = '45px 65px';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 7 ? (fr ? '40\u00a0% de #ddcc22 + 60\u00a0% de blanc = #f1eba7' : '40% of #ddcc22 + 60% of white = #f1eba7')
+      : t < 16 ? '45 + 210 + 45 = 300px'
+      : t < 26 ? '45 + 30 = 75px · 65 − 10 = 55px'
+      : t < 36 ? (fr ? '30 + 30 = 60px plus bas · 30 − 10 = 20px par côté' : '30 + 30 = 60px lower · 30 − 10 = 20px in on each side')
+      : t < 44 ? '210 + 2 × 30 = 270px'
+      : t < 54 ? '225 − 210 = 15px'
+      : t < 63 ? (fr ? 'côtés' : 'sides') + c + '70 → 50 → 30 → 10px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
