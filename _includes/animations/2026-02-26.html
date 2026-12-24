@@ -1,0 +1,124 @@
+<figure class="anim t0226" data-duration="50" data-scene="t0226" data-wide="-50 -40 500 380" data-off-label="0 310" style="--bg:#112299">
+<style>
+.t0226 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0226 .scene .t0226-b{border:calc(1.5px * var(--k, 1)) dashed var(--c);opacity:0}
+.t0226 .scene .t0226-b::before{content:"";position:absolute;inset:0;background:var(--c);opacity:.16}
+.t0226 .scene .t0226-s{background:var(--c)}
+.t0226 .scene .t0226-d{background:var(--c);border-radius:50%}
+.t0226 .scene .t0226-g{border:calc(1px * var(--k, 1)) dotted var(--c);opacity:0}
+.t0226 .scene .t0226-a{width:0;border-left:calc(2px * var(--k, 1)) solid var(--c)}
+.t0226 .scene .t0226-a::after{content:"";position:absolute;left:calc(-1px * var(--k, 1));bottom:0;transform:translateX(-50%);border:calc(5px * var(--k, 1)) solid transparent;border-bottom-width:0;border-top:calc(8px * var(--k, 1)) solid var(--c)}
+.t0226 .scene .off-lab.in-canvas{left:0!important;top:-8px!important}
+.t0226 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0226 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0226 .scene .zlab{font-size:8.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : un titre h3 de 360 × 50 a une bordure pleine de 50px à gauche et à droite, soit deux carrés cyan. À l'intérieur, un paragraphe de 240 × 50 a une bordure en pointillés, soit deux disques roses. 160px plus bas, un second paragraphe porte deux carrés, et un second titre, sur la même ligne, porte deux disques à l'extérieur.{% else %}Animation: an h3 heading of 360 × 50 has a solid 50px border on the left and on the right, which makes two cyan squares. Inside it, a paragraph of 240 × 50 has a dotted border, which makes two pink discs. 160px lower, a second paragraph has two squares, and a second heading, on the same line, has two discs on the outside.{% endif %}">
+<div class="scene">
+<div class="t0226-b" data-p="body" style="--c:#fff;left:10px;top:20px;width:380px;height:260px"></div>
+<div class="t0226-b" data-p="b1" style="left:20px;top:20px;width:360px;height:50px"></div>
+<div class="t0226-b" data-p="b4" style="left:20px;top:230px;width:360px;height:50px"></div>
+<div class="t0226-b" data-p="b2" style="left:80px;top:20px;width:240px;height:50px"></div>
+<div class="t0226-b" data-p="b3" style="left:80px;top:230px;width:240px;height:50px"></div>
+<div class="t0226-s" data-p="s1l"></div><div class="t0226-s" data-p="s1r"></div>
+<div class="t0226-s" data-p="s3l"></div><div class="t0226-s" data-p="s3r"></div>
+<div class="t0226-g" data-p="g2l"></div><div class="t0226-g" data-p="g2r"></div>
+<div class="t0226-g" data-p="g4l"></div><div class="t0226-g" data-p="g4r"></div>
+<div class="t0226-d" data-p="d2l"></div><div class="t0226-d" data-p="d2r"></div>
+<div class="t0226-d" data-p="d4l"></div><div class="t0226-d" data-p="d4r"></div>
+<div class="t0226-a" data-p="a1"></div><div class="t0226-a" data-p="a2"></div>
+<span class="zlab" data-l="body" style="--x:200px;--y:262px">{% if include.lang == "fr" %}body : 380px de large{% else %}body: 380px wide{% endif %}</span>
+<span class="zlab" data-l="h1" style="--x:200px;--y:45px">h3 360 × 50</span>
+<span class="zlab" data-l="w50" style="--x:45px;--y:88px">50px</span>
+<span class="zlab" data-l="p1" style="--x:200px;--y:45px">p c 240 × 50</span>
+<span class="zlab" data-l="in" style="--x:200px;--y:90px">{% if include.lang == "fr" %}260px dans h3{% else %}260px inside h3{% endif %}</span>
+<span class="zlab" data-l="x1" style="--x:200px;--y:45px">{% if include.lang == "fr" %}p c : dotted{% else %}p c: dotted{% endif %}</span>
+<span class="zlab" data-l="m1" style="--x:200px;--y:150px">160px</span>
+<span class="zlab" data-l="x2" style="--x:200px;--y:255px">{% if include.lang == "fr" %}p : solid{% else %}p: solid{% endif %}</span>
+<span class="zlab" data-l="m2" style="--x:45px;--y:150px">160px</span>
+<span class="zlab" data-l="x3" style="--x:200px;--y:255px">{% if include.lang == "fr" %}h3 c : dotted{% else %}h3 c: dotted{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f59e0b"></i>h3</span><span><i style="--c:#a3e635"></i>p c</span><span><i style="--c:#c4b5fd"></i>p</span><span><i style="--c:#f87171"></i>h3 c</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;h3&gt;</span><span data-on="2 3">&lt;p c&gt;</span><span data-on="4">&lt;p&gt;</span><span data-on="5">&lt;h3 c&gt;</span>&lt;style&gt;<span data-on="3 5" data-tone="2">[c]{--x:dotted#db5ead}</span>&amp;{background:#129;*{margin:<span data-on="1 2">5%10</span> <span data-on="4 5">160</span>;*{<span data-on="1">height:50</span>;<span data-on="1 3">border-inline:53Q</span> <span data-on="1 3 4 5" data-tone="2">var(--x,solid#70ccdb</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un h3, deux carrés"><h3>1. Un h3, deux carrés</h3><p>Les marges de body et du premier h3 laissent une boîte de 360 × 50px. Elle n'a de bordure qu'à gauche et à droite. Sans <code>--x</code>, c'est la valeur de repli : <code>solid</code>.</p></div>
+<div class="cap" data-t="10" data-step="Un p dans le h3"><h3>2. Un p dans le h3</h3><p><code>&lt;p c&gt;</code> tient entre les deux bordures du h3, à 10px de chacune. Les marges du haut fusionnent : il commence à la même hauteur que le h3.</p></div>
+<div class="cap" data-t="18" data-step="Un seul point"><h3>3. Un seul point</h3><p><code>[c]</code> donne à <code>--x</code> la valeur <code>dotted</code>. Un point est aussi large que la bordure, 50px. La boîte fait 50px de haut : un seul point par côté.</p></div>
+<div class="cap" data-t="27" data-step="160px plus bas, dedans"><h3>4. 160px plus bas, dedans</h3><p>Le second p est toujours dans le h3, sous <code>&lt;p c&gt;</code>. Il dépasse du h3. Il n'a pas de <code>c</code> et n'hérite de rien : deux carrés.</p></div>
+<div class="cap" data-t="36" data-step="160px plus bas, dehors"><h3>5. 160px plus bas, dehors</h3><p><code>&lt;h3 c&gt;</code> ferme le premier h3. Il se place 160px sous lui : sur la même ligne que le second p. Ses deux points sont à l'extérieur.</p></div>
+<div class="cap" data-t="45" data-step="Résultat" data-live="133 caractères · 100 % identique"><h3>6. Résultat : 133 caractères</h3><p>Quatre boîtes, une marge et une variable : quatre carrés et quatre disques.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One h3, two squares"><h3>1. One h3, two squares</h3><p>The margins of body and of the first h3 leave a box of 360 × 50px. It only has a border on the left and on the right. Without <code>--x</code>, it takes the fallback: <code>solid</code>.</p></div>
+<div class="cap" data-t="10" data-step="A p inside the h3"><h3>2. A p inside the h3</h3><p><code>&lt;p c&gt;</code> fits between the two borders of the h3, 10px away from each. The top margins collapse: it starts at the same height as the h3.</p></div>
+<div class="cap" data-t="18" data-step="A single dot"><h3>3. A single dot</h3><p><code>[c]</code> sets <code>--x</code> to <code>dotted</code>. A dot is as wide as the border, 50px. The box is 50px tall: one dot per side.</p></div>
+<div class="cap" data-t="27" data-step="160px lower, inside"><h3>4. 160px lower, inside</h3><p>The second p is still in the h3, under <code>&lt;p c&gt;</code>. It sticks out of the h3. It has no <code>c</code> and inherits nothing: two squares.</p></div>
+<div class="cap" data-t="36" data-step="160px lower, outside"><h3>5. 160px lower, outside</h3><p><code>&lt;h3 c&gt;</code> closes the first h3. It sits 160px below it: on the same line as the second p. Its two dots are on the outside.</p></div>
+<div class="cap" data-t="45" data-step="Result" data-live="133 characters · 100% match"><h3>6. Result: 133 characters</h3><p>Four boxes, one margin and one variable: four squares and four discs.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0226 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const box = (e, l, t, w, h) => { e.style.left = `${l}px`; e.style.top = `${t}px`; e.style.width = `${w}px`; e.style.height = `${h}px`; };
+  const CYAN = '#70ccdb', PINK = '#db5ead';
+  // The four boxes: teaching color, real color, left edge, top edge
+  const E = { 1: ['#f59e0b', CYAN, 20, 20], 2: ['#a3e635', PINK, 80, 20], 3: ['#c4b5fd', CYAN, 80, 230], 4: ['#f87171', PINK, 20, 230] };
+  // A dotted cell shows the 50 × 50 border, where the dot will be
+  for (const n of [2, 4]) { const [, , x, y] = E[n]; box(P[`g${n}l`], x, y, 50, 50); box(P[`g${n}r`], 350 - x, y, 50, 50); }
+  const L = { body: [1, 9.7], h1: [3.4, 9.7], w50: [7, 9.7], in: [10.8, 17.7], p1: [13, 17.7], x1: [20.4, 26.7], m1: [28.6, 35.7], x2: [31.6, 35.7], m2: [37.8, 44.7], x3: [40.6, 44.7] };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 45.4, 47.2));
+    const off = 1 - pr(t, 44.7, 45.4);
+    for (const n in E) {
+      const c = mix(k, E[n][0], E[n][1]);
+      for (const p of 'bsdg') for (const s of ['', 'l', 'r']) if (P[p + n + s]) P[p + n + s].style.setProperty('--c', c);
+    }
+    P.a1.style.setProperty('--c', fig.dataset.teach === '1' ? E[2][0] : '#fff');
+    P.a2.style.setProperty('--c', fig.dataset.teach === '1' ? E[1][0] : '#fff');
+    // The boxes
+    P.body.style.opacity = win(t, 0.4, 10);
+    P.b1.style.opacity = pr(t, 2.8, 3.4) * off;
+    P.b2.style.opacity = pr(t, 12, 12.6) * off;
+    P.b3.style.opacity = pr(t, 30, 30.6) * off;
+    P.b4.style.opacity = pr(t, 39.2, 39.8) * off;
+    // Solid borders: they grow inwards from the edges of the box
+    for (const [n, a] of [[1, 5.4], [3, 31.6]]) {
+      const w = 50 * pr(t, a, a + 1.4), [, , x, y] = E[n];
+      box(P[`s${n}l`], x, y, w, 50); box(P[`s${n}r`], 400 - x - w, y, w, 50);
+    }
+    // Dotted borders: one dot from the center of each 50 × 50 cell
+    for (const [n, a] of [[2, 19], [4, 40.4]]) {
+      const d = 50 * pr(t, a + 0.6, a + 2), [, , x, y] = E[n];
+      for (const [s, l] of [['l', x], ['r', 350 - x]]) {
+        box(P[`d${n}${s}`], l + 25 - d / 2, y + 25 - d / 2, d, d);
+        P[`g${n}${s}`].style.opacity = pr(t, a, a + 0.5) * off;
+      }
+    }
+    // The two 160px margins
+    const arrow = (e, x, a, b) => { const h = 160 * pr(t, a, a + 1.6); e.style.left = `${x}px`; e.style.top = '70px'; e.style.height = `${h}px`; e.style.opacity = h > 14 ? 1 - pr(t, b - 0.3, b) : 0; };
+    arrow(P.a1, 200, 27.6, 44.9);
+    arrow(P.a2, 45, 36.8, 44.9);
+    labs.forEach((e) => { e.style.opacity = win(t, ...L[e.dataset.l]); });
+    live.textContent = t < 5.4 ? '400 - 2 × 10 = 380 · 380 - 2 × 10 = 360' : t < 10 ? (fr ? '53Q = 50,08px → 50px' : '53Q = 50.08px → 50px') : t < 18 ? '360 - 2 × 50 = 260 · 260 - 2 × 10 = 240'
+      : t < 27 ? (fr ? 'bordure 50px, hauteur 50px → 1 point' : 'border 50px, height 50px → 1 dot') : t < 36 ? (fr ? 'p : 70 + 160 = 230' : 'p: 70 + 160 = 230') : t < 45 ? (fr ? 'h3 c : 70 + 160 = 230' : 'h3 c: 70 + 160 = 230') : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
