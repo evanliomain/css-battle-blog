@@ -1,0 +1,143 @@
+<figure class="anim t1226" data-duration="47" data-scene="t1226" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#a82973">
+<style>
+.t1226 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1226 .scene svg.t1226-top{z-index:52}
+.t1226 .scene svg .t1226-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t1226 .scene svg .t1226-l{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1))}
+.t1226 .scene svg .t1226-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1226 .scene svg .t1226-h{fill:#101528;stroke:#fff;stroke-width:1px;paint-order:stroke}
+.t1226 .scene svg .t1226-d{fill:#fff;stroke:#101528;stroke-width:2px}
+.t1226 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1226 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1226 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond fuchsia, quatre carrés rose pâle en deux rangées de deux, chacun penché de 10 degrés, en miroir de part et d'autre du milieu{% else %}On a fuchsia background, four pale pink squares in two rows of two, each tilted by 10 degrees, mirrored on both sides of the middle{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><g data-f="a"><rect/><rect/></g><g data-f="b"><rect/><rect/></g></svg>
+<svg class="t1226-top" viewBox="0 0 400 300" aria-hidden="true"><g data-g="axis"><path class="t1226-u" d="M200 20V280"/><path class="t1226-o" d="M200 20V280"/></g><g data-g="ra"><path class="t1226-u"/><path class="t1226-l"/></g><g data-g="rb"><path class="t1226-u"/><path class="t1226-l"/></g><g data-g="arrows"></g><g data-g="dot"><circle class="t1226-d" r="4"/></g></svg>
+<span class="zlab" data-l="s1" style="--x:280px;--y:152px">5q −42q</span>
+<span class="zlab" data-l="s2" style="--x:96px;--y:172px">−93q 25px</span>
+<span class="zlab" data-l="both" style="--x:300px;--y:215px">{% if include.lang == "fr" %}les deux p{% else %}both p{% endif %}</span>
+<span class="zlab" data-l="both2" style="--x:66px;--y:110px">{% if include.lang == "fr" %}les deux p{% else %}both p{% endif %}</span>
+<span class="zlab" data-l="deg" style="--x:310px;--y:190px">80°</span>
+<span class="zlab" data-l="dl" style="--x:200px;--y:36px">{% if include.lang == "fr" %}miroir de dl{% else %}mirror of dl{% endif %}</span>
+<span class="zlab" data-l="body" style="--x:200px;--y:36px">{% if include.lang == "fr" %}miroir de body{% else %}mirror of body{% endif %}</span>
+<span class="zlab" data-l="m1" style="--x:74px;--y:110px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="m1" style="--x:326px;--y:190px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="m1" style="--x:326px;--y:110px">second p</span>
+<span class="zlab" data-l="m1" style="--x:74px;--y:190px">second p</span>
+<span class="zlab" data-l="m2" style="--x:74px;--y:110px">second p</span>
+<span class="zlab" data-l="m2" style="--x:326px;--y:190px">second p</span>
+<span class="zlab" data-l="m2" style="--x:326px;--y:110px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="m2" style="--x:74px;--y:190px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffb020"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#3fc1e8"></i>second p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p></span><span data-on="4">&lt;dl></span><span data-on="1 4">&lt;p></span>&lt;style>p{<span data-on="1">margin:192</span>;<span data-on="2">box-shadow:5q -42q 0 32q,-93q 25px 0 32q</span>;<span data-on="3">rotate:80deg</span>;<span data-on="6">color:EEC8EA</span>}<span data-on="4 5">*+*</span>{<span data-on="6">background:#A82973</span>;<span data-on="4 5" data-tone="2">scale:-1 1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un seul point"><h3>1. Un seul point</h3><p>Les deux p sont vides et n'ont aucune taille. La marge de 192px, plus les 8px de body à gauche, les place tous les deux au même point&nbsp;: (200&nbsp;; 192).</p></div>
+<div class="cap" data-t="8" data-step="Deux ombres"><h3>2. Deux ombres</h3><p>Chaque p a deux ombres. L'étalement de 32q les agrandit de 30,24px de chaque côté&nbsp;: un point devient un carré de 60,47px. Les deux p dessinent pour l'instant les mêmes carrés.</p></div>
+<div class="cap" data-t="17" data-step="Tourner de 80°"><h3>3. Tourner de 80°</h3><p>Chaque p tourne autour de son point, et ses ombres tournent avec lui. Un carré tourné de 80° a le même aspect qu'un carré tourné de −10°.</p></div>
+<div class="cap" data-t="24" data-step="Le miroir de dl"><h3>4. Le miroir de dl</h3><p>Le second p est dans dl. dl est retourné autour de son milieu, x = 200, qui passe par le point. Le second p donne donc l'image miroir du premier.</p></div>
+<div class="cap" data-t="32" data-step="Le miroir de body"><h3>5. Le miroir de body</h3><p>La même règle retourne aussi body, avec tout son contenu. Les deux p échangent leurs places. Le second, retourné deux fois, revient à son point de départ.</p></div>
+<div class="cap" data-t="40" data-step="Résultat" data-live="130 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 130 caractères</h3><p>Les ombres prennent la couleur du texte. Le fond de body couvre tout le canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A single point"><h3>1. A single point</h3><p>Both p are empty and have no size. The margin of 192px, plus the 8px of body on the left, puts both of them on the same point: (200, 192).</p></div>
+<div class="cap" data-t="8" data-step="Two shadows"><h3>2. Two shadows</h3><p>Each p has two shadows. The spread of 32q makes them grow by 30.24px on every side: a point becomes a square of 60.47px. For now, both p draw the same squares.</p></div>
+<div class="cap" data-t="17" data-step="Turn by 80°"><h3>3. Turn by 80°</h3><p>Each p turns around its point, and its shadows turn with it. A square turned by 80° looks the same as a square turned by −10°.</p></div>
+<div class="cap" data-t="24" data-step="The mirror of dl"><h3>4. The mirror of dl</h3><p>The second p is inside dl. dl is flipped around its middle, x = 200, which goes through the point. So the second p gives the mirror image of the first one.</p></div>
+<div class="cap" data-t="32" data-step="The mirror of body"><h3>5. The mirror of body</h3><p>The same rule also flips body, with everything inside it. The two p swap places. The second one, flipped twice, is back where it started.</p></div>
+<div class="cap" data-t="40" data-step="Result" data-live="130 characters · 100% match"><h3>6. Result: 130 characters</h3><p>The shadows take the color of the text. The background of body covers the whole canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1226 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const F = Object.fromEntries($$('.scene [data-f]').map((e) => [e.dataset.f, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const labels = $$('.scene span[data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  const Q = 96 / 101.6, S = [[5 * Q, -42 * Q], [-93 * Q, 25]], R = 32 * Q;
+  /* x1, y1, x2, y2, start, end of the move, hidden at, label, label x, label y */
+  const A = [
+    [0, 192, 194, 192, 0.8, 2.8, 8, '8 + 192', 100, 214],
+    [200, 0, 200, 186, 3.4, 5.2, 8, '192', 226, 96]
+  ].map((a) => {
+    const g = document.createElementNS(NS, 'g');
+    const el = (cls) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('class', cls); g.append(p); return p; };
+    const u = el('t1226-u'), l = el('t1226-l'), h = el('t1226-h');
+    h.setAttribute('d', 'M1 0L-9 -5V5Z');
+    G.arrows.append(g);
+    const s = document.createElement('span');
+    s.className = 'zlab'; s.textContent = a[7];
+    s.style.setProperty('--x', a[8] + 'px'); s.style.setProperty('--y', a[9] + 'px');
+    scene.append(s);
+    return { a, g, u, l, h, s, r: Math.atan2(a[3] - a[1], a[2] - a[0]) * 180 / Math.PI };
+  });
+  const W = { s1: [10.2, 17], s2: [13.2, 17], both: [14.6, 17], both2: [20.6, 24], deg: [20.6, 24], dl: [24.6, 32], body: [32.6, 40], m1: [28, 32.4], m2: [36, 40.6] };
+  const rects = { a: [...F.a.children], b: [...F.b.children] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 40.4, 42) : 0;
+    const real = '#eec8ea', k1 = pr(t, 8.6, 10.2), k2 = pr(t, 11.6, 13.2);
+    const apart = pr(t, 24.6, 25.4), ang = 80 * pr(t, 17.8, 20.4);
+    const dl = lerp(1, -1, pr(t, 25.6, 27.8)), bo = lerp(1, -1, pr(t, 33.6, 35.8));
+    const sx = { a: bo, b: bo * dl };
+    ['a', 'b'].forEach((g) => {
+      const tr = `translate(200 192) scale(${sx[g]} 1) rotate(${ang})`;
+      F[g].setAttribute('transform', tr);
+      rects[g].forEach((r, i) => {
+        const k = i ? k2 : k1, h = R * k;
+        r.setAttribute('x', S[i][0] * k - h); r.setAttribute('y', S[i][1] * k - h);
+        r.setAttribute('width', 2 * h); r.setAttribute('height', 2 * h);
+      });
+    });
+    F.a.style.fill = mix(teach, '#ffb020', real);
+    F.b.style.fill = mix(teach, '#3fc1e8', real);
+    F.b.style.fillOpacity = teach ? lerp(0, 1, apart) : 1;
+    F.b.style.stroke = teach ? '#3fc1e8' : 'none';
+    F.b.style.strokeWidth = 4 * (1 - apart) * Math.min(1, k1 * 4);
+    F.b.style.strokeDasharray = '8 6';
+    const rad = Math.min(pr(t, 8.6, 9), 1 - pr(t, 40.2, 40.8)), co = Math.cos(ang * Math.PI / 180), si = Math.sin(ang * Math.PI / 180);
+    const at = (g, i, k) => { const x = S[i][0] * k, y = S[i][1] * k; return `${200 + sx[g] * (x * co - y * si)} ${192 + x * si + y * co}`; };
+    ['a', 'b'].forEach((g) => {
+      const d = `M${at(g, 0, k1)}L200 192L${at(g, 1, k2)}`;
+      [...G['r' + g].children].forEach((p) => p.setAttribute('d', d));
+      G['r' + g].style.opacity = rad;
+    });
+    G.dot.style.transform = 'translate(200px,192px) scale(var(--k, 1))';
+    G.dot.style.opacity = Math.min(pr(t, 5, 5.4), 1 - pr(t, 40.2, 40.8));
+    G.axis.style.opacity = win(t, 24.4, 40.4);
+    A.forEach((o) => {
+      const [x1, y1, x2, y2, s, e, z] = o.a, k = pr(t, s, e), x = lerp(x1, x2, k), y = lerp(y1, y2, k), v = win(t, s, z);
+      o.g.style.opacity = v; o.s.style.opacity = Math.min(v, pr(t, e - 0.4, e));
+      const d = `M${x1} ${y1}L${x} ${y}`;
+      o.u.setAttribute('d', d); o.l.setAttribute('d', d);
+      o.h.style.transform = `translate(${x}px,${y}px) rotate(${o.r}deg) scale(var(--k, 1))`;
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 3.4 ? 'x = 8 + 192 = 200'
+      : t < 8 ? 'x = 200, y = 192'
+      : t < 17 ? n('32q + 32q = 60.47px')
+      : t < 20.4 ? 'rotate' + c + Math.round(ang) + '°'
+      : t < 24 ? '80° − 90° = −10°'
+      : t < 32 ? 'second p' + c + 'x = ' + n('239.9 → 160.1')
+      : t < 40 ? 'second p' + c + 'x = ' + n('160.1 → 239.9')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
