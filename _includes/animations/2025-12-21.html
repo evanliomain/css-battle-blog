@@ -1,0 +1,114 @@
+<figure class="anim t1221" data-duration="66" data-scene="t1221" data-wide="-60 -75 520 420" data-off-label="-56 -71" style="--bg:#2f5a76">
+<style>
+.t1221 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #f3ac3c;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1221 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1221 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1221 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1221 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, un U orange clair aux coins du bas arrondis, avec deux barres horizontales de chaque côté{% else %}On a slate blue background, a light orange U with rounded bottom corners, with two horizontal bars on each side{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d style="left:150px;top:70px;width:100px;height:20px"></div><div data-d style="left:170px;top:110px;width:60px;height:20px"></div>
+<span class="zlab" data-l="h1" style="--x:120px;--y:13px">html</span>
+<span class="zlab" data-l="b1" style="--x:280px;--y:32px">body</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:56px">220px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:110px">body</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:56px">html</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:110px">body</span>
+<span class="zlab" data-l="h4" style="--x:338px;--y:100px">60px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:248px">100 × 260px</span>
+<span class="zlab" data-l="r5" style="--x:124px;--y:218px">40px</span>
+<span class="zlab" data-l="i5" style="--x:200px;--y:182px">20px</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:30px">p</span>
+<span class="zlab" data-l="q6" style="--x:314px;--y:30px">100 × 120px</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:50px">p</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:150px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#a99bff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="6">&lt;p></span>&lt;style>*{<span data-on="7" data-tone="2">background:#2F5A76</span>}&amp;{<span data-on="1">&amp;,>*{border:5vw solid#F3AC3C}</span><span data-on="2 4">margin:70 90 170</span>;<span data-on="3">border-inline:0</span>;>*{<span data-on="4">margin:-120 60</span>;<span data-on="5">border-radius:5ch</span>}p{<span data-on="6">margin:-20;height:120</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure pour deux boîtes"><h3>1. Une bordure pour deux boîtes</h3><p><code>&amp;</code> vise html, et <code>>*</code> vise body, son enfant. Les deux ont une bordure de 20px. p n'en a pas. Ici, toutes les marges sont encore à 0.</p></div>
+<div class="cap" data-t="9" data-step="Les marges de html"><h3>2. Les marges de html</h3><p>90px de chaque côté laissent 220px de large. En haut, html commence à 70px. Les bordures de body l'obligent encore à faire 80px de haut.</p></div>
+<div class="cap" data-t="18" data-step="html perd ses côtés"><h3>3. html perd ses côtés</h3><p><code>border-inline:0</code> retire les bordures gauche et droite de html. Il lui reste deux barres horizontales. body s'élargit pour prendre la place.</p></div>
+<div class="cap" data-t="26" data-step="body sort de html"><h3>4. body sort de html</h3><p>60px de chaque côté laissent 100px de large. Les -120px font dépasser body de 120px en haut et en bas. html se resserre à 60px, et ses deux barres prennent leur place.</p></div>
+<div class="cap" data-t="36" data-step="Des coins arrondis"><h3>5. Des coins arrondis</h3><p><code>5ch</code> fait 40px dans mon Chrome. La bordure fait 20px, l'arrondi intérieur fait donc 20px. body est maintenant un anneau, qui dépasse en haut du canevas.</p></div>
+<div class="cap" data-t="44" data-step="p cache le haut"><h3>6. p cache le haut</h3><p>p est vide. Sa marge de -20px le fait passer par-dessus les bordures de body. Avec 120px de haut, il descend jusqu'à y = 90. L'anneau devient un U.</p></div>
+<div class="cap" data-t="54" data-step="Ce qui est caché"><h3>7. Ce qui est caché</h3><p>Les trois fonds ont la couleur du canevas. Celui de p cache le milieu de la barre du haut, et celui de body le milieu de la barre du bas (en pointillés).</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="154 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 154 caractères</h3><p>html fait les barres, body fait le U, et p, invisible, l'ouvre en haut.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One border for two boxes"><h3>1. One border for two boxes</h3><p><code>&amp;</code> matches html, and <code>>*</code> matches body, its child. Both get a 20px border. p has none. Here, all the margins are still 0.</p></div>
+<div class="cap" data-t="9" data-step="The margins of html"><h3>2. The margins of html</h3><p>90px on each side leave a width of 220px. At the top, html starts at 70px. The borders of body still force it to be 80px high.</p></div>
+<div class="cap" data-t="18" data-step="html loses its sides"><h3>3. html loses its sides</h3><p><code>border-inline:0</code> removes the left and right borders of html. Two horizontal bars are left. body gets wider and takes the room.</p></div>
+<div class="cap" data-t="26" data-step="body leaves html"><h3>4. body leaves html</h3><p>60px on each side leave a width of 100px. The -120px make body stick out by 120px at the top and at the bottom. html shrinks to 60px, and its two bars are in place.</p></div>
+<div class="cap" data-t="36" data-step="Round corners"><h3>5. Round corners</h3><p><code>5ch</code> is 40px in my Chrome. The border is 20px thick, so the inner radius is 20px. body is now a ring that goes past the top of the canvas.</p></div>
+<div class="cap" data-t="44" data-step="p hides the top"><h3>6. p hides the top</h3><p>p is empty. Its margin of -20px puts it over the borders of body. With a height of 120px, it goes down to y = 90. The ring becomes a U.</p></div>
+<div class="cap" data-t="54" data-step="What is hidden"><h3>7. What is hidden</h3><p>The three backgrounds have the color of the canvas. The one of p hides the middle of the top bar, and the one of body the middle of the bottom bar (dashed).</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="154 characters · 100% match"><h3>8. Result: 154 characters</h3><p>html makes the bars, body makes the U, and p, invisible, opens it at the top.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1221 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#2f5a76', INK = '#f3ac3c', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [90, 70, 310, 150], [90, 70, 310, 150], [90, 70, 310, 130]],
+    body: [[20, 20, 380, 280], [110, 90, 290, 130], [90, 90, 310, 130], [150, -30, 250, 230]],
+    p: [[170, -10, 230, -10], [150, -30, 250, -30], [150, -30, 250, 90]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [2, 9], b1: [4, 9], h2: [12.4, 18], b2: [12.4, 18], h3: [21, 26], b3: [21, 26], h4: [30.6, 36], b4: [30.6, 36], r5: [39, 44], i5: [39.6, 44], p6: [51, 54], q6: [51, 54], p7: [55.2, 61], b7: [55.8, 61] };
+  return (t) => {
+    const k = [pr(t, 9.8, 12), pr(t, 18.8, 20.6), pr(t, 27.4, 30.2)];
+    const kp = [pr(t, 45.6, 47.4), pr(t, 48.4, 50.6)];
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const see = win(t, 54.6, 61); /* the hidden parts of the bars show through */
+    const line = 1 - pr(t, 61.4, 62.6), white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const { html, body, p } = E;
+    put(html, at(S.html, k)); put(body, at(S.body, k)); put(p, at(S.p, kp));
+    html.style.borderWidth = `20px ${20 * (1 - k[1])}px`;
+    html.style.borderColor = mix(teach, GREEN, INK);
+    body.style.borderWidth = '20px';
+    body.style.borderColor = mix(teach, RED, INK);
+    body.style.borderRadius = 40 * pr(t, 36.8, 38.8) + 'px';
+    body.style.backgroundColor = `color-mix(in srgb, ${mix(teach * 0.3, RED, BG)} ${(100 - 55 * see).toFixed(1)}%, transparent)`;
+    p.style.backgroundColor = `color-mix(in srgb, ${mix(teach * 0.75, LILAC, BG)} ${(100 - 45 * see).toFixed(1)}%, transparent)`;
+    html.style.outlineColor = body.style.outlineColor = p.style.outlineColor = white;
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 2.4, 3.4); p.style.opacity = pr(t, 44.4, 45.2);
+    /* in the final colors, the hidden parts are cut under the shapes that cover them: no seam along the edges */
+    const done = t >= 62.6;
+    body.style.clipPath = done ? 'inset(119px 0 0 0)' : 'none';
+    body.style.backgroundClip = done ? 'padding-box' : 'border-box';
+    html.style.clipPath = done ? 'polygon(0 0,70px 0,70px 60px,150px 60px,150px 0,220px 0,220px 61px,0 61px)' : 'none';
+    dash.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px'
+      : t < 18 ? '400 − 2 × 90 = 220px'
+      : t < 26 ? 'body' + c + '180px → 220px'
+      : t < 36 ? '220 − 2 × 60 = 100px · 20 + 2 × 120 = 260px'
+      : t < 44 ? '5ch = 40px · 40 − 20 = 20px'
+      : t < 54 ? '60 + 2 × 20 = 100px · -30 + 120 = 90'
+      : t < 61 ? (fr ? 'cachés' : 'hidden') + c + '100 × 20px · 60 × 20px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
