@@ -105,3 +105,6 @@ saschaadams:
 glo_www:
   name: "glo_www"
   avatar: /assets/avatars/glo_www.webp
+deleted:
+  name: "@deleted"
+  avatar: /assets/icon.svg
