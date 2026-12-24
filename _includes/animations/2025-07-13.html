@@ -1,0 +1,101 @@
+<figure class="anim t0713" data-duration="58" data-scene="t0713" data-wide="-60 -195 520 680" data-off-label="-56 456" style="--bg:#ffffff">
+<style>
+.t0713 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #48bf7d;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0713 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0713 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0713 .scene .zlab{position:absolute;left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0713 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, neuf rectangles blancs verticaux, en trois rangées et trois colonnes{% else %}On a green background, nine white vertical rectangles, in three rows and three columns{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d style="left:186px;top:-35.5px;width:36px;height:166px"></div><div data-d style="left:186px;top:130.5px;width:36px;height:166px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:36px">{% if include.lang == "fr" %}html&nbsp;: 15px{% else %}html: 15px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 412 × 110px{% else %}body: 412 × 110px{% endif %}</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:-108px">{% if include.lang == "fr" %}p&nbsp;: 374 × 48px{% else %}p: 374 × 48px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="l4" style="--x:115px;--y:62px">141px</span>
+<span class="zlab" data-l="r4" style="--x:285px;--y:62px">141px</span>
+<span class="zlab" data-l="t4" style="--x:200px;--y:-106px">141px</span>
+<span class="zlab" data-l="u4" style="--x:200px;--y:367px">141px</span>
+<span class="zlab" data-l="m5" style="--x:285px;--y:50px">{% if include.lang == "fr" %}ligne 1{% else %}line 1: 166px{% endif %}</span>
+<span class="zlab" data-l="n5" style="--x:285px;--y:235px">{% if include.lang == "fr" %}ligne 2{% else %}line 2: 166px{% endif %}</span>
+<span class="zlab" data-l="x6" style="--x:78px;--y:50px">30px</span>
+<span class="zlab" data-l="y6" style="--x:248px;--y:50px">28px</span>
+<span class="zlab" data-l="z6" style="--x:322px;--y:50px">30px</span>
+<span class="zlab" data-l="v6" style="--x:248px;--y:150px">80px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7a66"></i>html</span><span><i style="--c:#4f8dff"></i>body</span><span><i style="--c:#b9a8ff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;p><span data-on="5">   </span>&lt;style>*{<span data-on="1 4">border:solid.85lh#48BF7D</span>;*{<span data-on="2" data-tone="2">margin:80-21</span>;*{<span data-on="3" data-tone="2">margin:-75%4</span>;<span data-on="4" data-tone="2">zoom:9</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre de 15px"><h3>1. Un cadre de 15px</h3><p>html, body et p ont la même bordure, <code>.85lh</code> : 0,85 fois la hauteur d'une ligne. Autour de html, elle fait 15px et encadre le canevas. Rien n'a de fond : la page reste blanche.</p></div>
+<div class="cap" data-t="8" data-step="body sépare les rangées"><h3>2. body sépare les rangées</h3><p>Les marges de 80px placent body entre y = 95 et y = 205. Ses bordures du haut et du bas séparent le canevas en trois rangées. Les -21px font passer ses côtés par-dessus le cadre de html.</p></div>
+<div class="cap" data-t="17" data-step="p part au-dessus"><h3>3. p part au-dessus</h3><p>Ici, p n'a pas encore de zoom. Sa marge de -75 % se calcule sur la largeur intérieure de body, 382px. p remonte de 286,5px et sort du canevas.</p></div>
+<div class="cap" data-t="26" data-step="p neuf fois plus grand"><h3>4. p neuf fois plus grand</h3><p><code>zoom:9</code> agrandit la bordure, le texte et la marge de 4px, mais pas celle en %. Les bordures font 141px. À gauche et à droite, elles séparent les colonnes.</p></div>
+<div class="cap" data-t="35" data-step="Deux lignes vides"><h3>5. Deux lignes vides</h3><p>Un espace insécable fait 36px de large, et il reste 28px entre les bordures. Le texte se coupe à l'espace ordinaire : deux lignes de 166px, une par espace insécable.</p></div>
+<div class="cap" data-t="44" data-step="Ce qui reste blanc"><h3>6. Ce qui reste blanc</h3><p>Une colonne passe au milieu de p, les deux autres entre p et le cadre. body et html les coupent en morceaux de 80px. Sur la cible, la colonne du milieu fait 30px.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="76 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 76 caractères</h3><p>Trois boîtes sans fond, une seule bordure verte, et neuf rectangles restent à découvert.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A 15px frame"><h3>1. A 15px frame</h3><p>html, body and p have the same border, <code>.85lh</code>: 0.85 times the height of a line. Around html, it is 15px wide and frames the canvas. Nothing has a background: the page stays white.</p></div>
+<div class="cap" data-t="8" data-step="body splits the rows"><h3>2. body splits the rows</h3><p>The 80px margins put body between y = 95 and y = 205. Its top and bottom borders split the canvas into three rows. The -21px push its sides over the frame of html.</p></div>
+<div class="cap" data-t="17" data-step="p goes above"><h3>3. p goes above</h3><p>Here, p has no zoom yet. Its -75% margin is computed on the inner width of body, 382px. p moves up by 286.5px and leaves the canvas.</p></div>
+<div class="cap" data-t="26" data-step="p nine times bigger"><h3>4. p nine times bigger</h3><p><code>zoom:9</code> scales the border, the text and the 4px margin, but not the one in %. The borders are 141px wide. On the left and on the right, they split the columns.</p></div>
+<div class="cap" data-t="35" data-step="Two blank lines"><h3>5. Two blank lines</h3><p>A no-break space is 36px wide, and 28px are left between the borders. The text breaks at the ordinary space: two lines of 166px, one per no-break space.</p></div>
+<div class="cap" data-t="44" data-step="What stays white"><h3>6. What stays white</h3><p>One column runs through the middle of p, the two others between p and the frame. body and html cut them into 80px pieces. On the target, the middle column is 30px wide.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="76 characters · 100% match"><h3>7. Result: 76 characters</h3><p>Three boxes with no background, one green border, and nine rectangles stay uncovered.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0713 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/\s?%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#48bf7d', C = { html: '#ff7a66', body: '#4f8dff', p: '#b9a8ff' };
+  /* boxes [left, top, right, bottom], measured in Chrome */
+  const S = {
+    html: [[0, 0, 400, 300]],
+    body: [[15, 15, 385, 285], [-6, 95, 406, 205]],
+    p: [[13, -176.5, 387, -128.5], [45, -176.5, 355, 437.5]], /* without zoom, then with zoom:9 */
+  };
+  const at = (list, k) => list[0].map((v, j) => (list[1] ? v + (list[1][j] - v) * k : v));
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [2, 8], b2: [12.6, 17], p3: [20, 26], b3: [20, 26], l4: [30.6, 35], r4: [30.6, 35], t4: [30.6, 35], u4: [30.6, 35], m5: [37, 44], n5: [38, 44], x6: [46, 53], y6: [46, 53], z6: [46, 53], v6: [47, 53] };
+  return (t) => {
+    const kb = pr(t, 9.8, 12), kp = pr(t, 27.4, 30.2);
+    const end = pr(t, 53.4, 54.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const line = `rgb(16 21 40 / ${(0.55 * (1 - end)).toFixed(3)})`;
+    const { html, body, p } = E;
+    put(html, at(S.html, 0)); put(body, at(S.body, kb)); put(p, at(S.p, kp));
+    html.style.borderWidth = body.style.borderWidth = '15px';
+    p.style.borderWidth = 15 + 126 * kp + 'px';
+    for (const k in E) { E[k].style.borderColor = mix(teach, C[k], INK); E[k].style.outlineColor = line; }
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 8.3, 9.1);
+    p.style.opacity = pr(t, 17.6, 18.6) * (1 - 0.2 * teach); /* what p covers shows through */
+    dash.forEach((d, i) => { d.style.opacity = win(t, 36.4 + i, 44); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = n(t < 8 ? '0.85 × 18 = 15.3 → 15px'
+      : t < 17 ? '370 + 2 × 21 = 412px · 270 − 2 × 80 = 110px'
+      : t < 26 ? '75% × 382 = 286.5px'
+      : t < 35 ? '0.85 × 166 = 141.1 → 141px'
+      : t < 44 ? '2 × 166 = 332px'
+      : t < 53 ? '45 − 15 = 30px · 310 − 2 × 141 = 28px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
