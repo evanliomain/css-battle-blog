@@ -1,0 +1,124 @@
+<figure class="anim t0430" data-duration="58" data-scene="t0430" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#ffffff">
+<style>
+.t0430 .scene [data-e]{position:absolute;box-sizing:border-box}
+.t0430 .scene :is([data-e=disc],[data-e=clip]){left:0;top:0;width:400px;height:300px}
+.t0430 .scene [data-e=html]{left:0;top:0;width:400px;height:300px;border:calc(2px * var(--k, 1)) dashed #1d6b2c}
+.t0430 .scene [data-e=line]{border:calc(1.5px * var(--k, 1)) dashed #101528}
+.t0430 .scene [data-e=gap]{left:40px;top:40px;width:30px;height:99.8125px;border:calc(2px * var(--k, 1)) dashed #101528;background:repeating-linear-gradient(135deg,rgb(16 21 40 / .35) 0 3px,transparent 3px 8px)}
+.t0430 .scene [data-e=arrow]{left:35px;top:69.90625px;width:56.57px;height:0;border-top:calc(2.5px * var(--k, 1)) solid #101528;transform-origin:0 0;transform:rotate(45deg)}
+.t0430 .scene [data-e=arrow]::after{content:"";position:absolute;right:0;top:calc(-6.5px * var(--k, 1));border:calc(5px * var(--k, 1)) solid transparent;border-left:calc(9px * var(--k, 1)) solid #101528;border-right:0}
+.t0430 .scene [data-e=dot]{left:225px;top:118.09375px;width:calc(9px * var(--k, 1));height:calc(9px * var(--k, 1));border-radius:50%;background:#101528;transform:translate(-50%,-50%)}
+.t0430 .scene [data-m]{position:absolute;background:#101528;opacity:0}
+.t0430 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0430 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0430 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond blanc, un grand disque vert, avec une coche blanche épaisse à l'intérieur{% else %}On a white background, a large green disc with a thick white check mark inside{% endif %}"><div class="scene">
+<div data-e="disc"></div><div data-e="html"></div>
+<div data-e="clip"><div data-e="shade"></div></div>
+<div data-e="body"><div data-e="line"></div><div data-e="gap"></div><div data-e="arrow"></div></div>
+<div data-e="dot"></div>
+<div data-m="r" style="left:200px;top:149px;width:120.21px;height:2px"></div>
+<div data-m="m" style="left:0;top:117px;width:190px;height:2px"></div>
+<div data-m="m" style="left:260px;top:117px;width:140px;height:2px"></div>
+<div data-m="m" style="left:224px;top:0;width:2px;height:48.19px"></div>
+<div data-m="m" style="left:224px;top:188px;width:2px;height:112px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="r2" style="--x:258px;--y:132px">{% if include.lang == "fr" %}120,21px{% else %}120.21px{% endif %}</span>
+<span class="zlab" data-l="ml" style="--x:95px;--y:118px">190px</span>
+<span class="zlab" data-l="mr" style="--x:330px;--y:118px">140px</span>
+<span class="zlab" data-l="mt" style="--x:225px;--y:22px">{% if include.lang == "fr" %}48,19px{% else %}48.19px{% endif %}</span>
+<span class="zlab" data-l="mb" style="--x:225px;--y:246px">112px</span>
+<span class="zlab" data-l="b3" style="--x:225px;--y:118px">body</span>
+<span class="zlab" data-l="b4" style="--x:225px;--y:72px">body</span>
+<span class="zlab" data-l="s4" style="--x:270px;--y:250px">{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span>
+<span class="zlab" data-l="g5" style="--x:142px;--y:138px">{% if include.lang == "fr" %}30 × 99,81px{% else %}30 × 99.81px{% endif %}</span>
+<span class="zlab" data-l="w5" style="--x:280px;--y:138px">40px</span>
+<span class="zlab" data-l="h5" style="--x:265px;--y:208px">40px</span>
+<span class="zlab" data-l="d6" style="--x:172px;--y:128px">{% if include.lang == "fr" %}56,57px{% else %}56.57px{% endif %}</span>
+<span class="zlab" data-l="l7" style="--x:288px;--y:214px">{% if include.lang == "fr" %}139,81px{% else %}139.81px{% endif %}</span>
+<span class="zlab" data-l="k7" style="--x:150px;--y:232px">70px</span>
+<span class="zlab" data-l="w7" style="--x:306px;--y:122px">40px</span>
+<span class="zlab" data-l="h7" style="--x:142px;--y:176px">40px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#5a9f48"></i>html</span><span><i style="--c:#c9b8ff"></i>body ({% if include.lang == "fr" %}transparent{% else %}see-through{% endif %})</span><span><i style="--c:#ffb35c"></i>{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="1">background:#5A9F48</span>;<span data-on="2">clip-path:circle(34%)</span>;*{<span data-on="6">rotate:45deg</span>;<span data-on="4 5 7">box-shadow:5ch 5ch#fff</span>;<span data-on="3 7" data-tone="2">margin:51q 35%28%190</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un canevas vert"><h3>1. Un canevas vert</h3><p><code>&amp;</code> vise html. Son fond vert va à tout le canevas, 400 × 300px.</p></div>
+<div class="cap" data-t="7" data-step="Le clip garde un disque"><h3>2. Le clip garde un disque</h3><p><code>clip-path</code> coupe html, et le vert du canevas avec. Il reste un disque centré en (200 ; 150). Autour, plus rien n'est peint : on voit la page, blanche.</p></div>
+<div class="cap" data-t="15" data-step="Les marges placent body"><h3>3. Les marges placent body</h3><p>Dans l'ordre : haut, droite, bas, gauche. Les deux % sont des parts de la largeur, 400px. body fait 70 × 139,81px. Il n'a pas de fond, le vert se voit donc à travers.</p></div>
+<div class="cap" data-t="25" data-step="Une ombre décalée"><h3>4. Une ombre décalée</h3><p>L'ombre a la taille de body. <code>5ch 5ch</code> la pousse de 40px vers la droite et de 40px vers le bas, dans mon Chrome.</p></div>
+<div class="cap" data-t="32" data-step="La boîte coupe l'ombre"><h3>5. La boîte coupe l'ombre</h3><p>Une ombre n'est jamais peinte sous sa boîte, même transparente. La partie hachurée manque donc. Il reste un L, avec deux branches de 40px d'épaisseur.</p></div>
+<div class="cap" data-t="40" data-step="Un huitième de tour"><h3>6. Un huitième de tour</h3><p>body tourne de 45° autour de son centre (le point), et l'ombre tourne avec. Le décalage pointe maintenant droit vers le bas.</p></div>
+<div class="cap" data-t="48" data-step="La coche"><h3>7. La coche</h3><p>La grande branche a la hauteur de body, la petite a sa largeur. Toute la coche tient dans le disque.</p></div>
+<div class="cap" data-t="54" data-step="Résultat" data-live="108 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 108 caractères</h3><p>html fait le disque, l'ombre de body fait la coche.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A green canvas"><h3>1. A green canvas</h3><p><code>&amp;</code> matches html. Its green background goes to the whole canvas, 400 × 300px.</p></div>
+<div class="cap" data-t="7" data-step="The clip keeps a disc"><h3>2. The clip keeps a disc</h3><p><code>clip-path</code> cuts html, and the green of the canvas with it. A disc centered at (200, 150) is left. Around it, nothing is painted any more: the white page shows.</p></div>
+<div class="cap" data-t="15" data-step="The margins place body"><h3>3. The margins place body</h3><p>In order: top, right, bottom, left. Both % are shares of the width, 400px. body is 70 × 139.81px. It has no background, so the green shows through it.</p></div>
+<div class="cap" data-t="25" data-step="A shifted shadow"><h3>4. A shifted shadow</h3><p>The shadow has the size of body. <code>5ch 5ch</code> pushes it 40px to the right and 40px down, in my Chrome.</p></div>
+<div class="cap" data-t="32" data-step="The box cuts the shadow"><h3>5. The box cuts the shadow</h3><p>A shadow is never painted under its own box, even a see-through one. So the hatched part is missing. An L is left, with two arms 40px thick.</p></div>
+<div class="cap" data-t="40" data-step="An eighth of a turn"><h3>6. An eighth of a turn</h3><p>body turns 45° around its center (the dot), and the shadow turns with it. The shift now points straight down.</p></div>
+<div class="cap" data-t="48" data-step="The check mark"><h3>7. The check mark</h3><p>The long arm has the height of body, the short one has its width. The whole check mark fits in the disc.</p></div>
+<div class="cap" data-t="54" data-step="Result" data-live="108 characters · 100% match"><h3>8. Result: 108 characters</h3><p>html makes the disc, the shadow of body makes the check mark.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0430 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2').replace(/(\d)%/g, '$1\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  /* body [left, top, width, height], measured in Chrome without and with its margins */
+  const B0 = [8, 8, 384, 284], B1 = [190, 48.1875, 70, 139.8125];
+  const W = { a1: [1.4, 7], r2: [10.6, 15], ml: [19, 25], mr: [19, 25], mt: [19, 25], mb: [19, 25], b3: [19, 25], b4: [25.4, 32], s4: [29, 32], g5: [33.4, 40], w5: [35, 40], h5: [35, 40], d6: [44.4, 48], l7: [48.6, 54], k7: [48.6, 54], w7: [49.8, 54], h7: [49.8, 54] };
+  const M = { r: [10, 15], m: [18.4, 25] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 54.2, 55.4) : 0;
+    const { disc, clip, shade, html, body, line, gap, arrow, dot } = E;
+    const c = pr(t, 7.8, 10);
+    disc.style.background = '#5a9f48';
+    disc.style.opacity = pr(t, 0.3, 1.3);
+    disc.style.clipPath = c >= 1 ? 'circle(34%)' : `circle(${250 + (120.208 - 250) * c}px)`;
+    clip.style.clipPath = 'circle(34%)'; /* the clip of html cuts the shadow too */
+    html.style.opacity = win(t, 7.2, 15);
+    const k = pr(t, 16.4, 18.4), [x, y, w, h] = B0.map((v, i) => v + (B1[i] - v) * k);
+    [body, shade].forEach((e) => Object.assign(e.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' }));
+    const off = 40 * pr(t, 26, 28.6), turn = 45 * pr(t, 40.8, 43.6);
+    shade.style.boxShadow = off > 0 ? `${off}px ${off}px ${mix(teach, '#ffb35c', '#ffffff')}` : 'none';
+    body.style.rotate = shade.style.rotate = turn + 'deg';
+    const box = pr(t, 15.2, 16) * (1 - pr(t, 54.2, 55.2));
+    line.style.inset = 0; line.style.opacity = box;
+    line.style.background = `rgb(201 184 255 / ${(0.5 * teach).toFixed(3)})`;
+    gap.style.opacity = win(t, 32.6, 40);
+    arrow.style.opacity = win(t, 40.2, 48);
+    dot.style.opacity = win(t, 40.2, 48);
+    lines.forEach((l) => { l.style.opacity = win(t, ...M[l.dataset.m]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 7 ? '400 × 300px'
+      : t < 15 ? n('34% × 353.55 = 120.21px')
+      : t < 25 ? n('400 − 190 − 140 = 70px · 300 − 48.19 − 112 = 139.81px')
+      : t < 32 ? '5ch = 40px'
+      : t < 40 ? n('70 − 40 = 30px · 139.81 − 40 = 99.81px')
+      : t < 48 ? n('40 × √2 = 56.57px')
+      : t < 54 ? n('139.81px · 70px · 40px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
