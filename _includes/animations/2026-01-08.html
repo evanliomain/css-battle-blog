@@ -1,0 +1,93 @@
+<figure class="anim t0108" data-duration="48" data-scene="t0108" data-wide="-50 -40 500 380" data-off-label="-46 311" style="--bg:#f1eba7">
+<style>
+.t0108 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0108 .scene svg .t0108-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0108 .scene svg .t0108-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t0108 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0108 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center}
+@media (max-width:700px){.t0108 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, deux T corail en haut, à gauche et à droite, et deux T verts à l'envers en bas{% else %}On a pale yellow background, two coral Ts at the top, on the left and on the right, and two green upside-down Ts at the bottom{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect data-p="white" width="400" height="300"/><g data-p="h"><rect/><rect/><rect/><rect/></g><g data-p="b"><rect/><rect/><rect/><rect/></g><g data-p="hl"><path class="t0108-u" d="M35 40H365V260H35Z"/><path class="t0108-o" d="M35 40H365V260H35Z"/></g><g data-p="hc"><path class="t0108-u" d="M35 150H365M200 40V260"/><path class="t0108-o" d="M35 150H365M200 40V260"/></g><g data-p="bl"><path class="t0108-u" d="M70 80H330V220H70Z"/><path class="t0108-o" d="M70 80H330V220H70Z"/></g><g data-p="bc"><path class="t0108-u" d="M60 150H340M200 70V230"/><path class="t0108-o" d="M60 150H340M200 70V230"/></g><g data-p="ov"><path class="t0108-u" d="M60 70h40v10h-40ZM300 70h40v10h-40ZM60 220h40v10h-40ZM300 220h40v10h-40Z"/><path class="t0108-o" style="stroke-dasharray:none" d="M60 70h40v10h-40ZM300 70h40v10h-40ZM60 220h40v10h-40ZM300 220h40v10h-40Z"/></g></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:20px">html · 330 × 220</span>
+<span class="zlab" data-l="a2" style="--x:117px;--y:95px">165 × 110</span>
+<span class="zlab" data-l="b1" style="--x:80px;--y:98px">90 × 40</span>
+<span class="zlab" data-l="b2" style="--x:320px;--y:202px">90 × 40</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:100px">body · 260 × 140</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:55px">280 × 160</span>
+<span class="zlab" data-l="d1" style="--x:80px;--y:150px">40 × 60</span>
+<span class="zlab" data-l="d2" style="--x:320px;--y:150px">40 × 60</span>
+<span class="zlab" data-l="d3" style="--x:150px;--y:75px">10px</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:150px">#f1eba7</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f6fde"></i>{% if include.lang == "fr" %}html, moitié du haut{% else %}html, top half{% endif %}</span><span><i style="--c:#8ccbf2"></i>{% if include.lang == "fr" %}html, moitié du bas{% else %}html, bottom half{% endif %}</span><span><i style="--c:#d9480f"></i>{% if include.lang == "fr" %}body, moitié du haut{% else %}body, top half{% endif %}</span><span><i style="--c:#f6b56b"></i>{% if include.lang == "fr" %}body, moitié du bas{% else %}body, bottom half{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{<span data-on="5">background:#DC26</span>;<span data-on="3 4">--b:38%5ch/11q</span>}<span data-on="1 3">margin:40 35</span>;border-image:<span data-on="1 3" data-tone="2">linear-gradient(#E76,50%,#84BE8D 0)50%</span>/<span data-on="3 4">var(--b</span>,<span data-on="2">5ch 5lh</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une image sur html"><h3>1. Une image sur html</h3><p>Le dégradé a deux moitiés nettes&nbsp;: corail en haut, vert en bas. Le 50&nbsp;% placé après lui le coupe au milieu, dans les deux sens. Cela fait quatre quarts, un par coin.</p></div>
+<div class="cap" data-t="8" data-step="Quatre barres"><h3>2. Quatre barres</h3><p>html n'a pas de variable --b, il prend donc la valeur de secours, 5ch 5lh. Chaque quart est réduit à 90 × 40px dans son coin. Rien n'est peint entre les quatre.</p></div>
+<div class="cap" data-t="17" data-step="La même image sur body"><h3>3. La même image sur body</h3><p>body a les mêmes marges, à l'intérieur de html. Lui a la variable --b. Après son slash, 11q fait dépasser l'image de 10,39px de chaque côté.</p></div>
+<div class="cap" data-t="27" data-step="Quatre pieds"><h3>4. Quatre pieds</h3><p>Avant le slash, 38%5ch donne la taille des coins&nbsp;: 40px de large et 60px de haut. Chaque pied recouvre 10px de sa barre, là où sont les petits cadres.</p></div>
+<div class="cap" data-t="37" data-step="Le fond"><h3>5. Le fond</h3><p>html n'a pas de fond, donc celui de body passe à tout le canevas. #DC26 est en partie transparent&nbsp;: sur le blanc de la page, il donne un jaune pâle.</p></div>
+<div class="cap" data-t="43" data-step="Résultat" data-live="123 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 123 caractères</h3><p>Une barre de html et un pied de body ont la même couleur&nbsp;: ensemble, ils font un T.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One image on html"><h3>1. One image on html</h3><p>The gradient has two sharp halves: coral at the top, green at the bottom. The 50% after it cuts it in the middle, both ways. This makes four quarters, one per corner.</p></div>
+<div class="cap" data-t="8" data-step="Four bars"><h3>2. Four bars</h3><p>html has no --b variable, so it takes the fallback, 5ch 5lh. Each quarter shrinks to 90 × 40px in its corner. Nothing is painted between the four.</p></div>
+<div class="cap" data-t="17" data-step="The same image on body"><h3>3. The same image on body</h3><p>body has the same margins, inside html. It does have the --b variable. After its slash, 11q pushes the image out by 10.39px on each side.</p></div>
+<div class="cap" data-t="27" data-step="Four stems"><h3>4. Four stems</h3><p>Before the slash, 38%5ch gives the size of the corners: 40px wide and 60px high. Each stem covers 10px of its bar, where the small frames are.</p></div>
+<div class="cap" data-t="37" data-step="The background"><h3>5. The background</h3><p>html has no background, so the one of body goes to the whole canvas. #DC26 is partly transparent: over the white of the page, it gives a pale yellow.</p></div>
+<div class="cap" data-t="43" data-step="Result" data-live="123 characters · 100% match"><h3>6. Result: 123 characters</h3><p>A bar from html and a stem from body have the same color: together, they make a T.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0108 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const T = { h: ['#2f6fde', '#8ccbf2'], b: ['#d9480f', '#f6b56b'] }, R = ['#ee7766', '#84be8d'];
+  const W = { hl: [-1, 16.8], hc: [1.6, 9], bl: [17.4, 28], bc: [22, 28], ov: [32, 36.8],
+    a1: [0.6, 16.8], a2: [3.4, 8.6], b1: [12.2, 16.8], b2: [12.2, 16.8], c1: [18, 27], c2: [22.4, 27.4],
+    d1: [31, 36.8], d2: [31, 36.8], d3: [32.6, 36.8], e1: [39, 42.8] };
+  /* four quarters of an image (x y w h), from its full size to cw × ch in the corners */
+  const quarters = (g, [x, y, w, h], cw, ch, k, col) => [...g.children].forEach((r, i) => {
+    const a = w / 2 + (cw - w / 2) * k, b = h / 2 + (ch - h / 2) * k;
+    const o = { x: i % 2 ? x + w - a : x, y: i > 1 ? y + h - b : y, width: a, height: b };
+    for (const n in o) r.setAttribute(n, o[n]);
+    r.style.fill = mix(col, T[g.dataset.p][i >> 1], R[i >> 1]);
+  });
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 43, 44.6));
+    P.white.style.fill = '#fff'; P.white.style.opacity = 1 - pr(t, 37.4, 39);
+    quarters(P.h, [35, 40, 330, 220], 90, 40, pr(t, 9, 11.8), k);
+    const o = 10 * pr(t, 20.2, 21.8);
+    quarters(P.b, [70 - o, 80 - o, 260 + 2 * o, 140 + 2 * o], 40, 60, pr(t, 28, 30.8), k);
+    P.b.style.opacity = pr(t, 18.6, 19.6);
+    for (const i of ['hl', 'hc', 'bl', 'bc', 'ov']) P[i].style.opacity = win(t, ...W[i]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 4 ? 'html' + c + '400 − 2 × 35 = 330'
+      : t < 8 ? 'html' + c + '300 − 2 × 40 = 220'
+      : t < 12.5 ? 'html' + c + '50% / 5ch 5lh'
+      : t < 17 ? '5ch = 40px · 5lh = 90px'
+      : t < 22 ? 'body' + c + '330 − 70 = 260 · 220 − 80 = 140'
+      : t < 27 ? 'body' + c + '50% / 38% 5ch / 11q'
+      : t < 37 ? (fr ? '38 % de 160 = 60,8 → 60px' : '38% of 160 = 60.8 → 60px')
+      : t < 43 ? '#DC26 → #f1eba7'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
