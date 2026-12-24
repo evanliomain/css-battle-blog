@@ -1,0 +1,120 @@
+<figure class="anim t1121" data-duration="64" data-scene="t1121" data-wide="-40 -190 480 630" data-off-label="-34 -186" style="--bg:#a455d9">
+<style>
+.t1121 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;width:100px;height:120px;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t1121 .scene [data-b^="p"]{outline-style:dashed}
+.t1121 .scene [data-b^="s"]{outline-style:solid}
+.t1121 .scene [data-b="html"],.t1121 .scene [data-b="body"]{outline:0;border:calc(2px * var(--k, 1)) solid #fff;border-bottom:0}
+.t1121 .scene [data-b="html"]{transform:translate(50px,54px);width:300px;height:560px}
+.t1121 .scene [data-b="body"]{transform:translate(100px,108px);width:200px;height:820px;border-style:dotted}
+.t1121 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1121 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1121 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, sept pilules lilas en trois colonnes : deux entières de chaque côté, et trois au milieu, décalées, dont la première et la dernière sont coupées par les bords{% else %}On a purple background, seven lilac pills in three columns: two whole ones on each side, and three in the middle, shifted, the first and the last cut by the edges{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-b="p1"></div><div data-b="s1r"></div><div data-b="s1l"></div><div data-b="s1d"></div>
+<div data-b="p2"></div><div data-b="s2r"></div><div data-b="s2l"></div><div data-b="s2d"></div>
+<div data-b="p3"></div><div data-b="s3r"></div><div data-b="s3l"></div><div data-b="s3d"></div>
+<span class="zlab" data-l="a1" style="--x:66px;--y:150px">html</span>
+<span class="zlab" data-l="b1" style="--x:116px;--y:200px">body</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:168px">p<br>100 × 120px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:27px">54px</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:81px">54px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:255px">54px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:168px">1</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:28px">2</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:-112px">3</span>
+<span class="zlab" data-l="e2" style="--x:296px;--y:98px">-140px</span>
+<span class="zlab" data-l="f2" style="--x:296px;--y:-42px">-140px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:168px">96px → 50px</span>
+<span class="zlab" data-l="a4" style="--x:314px;--y:150px">{% if include.lang == "fr" %}+121,89px{% else %}+121.89px{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:320px;--y:80px">+120px<br>+192px</span>
+<span class="zlab" data-l="b5" style="--x:80px;--y:80px">-120px<br>+192px</span>
+<span class="zlab" data-l="c5" style="--x:80px;--y:360px">y = 300</span>
+<span class="zlab" data-l="d5" style="--x:320px;--y:360px">y = 300</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:28px">{% if include.lang == "fr" %}ombre de 3<br>sur p 2{% else %}shadow of 3<br>over p 2{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:158px">{% if include.lang == "fr" %}ombre de 2<br>sur p 1{% else %}shadow of 2<br>over p 1{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:150px">#c899e8</span>
+</div>
+</div>
+<div class="legend">
+{%- if include.lang == "fr" %}<span><i style="--c:#3fd08a"></i>premier p</span><span><i style="--c:#ffb02e"></i>deuxième p</span><span><i style="--c:#62d6ff"></i>troisième p</span>
+{%- else %}<span><i style="--c:#3fd08a"></i>first p</span><span><i style="--c:#ffb02e"></i>second p</span><span><i style="--c:#62d6ff"></i>third p</span>
+{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p></span><span data-on="2">&lt;p>&lt;p></span>&lt;style>*{<span data-on="7" data-tone="2">background:#a455d9</span>;<span data-on="1">margin:54 50</span><span data-on="2">-314</span>;p{<span data-on="1">height:120</span>;<span data-on="3">border-radius:1in</span>;<span data-on="7">color:#fff6</span>;box-shadow:<span data-on="4 6">0 129Q</span>,<span data-on="5">30vw 2in,-30vw 2in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois fois la même marge"><h3>1. Trois fois la même marge</h3><p>html, body et p ont chacun 50px de marge sur les côtés. Il reste 100px de large au premier p. En haut, body et p partagent leurs 54px.</p></div>
+<div class="cap" data-t="9" data-step="Chaque p monte"><h3>2. Chaque p monte</h3><p>Sans la marge du bas, le p suivant se placerait 54px plus bas. Les -314px le remontent : chaque p est 140px plus haut que le précédent.</p></div>
+<div class="cap" data-t="20" data-step="Des bouts ronds"><h3>3. Des bouts ronds</h3><p><code>1in</code> fait 96px. C'est trop pour une boîte de 100px de large : le rayon est ramené à 50px.</p></div>
+<div class="cap" data-t="27" data-step="Une ombre vers le bas"><h3>4. Une ombre vers le bas</h3><p>Une ombre sans flou est une copie de la boîte. <code>129Q</code> la descend de 121,89px. Les trois copies font la colonne du milieu.</p></div>
+<div class="cap" data-t="36" data-step="Une ombre de chaque côté"><h3>5. Une ombre de chaque côté</h3><p>Deux autres copies partent 120px à droite et à gauche, et 192px plus bas. Celles du premier p commencent à y = 300 : elles sont hors du canevas.</p></div>
+<div class="cap" data-t="45" data-step="Par-dessus la boîte d'avant"><h3>6. Par-dessus la boîte d'avant</h3><p>Les ombres du milieu tombent sur la boîte du p précédent (en pointillés). Cette boîte est peinte avant, elle ne les cache donc pas.</p></div>
+<div class="cap" data-t="53" data-step="Une seule couleur claire"><h3>7. Une seule couleur claire</h3><p>Les ombres sont en blanc à 40 % : sur le violet, cela donne un lilas. Les boîtes ont la couleur du canevas, on ne les voit pas.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="133 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 133 caractères</h3><p>Trois p et trois ombres chacun : neuf pilules, dont sept sur le canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The same margin, three times"><h3>1. The same margin, three times</h3><p>html, body and p each have a 50px margin on the sides. The first p is left with a width of 100px. At the top, body and p share their 54px.</p></div>
+<div class="cap" data-t="9" data-step="Each p goes up"><h3>2. Each p goes up</h3><p>Without the bottom margin, the next p would sit 54px below. The -314px pull it up: each p is 140px higher than the one before.</p></div>
+<div class="cap" data-t="20" data-step="Round ends"><h3>3. Round ends</h3><p><code>1in</code> is 96px. That is too much for a box 100px wide: the radius is brought down to 50px.</p></div>
+<div class="cap" data-t="27" data-step="One shadow down"><h3>4. One shadow down</h3><p>A shadow with no blur is a copy of the box. <code>129Q</code> moves it down by 121.89px. The three copies make the middle column.</p></div>
+<div class="cap" data-t="36" data-step="One shadow on each side"><h3>5. One shadow on each side</h3><p>Two more copies go 120px to the right and to the left, and 192px down. The ones of the first p start at y = 300: they are outside the canvas.</p></div>
+<div class="cap" data-t="45" data-step="Over the box before"><h3>6. Over the box before</h3><p>The middle shadows land on the box of the p before (dashed). That box is painted earlier, so it does not hide them.</p></div>
+<div class="cap" data-t="53" data-step="One light color"><h3>7. One light color</h3><p>The shadows are 40% white: over the purple, that gives a lilac. The boxes have the color of the canvas, so they do not show.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="133 characters · 100% match"><h3>8. Result: 133 characters</h3><p>Three p with three shadows each: nine pills, seven of them on the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1121 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', dec = fr ? ',' : '.', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#a455d9', PILL = 'rgb(255 255 255 / .4)', HUE = ['#3fd08a', '#ffb02e', '#62d6ff'];
+  /* the top of each p, measured in Chrome: without the -314px, then with it */
+  const LOW = [108, 282, 456], TOP = [108, -32, -172], Q = 129 * 96 / 101.6;
+  const W = { a1: [1.4, 9], b1: [2.6, 9], c1: [4.6, 9], d1: [1.8, 9], e1: [3, 9], a2: [11, 12.6], b2: [15.6, 20], c2: [15.6, 20], d2: [16.4, 20], e2: [16.2, 20], f2: [17, 20], a3: [22.6, 27], a4: [31, 36], a5: [40.8, 45], b5: [40.8, 45], c5: [40.8, 45], d5: [40.8, 45], a6: [46.6, 53], b6: [46, 53], a7: [56, 60] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 53.6, 55.2) : 0;
+    const line = 1 - pr(t, 55.6, 57.4), frame = 1 - pr(t, 20, 21);
+    const white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    E.html.style.opacity = Math.min(pr(t, 0.4, 1.4), frame); E.body.style.opacity = Math.min(pr(t, 1.8, 2.8), frame);
+    const r = 50 * pr(t, 20.8, 22.6) + 'px';
+    const down = pr(t, 28, 30.8), side = pr(t, 37, 40.6);
+    [0, 1, 2].forEach((n) => {
+      const up = n ? pr(t, 12.8, n === 1 ? 15.2 : 16.2) : 0, y = LOW[n] + (TOP[n] - LOW[n]) * up;
+      const p = E['p' + (n + 1)];
+      p.style.transform = `translate(150px,${y}px)`; p.style.borderRadius = r;
+      p.style.backgroundColor = mix(teach, `color-mix(in srgb, ${HUE[n]} 50%, #fff)`, BG); p.style.outlineColor = white;
+      p.style.opacity = n ? pr(t, 9.8, 10.8) : pr(t, 3.4, 4.4);
+      [['d', 0, Q * down, 28], ['r', 120 * side, 192 * side, 37], ['l', -120 * side, 192 * side, 37]].forEach(([k, dx, dy, from]) => {
+        const s = E['s' + (n + 1) + k];
+        s.style.transform = `translate(${150 + dx}px,${y + dy}px)`; s.style.borderRadius = r;
+        s.style.backgroundColor = mix(teach, `color-mix(in srgb, ${HUE[n]} 88%, transparent)`, PILL);
+        s.style.outlineColor = white; s.style.opacity = t > from ? pr(t, from, from + 0.5) : 0;
+      });
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 6 × 50 = 100px · 54 + 54 = 108px'
+      : t < 20 ? '120 + 54 − 314 = -140px'
+      : t < 27 ? '1in = 96px · 100 / 2 = 50px'
+      : t < 36 ? '129Q = 121' + dec + '89px'
+      : t < 45 ? '30vw = 120px · 2in = 192px'
+      : t < 53 ? (fr ? 'ordre' : 'order') + c + 'p 1, p 2, p 3'
+      : t < 60 ? '#fff6 + #a455d9 → #c899e8'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
