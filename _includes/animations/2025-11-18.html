@@ -1,0 +1,130 @@
+<figure class="anim t1118" data-duration="72" data-scene="t1118" data-wide="-220 -250 840 800" data-off-label="-212 -242" style="--bg:#555fd9">
+<style>
+.t1118 .scene [data-b],.t1118 .scene [data-b] i,.t1118 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1118 .scene [data-b] i{background:var(--t1118-c)}
+.t1118 .scene [data-b] b{position:absolute;inset:0;border:calc(1.5px * var(--k, 1)) solid #fff}
+.t1118 .scene [data-d]{border:calc(2px * var(--k, 1)) solid #fff;opacity:0}
+.t1118 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1118 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t1118 .scene .off-lab.in-canvas{left:296px!important;top:330px!important}
+.t1118[data-view="canvas"] .scene :is([data-l="l5"],[data-l="r5"]){display:none}
+@media (max-width:700px){.t1118 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu violet, un cadre rectangulaire orange aux côtés épais, avec deux barres horizontales orange à gauche et deux à droite, coupées par les bords{% else %}On a blue-violet background, an orange rectangular frame with thick sides, with two orange horizontal bars on the left and two on the right, cut by the edges{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d style="left:150px;top:50px;width:100px;height:20px"></div><div data-d style="left:150px;top:230px;width:100px;height:20px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:-24px">60px</span>
+<span class="zlab" data-l="g1" style="--x:327.5px;--y:-24px">25px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:220px">body</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:-76px">136px</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:150px">60px</span>
+<span class="zlab" data-l="h3" style="--x:-100px;--y:150px">html</span>
+<span class="zlab" data-l="w3" style="--x:480px;--y:20px">{% if include.lang == "fr" %}800 × 200,1px{% else %}800 × 200.1px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:-133px">body</span>
+<span class="zlab" data-l="w4" style="--x:440px;--y:420px">{% if include.lang == "fr" %}179,52 × 1334px{% else %}179.52 × 1334px{% endif %}</span>
+<span class="zlab" data-l="l5" style="--x:-30px;--y:100px">-30 → 90</span>
+<span class="zlab" data-l="m5" style="--x:200px;--y:24px">140 → 260</span>
+<span class="zlab" data-l="r5" style="--x:430px;--y:100px">310 → 430</span>
+<span class="zlab" data-l="s6" style="--x:40px;--y:150px">{% if include.lang == "fr" %}39,6px{% else %}39.6px{% endif %}</span>
+<span class="zlab" data-l="t6" style="--x:365px;--y:150px">{% if include.lang == "fr" %}200,1px{% else %}200.1px{% endif %}</span>
+<span class="zlab" data-l="u6" style="--x:402px;--y:-133px">{% if include.lang == "fr" %}hors canevas{% else %}off canvas{% endif %}</span>
+<span class="zlab" data-l="v6" style="--x:402px;--y:433px">{% if include.lang == "fr" %}hors canevas{% else %}off canvas{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:24px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#5fe0a0"></i>{% if include.lang == "fr" %}tirets de html{% else %}dashes of html{% endif %}</span><span><i style="--c:#ff9db0"></i>{% if include.lang == "fr" %}tirets de body{% else %}dashes of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stYle>*{<span data-on="1 2 5 6">border:32Q dashed#f2a842</span>;<span data-on="3 5">scale:2 .667</span>;*{<span data-on="7" data-tone="2">background:#555fd9</span>;<span data-on="2">margin:-80 102</span>;<span data-on="4 6">scale:66%5</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html et ses tirets"><h3>1. html et ses tirets</h3><p>html remplit le canevas. <code>32Q</code> donne une bordure de 30px. Ses tirets font deux fois cette épaisseur, 60px. En haut et en bas, il y en a cinq, séparés de 25px. Ici, aucun <code>scale</code> n'est encore appliqué.</p></div>
+<div class="cap" data-t="10" data-step="body, sur le même motif"><h3>2. body, sur le même motif</h3><p>102px de marge de chaque côté laissent 136px de large. Les -80px portent la hauteur à 400px. Les côtés de body ont donc cinq tirets, comme le haut de html, et celui du milieu est centré.</p></div>
+<div class="cap" data-t="21" data-step="Le scale de html"><h3>3. Le <code>scale</code> de html</h3><p>html double en largeur et perd un tiers de sa hauteur, autour du centre du canevas. body est dans html, il est donc étiré avec lui.</p></div>
+<div class="cap" data-t="31" data-step="Le scale de body"><h3>4. Le <code>scale</code> de body</h3><p><code>66%5</code> veut dire 0,66 en largeur et 5 en hauteur. Les deux <code>scale</code> se multiplient. body devient étroit et très haut.</p></div>
+<div class="cap" data-t="41" data-step="Les tirets de html"><h3>5. Les tirets de html</h3><p>En haut et en bas, trois tirets touchent le canevas. Celui du milieu est entier, les deux autres sont coupés par les bords. Les côtés de html sont hors du canevas.</p></div>
+<div class="cap" data-t="50" data-step="Le tiret du milieu de body"><h3>6. Le tiret du milieu de body</h3><p>De chaque côté, un seul tiret de body tombe dans le canevas, celui du milieu. Il fait la même hauteur que html. Les autres sont trop haut ou trop bas.</p></div>
+<div class="cap" data-t="59" data-step="Un body transparent"><h3>7. Un body transparent</h3><p>html n'a pas de fond, celui de body passe donc au canevas. body ne le peint pas dans sa boîte. Entre ses deux côtés, on voit les tirets de html (entourés de blanc) : ils ferment le cadre.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="93 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 93 caractères</h3><p>html fait les barres, le haut et le bas du cadre. body fait ses deux côtés.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html and its dashes"><h3>1. html and its dashes</h3><p>html fills the canvas. <code>32Q</code> gives a 30px border. Its dashes are 60px long, twice that thickness. At the top and at the bottom, there are five of them, 25px apart. Here, no <code>scale</code> is applied yet.</p></div>
+<div class="cap" data-t="10" data-step="body, on the same pattern"><h3>2. body, on the same pattern</h3><p>A margin of 102px on each side leaves a width of 136px. The -80px bring the height to 400px. So the sides of body have five dashes, like the top of html, and the middle one is centered.</p></div>
+<div class="cap" data-t="21" data-step="The scale of html"><h3>3. The <code>scale</code> of html</h3><p>html gets twice as wide and loses a third of its height, around the center of the canvas. body is inside html, so it is stretched with it.</p></div>
+<div class="cap" data-t="31" data-step="The scale of body"><h3>4. The <code>scale</code> of body</h3><p><code>66%5</code> means 0.66 for the width and 5 for the height. The two <code>scale</code> multiply. body becomes narrow and very tall.</p></div>
+<div class="cap" data-t="41" data-step="The dashes of html"><h3>5. The dashes of html</h3><p>At the top and at the bottom, three dashes touch the canvas. The middle one is whole, the two others are cut by the edges. The sides of html are off the canvas.</p></div>
+<div class="cap" data-t="50" data-step="The middle dash of body"><h3>6. The middle dash of body</h3><p>On each side, only one dash of body lands on the canvas, the middle one. It is as tall as html. The others are too high or too low.</p></div>
+<div class="cap" data-t="59" data-step="A see-through body"><h3>7. A see-through body</h3><p>html has no background, so the one of body goes to the canvas. body does not paint it in its box. Between its two sides, the dashes of html show (outlined in white): they close the frame.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="93 characters · 100% match"><h3>8. Result: 93 characters</h3><p>html makes the bars, and the top and bottom of the frame. body makes its two sides.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1118 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f2a842';
+  /* dashes measured in Chrome without any scale: [start, end] on the horizontal and vertical sides */
+  const five = [[0, 60], [85, 145], [170, 230], [255, 315], [340, 400]];
+  const four = [[0, 60], [80, 140], [160, 220], [240, 300]];
+  const two = [[0, 54.4], [81.6, 136]];
+  const make = (name, w, h, hor, ver) => {
+    const box = fig.querySelector(`.scene [data-b="${name}"]`), dash = [];
+    const add = (x, y, x2, y2) => { const e = document.createElement('i'); box.append(e); dash.push([e, x, y, x2, y2]); };
+    hor.forEach(([a, b]) => { add(a, 0, b, 30); add(a, h - 30, b, h); });
+    ver.forEach(([a, b]) => { add(0, a, 30, b); add(w - 30, a, w, b); });
+    const line = document.createElement('b'); box.append(line);
+    return { box, dash, line, w, h };
+  };
+  const H = make('html', 400, 300, five, four), D = make('body', 136, 400, two, five);
+  /* both boxes are centered on (200, 150); at the end, edges sit on whole pixels, as on the target */
+  const put = (o, sx, sy, snap) => {
+    const r = snap ? Math.round : (v) => v, X = (v) => r(200 + (v - o.w / 2) * sx), Y = (v) => r(150 + (v - o.h / 2) * sy);
+    const x0 = X(0), y0 = Y(0);
+    o.box.style.transform = `translate(${x0}px,${y0}px)`;
+    o.box.style.width = X(o.w) - x0 + 'px'; o.box.style.height = Y(o.h) - y0 + 'px';
+    o.dash.forEach(([e, x, y, x2, y2]) => { e.style.left = X(x) - x0 + 'px'; e.style.top = Y(y) - y0 + 'px'; e.style.width = X(x2) - X(x) + 'px'; e.style.height = Y(y2) - Y(y) + 'px'; });
+  };
+  const under = [3, 183].map((y) => { const e = document.createElement('i'); e.style.cssText = `left:340px;top:${y}px;width:120px;height:14px;display:none`; H.box.prepend(e); return e; });
+  const frame = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const W = { h1: [1.4, 10], d1: [2.6, 10], g1: [3.6, 10], b2: [12, 21], w2: [13, 21], d2: [15, 21], h3: [24.8, 31], w3: [25.4, 31], b3: [24.8, 31], b4: [35, 41], w4: [35.6, 41], l5: [42.6, 50], m5: [43.4, 50], r5: [44.2, 50], s6: [51.6, 59], t6: [52.4, 59], u6: [54, 59], v6: [54, 59], b7: [60, 67], h7: [61, 67] };
+  return (t) => {
+    const a = pr(t, 22, 24.6), b = pr(t, 32, 34.8), done = t >= 69;
+    const sx = 1 + a, sy = 1 - 0.333 * a, end = pr(t, 67.4, 68.8);
+    put(H, sx, sy, done);
+    /* in the final colors, the middle dashes of html only run 1px under body, with a slightly thinner strip below: no bump, no seam */
+    if (done) H.dash.slice(4, 6).forEach(([e]) => { e.style.left = '349px'; e.style.width = '102px'; });
+    under.forEach((e) => { e.style.display = done ? 'block' : 'none'; });
+    put(D, sx * (1 - 0.34 * b), sy * (1 + 4 * b), done);
+    const teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    H.box.style.setProperty('--t1118-c', mix(teach, '#5fe0a0', INK));
+    D.box.style.setProperty('--t1118-c', mix(teach, '#ff9db0', INK));
+    H.box.style.opacity = pr(t, 0.3, 1.3) * (1 - 0.7 * win(t, 50.4, 59.4));
+    D.box.style.opacity = pr(t, 10.8, 11.8) * (1 - 0.8 * win(t, 41.4, 50.4));
+    H.line.style.opacity = D.line.style.opacity = 0.75 * (1 - end);
+    frame.forEach((d) => { d.style.opacity = win(t, 60.6, 67.4); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = num(t < 10 ? '5 × 60 + 4 × 25 = 400px'
+      : t < 21 ? '340 − 2 × 102 = 136px · 240 + 2 × 80 = 400px'
+      : t < 31 ? '400 × 2 = 800px · 300 × 0.667 = 200.1px'
+      : t < 41 ? '2 × 0.66 = 1.32 · 0.667 × 5 = 3.335'
+      : t < 50 ? '60 × 2 = 120px · 30 × 0.667 = 20.01px'
+      : t < 59 ? '30 × 1.32 = 39.6px · 60 × 3.335 = 200.1px'
+      : t < 67 ? (fr ? 'vus à travers body' : 'seen through body') + c + '2 × (100 × 20px)'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
