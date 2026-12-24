@@ -1,0 +1,108 @@
+<figure class="anim t1107" data-duration="70" data-scene="t1107" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fff8eb">
+<style>
+.t1107 .scene [data-b]{position:absolute;box-sizing:border-box;left:156px;top:141px;width:88px;height:18px;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1107 .scene [data-h]{position:absolute;box-sizing:border-box;left:148px;top:133px;width:104px;outline:calc(1.5px * var(--k, 1)) dashed #4a4f66}
+.t1107 .scene [data-dot]{position:absolute;left:0;top:0;font:16px/18px Times,serif}
+.t1107 .scene .off-lab.in-canvas{top:4px!important;transform:scale(var(--k, 1))}
+.t1107 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1107 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1107 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, deux pilules roses horizontales et deux pilules vertes verticales, placées en moulinet autour du centre{% else %}On a cream background, two horizontal pink pills and two vertical green pills, placed like a pinwheel around the center{% endif %}"><div class="scene">
+<div data-h></div><div data-b="0"></div><div data-b="1"></div><div data-b="2"></div><div data-b="3"><span data-dot>.</span></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:117px">html{% if include.lang == "fr" %} {% endif %}: 104px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:186px">body{% if include.lang == "fr" %} {% endif %}: 88 × 18px</span>
+<span class="zlab" data-l="d1" style="--x:328px;--y:141px">dl, dt, dl{% if include.lang == "fr" %} {% endif %}: 0px</span>
+<span class="zlab" data-l="p2" style="--x:112px;--y:152px">"." →</span>
+<span class="zlab" data-l="d2" style="--x:306px;--y:150px">4 × 18px</span>
+<span class="zlab" data-l="s3" style="--x:270px;--y:212px">{% if include.lang == "fr" %}4 ombres{% else %}4 shadows{% endif %}</span>
+<span class="zlab" data-l="s4" style="--x:270px;--y:185px">120 × 50px</span>
+<span class="zlab" data-l="s5" style="--x:165px;--y:220px">4 × 90°</span>
+<span class="zlab" data-l="r0" style="--x:165px;--y:220px">body</span>
+<span class="zlab" data-l="a0" style="--x:165px;--y:220px">body<br>90°</span>
+<span class="zlab" data-l="r1" style="--x:130px;--y:115px">dl</span>
+<span class="zlab" data-l="a1" style="--x:130px;--y:115px">dl 180°</span>
+<span class="zlab" data-l="r2" style="--x:235px;--y:80px">dt</span>
+<span class="zlab" data-l="a2" style="--x:235px;--y:80px">dt<br>270°</span>
+<span class="zlab" data-l="r3" style="--x:270px;--y:185px">dl</span>
+<span class="zlab" data-l="a3" style="--x:270px;--y:185px">dl 360°</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f7fd6"></i>body</span><span><i style="--c:#e8871e"></i>dl</span><span><i style="--c:#7a52d1"></i>dt</span><span><i style="--c:#8a9a1b"></i>{% if include.lang == "fr" %}dl intérieur{% else %}inner dl{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;dl>&lt;dt>&lt;dl></span><span data-on="2">.</span>&lt;style>&amp;{background:#FC62;<span data-on="1">margin:133 148</span>;*{<span data-on="4" data-tone="2">border-radius:19q</span>;box-shadow:<span data-on="3">74q 37q</span> 0 <span data-on="4">4vw</span>;<span data-on="7">color:81D2B0</span>;<span data-on="5 6">rotate:90deg</span>}<span data-on="7" data-tone="2">dl{color:DA6C8E</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Quatre boîtes au même endroit"><h3>1. Quatre boîtes au même endroit</h3><p>Les marges laissent 104px à html (en pointillés), et 88px à body. dl, dt et dl sont l'un dans l'autre, dans body. Encore vides, ils n'ont aucune hauteur.</p></div>
+<div class="cap" data-t="10" data-step="Un point donne la hauteur"><h3>2. Un point donne la hauteur</h3><p>Le point fait une ligne de texte dans le dernier dl. Dans mon Chrome, elle fait 18px de haut. Les quatre boîtes ont maintenant la même taille.</p></div>
+<div class="cap" data-t="20" data-step="Une ombre, décalée"><h3>3. Une ombre, décalée</h3><p>Chaque boîte a la même ombre, à 69,92px vers la droite et 34,96px vers le bas. Les quatre ombres sont les unes sur les autres. Les boîtes, elles, sont transparentes.</p></div>
+<div class="cap" data-t="29" data-step="L'ombre devient une pilule"><h3>4. L'ombre devient une pilule</h3><p><code>4vw</code> fait 16px. L'ombre grandit d'autant de chaque côté et passe à 120 × 50px. Les coins arrondis de la boîte arrondissent aussi l'ombre.</p></div>
+<div class="cap" data-t="38" data-step="body tourne"><h3>5. body tourne</h3><p>Un quart de tour autour du centre. body emporte tout ce qu'il contient, et les quatre ombres passent en bas à gauche.</p></div>
+<div class="cap" data-t="46" data-step="Un quart de tour par niveau"><h3>6. Un quart de tour par niveau</h3><p>dl ajoute 90°, puis dt, puis le dernier dl. Chaque boîte emporte celles qu'elle contient. Les ombres se répartissent aux quatre positions.</p></div>
+<div class="cap" data-t="57" data-step="Deux couleurs"><h3>7. Deux couleurs</h3><p>L'ombre prend la couleur du texte. <code>*</code> met tout en vert, puis <code>dl</code> met les deux dl en rose.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="140 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 140 caractères</h3><p>Une seule ombre, sur quatre boîtes, à 90° l'une de l'autre. La cible n'a pas de point au milieu, je l'ai donc retiré ici.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Four boxes in one place"><h3>1. Four boxes in one place</h3><p>The margins leave 104px to html (dashed), and 88px to body. dl, dt and dl sit one inside the other, in body. Still empty, they have no height.</p></div>
+<div class="cap" data-t="10" data-step="A dot gives the height"><h3>2. A dot gives the height</h3><p>The dot makes a line of text in the last dl. In my Chrome, it is 18px high. The four boxes now have the same size.</p></div>
+<div class="cap" data-t="20" data-step="One shadow, moved"><h3>3. One shadow, moved</h3><p>Every box has the same shadow, 69.92px to the right and 34.96px down. The four shadows are on top of each other. The boxes themselves are transparent.</p></div>
+<div class="cap" data-t="29" data-step="The shadow becomes a pill"><h3>4. The shadow becomes a pill</h3><p><code>4vw</code> is 16px. The shadow grows by that much on every side, to 120 × 50px. The round corners of the box make the shadow round too.</p></div>
+<div class="cap" data-t="38" data-step="body turns"><h3>5. body turns</h3><p>A quarter turn around the center. body takes everything inside it along, and the four shadows go to the bottom left.</p></div>
+<div class="cap" data-t="46" data-step="A quarter turn per level"><h3>6. A quarter turn per level</h3><p>dl adds 90°, then dt, then the last dl. Each box takes along the ones it contains. The shadows spread out to the four positions.</p></div>
+<div class="cap" data-t="57" data-step="Two colors"><h3>7. Two colors</h3><p>The shadow takes the color of the text. <code>*</code> makes everything green, then <code>dl</code> makes the two dl pink.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="140 characters · 100% match"><h3>8. Result: 140 characters</h3><p>A single shadow, on four boxes, 90° apart. The target has no dot in the middle, so I removed it here.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1107 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), html = fig.querySelector('.scene [data-h]'), dot = fig.querySelector('.scene [data-dot]');
+  const boxes = $$('.scene [data-b]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GREEN = '#81d2b0', PINK = '#da6c8e';
+  const TEACH = ['#2f7fd6', '#e8871e', '#7a52d1', '#8a9a1b'], REAL = [GREEN, PINK, GREEN, PINK];
+  const W = { h1: [1.4, 10], b1: [2.6, 10], d1: [4.6, 10], p2: [11.6, 20], d2: [14.4, 20], s3: [23, 29], s4: [33, 38], s5: [41, 46], r0: [57, 64], a0: [46.4, 57], r1: [57, 64], a1: [49.2, 57], r2: [57, 64], a2: [51.8, 57], r3: [57, 64], a3: [54.2, 57] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1';
+    const grow = pr(t, 12.4, 14.2), move = pr(t, 20.8, 22.8), spread = pr(t, 30, 32.6);
+    const turn = [pr(t, 38.8, 40.8), pr(t, 47, 49), pr(t, 49.6, 51.6), pr(t, 52, 54)];
+    const green = pr(t, 57.6, 58.8), pink = pr(t, 60, 61.2), line = 1 - pr(t, 64.3, 65.3);
+    html.style.height = 34 + 8 * grow + 'px';
+    html.style.opacity = Math.min(pr(t, 0.4, 1.4), 1 - pr(t, 38, 38.8));
+    let angle = 0;
+    boxes.forEach((b, i) => {
+      angle += 90 * turn[i];
+      const base = mix(green, GREEN, teach ? TEACH[i] : REAL[i]);
+      const col = i % 2 ? mix(pink, PINK, base) : base;
+      b.style.height = (i ? 18 * grow : 18) + 'px';
+      b.style.opacity = i ? pr(t, 3 + i * 0.4, 3.6 + i * 0.4) : pr(t, 1.8, 2.6);
+      b.style.rotate = angle + 'deg';
+      b.style.borderRadius = 9 * spread + 'px';
+      b.style.boxShadow = `${69.92 * move}px ${34.96 * move}px 0 ${16 * spread}px ${col}`;
+      b.style.outlineColor = `color-mix(in srgb, ${col} ${(100 * line).toFixed(1)}%, transparent)`;
+      b.style.backgroundColor = `color-mix(in srgb, ${col} ${(22 * line).toFixed(1)}%, transparent)`;
+      if (i === 3) dot.style.color = teach && t < 57.6 ? '#1b2036' : col;
+    });
+    dot.style.opacity = Math.min(pr(t, 10.8, 11.6), line);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 148 = 104px · 104 − 2 × 8 = 88px'
+      : t < 20 ? (fr ? 'hauteur' : 'height') + c + '0 → 18px'
+      : t < 29 ? (fr ? '74q = 69,92px · 37q = 34,96px' : '74q = 69.92px · 37q = 34.96px')
+      : t < 38 ? '88 + 2 × 16 = 120px · 18 + 2 × 16 = 50px'
+      : t < 46 ? 'body' + c + '90°'
+      : t < 57 ? '90° · 180° · 270° · 360°'
+      : t < 64 ? '*' + c + '#81d2b0 · dl' + c + '#da6c8e'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
