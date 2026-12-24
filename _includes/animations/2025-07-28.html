@@ -1,0 +1,102 @@
+<figure class="anim t0728" data-duration="54" data-scene="t0728" data-wide="-50 -40 500 380" style="--bg:#ebe77e">
+<style>
+.t0728 .scene [data-r],.t0728 .scene [data-p]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0728 .scene [data-r]{border:0 solid #7e6293}
+.t0728 .scene [data-p]{background:#7e6293}
+.t0728 .scene [data-b]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #1b2036;opacity:0}
+.t0728 .scene [data-b=p]{border-width:calc(3px * var(--k, 1)) 0 0;border-style:solid}
+.t0728 .scene [data-b]{z-index:3}
+.t0728 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0728 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0728 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune clair, deux anneaux violets de même centre, et une barre verticale qui traverse le haut de l'anneau intérieur{% else %}On a light yellow background, two purple rings with the same center, and a vertical bar that crosses the top of the inner ring{% endif %}"><div class="scene">
+<div data-r="html"></div><div data-r="body"></div><div data-p></div>
+<div data-b="html" style="left:130px;top:80px;width:140px;height:140px"></div>
+<div data-b="body" style="left:170px;top:120px;width:60px;height:60px"></div>
+<div data-b="p" style="left:170px;top:120px;width:60px;height:0;margin-top:calc(-1.5px * var(--k, 1))"></div>
+<span class="zlab" data-l="m1" style="--x:200px;--y:40px">80px</span>
+<span class="zlab" data-l="n1" style="--x:65px;--y:150px">130px</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:150px">140 × 140px</span>
+<span class="zlab" data-l="o2" style="--x:200px;--y:70px">20px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="o3" style="--x:200px;--y:42px">180px</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="m4" style="--x:150px;--y:150px">40px</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="w5" style="--x:345px;--y:120px">p{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}60 × 0px</span>
+<span class="zlab" data-l="s5" style="--x:338px;--y:120px">p{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}100 × 40px</span>
+<span class="zlab" data-l="s6" style="--x:341px;--y:120px">p{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}20 × 60px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e68"></i>html</span><span><i style="--c:#e8604c"></i>body</span><span><i style="--c:#5b6ee1"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p></span>&lt;stYle>&amp;{<span data-on="1">margin:80 130</span>}*{<span data-on="3 5">border-radius:50%</span>;background:#ebe77e;<span data-on="2 4 5">outline:22Q solid#7e6293</span>;<span data-on="4" data-tone="2">*+*{margin:40</span>;<span data-on="6">p{scale:.2 1.5</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, un carré"><h3>1. html, un carré</h3><p><code>&amp;</code> vise html. Ses marges de 80px et 130px laissent un carré de 140px au milieu du canevas (en pointillés).</p></div>
+<div class="cap" data-t="8" data-step="Un contour dehors"><h3>2. Un contour dehors</h3><p><code>outline</code> se dessine autour de la boîte, sans changer sa taille. Dans mon Chrome, <code>22Q</code> donne un trait de 20px.</p></div>
+<div class="cap" data-t="16" data-step="Le contour s'arrondit"><h3>3. Le contour s'arrondit</h3><p><code>border-radius:50%</code> fait un cercle de la boîte, et le contour suit. html a son anneau, de 180px de large.</p></div>
+<div class="cap" data-t="23" data-step="body, un anneau plus petit"><h3>4. body, un anneau plus petit</h3><p><code>*+*</code> vise body, qui vient après head. Sa marge de 40px laisse un carré de 60px. La règle <code>*</code> lui donne le même contour et le même arrondi.</p></div>
+<div class="cap" data-t="32" data-step="p, une boîte sans hauteur"><h3>5. p, une boîte sans hauteur</h3><p>p est vide : 60px de large, 0px de haut. Il reçoit aussi le contour. Sans hauteur, rien ne s'arrondit : le contour est un rectangle plein, peint sous l'anneau de body.</p></div>
+<div class="cap" data-t="41" data-step="La bande devient une barre"><h3>6. La bande devient une barre</h3><p><code>scale:.2 1.5</code> déforme p et son contour : 5 fois moins large, 1,5 fois plus haut. Le centre reste à y = 120, et p passe par-dessus l'anneau.</p></div>
+<div class="cap" data-t="49" data-step="Résultat" data-live="118 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 118 caractères</h3><p>Un seul contour, donné à trois boîtes : deux anneaux et une barre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a square"><h3>1. html, a square</h3><p><code>&amp;</code> matches html. Its margins of 80px and 130px leave a 140px square in the middle of the canvas (dashed).</p></div>
+<div class="cap" data-t="8" data-step="An outline outside"><h3>2. An outline outside</h3><p><code>outline</code> is drawn around the box, without changing its size. In my Chrome, <code>22Q</code> gives a 20px line.</p></div>
+<div class="cap" data-t="16" data-step="The outline gets round"><h3>3. The outline gets round</h3><p><code>border-radius:50%</code> makes a circle of the box, and the outline follows. html has its ring, 180px wide.</p></div>
+<div class="cap" data-t="23" data-step="body, a smaller ring"><h3>4. body, a smaller ring</h3><p><code>*+*</code> matches body, which comes after head. Its 40px margin leaves a 60px square. The <code>*</code> rule gives it the same outline and the same radius.</p></div>
+<div class="cap" data-t="32" data-step="p, a box with no height"><h3>5. p, a box with no height</h3><p>p is empty: 60px wide, 0px high. It gets the outline too. With no height, nothing gets round: the outline is a full rectangle, painted under the ring of body.</p></div>
+<div class="cap" data-t="41" data-step="The band becomes a bar"><h3>6. The band becomes a bar</h3><p><code>scale:.2 1.5</code> distorts p and its outline: 5 times narrower, 1.5 times taller. The center stays at y = 120, and p goes over the ring.</p></div>
+<div class="cap" data-t="49" data-step="Result" data-live="118 characters · 100% match"><h3>7. Result: 118 characters</h3><p>A single outline, given to three boxes: two rings and a bar.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0728 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), labels = $$('.scene [data-l]');
+  const R = Object.fromEntries($$('.scene [data-r]').map((e) => [e.dataset.r, e]));
+  const X = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const P = fig.querySelector('.scene [data-p]');
+  const fr = document.documentElement.lang === 'fr', d = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#7e6293', GREEN = '#2f9e68', RED = '#e8604c', BLUE = '#5b6ee1';
+  /* the ring around a box of size s at (x, y): w px of outline, corners rounded by q (0 to 1) */
+  const ring = (e, x, y, s, w, q, color) => {
+    e.style.transform = `translate(${x - w}px,${y - w}px)`; e.style.width = e.style.height = s + 2 * w + 'px';
+    e.style.borderWidth = w + 'px'; e.style.borderRadius = 50 * q + '%'; e.style.borderColor = color; e.style.opacity = w > 0 ? 1 : 0; e.style.zIndex = 1;
+  };
+  const W = { m1: [2.4, 8], n1: [2.4, 8], s1: [3.4, 8], o2: [11, 16], s2: [9, 16], o3: [19.4, 23], s3: [17, 23], m4: [25, 27.2], s4: [30, 32], w5: [33.6, 35.8], s5: [37.8, 41], s6: [45, 49] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 49.2, 50.4) : 0, end = 1 - pr(t, 49.2, 50.2);
+    ring(R.html, 130, 80, 140, 20 * pr(t, 8.8, 10.8), pr(t, 16.8, 19), mix(teach, GREEN, INK));
+    ring(R.body, 170, 120, 60, 20 * pr(t, 27.4, 29.4), 1, mix(teach, RED, INK));
+    const w = 20 * pr(t, 35.8, 37.6), sx = 1 - 0.8 * pr(t, 42, 44.6), sy = 1 + 0.5 * pr(t, 42, 44.6);
+    const pw = (60 + 2 * w) * sx, ph = 2 * w * sy;
+    P.style.transform = `translate(${200 - pw / 2}px,${120 - ph / 2}px)`; P.style.width = pw + 'px'; P.style.height = ph + 'px';
+    P.style.backgroundColor = mix(teach, BLUE, INK); P.style.opacity = w > 0 ? 1 : 0;
+    P.style.zIndex = t < 42 ? 0 : 2; /* painted under the ring of body, then over it once it is scaled */
+    X.html.style.opacity = Math.min(pr(t, 0.6, 1.8), end); X.html.style.borderRadius = 50 * pr(t, 16.8, 19) + '%';
+    X.body.style.opacity = Math.min(pr(t, 23.6, 24.6), end); X.body.style.borderRadius = 50 * pr(t, 27.4, 27.6) + '%';
+    X.p.style.opacity = Math.min(pr(t, 32.4, 33.4), end); X.p.style.transform = `scaleX(${sx})`;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 130 = 140px · 300 − 2 × 80 = 140px'
+      : t < 16 ? '22Q → 20px · 140 + 2 × 20 = 180px'
+      : t < 23 ? '140 / 2 = 70px · 70 + 20 = 90px'
+      : t < 32 ? '140 − 2 × 40 = 60px · 60 + 2 × 20 = 100px'
+      : t < 41 ? '60 + 2 × 20 = 100px · 0 + 2 × 20 = 40px'
+      : t < 49 ? d('100 × 0.2 = 20px · 40 × 1.5 = 60px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
