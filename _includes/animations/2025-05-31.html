@@ -1,0 +1,96 @@
+<figure class="anim t0531" data-duration="54" data-scene="t0531" data-wide="-50 -40 500 380" data-off-label="-46 -37" style="--bg:#f3ac3d">
+<style>
+.t0531 .scene [data-b]{position:absolute;box-sizing:border-box;height:20px;top:0;left:50%;border:0 solid #282828;border-width:0 40px;opacity:0;outline:calc(1.5px * var(--k, 1)) dashed transparent;outline-offset:calc(-1.5px * var(--k, 1))}
+.t0531 .scene [data-b="html"]{left:200px;top:140px}
+.t0531 .scene .t0531-c{position:absolute;box-sizing:border-box;left:120px;top:70px;width:160px;height:160px;border-radius:50%;border:calc(2px * var(--k, 1)) dashed #282828;opacity:0}
+.t0531 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0531 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0531 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange, huit petites barres sombres en rond autour d'un centre vide{% else %}On an orange background, eight small dark bars in a ring around an empty center{% endif %}"><div class="scene">
+<div data-b="html"><div data-b="body"><div data-b="dl"><div data-b="p"></div></div></div></div>
+<div class="t0531-c"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:122px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:178px">160px</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:150px">80px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:122px">body</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:178px">240px</span>
+<span class="zlab" data-l="b3" style="--x:92px;--y:46px">body</span>
+<span class="zlab" data-l="a3" style="--x:308px;--y:254px">45°</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:54px">dl</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:246px">90°</span>
+<span class="zlab" data-l="p5" style="--x:308px;--y:46px">p</span>
+<span class="zlab" data-l="a5" style="--x:92px;--y:254px">135°</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:52px">r = 80px</span>
+<span class="zlab" data-l="s6" style="--x:316px;--y:150px">160px</span>
+<span class="zlab" data-l="l6" style="--x:316px;--y:46px">240px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#0a7d4f"></i>html</span><span><i style="--c:#2347d9"></i>body</span><span><i style="--c:#fff7e0"></i>dl</span><span><i style="--c:#a3195b"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;dl></span><span data-on="5">&lt;p></span>&lt;style>*{<span data-on="1">border-inline:5ch solid#282828;height:20</span>}&amp;{background:#F3AC3D;<span data-on="1">margin:35%30%</span>;<span data-on="3 4 5" data-tone="2">*{rotate:45deg}</span><span data-on="2 5 6">>*,p{margin:0-80</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait deux barres"><h3>1. html fait deux barres</h3><p>30&nbsp;% de marge de chaque côté laissent 160px. <code>border-inline</code> peint 40px à chaque bout. Le milieu, 80px, reste vide.</p></div>
+<div class="cap" data-t="8" data-step="body dépasse de html"><h3>2. body dépasse de html</h3><p>body se place dans les 80px du milieu. Ses marges de -80px l'élargissent à 240px. Ses deux bouts passent de l'autre côté des barres de html.</p></div>
+<div class="cap" data-t="17" data-step="body tourne de 45°"><h3>3. body tourne de 45°</h3><p>html ne tourne pas, mais tout ce qu'il contient tourne de 45°. body tourne autour de son centre, qui est aussi celui de html.</p></div>
+<div class="cap" data-t="25" data-step="dl tourne avec body, puis seul"><h3>4. dl tourne avec body, puis seul</h3><p>dl est dans body&nbsp;: il est déjà penché de 45°. Il tourne encore de 45°, et le voilà debout. Il n'a pas la marge de -80px, il fait donc 160px.</p></div>
+<div class="cap" data-t="34" data-step="p tourne une fois de plus"><h3>5. p tourne une fois de plus</h3><p>p est dans dl. Il est déjà tourné de 90°, et il ajoute ses 45°. Il a la marge de -80px, il fait donc 240px, comme body.</p></div>
+<div class="cap" data-t="43" data-step="Courte, longue, courte, longue"><h3>6. Courte, longue, courte, longue</h3><p>Les boîtes de 160px finissent à 80px du centre, sur le cercle en pointillés. Les barres de celles de 240px commencent là.</p></div>
+<div class="cap" data-t="49.5" data-step="Résultat" data-live="123 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 123 caractères</h3><p>Quatre boîtes, deux bouts chacune&nbsp;: huit barres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes two bars"><h3>1. html makes two bars</h3><p>A margin of 30% on each side leaves 160px. <code>border-inline</code> paints 40px at each end. The middle, 80px, stays empty.</p></div>
+<div class="cap" data-t="8" data-step="body sticks out of html"><h3>2. body sticks out of html</h3><p>body sits in the 80px of the middle. Its margins of -80px widen it to 240px. Its two ends go past the bars of html.</p></div>
+<div class="cap" data-t="17" data-step="body turns by 45°"><h3>3. body turns by 45°</h3><p>html does not turn, but everything inside it turns by 45°. body turns around its center, which is also the center of html.</p></div>
+<div class="cap" data-t="25" data-step="dl turns with body, then alone"><h3>4. dl turns with body, then alone</h3><p>dl is inside body: it is already tilted by 45°. It turns by 45° more, and now it stands upright. It does not get the -80px margin, so it is 160px long.</p></div>
+<div class="cap" data-t="34" data-step="p turns once more"><h3>5. p turns once more</h3><p>p is inside dl. It is already turned by 90°, and it adds its own 45°. It gets the -80px margin, so it is 240px long, like body.</p></div>
+<div class="cap" data-t="43" data-step="Short, long, short, long"><h3>6. Short, long, short, long</h3><p>The 160px boxes end 80px from the center, on the dashed circle. The bars of the 240px boxes start there.</p></div>
+<div class="cap" data-t="49.5" data-step="Result" data-live="123 characters · 100% match"><h3>7. Result: 123 characters</h3><p>Four boxes, two ends each: eight bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0531 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), circle = fig.querySelector('.t0531-c');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#282828', C = { html: '#0a7d4f', body: '#2347d9', dl: '#fff7e0', p: '#a3195b' };
+  const W = { h1: [1.6, 8], w1: [2.4, 8], g1: [3.2, 8], b2: [9.4, 17], w2: [12.8, 17], b3: [20.6, 25], a3: [20.6, 25], d4: [30, 34], a4: [30, 34], p5: [39.4, 43], a5: [39.4, 43], r6: [44.6, 49.5], s6: [45.4, 49.5], l6: [46.2, 49.5] };
+  const size = (e, w) => { e.style.width = w + 'px'; e.style.marginLeft = -w / 2 + 'px'; };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 49.7, 50.9) : 0;
+    const line = 1 - pr(t, 49.7, 50.9);
+    /* nested boxes, like in the page: the child turns with its parent */
+    size(E.html, 160); size(E.body, 80 + 160 * pr(t, 10.4, 12.6)); size(E.dl, 160); size(E.p, 80 + 160 * pr(t, 35.4, 37));
+    E.body.style.rotate = 45 * pr(t, 18, 20.4) + 'deg';
+    E.dl.style.rotate = 45 * pr(t, 27.2, 29.8) + 'deg';
+    E.p.style.rotate = 45 * pr(t, 37.2, 39.2) + 'deg';
+    E.html.style.opacity = pr(t, 0.4, 1.4); E.body.style.opacity = pr(t, 8.4, 9.2);
+    E.dl.style.opacity = pr(t, 25.4, 26.4); E.p.style.opacity = pr(t, 34.4, 35.2);
+    for (const n in E) {
+      E[n].style.borderColor = mix(teach, C[n], INK);
+      E[n].style.outlineColor = line > 0 ? mix(teach, C[n], INK).replace(/^#(\w{6})$/, (m) => m + Math.round(line * 160).toString(16).padStart(2, '0')) : 'transparent';
+    }
+    circle.style.opacity = win(t, 43.6, 49.5);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 120 = 160px · 160 − 2 × 40 = 80px'
+      : t < 17 ? '80 + 2 × 80 = 240px'
+      : t < 25 ? 'html 0° · body 45°'
+      : t < 34 ? '45° + 45° = 90°'
+      : t < 43 ? '45° + 45° + 45° = 135°'
+      : t < 49.5 ? '160 / 2 = 80px · 240 / 2 − 40 = 80px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
