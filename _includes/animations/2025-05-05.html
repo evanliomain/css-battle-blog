@@ -1,0 +1,112 @@
+<figure class="anim t0505" data-duration="67" data-scene="t0505" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#e3ddd2">
+<style>
+.t0505 .scene [data-w]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t0505 .scene [data-g]{position:absolute;left:0;top:0;width:260px;height:80px}
+.t0505 .scene [data-g] div{position:absolute;box-sizing:border-box;inset:0;border:20px solid #d95f5b}
+.t0505 .scene [data-g] svg{position:absolute;left:0;top:0;width:260px;height:80px;overflow:visible}
+.t0505 .scene path{fill:rgb(40 48 80 / .1);stroke:#28304f;stroke-width:calc(1.5px * var(--k, 1))}
+.t0505 .scene [data-dt]{position:absolute;box-sizing:border-box;left:8px;top:0;width:384px;height:80px}
+.t0505 .scene [data-dt] i{position:absolute;inset:0;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #28304f}
+.t0505 .scene [data-m]{position:absolute;left:0;top:0;width:400px;height:300px;background:#d95f5b;clip-path:polygon(168px 157.3px,168px 159.7px,232px 142.8px,232px 140.4px)}
+.t0505 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0505 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0505 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond beige, un trait épais rouge corail en forme de S, aux virages arrondis et aux deux bouts droits{% else %}On a beige background, a thick coral red line in the shape of an S, with round bends and two straight ends{% endif %}"><div class="scene">
+<div data-w></div>
+<div data-g="p1" style="left:130px;top:80px"><div data-ghost></div><div data-cut></div><svg><path d="M0 -9504L200.2 36L0 88.82Z"/></svg></div>
+<div data-dt><i></i><div data-g="p2" style="left:122px"><div data-ghost></div><div data-cut></div><svg><path d="M0 -9504L200.2 36L0 88.82Z"/></svg></div></div>
+<div data-m></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">#A975</span>
+<span class="zlab" data-l="s2" style="--x:260px;--y:120px">260 × 80px</span>
+<span class="zlab" data-l="r2" style="--x:112px;--y:74px">40px</span>
+<span class="zlab" data-l="p3" style="--x:260px;--y:118px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="q3" style="--x:260px;--y:182px">second p</span>
+<span class="zlab" data-l="d3" style="--x:66px;--y:180px">dt</span>
+<span class="zlab" data-l="d4" style="--x:332px;--y:200px">dt</span>
+<span class="zlab" data-l="q4" style="--x:140px;--y:182px">second p</span>
+<span class="zlab" data-l="t5" style="--x:128px;--y:62px">0 -99in ↑</span>
+<span class="zlab" data-l="u5" style="--x:362px;--y:134px">77% 45%</span>
+<span class="zlab" data-l="v5" style="--x:88px;--y:178px">0% 94q</span>
+<span class="zlab" data-l="t6" style="--x:272px;--y:236px">0 -99in ↓</span>
+<span class="zlab" data-l="u6" style="--x:38px;--y:166px">77% 45%</span>
+<span class="zlab" data-l="v6" style="--x:312px;--y:122px">0% 94q</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:120px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="q7" style="--x:200px;--y:180px">second p</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3b7dd8"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#23a06b"></i>second p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2">&lt;p></span><span data-on="3 4">&lt;dt>&lt;p></span>&lt;style>&amp;{<span data-on="1">background:#A975</span>}<span data-on="4">dt{scale:-1}</span>p{<span data-on="2">border:solid 5vw#D95F5B;height:40;margin:80 2</span><span data-on="3" data-tone="2">-26%</span><span data-on="2">122;border-radius:1in</span>;<span data-on="5 6">clip-path:polygon(0-99in,77%45%,</span><span data-on="5 6 7">0%94q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un fond translucide"><h3>1. Un fond translucide</h3><p><code>#A975</code> est un brun opaque à un tiers seulement. Posé sur le blanc de la page, il donne le beige du canevas.</p></div>
+<div class="cap" data-t="7" data-step="Une pilule vide"><h3>2. Une pilule vide</h3><p>Le premier p a une bordure de 20px autour d'un intérieur de 40px : il fait 80px de haut. <code>1in</code> est trop grand pour lui, l'arrondi s'arrête à 40px.</p></div>
+<div class="cap" data-t="16" data-step="La même, 60px plus bas"><h3>3. La même, 60px plus bas</h3><p>Le second p est dans dt (en pointillés). Il devrait commencer à y = 240. La marge basse de -26 % du premier p le remonte de 100px, à y = 140.</p></div>
+<div class="cap" data-t="26" data-step="dt se retourne"><h3>4. dt se retourne</h3><p><code>scale:-1</code> inverse gauche et droite, puis haut et bas. dt est centré sur le canevas : le second p passe de x = 130 à x = 10.</p></div>
+<div class="cap" data-t="35" data-step="Une découpe en triangle"><h3>5. Une découpe en triangle</h3><p>Seul l'intérieur du triangle reste. Son premier point est à 9 504px au-dessus de p : son côté droit est donc presque vertical, et il coupe la barre du haut près de x = 330.</p></div>
+<div class="cap" data-t="46" data-step="La même, à l'envers"><h3>6. La même, à l'envers</h3><p>Le second p a la même découpe. Elle s'est retournée avec dt : il garde sa barre du bas et son virage de droite.</p></div>
+<div class="cap" data-t="54" data-step="Deux moitiés de barre"><h3>7. Deux moitiés de barre</h3><p>Les deux coupes en biais se rejoignent dans la barre du milieu. Chaque p en garde un morceau, et les deux morceaux se chevauchent de 2px sur chaque ligne.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="158 caractères · 100 % identique"><h3>8. Résultat : 158 caractères</h3><p>Une pilule, une découpe, et la même chose à l'envers : le trait forme un S.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A translucent background"><h3>1. A translucent background</h3><p><code>#A975</code> is a brown that is only one third opaque. Over the white of the page, it gives the beige of the canvas.</p></div>
+<div class="cap" data-t="7" data-step="An empty pill"><h3>2. An empty pill</h3><p>The first p has a 20px border around an inside of 40px: it is 80px high. <code>1in</code> is too large for it, so the radius stops at 40px.</p></div>
+<div class="cap" data-t="16" data-step="The same, 60px lower"><h3>3. The same, 60px lower</h3><p>The second p is inside dt (dashed). It should start at y = 240. The bottom margin of -26% of the first p pulls it up by 100px, to y = 140.</p></div>
+<div class="cap" data-t="26" data-step="dt turns over"><h3>4. dt turns over</h3><p><code>scale:-1</code> swaps left and right, then top and bottom. dt is centered on the canvas: the second p goes from x = 130 to x = 10.</p></div>
+<div class="cap" data-t="35" data-step="A triangle cuts the pill"><h3>5. A triangle cuts the pill</h3><p>Only the inside of the triangle stays. Its first point is 9,504px above p: its right side is almost vertical, and it cuts the top bar near x = 330.</p></div>
+<div class="cap" data-t="46" data-step="The same, upside down"><h3>6. The same, upside down</h3><p>The second p has the same clip. It turned over with dt: this p keeps its bottom bar and its right bend.</p></div>
+<div class="cap" data-t="54" data-step="Two halves of a bar"><h3>7. Two halves of a bar</h3><p>The two slanted cuts meet in the middle bar. Each p keeps a piece of it, and the two pieces overlap by 2px on each row.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="158 characters · 100% match"><h3>8. Result: 158 characters</h3><p>One pill, one clip, and the same thing upside down: the line makes an S.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0505 = (fig) => {
+  const q = (s) => fig.querySelector('.scene ' + s);
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const part = (n) => { const g = q(`[data-g=${n}]`); return { g, ghost: g.querySelector('[data-ghost]'), cut: g.querySelector('[data-cut]'), tri: g.querySelector('svg') }; };
+  const P1 = part('p1'), P2 = part('p2'), dt = q('[data-dt]'), box = q('[data-dt] i'), white = q('[data-w]'), mid = q('[data-m]');
+  const fr = document.documentElement.lang === 'fr', d = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s), pc = fr ? '\u00a0%' : '%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#d95f5b', BLUE = '#3b7dd8', GREEN = '#23a06b', CLIP = 'polygon(0 -9504px,77% 45%,0% 88.8189px)';
+  P1.cut.style.clipPath = P2.cut.style.clipPath = CLIP;
+  const W = { a1: [1, 7], s2: [9, 16], r2: [12.6, 16], p3: [17, 26], q3: [22, 26], d3: [22, 26], d4: [32, 35], q4: [32, 35], t5: [37.4, 46], u5: [37.8, 46], v5: [38.2, 46], t6: [47.6, 54], u6: [48, 54], v6: [48.4, 54], p7: [55, 61], q7: [55, 61] };
+  return (t) => {
+    const end = pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const c1 = pr(t, 40, 42), c2 = pr(t, 49.4, 51.2);
+    const paint = (p, col, radius, cut) => {
+      for (const e of [p.ghost, p.cut]) { e.style.borderColor = mix(teach, col, INK); e.style.borderRadius = radius + 'px'; }
+      p.ghost.style.opacity = (1 - 0.8 * cut) * (cut >= 1 ? 1 - pr(t, 54, 55.4) : 1);
+    };
+    white.style.opacity = 1 - pr(t, 2.6, 5);
+    paint(P1, BLUE, 40 * pr(t, 10.6, 12.4), c1);
+    paint(P2, GREEN, 40, c2);
+    P1.g.style.opacity = pr(t, 7.4, 8.6);
+    /* dt: 240 without the negative margin, 140 with it; then one flip per axis */
+    dt.style.transform = `translateY(${240 - 100 * pr(t, 19.4, 21.8)}px) scale(${1 - 2 * pr(t, 27, 29)},${1 - 2 * pr(t, 29.6, 31.6)})`;
+    dt.style.opacity = pr(t, 16.8, 18) * (1 - 0.8 * win(t, 35.4, 46.6));
+    box.style.opacity = 1 - pr(t, 54, 55);
+    P1.tri.style.opacity = win(t, 36.4, 46.4); P2.tri.style.opacity = win(t, 47, 54.4);
+    /* same-color underlay along the slanted joint, so that no seam shows */
+    mid.style.opacity = c2 >= 1 ? 1 - teach : 0;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 7 ? '#A975 → #e3ddd2'
+      : t < 16 ? '5vw = 20px · 20 + 40 + 20 = 80px'
+      : t < 26 ? d(`26${pc} × 384 = 99.84px`)
+      : t < 35 ? '400 − 130 = 270 · 400 − 390 = 10'
+      : t < 46 ? d(`77${pc} × 260 = 200.2px · 45${pc} × 80 = 36px`)
+      : t < 54 ? d('400 − 330.2 = 69.8px')
+      : t < 61 ? d('94q = 88.82px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
