@@ -1,0 +1,139 @@
+<figure class="anim t0610" data-duration="68" data-scene="t0610" data-wide="-40 -30 480 460" data-off-label="-36 -26" style="--bg:#eeb850">
+<style>
+.t0610 .scene [data-r],.t0610 .scene [data-y],.t0610 .scene [data-b],.t0610 .scene [data-h]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0610 .scene [data-r]{border:20px solid #243d83}
+.t0610 .scene [data-b]{outline:calc(1.5px * var(--k, 1)) solid transparent}
+.t0610 .scene [data-h]{border:calc(2px * var(--k, 1)) dashed #1b2036}
+.t0610 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #1b2036;opacity:0}
+.t0610 .scene [data-f]{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;visibility:hidden}
+.t0610 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0610 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0610 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune, le contour bleu d'une grande arche à gradins, ouverte en bas, et celui d'une arche plus petite à l'intérieur{% else %}On a yellow background, the blue outline of a big stepped arch, open at the bottom, and the one of a smaller arch inside it{% endif %}"><div class="scene">
+<div data-h></div>
+<div data-r="body"></div><div data-b="body"></div><div data-y="body"></div>
+<div data-r="p"></div><div data-b="p"></div><div data-y="p"></div>
+<div data-r="h2"></div><div data-b="h2"></div><div data-y="h2"></div>
+<svg data-f viewBox="0 0 400 300" aria-hidden="true"><path fill="#243d83" d="M50 250V110H110V50H290V110H350V250H330V130H270V70H130V130H70V250zM90 250V170H310V250H290V190H110V250z"/></svg>
+<div data-d style="left:130px;top:110px;width:140px;height:20px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:35px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:180px">body</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:82px">60px</span>
+<span class="zlab" data-l="p2" style="--x:200px;--y:210px">p</span>
+<span class="zlab" data-l="q2" style="--x:200px;--y:260px">h2</span>
+<span class="zlab" data-l="m2" style="--x:90px;--y:210px">40px</span>
+<span class="zlab" data-l="n2" style="--x:100px;--y:260px">60px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="q3" style="--x:200px;--y:90px">h2</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:210px">p</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:268px">.1 → 0</span>
+<span class="zlab" data-l="c4" style="--x:200px;--y:252px">.1</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:210px">p</span>
+<span class="zlab" data-l="q5" style="--x:200px;--y:90px">h2</span>
+<span class="zlab" data-l="r5" style="--x:25px;--y:180px">20px</span>
+<span class="zlab" data-l="s6" style="--x:200px;--y:268px">{% if include.lang == "fr" %}21,73px{% else %}21.73px{% endif %}</span>
+<span class="zlab" data-l="q7" style="--x:200px;--y:90px">h2</span>
+<span class="zlab" data-l="s7" style="--x:200px;--y:146px">140 × 20px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f8f62"></i>body</span><span><i style="--c:#7a5cd6"></i>p</span><span><i style="--c:#d9433b"></i>h2</span><span><i style="--c:#fff6d8"></i>{% if include.lang == "fr" %}ombres jaunes{% else %}yellow shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2">&lt;p>&lt;h2></span>&lt;style>*{<span data-on="1 2">padding:15%0</span> <span data-on="4" data-tone="2">.1</span>;<span data-on="1">margin:35</span>;*{<span data-on="7" data-tone="2">background:#EEB850</span>;box-shadow:<span data-on="6 7">0 23q#EEB850</span>,<span data-on="5">0 0 0 5vw#243D83</span>;*{margin:<span data-on="2">4.2%5ch</span> <span data-on="3">-170</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, puis body"><h3>1. html, puis body</h3><p>Les deux ont une marge de 35px. html (en pointillés) a aussi 60px de padding en haut, soit 15&nbsp;% des 400px du canevas. body fait 260px de large et commence à y = 130.</p></div>
+<div class="cap" data-t="11" data-step="Une marge, deux largeurs"><h3>2. Une marge, deux largeurs</h3><p>p et h2 sont vides : leur hauteur est du padding. <code>5ch</code> dépend de la police : 40px pour p, 60px pour h2. Ici, la marge du bas est encore à 0 : h2 est sous p, et body s'allonge.</p></div>
+<div class="cap" data-t="21" data-step="h2 remonte au-dessus de p"><h3>3. h2 remonte au-dessus de p</h3><p>La marge de -170px en bas de p tire h2 vers le haut. h2 finit 120px plus haut que p, et dépasse de body.</p></div>
+<div class="cap" data-t="30" data-step="Le rôle du .1"><h3>4. Le rôle du <code>.1</code></h3><p>h2 a aussi -170px en bas. Avec un padding de 0, cette marge sortirait par le bas de body, qui descendrait à y = 400. Un dixième de pixel suffit à la retenir.</p></div>
+<div class="cap" data-t="39" data-step="Trois cadres bleus"><h3>5. Trois cadres bleus</h3><p>L'ombre bleue n'a ni décalage ni flou, juste une extension de <code>5vw</code> : elle dépasse de 20px de chaque côté. Chaque boîte a son cadre.</p></div>
+<div class="cap" data-t="47" data-step="Les cadres perdent leur bas"><h3>6. Les cadres perdent leur bas</h3><p>L'ombre jaune descend de <code>23q</code>, un peu plus que l'épaisseur du cadre. Elle est la première de la liste, donc au-dessus de la bleue. Elle cache le bas de chaque cadre.</p></div>
+<div class="cap" data-t="55" data-step="h2 ouvre la grande arche"><h3>7. h2 ouvre la grande arche</h3><p>h2 est peint après body. Son ombre jaune cache aussi le haut du cadre de body, entre ses propres côtés (en pointillés). Les deux cadres n'en font plus qu'un.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="125 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 125 caractères</h3><p>body et h2 font la grande arche, p fait la petite.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, then body"><h3>1. html, then body</h3><p>Both have a margin of 35px. html (dashed) also has 60px of padding at the top: 15% of the 400px of the canvas. body is 260px wide and starts at y = 130.</p></div>
+<div class="cap" data-t="11" data-step="One margin, two widths"><h3>2. One margin, two widths</h3><p>p and h2 are empty: their height is padding. <code>5ch</code> depends on the font: 40px for p, 60px for h2. Here, the bottom margin is still 0: h2 is below p, and body gets longer.</p></div>
+<div class="cap" data-t="21" data-step="h2 climbs above p"><h3>3. h2 climbs above p</h3><p>The margin of -170px at the bottom of p pulls h2 up. h2 ends up 120px higher than p, and sticks out of body.</p></div>
+<div class="cap" data-t="30" data-step="What the .1 does"><h3>4. What the <code>.1</code> does</h3><p>h2 has -170px at the bottom too. With a padding of 0, this margin would go out through the bottom of body, which would reach y = 400. A tenth of a pixel is enough to hold it.</p></div>
+<div class="cap" data-t="39" data-step="Three blue frames"><h3>5. Three blue frames</h3><p>The blue shadow has no offset and no blur, only a spread of <code>5vw</code>: it sticks out by 20px on each side. Each box gets its frame.</p></div>
+<div class="cap" data-t="47" data-step="The frames lose their bottom"><h3>6. The frames lose their bottom</h3><p>The yellow shadow goes down by <code>23q</code>, a little more than the thickness of the frame. It is the first in the list, so it is above the blue one. It hides the bottom of each frame.</p></div>
+<div class="cap" data-t="55" data-step="h2 opens the big arch"><h3>7. h2 opens the big arch</h3><p>h2 is painted after body. Its yellow shadow also hides the top of the frame of body, between its own sides (dashed). The two frames become one.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="125 characters · 100% match"><h3>8. Result: 125 characters</h3><p>body and h2 make the big arch, p makes the small one.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0610 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), html = fig.querySelector('.scene [data-h]'), dash = fig.querySelector('.scene [data-d]'), flat = fig.querySelector('.scene [data-f]');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.getAttribute('data-' + a), e]));
+  const R = by('r'), Y = by('y'), B = by('b'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', pc = fr ? '\u00a0%' : '%';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#eeb850', INK = '#243d83', COL = { body: '#1f8f62', p: '#7a5cd6', h2: '#d9433b' }, CREAM = '#fff6d8';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time,
+     then rounded to the pixels where the frames are painted */
+  const S = {
+    html: [[0, 0, 400, 300], [35, 35, 365, 265], [35, 35, 365, 265], [35, 35, 365, 325.6], [35, 35, 365, 265]],
+    body: [[0, 0, 400, 300], [70, 70, 330, 230], [70, 130, 330, 230], [70, 130, 330, 290.5], [70, 130, 330, 230], [70, 130, 330, 400], [70, 130, 330, 230]],
+    p: [[110, 190, 290, 230]],
+    h2: [[130, 240, 270, 280], [130, 70, 270, 110]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, i) => { if (list[i + 1]) x += (list[i + 1][j] - list[i][j]) * q; }); return x; });
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [3, 11], b1: [3, 11], g1: [7.6, 11], p2: [13, 21], q2: [15.4, 21], m2: [16.8, 21], n2: [16.8, 21], b2: [15.4, 21], q3: [25.6, 30], p3: [25.6, 30], b3: [25.6, 30], a4: [31, 35.4], c4: [36.8, 39], b5: [39.6, 47], p5: [41.2, 47], q5: [42.8, 47], r5: [44.4, 47], s6: [51.6, 55], q7: [56, 63], s7: [57.4, 63] };
+  return (t) => {
+    const lift = pr(t, 22, 25.2);
+    const k = [pr(t, 0.8, 3), pr(t, 5, 7.4), pr(t, 14, 15.4), lift, pr(t, 31.4, 33.4), pr(t, 35, 36.6)];
+    const box = { body: at(S.body, k), p: S.p[0], h2: at(S.h2, [lift]) };
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 63.4, 64.6) : 0;
+    const line = 1 - pr(t, 63.4, 64.6);
+    const show = { body: 1, p: pr(t, 11.8, 12.8), h2: pr(t, 14, 15) };
+    const ring = { body: pr(t, 39.8, 41), p: pr(t, 41.4, 42.6), h2: pr(t, 43, 44.2) };
+    const drop = pr(t, 48, 51), see = win(t, 56.4, 63);
+    const [hx, hy, hr, hb] = at(S.html, k);
+    put(html, hx, hy, hr - hx, hb - hy); html.style.opacity = 1 - pr(t, 39, 39.8);
+    for (const id of ['body', 'p', 'h2']) {
+      const [x, y, r, b] = box[id], g = 20 * ring[id];
+      put(R[id], x - g, y - g, r - x + 2 * g, b - y + 2 * g);
+      R[id].style.borderWidth = g + 'px'; R[id].style.opacity = ring[id] > 0 ? 1 : 0;
+      R[id].style.borderColor = mix(teach, COL[id], INK);
+      put(B[id], x, y, r - x, b - y); B[id].style.opacity = show[id];
+      B[id].style.backgroundColor = mix(teach * 0.35, COL[id], BG);
+      B[id].style.outlineColor = `rgb(27 32 54 / ${(line * (t < 39 ? 1 : 0.55)).toFixed(3)})`;
+      /* the yellow shadow, cut under its own box; it goes 1px up under the box edge so that no seam shows */
+      const up = teach > 0 ? 0 : 1;
+      put(Y[id], x, b - up, r - x, 21.73 * drop + up); Y[id].style.opacity = drop > 0 ? 1 : 0;
+      Y[id].style.backgroundColor = id === 'h2' && see > 0 ? `color-mix(in srgb, ${mix(teach, CREAM, BG)} ${(100 - 45 * see).toFixed(1)}%, transparent)` : mix(teach, CREAM, BG);
+    }
+    /* once in the final colors, the two outlines are drawn in one piece: no uneven edge where two frames meet */
+    const done = t >= 64.6;
+    flat.style.visibility = done ? 'visible' : 'hidden';
+    for (const e of [...Object.values(R), ...Object.values(Y), ...Object.values(B)]) e.style.visibility = done ? 'hidden' : '';
+    dash.style.opacity = see;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = n(t < 5 ? '400 − 2 × 35 = 330px · 330 − 2 × 35 = 260px'
+      : t < 11 ? '15' + pc + ' × 400 = 60px · 35 + 60 + 35 = 130'
+      : t < 21 ? 'p' + c + '260 − 2 × 40 = 180px · h2' + c + '260 − 2 × 60 = 140px'
+      : t < 30 ? '39.1 + 10.9 − 170 = -120px'
+      : t < 39 ? (t > 31.4 && t < 36.6 ? 'padding' + c + '0' : 'padding' + c + '0.1px')
+      : t < 47 ? '5vw = 5' + pc + ' × 400 = 20px'
+      : t < 55 ? '23q = 21.73px > 20px'
+      : t < 63 ? (fr ? 'cachés' : 'hidden') + c + '140 × 20px'
+      : '');
+    if (t >= 63) live.textContent = fig.querySelector('.caps .cap:last-child').dataset.live || '';
+  };
+};
+</script>
+</figure>
