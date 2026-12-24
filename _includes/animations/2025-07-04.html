@@ -1,0 +1,111 @@
+<figure class="anim t0704" data-duration="68" data-scene="t0704" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#5a9f48">
+<style>
+.t0704 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0704 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0704 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0704 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0704 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, un épais demi-anneau noir au centre gris, devant deux piliers gris verticaux, avec un bloc gris en bas au milieu{% else %}On a green background, a thick black half ring with a gray center, in front of two vertical gray pillars, with a gray block at the bottom in the middle{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-d="0"></div><div data-d="1"></div><div data-d="2"></div><div data-b="body"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:88px">{% if include.lang == "fr" %}html&nbsp;: 150 × 175px{% else %}html: 150 × 175px{% endif %}</span>
+<span class="zlab" data-l="l1" style="--x:62px;--y:88px">125px</span>
+<span class="zlab" data-l="r1" style="--x:338px;--y:88px">125px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:238px">125px</span>
+<span class="zlab" data-l="s2" style="--x:305px;--y:60px">63q</span>
+<span class="zlab" data-l="n2" style="--x:200px;--y:88px">{% if include.lang == "fr" %}pas peint{% else %}not painted{% endif %}</span>
+<span class="zlab" data-l="s3" style="--x:95px;--y:60px">-63q</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:88px">html</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:238px">110px</span>
+<span class="zlab" data-l="h5" style="--x:200px;--y:88px">{% if include.lang == "fr" %}body&nbsp;: 300 × 135px{% else %}body: 300 × 135px{% endif %}</span>
+<span class="zlab" data-l="l5" style="--x:87px;--y:40px">75px</span>
+<span class="zlab" data-l="r5" style="--x:313px;--y:40px">75px</span>
+<span class="zlab" data-l="t5" style="--x:200px;--y:9px">20px</span>
+<span class="zlab" data-l="g6" style="--x:200px;--y:128px">75px</span>
+<span class="zlab" data-l="k7" style="--x:200px;--y:50px">45vh = 135px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffb347"></i>{% if include.lang == "fr" %}ombre 1{% else %}shadow 1{% endif %}</span><span><i style="--c:#7cc8ff"></i>{% if include.lang == "fr" %}ombre 2{% else %}shadow 2{% endif %}</span><span><i style="--c:#ff9cc0"></i>{% if include.lang == "fr" %}ombre 3{% else %}shadow 3{% endif %}</span><span><i style="--c:#ffe66b"></i>{% if include.lang == "fr" %}disque{% else %}disc{% endif %}</span><span><i style="--c:#5b3aa6"></i>{% if include.lang == "fr" %}anneau{% else %}ring{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="1">background:#5a9f48;margin:0 125 125</span>;<span data-on="2 3 4" data-tone="2">color:D9D9D9</span>;box-shadow:<span data-on="2">63q 0</span>,<span data-on="3">-63q 0</span>,<span data-on="4">0 50vh 0-5vw</span>;*{<span data-on="5">margin:20-75</span>;background:radial-gradient(<span data-on="6">1Q at bottom,#d9d9d9 75px,#000 0</span> <span data-on="7">45vh,#0000</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte sans couleur"><h3>1. Une boîte sans couleur</h3><p>Les marges réduisent html à une boîte de 150 × 175px, collée en haut. Son fond vert va à tout le canevas. La boîte elle-même n'a donc rien à montrer.</p></div>
+<div class="cap" data-t="10" data-step="Une ombre à droite"><h3>2. Une ombre à droite</h3><p>L'ombre est une copie de la boîte, décalée de <code>63q</code>. La partie qui passe sous la boîte (en pointillés) n'est pas peinte. Il reste un pilier.</p></div>
+<div class="cap" data-t="19" data-step="Une ombre à gauche"><h3>3. Une ombre à gauche</h3><p>La deuxième ombre part de la même distance, de l'autre côté. Les ombres n'ont pas de couleur à elles&nbsp;: elles prennent celle de <code>color</code>.</p></div>
+<div class="cap" data-t="27" data-step="Une ombre en bas"><h3>4. Une ombre en bas</h3><p>La troisième descend de 150px. Le <code>-5vw</code> lui retire 20px de chaque côté&nbsp;: elle fait 110px de large. On ne la voit qu'à partir du bas de html.</p></div>
+<div class="cap" data-t="37" data-step="body dépasse de html"><h3>5. body dépasse de html</h3><p>Avec -75px à gauche et à droite, body est plus large que html. Avec 20px en haut et en bas, il est moins haut. Il s'arrête à y = 155.</p></div>
+<div class="cap" data-t="46" data-step="Du gris, puis du noir"><h3>6. Du gris, puis du noir</h3><p>Le dégradé part du milieu du bas de body. Il est gris jusqu'à 75px, puis noir d'un coup. On ne voit que la moitié haute du disque.</p></div>
+<div class="cap" data-t="54" data-step="Puis plus rien"><h3>7. Puis plus rien</h3><p>À 135px, le dégradé devient transparent. Le noir se réduit à un demi-anneau, et les piliers réapparaissent autour. Ils continuent aussi derrière l'anneau.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="180 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 180 caractères</h3><p>html donne ses trois ombres, body donne son dégradé.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box with no color"><h3>1. A box with no color</h3><p>The margins shrink html to a box of 150 × 175px, stuck to the top. Its green background goes to the whole canvas. So the box itself has nothing to show.</p></div>
+<div class="cap" data-t="10" data-step="A shadow on the right"><h3>2. A shadow on the right</h3><p>The shadow is a copy of the box, moved by <code>63q</code>. The part that goes under the box (dashed) is not painted. One pillar is left.</p></div>
+<div class="cap" data-t="19" data-step="A shadow on the left"><h3>3. A shadow on the left</h3><p>The second shadow moves by the same distance, the other way. The shadows have no color of their own: they take the one of <code>color</code>.</p></div>
+<div class="cap" data-t="27" data-step="A shadow at the bottom"><h3>4. A shadow at the bottom</h3><p>The third one goes down by 150px. The <code>-5vw</code> takes 20px off each side: it is 110px wide. It only shows from the bottom of html.</p></div>
+<div class="cap" data-t="37" data-step="body goes past html"><h3>5. body goes past html</h3><p>With -75px on the left and on the right, body is wider than html. With 20px at the top and at the bottom, it is less tall. It stops at y = 155.</p></div>
+<div class="cap" data-t="46" data-step="Gray, then black"><h3>6. Gray, then black</h3><p>The gradient starts from the middle of the bottom of body. It is gray up to 75px, then black at once. Only the top half of the disc shows.</p></div>
+<div class="cap" data-t="54" data-step="Then nothing"><h3>7. Then nothing</h3><p>At 135px, the gradient becomes transparent. The black shrinks to a half ring, and the pillars come back around it. They also go on behind the ring.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="180 characters · 100% match"><h3>8. Result: 180 characters</h3><p>html gives its three shadows, body gives its gradient.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0704 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const fade = (c, a) => (a >= 1 ? c : `color-mix(in srgb, ${c} ${(a * 100).toFixed(1)}%, transparent)`);
+  const GRAY = '#d9d9d9', BLACK = '#000', TINT = ['#ffb347', '#7cc8ff', '#ff9cc0'], DISC = '#ffe66b', RING = '#5b3aa6';
+  const Q = 63 * 96 / 101.6; /* 63q in px */
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [3.6, 10], l1: [3.6, 10], r1: [3.6, 10], b1: [3.6, 10], s2: [13, 27], n2: [13.4, 27], s3: [21.8, 27], h4: [28, 37], s4: [33.2, 37], h5: [40.4, 46], l5: [40.4, 46], r5: [40.4, 46], t5: [40.4, 46], g6: [48.4, 54], k7: [57.4, 60] };
+  return (t) => {
+    const m = pr(t, 1.4, 3.6), end = pr(t, 63.4, 64.6);
+    const teach = fig.dataset.teach === '1' ? 1 - end : 0, line = 1 - end;
+    const { html, body } = E;
+    const hx = 125 * m, hw = 400 - 250 * m, hh = 300 - 125 * m;
+    put(html, hx, 0, hw, hh);
+    const s1 = Q * pr(t, 10.8, 13), s2 = Q * pr(t, 19.6, 21.8), dn = 150 * pr(t, 28, 30.4), sp = 20 * pr(t, 31.2, 33);
+    const sh = [[s1, 0, 0], [-s2, 0, 0], [0, dn, sp]];
+    /* real shadows: Chrome itself leaves out the part under the box */
+    html.style.boxShadow = sh.map(([x, y, s], i) => `${mix(teach, TINT[i], GRAY)} ${x}px ${y}px 0 ${-s}px`).join(',');
+    html.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const show = [win(t, 11, 19.4), win(t, 19.8, 27.4), win(t, 28.2, 37)];
+    dash.forEach((d, i) => { const [x, y, s] = sh[i]; put(d, 125 + x + s, y + s, 150 - 2 * s, 175 - 2 * s); d.style.opacity = show[i]; });
+    const bk = pr(t, 38.2, 40.4);
+    put(body, 125 - 75 * bk, 20 * bk, 150 + 150 * bk, 175 - 40 * bk);
+    body.style.opacity = pr(t, 37.4, 38.2);
+    body.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const g = 75 * pr(t, 46.6, 48.4), b = pr(t, 50, 51.6), out = 1 - pr(t, 55, 57);
+    const see = win(t, 59.8, 63), ink = mix(teach, RING, BLACK);
+    /* before the gradient, a light veil shows where body is */
+    const veil = 0.28 * pr(t, 37.4, 38.2) * (1 - pr(t, 50, 51.6));
+    const rest = b < 1 ? `rgb(255 255 255 / ${veil.toFixed(3)})` : fade(ink, out);
+    const inK = b < 1 ? fade(ink, b) : fade(ink, 1 - 0.55 * see);
+    body.style.background = t < 46.6 ? rest
+      : b < 1 ? `radial-gradient(1px at bottom,${mix(teach, DISC, GRAY)} ${g}px,${b > 0 ? inK : rest} 0)`
+      : `radial-gradient(1px at bottom,${mix(teach, DISC, GRAY)} 75px,${inK} 0 135px,${rest} 0)`;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 125 = 150px · 300 − 125 = 175px'
+      : t < 27 ? '63q = 63 × 96 ÷ 101.6 = 59.53px'.replace(/\./g, fr ? ',' : '.')
+      : t < 37 ? '50vh = 150px · 5vw = 20px · 150 − 2 × 20 = 110px'
+      : t < 46 ? '150 + 2 × 75 = 300px · 175 − 2 × 20 = 135px'
+      : t < 54 ? '2 × 75 = 150px'
+      : t < 63 ? '45vh = 135px · 135 − 75 = 60px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
