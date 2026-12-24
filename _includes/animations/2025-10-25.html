@@ -1,0 +1,102 @@
+<figure class="anim t1025" data-duration="63" data-scene="t1025" data-wide="-40 -30 480 410" data-off-label="-34 356" style="--bg:#e8ad6d">
+<style>
+.t1025 .scene [data-b],.t1025 .scene [data-o]{position:absolute;box-sizing:border-box}
+.t1025 .scene [data-o]{border:calc(1.5px * var(--k, 1)) dashed #1b2036;opacity:0;z-index:55}
+.t1025 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1025 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1025 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange clair, trois lignes brun foncé, chacune faite d'une longue barre horizontale et d'un plus à droite{% else %}On a light orange background, three dark brown rows, each made of a long horizontal bar and a plus on the right{% endif %}"><div class="scene">
+<div data-b="0"></div><div data-b="1"></div><div data-b="2"></div>
+<div data-o="0"></div><div data-o="1"></div><div data-o="2"></div>
+<span class="zlab" data-l="h1" style="--x:345px;--y:350px">html</span>
+<span class="zlab" data-l="w1" style="--x:345px;--y:268px">16px</span>
+<span class="zlab" data-l="b2" style="--x:400px;--y:309px">body</span>
+<span class="zlab" data-l="w2" style="--x:345px;--y:268px">50px</span>
+<span class="zlab" data-l="n3" style="--x:160px;--y:334px">h5</span>
+<span class="zlab" data-l="w3" style="--x:240px;--y:284px">260px</span>
+<span class="zlab" data-l="n4" style="--x:160px;--y:334px">h5</span>
+<span class="zlab" data-l="b4" style="--x:400px;--y:309px">body</span>
+<span class="zlab" data-l="h4" style="--x:345px;--y:350px">html</span>
+<span class="zlab" data-l="a5" style="--x:160px;--y:205px">0 -84q</span>
+<span class="zlab" data-l="a6" style="--x:160px;--y:125px">0 -53vh</span>
+<span class="zlab" data-l="c6" style="--x:160px;--y:45px">0 -253q</span>
+<span class="zlab" data-l="h7" style="--x:345px;--y:268px">html</span>
+<span class="zlab" data-l="b7" style="--x:400px;--y:309px">body</span>
+<span class="zlab" data-l="n7" style="--x:160px;--y:334px">h5</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9d63"></i>html</span><span><i style="--c:#e0364f"></i>body</span><span><i style="--c:#5b4be0"></i>h5</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;h5></span><span data-on="4">.</span>&lt;stylE>*{<span data-on="7">background:#E8AD6D</span>;<span data-on="5" data-tone="2">color:3B240C</span>;<span data-on="1">margin:71%47-0%337</span>;box-shadow:<span data-on="5">0-84q</span>,<span data-on="6">0-53vh,0-253q</span>;*{<span data-on="2 4">margin:17-17</span>;*{<span data-on="3">margin:0 80 0-290</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un html tout fin"><h3>1. Un html tout fin</h3><p>html garde les 400px du canevas moins ses marges de côté&nbsp;: 16px. La première marge, 71&nbsp;% de 400px, place son haut à y = 284. Sa hauteur vient à l'étape 4.</p></div>
+<div class="cap" data-t="8" data-step="body dépasse"><h3>2. body dépasse</h3><p>La marge de -17px de chaque côté fait dépasser body de html de 17px à gauche et à droite&nbsp;: 50px. Les 17px du haut le placent plus bas.</p></div>
+<div class="cap" data-t="16" data-step="h5 part à gauche"><h3>3. h5 part à gauche</h3><p>La marge gauche de -290px fait commencer h5 290px avant body. Les 80px de droite l'arrêtent à x = 290. Il fait 260px de large.</p></div>
+<div class="cap" data-t="24" data-step="Un point pour la hauteur"><h3>4. Un point pour la hauteur</h3><p>Sans le point, body et h5 n'ont aucune hauteur. Avec lui, ils font une ligne de texte de haut&nbsp;: 16px sur la cible. html y ajoute les marges de 17px de body, en haut et en bas.</p></div>
+<div class="cap" data-t="35" data-step="Une première copie, plus haut"><h3>5. Une première copie, plus haut</h3><p>Chaque boîte projette la même ombre, 84q plus haut. Celles de html et de body se croisent et font un plus. Celle de h5 est la longue barre.</p></div>
+<div class="cap" data-t="43" data-step="Deux autres lignes"><h3>6. Deux autres lignes</h3><p>53vh et 253q font deux autres copies des trois boîtes, encore plus haut. Les lignes sont espacées de 80px sur la cible.</p></div>
+<div class="cap" data-t="51" data-step="Des boîtes qui se cachent"><h3>7. Des boîtes qui se cachent</h3><p>Les boîtes ont la couleur du canevas. Le haut de html est sur le canevas, mais il ne se voit pas. Le reste est sous le canevas.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="130 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 130 caractères</h3><p>Trois boîtes, une seule liste de trois ombres&nbsp;: neuf rectangles.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A thin html"><h3>1. A thin html</h3><p>html keeps the 400px of the canvas minus its side margins: 16px. The first margin, 71% of 400px, puts its top at y = 284. Its height comes in step 4.</p></div>
+<div class="cap" data-t="8" data-step="body sticks out"><h3>2. body sticks out</h3><p>The margin of -17px on each side makes body 17px wider than html on the left and on the right: 50px. The 17px on top put it lower.</p></div>
+<div class="cap" data-t="16" data-step="h5 goes left"><h3>3. h5 goes left</h3><p>The left margin of -290px makes h5 start 290px before body. The 80px on the right stop it at x = 290. It is 260px wide.</p></div>
+<div class="cap" data-t="24" data-step="A period for the height"><h3>4. A period for the height</h3><p>Without the period, body and h5 have no height. With it, they are one line of text high: 16px on the target. html adds the 17px margins of body, above and below.</p></div>
+<div class="cap" data-t="35" data-step="A first copy, higher up"><h3>5. A first copy, higher up</h3><p>Each box throws the same shadow, 84q higher. The ones of html and body cross and make a plus. The one of h5 is the long bar.</p></div>
+<div class="cap" data-t="43" data-step="Two more rows"><h3>6. Two more rows</h3><p>53vh and 253q make two more copies of the three boxes, higher still. The rows are 80px apart on the target.</p></div>
+<div class="cap" data-t="51" data-step="Boxes that hide"><h3>7. Boxes that hide</h3><p>The boxes have the color of the canvas. The top of html is on the canvas, but it does not show. The rest is below the canvas.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="130 characters · 100% match"><h3>8. Result: 130 characters</h3><p>Three boxes, one list of three shadows: nine rectangles.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1025 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const boxes = $$('.scene [data-b]'), lines = $$('.scene [data-o]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#e8ad6d', INK = '#3b240c', TONES = ['#1f9d63', '#e0364f', '#5b4be0'];
+  /* the shadows land on whole pixels, where the target has its edges */
+  const DY = [-79, -159, -239], M = [[35.8, 38.4], [43.6, 46], [46.4, 49]];
+  const W = {h1:[1.4,8],w1:[2.2,8],b2:[10.6,16],w2:[11.2,16],n3:[19,24],w3:[19.6,24],n4:[30,35],b4:[30,35],h4:[30,35],a5:[38.6,43],a6:[46.2,51],c6:[49.2,51],h7:[52,58],b7:[52,58],n7:[52,58]};
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  return (t) => {
+    const line = 1 - pr(t, 58.4, 59.6);
+    const teach = fig.dataset.teach === '1' ? line : 0;
+    const kb = pr(t, 8.8, 10.4), kh = pr(t, 16.8, 18.8);
+    const k = 1 - pr(t, 25, 26.4) + pr(t, 27.8, 29.6); /* step 4: without, then with the period */
+    const box = [[337, 284, 16, 17 + 33 * k], [337 - 17 * kb, 301, 16 + 34 * kb, 16 * k], [320 - 290 * kh, 301, 50 + 210 * kh, 16 * k]];
+    const seen = [pr(t, 0.4, 1.4), pr(t, 8.2, 8.8), pr(t, 16.2, 16.8)];
+    boxes.forEach((e, i) => {
+      put(e, ...box[i]);
+      e.style.opacity = seen[i];
+      e.style.background = mix(teach * 0.6 * (1 - pr(t, 51.4, 52.4)), TONES[i], BG);
+      e.style.boxShadow = DY.map((y, j) => (t > M[j][0] ? `0 ${y * pr(t, ...M[j])}px ${mix(teach, TONES[i], INK)}` : '')).filter(Boolean).join(',') || 'none';
+      put(lines[i], ...box[i]);
+      lines[i].style.opacity = line * seen[i];
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 337 − 47 = 16px · ' + (fr ? '71\u00a0%' : '71%') + ' × 400 = 284px'
+      : t < 16 ? '16 + 2 × 17 = 50px'
+      : t < 24 ? '320 − 290 = 30 · 370 − 80 = 290'
+      : t < 35 ? '17 + 16 + 17 = 50px'
+      : t < 43 ? n('84q = 79.37px')
+      : t < 51 ? n('53vh = 159px · 253q = 239.06px')
+      : t < 58 ? 'html' + (fr ? '\u00a0: ' : ': ') + '300 − 284 = 16px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
