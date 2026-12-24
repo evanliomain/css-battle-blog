@@ -1,0 +1,122 @@
+<figure class="anim t0908" data-duration="66" data-scene="t0908" data-wide="-60 -62 520 412" data-off-label="-56 -58" style="--bg:#fae29e">
+<style>
+.t0908 .scene div{position:absolute;box-sizing:border-box}
+.t0908 .scene .t0908-o{border:calc(1.5px * var(--k, 1)) dashed #14142a;opacity:0}
+.t0908 .scene .t0908-m{background:#14142a;box-shadow:0 0 0 calc(1px * var(--k, 1)) #fff;opacity:0}
+.t0908 .scene .t0908-s{width:6px;height:68px;background:#4a9a86;display:none}
+.t0908 .scene .t0908-c{left:196px;top:146px;width:8px;height:8px;border-radius:50%}
+.t0908 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0908 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .3);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+@media (max-width:700px){.t0908 .scene .zlab{font-size:9px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : une boîte invisible au milieu du canevas donne trois ombres bleu-vert à droite, chacune une marche plus haut que la précédente. Une seconde boîte, à la même place, fait un demi-tour : ses trois ombres passent à gauche. On obtient deux escaliers.{% else %}Animation: an invisible box in the middle of the canvas casts three teal shadows to the right, each one a step higher than the one before. A second box, in the same place, makes a half turn: its three shadows go to the left. The result is two staircases.{% endif %}"><div class="scene">
+<div data-p="h"><div class="t0908-s" data-s="h" style="left:92px;top:1px"></div><div class="t0908-s" data-s="h" style="left:122px;top:-29px"></div></div>
+<div data-p="b" style="left:185px;top:100px;width:30px;height:100px"><div class="t0908-s" data-s="b" style="left:92px;top:1px"></div><div class="t0908-s" data-s="b" style="left:122px;top:-29px"></div></div>
+<div class="t0908-o" data-p="o"></div>
+<div class="t0908-m" data-m="1" style="left:0;top:149px;width:185px;height:2px"></div>
+<div class="t0908-m" data-m="1" style="left:215px;top:149px;width:185px;height:2px"></div>
+<div class="t0908-m" data-m="1" style="left:199px;top:0;width:2px;height:100px"></div>
+<div class="t0908-m" data-m="1" style="left:199px;top:200px;width:2px;height:100px"></div>
+<div class="t0908-m" data-m="2" style="left:185px;top:92px;width:65.2px;height:2px"></div>
+<div class="t0908-m t0908-c" data-m="3"></div>
+<span class="zlab" data-l="1" style="--x:92px;--y:150px">185px</span>
+<span class="zlab" data-l="1" style="--x:308px;--y:150px">185px</span>
+<span class="zlab" data-l="1" style="--x:200px;--y:50px">100px</span>
+<span class="zlab" data-l="1" style="--x:200px;--y:250px">100px</span>
+<span class="zlab" data-l="2" style="--x:200px;--y:217px">html{% if include.lang == "fr" %} : {% else %}: {% endif %}30 × 100px</span>
+<span class="zlab" data-l="3" style="--x:218px;--y:76px">{% if include.lang == "fr" %}69q = 65,2px{% else %}69q = 65.2px{% endif %}</span>
+<span class="zlab" data-l="4" style="--x:214px;--y:80px">{% if include.lang == "fr" %}-32q = −30,2px{% else %}-32q = −30.2px{% endif %}</span>
+<span class="zlab" data-l="5" style="--x:240px;--y:50px">{% if include.lang == "fr" %}-63q = −59,5px{% else %}-63q = −59.5px{% endif %}</span>
+<span class="zlab" data-l="6" style="--x:265px;--y:213px">30</span>
+<span class="zlab" data-l="6" style="--x:295px;--y:183px">30</span>
+<span class="zlab" data-l="6" style="--x:325px;--y:153px">30</span>
+<span class="zlab" data-l="7" style="--x:265px;--y:85px">30</span>
+<span class="zlab" data-l="7" style="--x:295px;--y:55px">30</span>
+<span class="zlab" data-l="8" style="--x:200px;--y:217px">html + body</span>
+<span class="zlab" data-l="9" style="--x:200px;--y:84px">{% if include.lang == "fr" %}(200 ; 150){% else %}(200, 150){% endif %}</span>
+<span class="zlab" data-l="10" style="--x:200px;--y:217px">scale:-1</span>
+<span class="zlab" data-l="11" style="--x:200px;--y:84px">html + body</span>
+<span class="zlab" data-l="12" style="--x:92px;--y:53px">{% if include.lang == "fr" %}ombres de body{% else %}shadows of body{% endif %}</span>
+<span class="zlab" data-l="13" style="--x:295px;--y:216px">{% if include.lang == "fr" %}ombres de html{% else %}shadows of html{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f86eb"></i>{% if include.lang == "fr" %}html et ses ombres{% else %}html and its shadows{% endif %}</span><span><i style="--c:#e5532d"></i>{% if include.lang == "fr" %}body et ses ombres{% else %}body and its shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="7" data-tone="2">background:#FAE29E</span>;<span data-on="1">margin:25%185</span>;<span data-on="2">color:4A9A86</span>;box-shadow:<span data-on="2 4">69q 0</span>,<span data-on="3 4">95px -32q,132q -63q</span>;*{<span data-on="5">margin:0</span>;<span data-on="6">scale:-1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte au milieu"><h3>1. Une boîte au milieu</h3><p>html remplit d'abord le canevas. Ses marges font 100px en haut et en bas, et 185px sur les côtés. Il reste une boîte de 30 × 100px, au centre.</p></div>
+<div class="cap" data-t="9" data-step="Une ombre sans couleur"><h3>2. Une ombre sans couleur</h3><p>L'ombre est une copie de la boîte, sans flou, décalée vers la droite. Aucune couleur n'est écrite : elle prend celle du texte, le bleu-vert de <code>color</code>.</p></div>
+<div class="cap" data-t="17" data-step="Deux ombres plus haut"><h3>3. Deux ombres plus haut</h3><p>La deuxième ombre va plus loin et monte. La troisième va encore plus loin et monte deux fois plus.</p></div>
+<div class="cap" data-t="27" data-step="Des marches de 30px"><h3>4. Des marches de 30px</h3><p>Chaque ombre fait 30px de large et commence à peu près là où la précédente finit. Elle est aussi 30px plus haut. Trois colonnes côte à côte font un escalier.</p></div>
+<div class="cap" data-t="35" data-step="body à la même place"><h3>5. body à la même place</h3><p>Avec <code>margin:0</code>, body remplit html. Il a la même taille et les mêmes ombres. Elles couvrent celles de html : pour l'instant, rien de nouveau.</p></div>
+<div class="cap" data-t="44" data-step="Un demi-tour"><h3>6. Un demi-tour</h3><p><code>scale:-1</code> retourne body dans les deux sens. Cela revient à un demi-tour autour de son centre. La boîte retombe sur sa place, mais ses ombres passent à gauche.</p></div>
+<div class="cap" data-t="53" data-step="Les boîtes ne se voient pas"><h3>7. Les boîtes ne se voient pas</h3><p>Le fond de html va à tout le canevas. Celui de body a la même couleur. Aucune ombre ne touche les boîtes : entre les deux escaliers, on ne voit que du jaune.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="111 caractères · 100 % identique"><h3>8. Résultat : 111 caractères</h3><p>Une liste de trois ombres, deux boîtes, un demi-tour : deux escaliers.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One box in the middle"><h3>1. One box in the middle</h3><p>html fills the canvas at first. Its margins are 100px at the top and bottom, and 185px on the sides. A box of 30 × 100px is left, in the center.</p></div>
+<div class="cap" data-t="9" data-step="A shadow without a color"><h3>2. A shadow without a color</h3><p>The shadow is a copy of the box, with no blur, moved to the right. No color is written, so it takes the text color, the teal of <code>color</code>.</p></div>
+<div class="cap" data-t="17" data-step="Two shadows higher up"><h3>3. Two shadows higher up</h3><p>The second shadow goes further and moves up. The third one goes further still and moves up twice as much.</p></div>
+<div class="cap" data-t="27" data-step="Steps of 30px"><h3>4. Steps of 30px</h3><p>Each shadow is 30px wide and starts roughly where the one before ends. It is also 30px higher. Three columns side by side make a staircase.</p></div>
+<div class="cap" data-t="35" data-step="body in the same place"><h3>5. body in the same place</h3><p>With <code>margin:0</code>, body fills html. It has the same size and the same shadows. They cover the ones of html: nothing new for now.</p></div>
+<div class="cap" data-t="44" data-step="A half turn"><h3>6. A half turn</h3><p><code>scale:-1</code> flips body both ways. This is the same as a half turn around its center. The box lands on its own place, but its shadows go to the left.</p></div>
+<div class="cap" data-t="53" data-step="The boxes don't show"><h3>7. The boxes don't show</h3><p>The background of html goes to the whole canvas. The one of body has the same color. No shadow touches the boxes: between the two staircases, all you see is yellow.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="111 characters · 100% match"><h3>8. Result: 111 characters</h3><p>One list of three shadows, two boxes, one half turn: two staircases.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0908 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]'), ms = $$('.scene [data-m]'), seams = $$('.scene [data-s]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#fae29e', INK = '#4a9a86', Q = 96 / 101.6;
+  const SH = [[69 * Q, 0], [95, -32 * Q], [132 * Q, -63 * Q]];
+  /* teaching colors: one hue per box, one shade per shadow */
+  const HT = ['#2f86eb', '#1f66c0', '#6aaaf5'], BO = ['#e5532d', '#bd3d1b', '#f28a6c'];
+  const shadows = (e, ks, cols, kc) => { e.style.boxShadow = SH.map(([x, y], i) => (ks[i] > 0 ? `${x * ks[i]}px ${y * ks[i]}px ${mix(kc, cols[i], INK)}` : '')).filter(Boolean).join(',') || 'none'; };
+  const L = { 1: [3.4, 8.8], 2: [9.2, 11.4], 3: [12.6, 17], 4: [19.6, 22.6], 5: [24.4, 27], 6: [28, 35], 7: [30.6, 35], 8: [37, 43.8], 9: [44.6, 53], 10: [44.6, 53], 11: [54, 61], 12: [55, 61], 13: [55, 61] };
+  const M = { 1: [3, 8.8], 2: [12.2, 17], 3: [44.6, 53] };
+  return (t) => {
+    const end = 1 - pr(t, 61.4, 62.6);
+    const kc = (fig.dataset.teach === '1' ? 1 : 0) * end;
+    const m = pr(t, 1, 3);
+    const box = { left: 185 * m + 'px', top: 100 * m + 'px', width: 400 - 370 * m + 'px', height: 300 - 200 * m + 'px' };
+    Object.assign(P.h.style, box); Object.assign(P.o.style, box);
+    P.h.style.background = mix(kc * 0.3, HT[0], BG);
+    P.o.style.opacity = end;
+    shadows(P.h, [pr(t, 9.8, 12), pr(t, 17.6, 19.4), pr(t, 22.4, 24.2)], HT, kc);
+    P.b.style.opacity = pr(t, 35.6, 36.6);
+    P.b.style.background = mix(kc * 0.45, BO[0], BG);
+    const kb = pr(t, 38, 40.6);
+    shadows(P.b, [kb, kb, kb], BO, kc);
+    const r = pr(t, 46, 49.4);
+    P.b.style.transform = r <= 0 ? 'none' : r >= 1 ? 'scale(-1)' : `rotate(${180 * r}deg)`;
+    /* in the real colors, a patch inside the shapes covers the hairline between two shadows */
+    seams.forEach((e, i) => { e.style.display = kc <= 0 && (e.dataset.s === 'b' ? kb >= 1 : t >= (i ? 24.2 : 19.4)) ? 'block' : 'none'; });
+    ms.forEach((e) => { e.style.opacity = win(t, ...M[e.dataset.m]); });
+    labs.forEach((e) => { e.style.opacity = win(t, ...L[e.dataset.l]); });
+    const x = t < 9 ? '400 − 2 × 185 = 30 · 300 − 2 × 100 = 100'
+      : t < 17 ? '185 + 65.2 = 250.2'
+      : t < 22.4 ? '185 + 95 = 280 · 100 − 30.2 = 69.8'
+      : t < 27 ? '185 + 124.7 = 309.7 · 100 − 59.5 = 40.5'
+      : t < 35 ? 'x = 250.2 → 280 → 309.7'
+      : t < 44 ? 'html = body = 30 × 100px'
+      : t < 53 ? '+65.2 → −65.2 · −30.2 → +30.2'
+      : t < 61 ? '150 → 185 → 215 → 250' : '';
+    live.textContent = x ? (fr ? x.replace(/(\d)\.(\d)/g, '$1,$2') : x) : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
