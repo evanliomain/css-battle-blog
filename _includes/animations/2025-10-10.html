@@ -1,0 +1,104 @@
+<figure class="anim t1010" data-duration="60" data-scene="t1010" data-wide="-60 -20 520 560" data-off-label="-56 516" style="--bg:#d27644">
+<style>
+.t1010 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #000;opacity:0}
+.t1010 .scene [data-d]{position:absolute;box-sizing:border-box;left:140px;top:240px;width:120px;height:92px;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1010 .scene .off-lab.in-canvas{top:32px!important}
+.t1010 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1010 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1010 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange brûlé, un dôme noir avec un petit disque crème, une fente orange en dessous, et un socle noir plus large{% else %}On a burnt orange background, a black dome with a small cream disc, an orange slit below it, and a wider black base{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="h6"></div><div data-d></div>
+<span class="zlab" data-l="n1" style="--x:200px;--y:330px">{% if include.lang == "fr" %}html&nbsp;: 180 × 32px{% else %}html: 180 × 32px{% endif %}</span>
+<span class="zlab" data-l="l1" style="--x:55px;--y:286px">110px</span>
+<span class="zlab" data-l="r1" style="--x:345px;--y:286px">110px</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:135px">270px</span>
+<span class="zlab" data-l="n2" style="--x:200px;--y:190px">{% if include.lang == "fr" %}body&nbsp;: 150 × 392px{% else %}body: 150 × 392px{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:68px">y = 90</span>
+<span class="zlab" data-l="b2" style="--x:322px;--y:472px">y = 482</span>
+<span class="zlab" data-l="t3" style="--x:200px;--y:165px">150px</span>
+<span class="zlab" data-l="s3" style="--x:84px;--y:255px">15px</span>
+<span class="zlab" data-l="v3" style="--x:316px;--y:255px">15px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:407px">150px</span>
+<span class="zlab" data-l="r4" style="--x:84px;--y:100px">75px</span>
+<span class="zlab" data-l="v4" style="--x:316px;--y:100px">75px</span>
+<span class="zlab" data-l="n5" style="--x:200px;--y:196px">{% if include.lang == "fr" %}h6&nbsp;: 20 × 20px{% else %}h6: 20 × 20px{% endif %}</span>
+<span class="zlab" data-l="c6" style="--x:345px;--y:240px">{% if include.lang == "fr" %}canevas&nbsp;: 30px{% else %}canvas: 30px{% endif %}</span>
+<span class="zlab" data-l="h6" style="--x:345px;--y:320px">{% if include.lang == "fr" %}html&nbsp;: 32px{% else %}html: 32px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#8fe8c0"></i>html</span><span><i style="--c:#4457c9"></i>body</span><span><i style="--c:#ffe14d"></i>h6</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;h6&gt;</span>&lt;stYle&gt;*{<span data-on="1 5">border:2ch solid</span>;<span data-on="1">margin:270 110</span>;*{<span data-on="4 5">border-radius:2in</span>}+*{<span data-on="6" data-tone="2">background:#d27644</span>;<span data-on="2">margin:-196-1</span>;<span data-on="3">border-width:150 15</span>;*{<span data-on="5" data-tone="2">color:fef6e2</span>;<span data-on="5">margin:-90 50</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, une dalle plate"><h3>1. html, une dalle plate</h3><p>Les deux marges de 270px ne laissent pas de place en hauteur. Il ne reste que les bordures&nbsp;: 16px en haut, 16px en bas. Avec 110px de chaque côté, html est une dalle de 180 × 32px.</p></div>
+<div class="cap" data-t="9" data-step="body dépasse"><h3>2. body dépasse</h3><p>Ses marges sont négatives. body gagne 1px à gauche et à droite, et 196px en haut et en bas. Il commence à y = 90 et finit bien en dessous du canevas.</p></div>
+<div class="cap" data-t="18" data-step="Deux bordures épaisses, deux fines"><h3>3. Deux bordures épaisses, deux fines</h3><p><code>border-width:150 15</code> donne 150px à la bordure du haut, qui descend jusqu'à y = 240. Les côtés font 15px. La bordure du bas est hors du canevas.</p></div>
+<div class="cap" data-t="27" data-step="Le haut devient un dôme"><h3>4. Le haut devient un dôme</h3><p><code>2in</code> fait 192px, c'est trop pour une boîte large de 150px. Chrome réduit le rayon à 75px, la moitié de la largeur. La bordure du haut est maintenant un dôme.</p></div>
+<div class="cap" data-t="35" data-step="h6, un point crème"><h3>5. h6, un point crème</h3><p>h6 est vide, on ne voit donc que sa bordure. Sa police est plus petite&nbsp;: <code>2ch</code> donne ici 10px. Cela fait un disque de 20px. La marge de -90px le fait monter dans le dôme.</p></div>
+<div class="cap" data-t="45" data-step="Une fenêtre dans body"><h3>6. Une fenêtre dans body</h3><p>Le fond de body va au canevas, pas à la boîte. Entre ses bordures (en pointillés), body est transparent&nbsp;: on voit d'abord le canevas, c'est la fente, puis html, c'est le socle.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="149 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 149 caractères</h3><p>body fait le dôme et les deux montants, html fait le socle, et h6 fait le point.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a flat slab"><h3>1. html, a flat slab</h3><p>The two margins of 270px leave no room for the height. Only the borders are left: 16px at the top, 16px at the bottom. With 110px on each side, html is a slab of 180 × 32px.</p></div>
+<div class="cap" data-t="9" data-step="body sticks out"><h3>2. body sticks out</h3><p>Its margins are negative. body grows by 1px on the left and on the right, and by 196px at the top and at the bottom. It starts at y = 90 and ends far below the canvas.</p></div>
+<div class="cap" data-t="18" data-step="Two thick borders, two thin ones"><h3>3. Two thick borders, two thin ones</h3><p><code>border-width:150 15</code> makes the top border 150px thick, down to y = 240. The sides are 15px thick. The bottom border is out of the canvas.</p></div>
+<div class="cap" data-t="27" data-step="The top becomes a dome"><h3>4. The top becomes a dome</h3><p><code>2in</code> is 192px, too much for a box 150px wide. Chrome reduces the radius to 75px, half the width. The top border is now a dome.</p></div>
+<div class="cap" data-t="35" data-step="h6, a cream dot"><h3>5. h6, a cream dot</h3><p>h6 is empty, so only its border shows. Its font is smaller: <code>2ch</code> gives 10px here. That makes a disc of 20px. The margin of -90px moves it up into the dome.</p></div>
+<div class="cap" data-t="45" data-step="A window in body"><h3>6. A window in body</h3><p>The background of body goes to the canvas, not to the box. Inside its borders (dashed), body is see-through: first the canvas shows, this is the slit, then html, this is the base.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="149 characters · 100% match"><h3>7. Result: 149 characters</h3><p>body makes the dome and the two posts, html makes the base, and h6 makes the dot.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1010 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), dash = fig.querySelector('.scene [data-d]');
+  const { html, body, h6 } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  /* final boxes [left, top, right, bottom], measured in Chrome */
+  const at = (a, b, k) => a.map((v, j) => v + (b[j] - v) * k);
+  const put = (e, [x, y, x2, y2]) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { n1: [4.4, 9], l1: [3.4, 9], r1: [3.4, 9], t1: [3.4, 9], n2: [13, 18], t2: [13, 18], b2: [13, 18], t3: [21.6, 27], s3: [21.6, 27], v3: [21.6, 27], b3: [21.6, 27], r4: [30.6, 35], v4: [30.6, 35], n5: [41.4, 45], c6: [47, 55], h6: [48, 55] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.4, 56.6) : 0;
+    /* html: the box closes until its top and bottom borders touch */
+    const kh = pr(t, 1, 3.4);
+    put(html, at([0, 0, 400, 300], [110, 270, 290, 302], kh));
+    html.style.borderWidth = '16px'; html.style.borderColor = mix(teach, '#8fe8c0', '#000');
+    html.style.opacity = pr(t, 0.2, 0.8);
+    /* body: from the inside of html (148px wide) to 150 × 392px */
+    const kb = pr(t, 10.4, 12.8), kw = pr(t, 19, 21.4);
+    put(body, at([126, 270, 274, 302], [125, 90, 275, 482], kb));
+    body.style.borderWidth = `${16 + 134 * kw}px ${16 - kw}px`;
+    body.style.borderRadius = 75 * pr(t, 28, 30.4) + 'px';
+    body.style.borderColor = mix(teach, '#4457c9', '#000');
+    body.style.opacity = pr(t, 9.6, 10.4);
+    /* h6: a 20px square at the top of the window, then a disc, then up by 90px */
+    const y = 240 - 90 * pr(t, 39, 41);
+    put(h6, [190, y, 210, y + 20]);
+    h6.style.borderWidth = '10px'; h6.style.borderColor = mix(teach, '#ffe14d', '#fef6e2');
+    h6.style.borderRadius = 10 * pr(t, 37, 38.4) + 'px';
+    h6.style.opacity = pr(t, 35.8, 36.6);
+    dash.style.opacity = win(t, 45.8, 55);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 110 = 180px · 16 + 16 = 32px'
+      : t < 18 ? '148 + 2 × 1 = 150px · 2 × 196 = 392px'
+      : t < 27 ? '90 + 150 = 240px · 150 − 2 × 15 = 120px'
+      : t < 35 ? '150 ÷ 2 = 75px'
+      : t < 45 ? '120 − 2 × 50 = 20px · 240 − 90 = 150px'
+      : t < 55 ? '270 − 240 = 30px · 302 − 270 = 32px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
