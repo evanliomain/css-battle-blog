@@ -1,0 +1,113 @@
+<figure class="anim t0814" data-duration="64" data-scene="t0814" data-wide="-50 -45 500 530" data-off-label="-46 -41" style="--bg:#f3ac3c">
+<style>
+.t0814 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0814 .scene [data-n]{fill:none;stroke:#101528;stroke-width:calc(1.5px * var(--k, 1));opacity:0}
+.t0814 .scene [data-n].t0814-d{stroke-dasharray:5 4}
+.t0814 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0814 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0814 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange, un grand arc noir en forme de U aux bouts ronds, un disque noir dans son creux et un autre en dessous{% else %}On an orange background, a big black U-shaped arc with round ends, a black disc in its hollow and another one below{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<path data-g="bare" fill="#fff" d="M0 0H400V120H0z"/>
+<path data-g="ring" d="M120 0A80 80 0 0 0 280 0H240A40 40 0 0 1 160 0z"/>
+<path data-n="tile" class="t0814-d" d="M0 0H400"/>
+<path data-n="a" d="M80 0V80M74 80H86M300 0V40M294 40H306"/>
+<path data-n="a" class="t0814-d" d="M86 80H200M200 40H294"/>
+<path data-n="b" d="M60 0V120M54 119H66"/>
+<path data-n="body" class="t0814-d" d="M120 100H280V450H120z"/>
+<path data-n="d" d="M0 230H120M280 230H400M200 0V100"/>
+<path data-n="p" class="t0814-d" d="M180 220H240V370H180z"/>
+<path data-n="f" d="M320 100V220M314 100H326M314 220H326M120 256H180M120 250V262"/>
+<path data-n="f" class="t0814-d" d="M240 220H314M280 100H314"/>
+<g data-g="dots"><circle cx="140" cy="120" r="20"/><circle cx="200" cy="120" r="20"/><circle cx="260" cy="120" r="20"/></g>
+<circle data-g="dot" cx="200" cy="240" r="20"/>
+<path data-n="e" d="M160 94V120M180 94V120M220 94V120M240 94V120"/>
+<path data-n="g" d="M180 260V276M240 260V276M180 270H240"/>
+</svg>
+<span class="zlab" data-l="a" style="--x:52px;--y:42px">80px</span>
+<span class="zlab" data-l="a" style="--x:332px;--y:20px">40px</span>
+<span class="zlab" data-l="b" style="--x:60px;--y:60px">120px</span>
+<span class="zlab" data-l="c" style="--x:200px;--y:60px">{% if include.lang == "fr" %}bas de la tuile du dessus{% else %}bottom of the tile above{% endif %}</span>
+<span class="zlab" data-l="d" style="--x:60px;--y:230px">120px</span>
+<span class="zlab" data-l="d" style="--x:340px;--y:230px">120px</span>
+<span class="zlab" data-l="d" style="--x:200px;--y:50px">100px</span>
+<span class="zlab" data-l="d" style="--x:200px;--y:260px">body</span>
+<span class="zlab" data-l="e" style="--x:156px;--y:80px">20px</span>
+<span class="zlab" data-l="e" style="--x:244px;--y:80px">20px</span>
+<span class="zlab" data-l="f" style="--x:350px;--y:160px">120px</span>
+<span class="zlab" data-l="f" style="--x:149px;--y:234px">60px</span>
+<span class="zlab" data-l="f" style="--x:210px;--y:285px">p</span>
+<span class="zlab" data-l="g" style="--x:210px;--y:285px">60px</span>
+</div>
+</div>
+<div class="legend">{%- if include.lang == "fr" %}<span><i style="--c:#2f5fd0"></i>fond de html</span><span><i style="--c:#b3206f"></i>bordure de body</span><span><i style="--c:#0f7d4f"></i>bordure de p</span>{%- else %}<span><i style="--c:#2f5fd0"></i>html background</span><span><i style="--c:#b3206f"></i>body border</span><span><i style="--c:#0f7d4f"></i>p border</span>{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="6 7">&lt;p></span>&lt;style>&amp;{background:<span data-on="1">radial-gradient(1Q at top,#f3ac3c 5ch,#000 0 5pc,#f3ac3c)</span><span data-on="2 3">0 30vw</span>;*{<span data-on="6">padding:55 30</span>;<span data-on="4 6">margin:25%30%</span>;<span data-on="5 7" data-tone="2">border-top:5ch dotted</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un demi-anneau"><h3>1. Un demi-anneau</h3><p>Le dégradé de html a son centre en haut, au milieu. Il est orange jusqu'à 40px, noir jusqu'à 80px, puis orange. On ne voit que la moitié basse de l'anneau.</p></div>
+<div class="cap" data-t="9" data-step="120px plus bas"><h3>2. 120px plus bas</h3><p><code>30vw</code> font 120px. L'image descend d'autant. Sans répétition, le haut du canevas resterait vide, donc blanc.</p></div>
+<div class="cap" data-t="16" data-step="Le fond se répète"><h3>3. Le fond se répète</h3><p>Un fond se répète de lui-même. Le bas de la tuile du dessus remplit les 120px du haut. À cet endroit, elle est tout orange.</p></div>
+<div class="cap" data-t="23" data-step="Les marges de body"><h3>4. Les marges de body</h3><p>25&nbsp;% et 30&nbsp;% des 400px font 100px et 120px. body fait 160px de large, comme l'anneau, et commence 20px au-dessus de lui.</p></div>
+<div class="cap" data-t="31" data-step="Trois points sur body"><h3>5. Trois points sur body</h3><p>La bordure fait 160 × 40px. Dans mon Chrome, elle porte trois points de 40px. Les deux du bord arrondissent les bouts de l'arc, celui du milieu est le premier disque.</p></div>
+<div class="cap" data-t="40" data-step="Les mêmes règles sur p"><h3>6. Les mêmes règles sur p</h3><p>p est dans body, où il reste 100px de large. Ses marges font 25px et 30px. Il commence 120px sous le haut de body, et 60px à droite de son bord gauche.</p></div>
+<div class="cap" data-t="49" data-step="Un seul point sur p"><h3>7. Un seul point sur p</h3><p>Il ne reste rien pour le texte de p. Ses deux paddings de 30px lui donnent 60px de large. Dans mon Chrome, sa bordure porte un seul point, à gauche. C'est le disque du bas.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="138 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 138 caractères</h3><p>Un demi-anneau sur html, trois points sur body, un point sur p. Aucune couleur n'est écrite pour les points&nbsp;: ils prennent celle du texte, le noir.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Half a ring"><h3>1. Half a ring</h3><p>The gradient of html has its center at the top, in the middle. It is orange up to 40px, black up to 80px, then orange. Only the lower half of the ring shows.</p></div>
+<div class="cap" data-t="9" data-step="120px lower"><h3>2. 120px lower</h3><p><code>30vw</code> is 120px. The image moves down by that much. Without repetition, the top of the canvas would stay empty, so white.</p></div>
+<div class="cap" data-t="16" data-step="The background repeats"><h3>3. The background repeats</h3><p>A background repeats by itself. The bottom of the tile above fills the 120px at the top. That part of the tile is all orange.</p></div>
+<div class="cap" data-t="23" data-step="The margins of body"><h3>4. The margins of body</h3><p>25% and 30% of the 400px are 100px and 120px. body is 160px wide, like the ring, and starts 20px above it.</p></div>
+<div class="cap" data-t="31" data-step="Three dots on body"><h3>5. Three dots on body</h3><p>The border is 160 × 40px. In my Chrome, it holds three 40px dots. The two outer ones round the ends of the arc, the middle one is the first disc.</p></div>
+<div class="cap" data-t="40" data-step="The same rules on p"><h3>6. The same rules on p</h3><p>p is inside body, where 100px of width are left. Its margins are 25px and 30px. It starts 120px below the top of body, and 60px to the right of its left edge.</p></div>
+<div class="cap" data-t="49" data-step="A single dot on p"><h3>7. A single dot on p</h3><p>No room is left for the text of p. Its two 30px paddings make it 60px wide. In my Chrome, its border holds a single dot, on the left. This is the lower disc.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="138 characters · 100% match"><h3>8. Result: 138 characters</h3><p>Half a ring on html, three dots on body, one dot on p. No color is written for the dots: they take the one of the text, black.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0814 = (fig) => {
+  const G = Object.fromEntries([...fig.querySelectorAll('.scene [data-g]')].map((e) => [e.dataset.g, e]));
+  const notes = [...fig.querySelectorAll('.scene [data-n]')], labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const tile = fig.querySelector('.scene [data-n=tile]');
+  const dots = [...G.dots.children];
+  const live = fig.querySelector('.live'), fr = document.documentElement.lang === 'fr';
+  const pc = fr ? '\u00a0%' : '%', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  /* boxes and dots measured in Chrome: body 120..280 × 100..450, p 180..240 × 220..370 */
+  const W = { a: [1.6, 9], b: [12, 16], c: [18.4, 23], tile: [9.4, 23], d: [24.8, 31], body: [23.6, 58], e: [34.4, 40], p: [41, 58], f: [42.4, 49], g: [51.8, 58] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 58.4, 59.6) : 0;
+    const y = 120 * pr(t, 9.8, 12);
+    G.ring.setAttribute('transform', `translate(0 ${y})`); tile.setAttribute('transform', `translate(0 ${y})`);
+    G.ring.style.fill = mix(teach, '#2f5fd0', '#000'); G.ring.style.opacity = pr(t, 0.3, 1.3);
+    /* the part left empty by the move, then covered from top to bottom by the tile above */
+    const top = 120 * pr(t, 16.6, 18.4);
+    G.bare.setAttribute('d', `M0 ${top}H400V${Math.max(top, y)}H0z`);
+    G.bare.style.opacity = y > top ? 1 : 0;
+    G.dots.style.fill = mix(teach, '#b3206f', '#000');
+    dots.forEach((d, i) => { d.style.opacity = pr(t, 31.8 + 0.7 * i, 32.6 + 0.7 * i); });
+    G.dot.style.fill = mix(teach, '#0f7d4f', '#000'); G.dot.style.opacity = pr(t, 49.8, 51);
+    notes.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.n]); });
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 9 ? '5ch = 40px · 5pc = 80px'
+      : t < 16 ? '30vw = 120px'
+      : t < 23 ? (fr ? 'répétition' : 'repeat') + c + 'y = 0 → 120'
+      : t < 31 ? `25${pc} × 400 = 100px · 30${pc} × 400 = 120px`
+      : t < 40 ? '3 × 40 + 2 × 20 = 160px'
+      : t < 49 ? '40 + 55 + 25 = 120px · 30 + 30 = 60px'
+      : t < 58 ? '30 + 0 + 30 = 60px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
