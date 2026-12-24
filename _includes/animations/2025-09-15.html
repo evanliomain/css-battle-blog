@@ -1,0 +1,106 @@
+<figure class="anim t0915" data-duration="68" data-scene="t0915" data-wide="-170 -50 830 400" data-off-label="-164 310" style="--bg:#fff0f1">
+<style>
+.t0915 .scene [data-e]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0915 .scene [data-e=w]{width:400px;height:300px;background:#fff}
+.t0915 .scene [data-e=t0],.t0915 .scene [data-e=t1]{width:400px;height:300px;outline:0 dashed #5a3fc0}
+.t0915 .scene [data-e=b]{border:0 solid;outline:0 solid #1b2036}
+.t0915 .scene [data-e=g]{width:180px;height:180px;left:310px;top:60px;border-radius:50%;border:calc(1.5px * var(--k, 1)) dashed #5a3fc0}
+.t0915 .scene [data-m]{position:absolute;background:#1b2036;opacity:0}
+.t0915 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0915 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0915 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose très pâle, un demi-anneau bleu-gris ouvert vers la droite, entre deux barres verticales rose saumon{% else %}On a very pale pink background, a blue-grey half ring open to the right, between two salmon pink vertical bars{% endif %}"><div class="scene">
+<div data-e="w"></div><div data-e="t0"></div><div data-e="t1"></div><div data-e="g"></div><div data-e="b"></div>
+<div data-m="r90" style="left:310px;top:149px;width:90px;height:2px"></div><div data-m="r40" style="left:399px;top:110px;width:2px;height:40px"></div><div data-m="c" style="left:395px;top:145px;width:10px;height:10px;border-radius:50%"></div><div data-m="s" style="left:0;top:39px;width:245px;height:2px"></div>
+<span class="zlab" data-l="a0" style="--x:200px;--y:110px">body</span>
+<span class="zlab" data-l="a1" style="--x:206px;--y:150px">280 × 180px</span>
+<span class="zlab" data-l="a2" style="--x:30px;--y:150px">60px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:30px">60px</span>
+<span class="zlab" data-l="b1" style="--x:85px;--y:150px">50px</span>
+<span class="zlab" data-l="b2" style="--x:315px;--y:150px">50px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:28px">{% if include.lang == "fr" %}tuile&nbsp;: {% else %}tile: {% endif %}400 × 300px</span>
+<span class="zlab" data-l="d1" style="--x:440px;--y:268px">x = 400</span>
+<span class="zlab" data-l="e1" style="--x:446px;--y:112px">40px</span>
+<span class="zlab" data-l="e2" style="--x:262px;--y:150px">90px</span>
+<span class="zlab" data-l="f1" style="--x:122px;--y:22px">245px</span>
+<span class="zlab" data-l="g1" style="--x:45px;--y:-24px">{% if include.lang == "fr" %}x = -155 à 245{% else %}x = -155 to 245{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:445px;--y:-24px">{% if include.lang == "fr" %}x = 245 à 645{% else %}x = 245 to 645{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f07a3c"></i>{% if include.lang == "fr" %}bordures de body{% else %}borders of body{% endif %}</span><span><i style="--c:#ffd45e"></i>{% if include.lang == "fr" %}premier{% else %}first{% endif %} #F231</span><span><i style="--c:#3f8fd0"></i>#84B9C7</span><span><i style="--c:#dcd3ff"></i>{% if include.lang == "fr" %}dernier{% else %}last{% endif %} #F231</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE><span data-on="1">&amp;>*</span>{<span data-on="3">background:</span>radial-gradient(<span data-on="5" data-tone="2">1q</span> <span data-on="4">at 100%</span>,<span data-on="4">#F231,</span><span data-on="4 5">5ch</span>,<span data-on="4">#84B9C7</span> <span data-on="5">0</span> <span data-on="4 5">5lh</span><span data-on="5" data-tone="2">,#F231</span>)<span data-on="6 7">245px</span>;<span data-on="2">border-inline:solid 53q#D346</span>;<span data-on="1">margin:60</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de body"><h3>1. La boîte de body</h3><p><code>&amp;>*</code> vise les enfants de html. Le seul affiché est body. Avec une marge de 60px de chaque côté, il fait 280 × 180px.</p></div>
+<div class="cap" data-t="8" data-step="Deux bordures"><h3>2. Deux bordures</h3><p><code>border-inline</code> ne dessine que les bordures gauche et droite. <code>53q</code> donne 50px. Le rouge <code>#D346</code> est transparent à 60&nbsp;%, il devient rose sur le blanc.</p></div>
+<div class="cap" data-t="17" data-step="Le fond va au canevas"><h3>3. Le fond va au canevas</h3><p>html n'a pas de fond, le canevas prend donc celui de body. La tuile fait la taille de html, 400 × 300px. Les barres laissent voir ce fond, elles foncent un peu.</p></div>
+<div class="cap" data-t="26" data-step="Le centre est sur le bord"><h3>4. Le centre est sur le bord</h3><p><code>at 100%</code> place le centre sur le bord droit de la tuile. Seule la moitié gauche du disque tient dedans. Ici, le bleu n'est donné qu'à 90px, les couleurs se mélangent.</p></div>
+<div class="cap" data-t="36" data-step="Des bords nets"><h3>5. Des bords nets</h3><p>Le <code>0</code> fait partir le bleu le plus tôt possible, à 40px. La dernière couleur devrait commencer à 0,945px&nbsp;: elle est repoussée à 90px. Tous les bords sont nets.</p></div>
+<div class="cap" data-t="46" data-step="245px vers la droite"><h3>6. 245px vers la droite</h3><p>La position <code>245px</code> décale la tuile. Sans répétition, la partie gauche du canevas resterait blanche.</p></div>
+<div class="cap" data-t="55" data-step="La tuile se répète"><h3>7. La tuile se répète</h3><p>La tuile précédente finit à x = 245, et son demi-anneau aussi. La tuile suivante commence là, par le dernier <code>#F231</code>. Son demi-anneau est hors du canevas.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="123 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 123 caractères</h3><p>Une seule règle sur body&nbsp;: ses bordures font les barres, son fond fait le reste.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of body"><h3>1. The box of body</h3><p><code>&amp;>*</code> matches the children of html. The only one displayed is body. With a 60px margin on each side, it is 280 × 180px.</p></div>
+<div class="cap" data-t="8" data-step="Two borders"><h3>2. Two borders</h3><p><code>border-inline</code> only draws the left and right borders. <code>53q</code> gives 50px. The red <code>#D346</code> is 60% transparent, so it turns pink on white.</p></div>
+<div class="cap" data-t="17" data-step="The background goes to the canvas"><h3>3. The background goes to the canvas</h3><p>html has no background, so the canvas takes the one of body. The tile has the size of html, 400 × 300px. The bars let this background through, and get a little darker.</p></div>
+<div class="cap" data-t="26" data-step="The center is on the edge"><h3>4. The center is on the edge</h3><p><code>at 100%</code> puts the center on the right edge of the tile. Only the left half of the disc fits. Here, the blue is only given at 90px, so the colors blend.</p></div>
+<div class="cap" data-t="36" data-step="Sharp edges"><h3>5. Sharp edges</h3><p>The <code>0</code> makes the blue start as early as it can, at 40px. The last color should start at 0.945px: it is pushed back to 90px. All the edges are sharp.</p></div>
+<div class="cap" data-t="46" data-step="245px to the right"><h3>6. 245px to the right</h3><p>The position <code>245px</code> shifts the tile. Without repetition, the left part of the canvas would stay white.</p></div>
+<div class="cap" data-t="55" data-step="The tile repeats"><h3>7. The tile repeats</h3><p>The previous tile ends at x = 245, and so does its half ring. The next tile starts there, with the last <code>#F231</code>. Its half ring is outside the canvas.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="123 characters · 100% match"><h3>8. Result: 123 characters</h3><p>A single rule on body: its borders make the bars, its background makes the rest.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0915 = (fig) => {
+  const all = (k) => Object.fromEntries([...fig.querySelectorAll('.scene [data-' + k + ']')].map((e) => [e.dataset[k], e]));
+  const E = all('e'), M = all('m'), Z = all('l');
+  const live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.4, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PINK = '#fff0f1', BLUE = '#84b9c7', BAR = 'rgb(221 51 68 / .4)';
+  const W = { a0: [3, 8], a1: [3, 8], a2: [3, 8], a3: [3, 8], b1: [11, 17], b2: [11, 17], c1: [20, 26], d1: [27.4, 36], e1: [40, 46], e2: [40, 46], f1: [49.4, 55], g1: [58, 63], g2: [58, 63] };
+  const N = { c: [27, 46], r40: [40, 46], r90: [40, 46], s: [49.4, 55] };
+  return (t) => {
+    const off = 1 - pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? off : 0;
+    const m = 60 * pr(t, 1, 2.8), bw = 50 * pr(t, 9, 10.8);
+    const fill = pr(t, 18, 20), grow = pr(t, 28.4, 31), hard = pr(t, 37.4, 39.6);
+    const move = 245 * pr(t, 47, 49.2), prev = pr(t, 55.8, 57.6);
+    const { w, t0, t1, g, b } = E;
+    const line = `calc(${(1.5 * off).toFixed(2)}px * var(--k, 1))`;
+    b.style.transform = `translate(${m}px,${m}px)`; b.style.width = 400 - 2 * m + 'px'; b.style.height = 300 - 2 * m + 'px';
+    b.style.borderWidth = `0 ${bw}px`; b.style.borderColor = mix(teach, 'rgb(240 100 30 / .7)', BAR); b.style.outlineWidth = line;
+    const p = 90 * grow - 50 * grow * hard; /* where the blue starts: 90px, then 40px */
+    const grad = `radial-gradient(circle 1px at 100% 50%,${mix(teach, '#ffd45e', PINK)},${40 * grow}px,${mix(teach, '#3f8fd0', BLUE)} ${p}px ${90 * grow}px,${mix(teach, '#dcd3ff', PINK)})`;
+    t0.style.background = t1.style.background = grad;
+    t0.style.opacity = pr(t, 17.4, 18); t0.style.clipPath = fill < 1 ? `inset(${60 * (1 - fill)}px)` : 'none';
+    t0.style.transform = `translateX(${move}px)`;
+    t1.style.transform = `translateX(${move - 400}px)`; t1.style.opacity = prev;
+    t0.style.outlineWidth = fill < 1 ? '0' : line; t1.style.outlineWidth = line;
+    g.style.opacity = win(t, 30.6, 46);
+    /* once the tiles cover the canvas, the white below goes away: no seam between two tiles */
+    w.style.opacity = t < 57.6 ? 1 : 0;
+    for (const k in N) M[k].style.opacity = win(t, ...N[k]);
+    for (const k in W) Z[k].style.opacity = win(t, ...W[k]);
+    live.textContent = t < 8 ? '400 − 2 × 60 = 280px · 300 − 2 × 60 = 180px'
+      : t < 17 ? (fr ? '53q = 50,08px → 50px' : '53q = 50.08px → 50px')
+      : t < 26 ? (fr ? '#F231 sur le blanc = #fff0f1' : '#F231 on white = #fff0f1')
+      : t < 36 ? '5ch = 40px · 5lh = 90px'
+      : t < 46 ? (fr ? '0 → 40px · 0,945px → 90px' : '0 → 40px · 0.945px → 90px')
+      : t < 55 ? '400 + 245 = 645'
+      : t < 63 ? '245 − 400 = -155 · 245 − 90 = 155'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
