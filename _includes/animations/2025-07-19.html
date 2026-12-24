@@ -1,0 +1,122 @@
+<figure class="anim t0719" data-duration="68" data-scene="t0719" data-wide="-50 -40 500 380" data-off-label="-44 -34" style="--bg:#b6ebe7">
+<style>
+.t0719 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #9382e4;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t0719 .scene [data-b="shadow"]{border:0;outline:0;clip-path:polygon(0 0,40px 0,40px 2px,120px 2px,120px 0,100% 0,100% 100%,0 100%)}
+.t0719 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #2b2150;opacity:0}
+.t0719 .t0719-dot{position:absolute;left:65.5px;top:81.5px;width:3px;height:3px;border-radius:50%;background:#2b2150;opacity:0}
+.t0719 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0719 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0719 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond turquoise pâle, deux blocs violet foncé, avec des carrés violet clair au-dessus et en dessous, reliés en bas par une forme en U{% else %}On a pale turquoise background, two dark purple blocks with lighter purple squares above and below, joined at the bottom by a U shape{% endif %}"><div class="scene">
+<div data-b="shadow"></div><div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d="shadow"></div><div data-d="line"></div><div class="t0719-dot"></div><div data-d="pline"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="w1" style="--x:140px;--y:54px">40px</span>
+<span class="zlab" data-l="x1" style="--x:260px;--y:54px">40px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:250px">{% if include.lang == "fr" %}ombre&nbsp;: 40px{% else %}shadow: 40px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:54px">{% if include.lang == "fr" %}body&nbsp;: 350px{% else %}body: 350px{% endif %}</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:56px">{% if include.lang == "fr" %}ligne&nbsp;: 18px{% else %}line: 18px{% endif %}</span>
+<span class="zlab" data-l="m4" style="--x:200px;--y:99px">{% if include.lang == "fr" %}21,6px{% else %}21.6px{% endif %}</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:138px">p</span>
+<span class="zlab" data-l="n5" style="--x:200px;--y:142px">{% if include.lang == "fr" %}ligne de p{% else %}line of p{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:92.5px;--y:141px">135px</span>
+<span class="zlab" data-l="c6" style="--x:307.5px;--y:141px">135px</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:150px">80px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#e8743b"></i>html</span><span><i style="--c:#f2c230"></i>{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span><span><i style="--c:#2f7fd6"></i>body</span><span><i style="--c:#b8327f"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">.</span>&lt;p><span data-on="5"> </span>&lt;stylE>&amp;{<span data-on="2">box-shadow:0 5ch</span>}*{<span data-on="1">margin:70 120</span>;<span data-on="1 4" data-tone="2">color:#9382E4</span>;<span data-on="1 3 6">border-inline:solid 5ch</span>;*{<span data-on="3" data-tone="2">background:#B6EBE7</span>;<span data-on="3">margin:0-135</span>;*{<span data-on="4" data-tone="2">color:5F2BB7</span>;<span data-on="4">margin:8%-40 0</span>;<span data-on="6 7">font:</span><span data-on="6">3lh</span><span data-on="7">/5pc</span><span data-on="7" data-tone="2">'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait deux barres"><h3>1. html fait deux barres</h3><p>120px de chaque côté laissent une boîte de 160px de large. <code>border-inline</code> ne met de bordure qu'à gauche et à droite. <code>5ch</code> fait ici 40px.</p></div>
+<div class="cap" data-t="9" data-step="L'ombre les relie"><h3>2. L'ombre les relie</h3><p>L'ombre de html est la même boîte, 40px plus bas (en pointillés). Elle n'est pas peinte sous html. Seuls les 40px du bas se voient, et ils ferment le U.</p></div>
+<div class="cap" data-t="18" data-step="body sort de html"><h3>3. body sort de html</h3><p>Il reste 80px entre les bordures de html. Avec -135px de chaque côté, body passe à 350px. Il a les mêmes bordures. Son fond va au canevas, et body reste transparent.</p></div>
+<div class="cap" data-t="27" data-step="Le point pousse p"><h3>4. Le point pousse p</h3><p>Le point occupe une ligne de texte en haut de body. p vient dessous, après sa marge de 8&nbsp;%. Sa bordure prend sa propre couleur, plus foncée.</p></div>
+<div class="cap" data-t="36" data-step="L'espace insécable tient p ouvert"><h3>5. L'espace insécable tient p ouvert</h3><p>p ne contient qu'un espace insécable. Sans lui, p n'a aucune hauteur, et body raccourcit aussi. Avec lui, p a une ligne de texte.</p></div>
+<div class="cap" data-t="46" data-step="La police élargit la bordure"><h3>6. La police élargit la bordure</h3><p><code>3lh</code> donne à p une police de 54px. Son <code>5ch</code> grandit avec elle&nbsp;: 135px au lieu de 40px. La bordure couvre maintenant celles de body et de html.</p></div>
+<div class="cap" data-t="55" data-step="Une ligne de 80px"><h3>7. Une ligne de 80px</h3><p><code>5pc</code> fixe la hauteur de la ligne, donc celle de p. L'apostrophe ouvre un nom de police vide&nbsp;: sans nom, <code>font</code> serait ignorée.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="162 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 162 caractères</h3><p>html et son ombre font le U, body les barres extérieures, et p les deux blocs foncés.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes two bars"><h3>1. html makes two bars</h3><p>120px on each side leave a box 160px wide. <code>border-inline</code> only puts a border on the left and on the right. <code>5ch</code> is 40px here.</p></div>
+<div class="cap" data-t="9" data-step="The shadow joins them"><h3>2. The shadow joins them</h3><p>The shadow of html is the same box, 40px lower (dashed). It is not painted under html. Only the bottom 40px show, and they close the U.</p></div>
+<div class="cap" data-t="18" data-step="body leaves html"><h3>3. body leaves html</h3><p>80px are left between the borders of html. With -135px on each side, body grows to 350px. It has the same borders. Its background goes to the canvas, and body stays see-through.</p></div>
+<div class="cap" data-t="27" data-step="The dot pushes p"><h3>4. The dot pushes p</h3><p>The dot takes a line of text at the top of body. p comes below it, after its margin of 8%. Its border takes its own color, a darker one.</p></div>
+<div class="cap" data-t="36" data-step="The no-break space holds p open"><h3>5. The no-break space holds p open</h3><p>p only contains a no-break space. Without it, p has no height, and body gets shorter too. With it, p has one line of text.</p></div>
+<div class="cap" data-t="46" data-step="The font widens the border"><h3>6. The font widens the border</h3><p><code>3lh</code> gives p a font of 54px. Its <code>5ch</code> grows with it: 135px instead of 40px. The border now covers the ones of body and html.</p></div>
+<div class="cap" data-t="55" data-step="A line of 80px"><h3>7. A line of 80px</h3><p><code>5pc</code> sets the height of the line, so the height of p. The quote opens an empty font name: without a name, <code>font</code> would be ignored.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="162 characters · 100% match"><h3>8. Result: 162 characters</h3><p>html and its shadow make the U, body the outer bars, and p the two dark blocks.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0719 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]'), dot = fig.querySelector('.t0719-dot');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#b6ebe7', LIGHT = '#9382e4', DARK = '#5f2bb7', ORANGE = '#e8743b', YELLOW = '#f2c230', BLUE = '#2f7fd6', PINK = '#b8327f';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* two bands of a box, above and below p: nothing left under the edges of p in the final colors */
+  const bands = (w) => `polygon(0 0,${w}px 0,${w}px 41px,0 41px,0 119px,${w}px 119px,${w}px 160px,0 160px)`;
+  const W = { h1: [2, 9], w1: [4, 9], x1: [4, 9], s2: [12.5, 18], b3: [21.5, 27], d4: [29, 36], m4: [31.4, 36], p4: [33, 36], n5: [37, 46], a6: [49, 55], c6: [49, 55], h7: [58.2, 63] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 63.4, 64.6) : 0;
+    const line = `rgb(43 33 80 / ${(0.75 * (1 - pr(t, 63.4, 64.6))).toFixed(3)})`;
+    const { html, body, p, shadow } = E;
+    put(html, 120, 70, 280, 230);
+    html.style.borderWidth = `0 ${40 * pr(t, 1.6, 3.2)}px`;
+    html.style.borderColor = mix(teach, ORANGE, LIGHT);
+    html.style.opacity = pr(t, 0.4, 1.4);
+    /* the shadow: only the part below html is painted */
+    const d = 40 * pr(t, 10, 12);
+    put(shadow, 120, 228, 280, 230 + d);
+    shadow.style.backgroundColor = mix(teach, YELLOW, LIGHT);
+    shadow.style.opacity = t < 9.8 ? 0 : 1;
+    put(D.shadow, 120, 70 + d, 280, 230 + d);
+    D.shadow.style.opacity = win(t, 9.4, 18);
+    /* body: 138.4px high without the no-break space, 160px with it (measured) */
+    const kb = pr(t, 19.4, 21.4), none = Math.min(pr(t, 38.4, 39.6), 1 - pr(t, 42.4, 43.6));
+    put(body, 160 - 135 * kb, 70, 240 + 135 * kb, 230 - 22 * none);
+    body.style.borderWidth = '0 40px';
+    body.style.borderColor = mix(teach, BLUE, LIGHT);
+    body.style.opacity = pr(t, 18.2, 19.2);
+    /* p: one line of 18px, then 63px with the bigger font, then 80px */
+    const w = 40 + 95 * pr(t, 47, 48.8), h = 18 * (1 - none) + 45 * pr(t, 47, 48.8) + 17 * pr(t, 56.4, 57.8);
+    const y = 88 + 22 * pr(t, 30, 31.2);
+    put(p, 25, y, 375, y + h);
+    p.style.borderWidth = `0 ${w}px`;
+    p.style.borderColor = mix(teach, PINK, DARK);
+    p.style.backgroundColor = mix(teach * 0.18, PINK, BG);
+    p.style.opacity = pr(t, 28.6, 29.6);
+    html.style.outlineColor = body.style.outlineColor = p.style.outlineColor = line;
+    put(D.line, 65, 70, 335, 88); D.line.style.opacity = dot.style.opacity = win(t, 27.6, 36);
+    put(D.pline, 25 + w, y, 375 - w, y + h); D.pline.style.opacity = win(t, 36.4, 63) * (1 - none);
+    const done = t >= 64.6;
+    html.style.clipPath = done ? bands(160) : 'none';
+    body.style.clipPath = done ? bands(350) : 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]) * (l.dataset.l === 'n5' ? 1 - none : 1); });
+    live.textContent = t < 9 ? '400 − 2 × 120 = 160px · 5 × 8 = 40px'
+      : t < 18 ? '230 + 40 = 270'
+      : t < 27 ? '80 + 2 × 135 = 350px'
+      : t < 36 ? (fr ? '8\u00a0% × 270 = 21,6px · 70 + 18 + 21,6 = 109,6' : '8% × 270 = 21.6px · 70 + 18 + 21.6 = 109.6')
+      : t < 46 ? (none > 0.5 ? (fr ? 'sans l\'espace insécable' : 'without the no-break space') + c + '0px' : (fr ? 'avec l\'espace insécable' : 'with the no-break space') + c + '18px')
+      : t < 55 ? '3 × 18 = 54px · 5 × 27 = 135px'
+      : t < 63 ? '5 × 16 = 80px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
