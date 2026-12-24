@@ -1,0 +1,100 @@
+<figure class="anim t0118" data-duration="53" data-scene="t0118" data-wide="-50 -40 500 380" data-off-label="-42 307" style="--bg:#668884">
+<style>
+.t0118 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0118 .scene svg .t0118-o{fill:none;stroke:#1b2036;stroke-width:calc(1.5px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1));opacity:0}
+.t0118 .scene svg .t0118-w{fill:none;stroke:#fff;stroke-width:calc(2px * var(--k, 1));opacity:0}
+.t0118 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0118 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0118 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-vert, les grandes lettres A et I en rose pâle, faites de rectangles{% else %}On a gray-green background, the large letters A and I in pale pink, made of rectangles{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#668884"/><g data-p="hs"><rect data-p="h1" y="30" width="40" height="240"/><rect data-p="h2" y="30" width="40" height="240"/><rect data-p="h3" y="30" width="40" height="240"/></g><rect data-p="hb" x="-3" y="30" width="40" height="240"/><g data-p="bs"><rect data-p="b1" y="30" width="70" height="40"/><rect data-p="b2" height="40"/><rect data-p="b3" height="40"/></g><rect data-p="bb"/><rect data-p="ho" class="t0118-o" x="-3" y="30" width="40" height="240"/><rect data-p="bo" class="t0118-o"/><path data-p="m" class="t0118-w" d="M17 72V268M10 72H24M10 268H24"/><path data-p="s" class="t0118-w" d="M-3 110H288M280 104L288 110L280 116"/></svg>
+<span class="zlab" data-l="a1" style="--x:62px;--y:15px">{% if include.lang == "fr" %}html&nbsp;: 40 × 240{% else %}html: 40 × 240{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:62px;--y:15px">{% if include.lang == "fr" %}body&nbsp;: 70 × 40{% else %}body: 70 × 40{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:17px;--y:170px">200</span>
+<span class="zlab" data-l="c1" style="--x:160px;--y:110px">{% if include.lang == "fr" %}310q = 292,91px{% else %}310q = 292.91px{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:84px;--y:15px">73px</span>
+<span class="zlab" data-l="d2" style="--x:206px;--y:15px">61vh = 183px</span>
+<span class="zlab" data-l="e1" style="--x:145px;--y:15px">8em = 128px</span>
+<span class="zlab" data-l="e2" style="--x:145px;--y:100px">25vw = 100px</span>
+<span class="zlab" data-l="f1" style="--x:84px;--y:15px">{% if include.lang == "fr" %}html, body&nbsp;: #668884{% else %}html, body: #668884{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#a9d3ee"></i>{% if include.lang == "fr" %}html, boîte{% else %}html, box{% endif %}</span><span><i style="--c:#1f5fa8"></i>{% if include.lang == "fr" %}html, ombres{% else %}html, shadows{% endif %}</span><span><i style="--c:#f8e2ae"></i>{% if include.lang == "fr" %}body, boîte{% else %}body, box{% endif %}</span><span><i style="--c:#e39a26"></i>{% if include.lang == "fr" %}body, ombres{% else %}body, shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="6">background:#668884</span>;<span data-on="1">margin:30 363 30-3</span>;<span data-on="6" data-tone="2">color:EED9D9</span>;*{<span data-on="2">margin:0-15 200</span>;<span data-on="5">--j:8em 0,8em 25vw</span>}box-shadow:<span data-on="3">310q 0</span>,<span data-on="5" data-tone="2">var(--j</span>,<span data-on="4">73px 0,61vh 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. html&nbsp;: un rectangle étroit</h3><p>Les marges de html ne lui laissent que 40px de large et 240px de haut. Il commence à x = -3, un peu en dehors du canevas.</p></div>
+<div class="cap" data-t="8" data-step="La boîte de body"><h3>2. body&nbsp;: plus large, plus court</h3><p>Les marges de -15 élargissent body de 15px de chaque côté&nbsp;: 70px. La marge de 200 en bas ne lui laisse que 40px de haut.</p></div>
+<div class="cap" data-t="16" data-step="L'ombre commune"><h3>3. Une ombre commune&nbsp;: le I</h3><p>La première ombre est la même pour les deux boîtes&nbsp;: 310q vers la droite. La copie de html fait la colonne du I, et celle de body fait sa barre.</p></div>
+<div class="cap" data-t="24" data-step="Les jambes du A"><h3>4. Le repli de html&nbsp;: les jambes du A</h3><p>--j n'existe pas sur html. var() utilise donc son repli, après la virgule&nbsp;: deux ombres de plus, à 73px et à 61vh.</p></div>
+<div class="cap" data-t="32" data-step="Les barres du A"><h3>5. Le --j de body&nbsp;: les barres du A</h3><p>Sur body, --j existe et remplace le repli. Ses deux ombres vont à 8em vers la droite, et la seconde descend aussi de 25vw.</p></div>
+<div class="cap" data-t="40" data-step="Les boîtes disparaissent"><h3>6. Les boîtes se fondent dans le fond</h3><p>html et body ont le fond gris-vert du canevas&nbsp;: on ne les voit pas. Les ombres prennent la couleur du texte, le rose pâle.</p></div>
+<div class="cap" data-t="48" data-step="Résultat" data-live="136 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 136 caractères</h3><p>Deux boîtes, trois ombres chacune&nbsp;: html fait les colonnes, body fait les barres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. html: a narrow rectangle</h3><p>The margins of html leave it only 40px of width and 240px of height. It starts at x = -3, a little outside the canvas.</p></div>
+<div class="cap" data-t="8" data-step="The box of body"><h3>2. body: wider and shorter</h3><p>The margins of -15 make body 15px wider on each side: 70px. The margin of 200 at the bottom leaves it only 40px of height.</p></div>
+<div class="cap" data-t="16" data-step="The shared shadow"><h3>3. One shared shadow: the I</h3><p>The first shadow is the same for the two boxes: 310q to the right. The copy of html makes the column of the I, and the one of body makes its bar.</p></div>
+<div class="cap" data-t="24" data-step="The legs of the A"><h3>4. The fallback of html: the legs of the A</h3><p>--j doesn't exist on html. So var() uses its fallback, after the comma: two more shadows, at 73px and 61vh.</p></div>
+<div class="cap" data-t="32" data-step="The bars of the A"><h3>5. The --j of body: the bars of the A</h3><p>On body, --j exists and replaces the fallback. Its two shadows go 8em to the right, and the second one also goes down by 25vw.</p></div>
+<div class="cap" data-t="40" data-step="The boxes disappear"><h3>6. The boxes blend into the background</h3><p>html and body have the gray-green background of the canvas: they can't be seen. The shadows take the color of the text, the pale pink.</p></div>
+<div class="cap" data-t="48" data-step="Result" data-live="136 characters · 100% match"><h3>7. Result: 136 characters</h3><p>Two boxes, three shadows each: html makes the columns, body makes the bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0118 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const set = (e, o) => { for (const i in o) e.setAttribute(i, o[i]); };
+  const W = { ho: [0.2, 47.6], bo: [9, 47.6], m: [12, 15.8], s: [19.4, 23.8], a1: [0.8, 7.8], b1: [10.4, 15.8], b2: [12, 15.8], c1: [19.6, 23.8],
+    d1: [26.4, 31.8], d2: [28.6, 31.8], e1: [34.4, 39.8], e2: [36.6, 39.8], f1: [42, 47.6] };
+  return (t) => {
+    const on = fig.dataset.teach === '1' ? 1 : 0;
+    const k = on * (1 - pr(t, 47.6, 49.4)), kb = on * (1 - pr(t, 40.6, 42));
+    P.hs.style.fill = mix(k, '#1f5fa8', '#eed9d9');
+    P.bs.style.fill = mix(k, '#e39a26', '#eed9d9');
+    P.hb.style.fill = mix(kb, '#a9d3ee', '#668884');
+    P.bb.style.fill = mix(kb, '#f8e2ae', '#668884');
+    P.hb.style.opacity = kb > 0 ? pr(t, 0.2, 1) : 0;
+    /* body: from the width of html to its margins of -15 and 200 */
+    const w = pr(t, 9.4, 10.4), h = pr(t, 11, 12), box = { x: -3 - 15 * w, y: 30, width: 40 + 30 * w, height: 240 - 200 * h };
+    set(P.bb, box); set(P.bo, box);
+    P.bb.style.opacity = kb > 0 ? pr(t, 8.4, 9.2) : 0;
+    /* the shadows leave from their own box */
+    const move = (e, from, x, a, b) => { const p = pr(t, a, b); e.setAttribute('x', from + x * p); e.style.opacity = p > 0 ? 1 : 0; return p; };
+    const p1 = move(P.h1, -3, 293, 17, 19.2); move(P.b1, -18, 293, 17, 19.2);
+    const p2 = move(P.h2, -3, 73, 24.6, 26.2), p3 = move(P.h3, -3, 183, 26.6, 28.4);
+    /* in the real colors, 1px of overlap on the legs of the A hides the seams */
+    const o = k > 0 ? 0 : 1;
+    /* and the column of the I starts under its bar */
+    set(P.h1, { y: 30 + 5 * o * (p1 >= 1 ? 1 : 0), height: 240 - 5 * o * (p1 >= 1 ? 1 : 0) });
+    const q2 = move(P.b2, -18 - o, 128, 32.6, 34.2), q3 = move(P.b3, -18 - o, 128, 34.6, 36.4);
+    set(P.b2, { y: 30, width: 70 + 2 * o }); set(P.b3, { y: 30 + 100 * q3, width: 70 + 2 * o });
+    for (const i of ['ho', 'bo', 'm', 's']) P[i].style.opacity = win(t, ...W[i]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const n = (v) => { const s = v.toFixed(2); return fr ? s.replace('.', ',') : s; }, c = fr ? '\u00a0: ' : ': ';
+    live.textContent = t < 8 ? 'html' + c + '400 − 363 + 3 = 40 · 300 − 30 − 30 = 240'
+      : t < 16 ? 'body' + c + Math.round(box.width) + ' × ' + Math.round(box.height)
+      : t < 24 ? (fr ? 'ombre commune' : 'shared shadow') + c + n(292.913 * p1) + 'px'
+      : t < 32 ? 'html' + c + '73px → ' + Math.round(73 * p2) + ' · 61vh → ' + Math.round(183 * p3)
+      : t < 40 ? 'body' + c + '8em → ' + Math.round(128 * q2) + ' · 25vw → ' + Math.round(100 * q3)
+      : t < 48 ? (fr ? 'fond' : 'background') + c + '#668884 · ' + (fr ? 'texte' : 'text') + c + '#eed9d9'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
