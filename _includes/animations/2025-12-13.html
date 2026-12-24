@@ -1,0 +1,98 @@
+<figure class="anim t1213" data-duration="63" data-scene="t1213" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#a33e52">
+<style>
+.t1213 .scene [data-b],.t1213 .scene [data-r]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1213 .scene [data-b]{outline:calc(1.5px * var(--k, 1)) dashed #fff;outline-offset:calc(-.75px * var(--k, 1));opacity:0}
+.t1213 .scene [data-r]{border:0 solid;opacity:0}
+.t1213 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1213 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1213 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose foncé, un cadre brun foncé avec une barre grise de chaque côté et deux barres grises à l'intérieur, en haut et en bas{% else %}On a dark pink background, a dark brown frame with a gray bar on each side and two gray bars inside, at the top and at the bottom{% endif %}"><div class="scene">
+<div data-r="body"></div><div data-r="html"></div><div data-b="html"></div><div data-b="body"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html: 240 × 140px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body: 240 × 80px</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:95px">30px</span>
+<span class="zlab" data-l="g3" style="--x:200px;--y:205px">30px</span>
+<span class="zlab" data-l="o3" style="--x:200px;--y:65px">html: 30px</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:95px">body: 30px</span>
+<span class="zlab" data-l="o4" style="--x:200px;--y:65px">html: 30px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:95px">body: 60px</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:150px">360 × 200px</span>
+<span class="zlab" data-l="s5" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html sur body{% else %}html over body{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:58px;--y:36px">30 × 200px</span>
+<span class="zlab" data-l="c6" style="--x:342px;--y:36px">30 × 200px</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:126px">240 × 30px</span>
+<span class="zlab" data-l="e6" style="--x:200px;--y:174px">240 × 30px</span>
+</div></div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#8fb8ff"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1">margin:80</span>;<span data-on="3 5">outline:var(--b,32q#482222)solid</span>;*{<span data-on="2" data-tone="2">background:#A33E52</span>;<span data-on="2">margin:30-0</span>;<span data-on="4 6">--b:64q#D9D9D9</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p>Avec 80px de marge de chaque côté, html passe de 400 × 300px à 240 × 140px. La boîte est en pointillés&nbsp;: rien ne la peint.</p></div>
+<div class="cap" data-t="9" data-step="La boîte de body"><h3>2. La boîte de body</h3><p>Avec les mêmes 80px, body n'aurait aucune hauteur. <code>30-0</code> prend la place&nbsp;: 30px en haut et en bas, 0 sur les côtés. Le fond de body va à tout le canevas.</p></div>
+<div class="cap" data-t="19" data-step="Un outline chacun"><h3>3. Un outline chacun</h3><p>La règle vaut pour html et pour body. Sans <code>--b</code>, les deux prennent la valeur de repli&nbsp;: 30px, en brun. Un outline se dessine autour de la boîte, sans la déplacer.</p></div>
+<div class="cap" data-t="29" data-step="body change le sien"><h3>4. body change le sien</h3><p><code>--b</code> n'est défini que sur body. Son outline passe à 60px, en gris. Celui de html garde la valeur de repli.</p></div>
+<div class="cap" data-t="39" data-step="html passe au-dessus"><h3>5. html passe au-dessus</h3><p>L'outline de html est peint par-dessus celui de body. En le rendant translucide, on voit que celui de body continue dessous, partout.</p></div>
+<div class="cap" data-t="48" data-step="Quatre barres"><h3>6. Quatre barres</h3><p>L'outline de html cache la moitié de celui de body. Il en reste quatre barres&nbsp;: deux à l'extérieur du cadre, deux à l'intérieur.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="99 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 99 caractères</h3><p>Deux boîtes, deux outlines&nbsp;: celui de html coupe celui de body en quatre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p>With a margin of 80px on each side, html goes from 400 × 300px to 240 × 140px. The box is dashed here: nothing paints it.</p></div>
+<div class="cap" data-t="9" data-step="The box of body"><h3>2. The box of body</h3><p>With the same 80px, body would have no height. <code>30-0</code> takes over: 30px at the top and bottom, 0 on the sides. The background of body goes to the whole canvas.</p></div>
+<div class="cap" data-t="19" data-step="One outline each"><h3>3. One outline each</h3><p>The rule applies to html and to body. Without <code>--b</code>, both take the fallback: 30px, in brown. An outline is drawn around the box and does not move it.</p></div>
+<div class="cap" data-t="29" data-step="body changes its own"><h3>4. body changes its own</h3><p><code>--b</code> is only set on body. Its outline goes to 60px, in gray. The one of html keeps the fallback.</p></div>
+<div class="cap" data-t="39" data-step="html goes on top"><h3>5. html goes on top</h3><p>The outline of html is painted over the one of body. Made see-through, it shows that the one of body goes on underneath, everywhere.</p></div>
+<div class="cap" data-t="48" data-step="Four bars"><h3>6. Four bars</h3><p>The outline of html hides half of the one of body. Four bars are left: two outside the frame, two inside.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="99 characters · 100% match"><h3>7. Result: 99 characters</h3><p>Two boxes, two outlines: the one of html cuts the one of body into four.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1213 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), labels = $$('.scene [data-l]');
+  const B = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const R = Object.fromEntries($$('.scene [data-r]').map((e) => [e.dataset.r, e]));
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replace(/,/g, '\u00a0').replace(/\./g, ',') : s);
+  if (fr) labels.forEach((l) => { l.textContent = l.textContent.replace(': ', c); });
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#482222', GRAY = '#d9d9d9', GREEN = '#45c486', BLUE = '#8fb8ff';
+  /* boxes [left, top, right, bottom], measured in Chrome: no margin, margin:80 alone, then the official margins */
+  const H = [[0, 0, 400, 300], [80, 80, 320, 220]], Y = [[160, 160, 240, 160], [80, 110, 320, 190]];
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const put = (e, [x, y, x2, y2], o = 0) => { e.style.transform = `translate(${x - o}px,${y - o}px)`; e.style.width = x2 - x + 2 * o + 'px'; e.style.height = y2 - y + 2 * o + 'px'; };
+  const W = { h1: [4.6, 9], b2: [14.4, 19], g2: [14.8, 19], g3: [14.8, 19], o3: [22.4, 29], p3: [25, 29], o4: [32.6, 39], p4: [32.6, 39], s4: [33.2, 39], s5: [41.2, 48], a6: [49, 57], c6: [49, 57], d6: [49.8, 57], e6: [49.8, 57] };
+  return (t) => {
+    const h = lerp(...H, pr(t, 1.6, 4.2)), y = lerp(...Y, pr(t, 11.6, 14)), k4 = pr(t, 30, 32.4);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const oh = 30 * pr(t, 20, 22), oy = 30 * pr(t, 22.8, 24.8) + 30 * k4;
+    const line = 1 - pr(t, 47.6, 48.4);
+    put(B.html, h); put(B.body, y);
+    B.html.style.opacity = pr(t, 0.3, 1.2) * line; B.body.style.opacity = pr(t, 10, 11) * line;
+    put(R.html, h, oh); put(R.body, y, oy);
+    R.html.style.borderWidth = oh + 'px'; R.body.style.borderWidth = oy + 'px';
+    R.html.style.borderColor = mix(teach, GREEN, DARK);
+    R.body.style.borderColor = mix(teach, BLUE, mix(k4, GRAY, DARK));
+    R.html.style.opacity = t < 20 ? 0 : 1 - 0.6 * win(t, 40, 48); R.body.style.opacity = t < 22.8 ? 0 : 1;
+    /* in the final colors, the gray stops 1px under the brown frame: no seam along its edges */
+    R.body.style.clipPath = t >= 58.6 ? 'polygon(evenodd,0 0,31px 0,31px 29px,329px 29px,329px 0,360px 0,360px 200px,329px 200px,329px 171px,31px 171px,31px 200px,0 200px,0 0,31px 61px,329px 61px,329px 139px,31px 139px,31px 61px,0 0)' : 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 80 = 240px · 300 − 2 × 80 = 140px'
+      : t < 19 ? '140 − 2 × 30 = 80px'
+      : t < 29 ? '32q = ' + n('30.24') + 'px → 30px'
+      : t < 39 ? '64q = ' + n('60.47') + 'px → 60px'
+      : t < 48 ? '300 × 200 − 240 × 140 = ' + n('26,400') + (fr ? ' pixels cachés' : ' hidden pixels')
+      : t < 57 ? '2 × 30 × 200 + 2 × 240 × 30 = ' + n('26,400') + ' pixels'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
