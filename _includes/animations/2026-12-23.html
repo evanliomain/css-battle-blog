@@ -1,0 +1,119 @@
+<figure class="anim t1223" data-duration="45" data-scene="t1223" data-wide="-60 -60 520 420" style="--bg:#2f2f2f">
+<style>
+.t1223{--t1223-hw:#1c7ed6;--t1223-ho:#a9d0f3;--t1223-bw:#d6336c;--t1223-bo:#f8b9cf;--t1223-dk:#2f2f2f}
+.t1223 .t1223-svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1223 .t1223-svg rect{fill:none;stroke-width:2;stroke-dasharray:7 5;opacity:0}
+.t1223 .t1223-svg .t1223-c{fill:none;stroke:#fff;stroke-width:1.5;stroke-dasharray:4 3;opacity:0}
+.t1223 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1223 .t1223-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html et le body sont deux boîtes centrées au même point, avec la même forme, un disque de rayon 20 ; la première ombre de html, blanche, donne un disque de rayon 50 décalé de 60 à droite ; la seconde, orange, s'étale de 233em, soit 335px, et couvre le canevas ; scale:-1 fait faire un demi-tour à html, son disque blanc passe à gauche ; sur le body, 233em ne font plus que 30px : l'ombre orange est un disque de rayon 50 qui creuse un croissant ; le disque blanc du body, retourné deux fois, reste à droite ; le petit disque sombre du centre est le trou laissé par les ombres.{% else %}Animation: html and the body are two boxes centered on the same point, with the same shape, a disc of radius 20; the first shadow of html, white, gives a disc of radius 50 moved 60 to the right; the second, orange, spreads by 233em, which is 335px, and covers the canvas; scale:-1 gives html a half turn, its white disc moves to the left; on the body, 233em is only 30px: the orange shadow is a disc of radius 50 that carves a crescent; the body's white disc, turned twice, stays on the right; the small dark disc in the center is the hole left by the shadows.{% endif %}">
+<div class="scene">
+<svg class="t1223-svg" viewBox="0 0 400 300" aria-hidden="true"><g class="t1223-h"><circle class="t1223-ho" cx="200" cy="150" r="0"/><circle class="t1223-hw" cx="200" cy="150" r="0"/></g><g class="t1223-b"><circle class="t1223-bo" cx="200" cy="150" r="0"/><circle class="t1223-bw" cx="200" cy="150" r="0"/></g><circle class="t1223-d" cx="200" cy="150" r="19.84"/><circle class="t1223-c" cx="200" cy="150" r="0"/><rect class="t1223-rh" x="1" y="1" width="398" height="298" stroke="#4aa3ef"/><rect class="t1223-rb" x="9" y="9" width="382" height="282" stroke="#f06595"/></svg>
+<span class="zlab t1223-l-a" style="left:16px;top:16px"></span>
+<span class="zlab t1223-l-b" style="left:16px;top:44px"></span>
+<span class="zlab t1223-l-c" style="left:200px;top:210px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1223-hw)"></i>{% if include.lang == "fr" %}html, ombre blanche{% else %}html, white shadow{% endif %}</span><span><i style="--c:var(--t1223-ho)"></i>{% if include.lang == "fr" %}html, ombre orange{% else %}html, orange shadow{% endif %}</span><span><i style="--c:var(--t1223-bw)"></i>{% if include.lang == "fr" %}body, ombre blanche{% else %}body, white shadow{% endif %}</span><span><i style="--c:var(--t1223-bo)"></i>{% if include.lang == "fr" %}body, ombre orange{% else %}body, orange shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 5 6" data-tone="2">*</span>{<span data-on="1">background:#2f2f2f</span>;<span data-on="4 6">scale:<span class="t1223-k t1223-k-s">-1</span></span>;<span data-on="3 5">font:9%a</span>;box-shadow:<span data-on="2 6"><span class="t1223-k t1223-k-x">63</span>Q 0 0 <span class="t1223-k t1223-k-m">8</span>mm#fff</span>,<span data-on="3 5">0 0 0 <span class="t1223-k t1223-k-e">233</span>em#e38f66</span>;<span data-on="1">border-shape:circle(<span class="t1223-k t1223-k-r">21</span>Q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes, une forme"><h3>1. Deux boîtes, une forme</h3><p>La règle <code>*</code> touche <code>html</code>, 400 × 300, et le <code>body</code>, 384 × 284 à cause de sa marge de 8. Les deux boîtes ont le même centre : (200, 150). <code>border-shape</code> leur donne à chacune un disque de 21Q = 19,84px de rayon, au milieu. Le fond de <code>html</code>, lui, peint tout le canevas en gris foncé.</p></div>
+<div class="cap" data-t="7" data-step="L'ombre blanche"><h3>2. L'ombre blanche de html</h3><p>L'ombre part de la forme, pas de la boîte. Elle avance de 63Q = 59,53px vers la droite et grandit de 8mm = 30,24px : un disque blanc de rayon 50,08. Une ombre n'est jamais peinte sous sa propre forme : le petit disque du centre reste vide, on y voit le fond.</p></div>
+<div class="cap" data-t="14" data-step="L'ombre orange"><h3>3. L'ombre orange de html</h3><p>Elle ne bouge pas, elle s'étale de 233em. <code>font:9%a</code> met la police de <code>html</code> à 9 % de 16px : 1em vaut 1,44px, et 233em font 335,5px. L'orange couvre tout le canevas, sauf le trou. La première ombre de la liste passe au-dessus : le disque blanc reste visible.</p></div>
+<div class="cap" data-t="21" data-step="scale:-1"><h3>4. scale:-1 : un demi-tour</h3><p><code>html</code> tourne d'un demi-tour autour de son centre. Le disque blanc passe de droite à gauche : son centre va de x = 259,5 à x = 140,5. Le trou et l'orange ne changent pas, ils sont centrés.</p></div>
+<div class="cap" data-t="27" data-step="Le croissant"><h3>5. La même ombre orange, en petit</h3><p>Le <code>body</code> reçoit la même règle, mais ses 9 % se comptent sur la police de <code>html</code> : 1em ne vaut plus que 0,13px. 233em font 30,2px. L'ombre orange est maintenant un disque de rayon 50, posé sur le disque blanc de <code>html</code> : il en reste un croissant.</p></div>
+<div class="cap" data-t="34" data-step="Le disque de droite"><h3>6. L'ombre blanche du body</h3><p>Elle est identique à celle de <code>html</code> : le blanc est en <code>Q</code> et en <code>mm</code>, il ne dépend pas de la police. Le <code>body</code> tourne deux fois, avec sa règle puis avec <code>html</code> qui le contient : son disque revient à droite. Le trou du centre le coupe, et le petit disque sombre semble posé dessus.</p></div>
+<div class="cap" data-t="41" data-step="Résultat" data-live="115 caractères · 100 % identique"><h3>7. Résultat : 115 caractères</h3><p>Quatre ombres à l'écran, deux dans le code. Le petit disque n'est pas dessiné : c'est la place que les ombres laissent libre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes, one shape"><h3>1. Two boxes, one shape</h3><p>The <code>*</code> rule reaches <code>html</code>, 400 × 300, and the <code>body</code>, 384 × 284 because of its margin of 8. Both boxes have the same center: (200, 150). <code>border-shape</code> gives each of them a disc of radius 21Q = 19.84px, in the middle. The background of <code>html</code> still paints the whole canvas dark gray.</p></div>
+<div class="cap" data-t="7" data-step="The white shadow"><h3>2. The white shadow of html</h3><p>The shadow starts from the shape, not from the box. It moves 63Q = 59.53px to the right and grows by 8mm = 30.24px: a white disc of radius 50.08. A shadow is never painted under its own shape: the small disc in the center stays empty, and the background shows there.</p></div>
+<div class="cap" data-t="14" data-step="The orange shadow"><h3>3. The orange shadow of html</h3><p>It does not move, it spreads by 233em. <code>font:9%a</code> sets the font of <code>html</code> to 9% of 16px: 1em is 1.44px, and 233em is 335.5px. The orange covers the whole canvas, except the hole. The first shadow in the list goes on top: the white disc stays visible.</p></div>
+<div class="cap" data-t="21" data-step="scale:-1"><h3>4. scale:-1: a half turn</h3><p><code>html</code> makes a half turn around its center. The white disc goes from right to left: its center moves from x = 259.5 to x = 140.5. The hole and the orange do not change, they are centered.</p></div>
+<div class="cap" data-t="27" data-step="The crescent"><h3>5. The same orange shadow, small</h3><p>The <code>body</code> gets the same rule, but its 9% is taken from the font of <code>html</code>: 1em is now only 0.13px. 233em is 30.2px. The orange shadow is now a disc of radius 50, on top of the white disc of <code>html</code>: a crescent is left.</p></div>
+<div class="cap" data-t="34" data-step="The right disc"><h3>6. The white shadow of the body</h3><p>It is the same as the one on <code>html</code>: the white is in <code>Q</code> and <code>mm</code>, so the font does not matter. The <code>body</code> turns twice, with its own rule and then with <code>html</code>, which contains it: its disc comes back to the right. The hole in the center cuts it, and the small dark disc seems to sit on top.</p></div>
+<div class="cap" data-t="41" data-step="Result" data-live="115 characters · 100% match"><h3>7. Result: 115 characters</h3><p>Four shadows on screen, two in the code. The small disc is not drawn: it is the place the shadows leave free.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1223 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const $ = (s) => fig.querySelector(s);
+  const E = (k) => $(`.t1223-${k}`);
+  const live = $('.live');
+  // measured in Chrome with the official code: html (0,0) 400 × 300, body (8,8) 384 × 284, shape circle(19.8425px),
+  // white shadow 59.5276px, spread 30.2362px on both; orange spread 335.52px on html, 30.1968px on the body
+  // on y = 150: crescent 90.4..150, hole 180.2..219.8, right disc 220..309.6
+  const R = 19.8425, DX = 59.5276, SW = 30.2362, SH = 335.52, SB = 30.1968;
+  const T = { box: [0.4, 1.2], box2: [1.4, 2.2], r: [2.8, 4.6], x: [7.6, 9.6], m: [9.8, 11.6], e: [14.8, 18.6], turn: [21.8, 24.6], e2: [28.2, 31.2], m2: [34.4, 35.8], t1: [36.2, 37.6], t2: [38, 39.4], fin: [41, 41.6] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const dec = (v, n) => (fr ? v.toFixed(n).replace('.', ',') : v.toFixed(n));
+  const lab = (k, txt, o) => { const l = E(`l-${k}`); l.textContent = txt; l.style.opacity = o; };
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && t < T.fin[0];
+    const col = (k, real) => (teach ? `var(--t1223-${k})` : real);
+    const disc = (k, r, x, fill) => { const c = E(k); c.setAttribute('r', r); c.setAttribute('cx', 200 + x); c.style.fill = fill; c.style.display = r > 0 ? '' : 'none'; };
+    // html: white shadow, then the orange one below it
+    const x = DX * pr(t, T.x), m = SW * pr(t, T.m), e = SH * pr(t, T.e);
+    disc('hw', t >= T.x[0] ? R + m : 0, x, col('hw', '#fff'));
+    disc('ho', t >= T.e[0] ? R + e : 0, 0, col('ho', '#e38f66'));
+    const a = 180 * pr(t, T.turn);
+    E('h').setAttribute('transform', `rotate(${a} 200 150)`);
+    // body: orange shadow, then the white one
+    const e2 = SB * pr(t, T.e2), g = pr(t, T.m2);
+    disc('bo', t >= T.e2[0] ? R + e2 : 0, 0, col('bo', '#e38f66'));
+    disc('bw', t >= T.m2[0] ? R + SW * g : 0, DX * g, col('bw', '#fff'));
+    const b = 180 * pr(t, T.t1) + 180 * pr(t, T.t2);
+    E('b').setAttribute('transform', `rotate(${b} 200 150)`);
+    // the hole: the background shows through
+    const r = R * pr(t, T.r);
+    E('d').style.fill = 'var(--t1223-dk)';
+    E('c').setAttribute('r', r);
+    E('c').style.opacity = teach ? Math.min(pr(t, [T.r[0], T.r[0] + 0.3]), 1 - pr(t, [T.x[0] - 0.4, T.x[0]])) : 0;
+    E('rh').style.opacity = teach ? Math.min(pr(t, T.box), 1 - pr(t, [6.4, 6.9])) : 0;
+    E('rb').style.opacity = teach ? Math.min(pr(t, T.box2), 1 - pr(t, [6.4, 6.9])) : 0;
+    // numbers in the code
+    const num = (k, on, v, end) => ($(`.t1223-k-${k}`).textContent = on ? String(v) : end);
+    num('r', step === 1, Math.round(21 * pr(t, T.r)), '21');
+    num('x', step === 2 || step === 6, Math.round(63 * (step === 2 ? pr(t, T.x) : g)), '63');
+    num('m', step === 2 || step === 6, Math.round(8 * (step === 2 ? pr(t, T.m) : g)), '8');
+    num('e', step === 3 || step === 5, Math.round(233 * (step === 3 ? pr(t, T.e) : pr(t, T.e2))), '233');
+    num('s', step === 4 && t < T.turn[0], '1', '-1');
+    // labels
+    if (step === 1) { lab('a', 'html · 400 × 300', win(t, T.box[0], 6.9)); lab('b', 'body · 384 × 284', win(t, T.box2[0], 6.9)); }
+    else if (step === 2) { lab('a', fr ? 'html : ombre blanche' : 'html: white shadow', win(t, 7.2, 13.9)); lab('b', '', 0); }
+    else if (step === 3) { lab('a', fr ? 'html : 1em = 1,44px' : 'html: 1em = 1.44px', win(t, 14.2, 20.9)); lab('b', '', 0); }
+    else if (step === 4) { lab('a', fr ? 'html : un demi-tour' : 'html: a half turn', win(t, 21.2, 26.9)); lab('b', '', 0); }
+    else if (step === 5) { lab('a', fr ? 'body : 1em = 0,13px' : 'body: 1em = 0.13px', win(t, 27.2, 33.9)); lab('b', '', 0); }
+    else if (step === 6) { lab('a', t < T.t1[0] ? (fr ? 'body : ombre blanche' : 'body: white shadow') : t < T.t2[0] ? (fr ? 'body : un demi-tour, sa règle' : 'body: a half turn, its own rule') : fr ? 'body : un autre, avec html' : 'body: another one, with html', win(t, 34.2, 40.9)); lab('b', '', 0); }
+    else { lab('a', '', 0); lab('b', '', 0); }
+    const rl = (v) => `r ${dec(v, 1)}`;
+    if (step === 1) lab('c', rl(r), win(t, T.r[0], 6.9));
+    else if (step === 2) lab('c', rl(R + m), win(t, T.x[0], 13.9));
+    else if (step === 5) lab('c', rl(R + e2), win(t, T.e2[0], 33.9));
+    else lab('c', '', 0);
+    // live line
+    let txt = '';
+    if (step === 1) txt = `${Math.round(21 * pr(t, T.r))}Q = ${dec(r, 2)}px`;
+    else if (step === 2) txt = fr ? `décalage ${dec(x, 1)}px · rayon ${dec(R, 1)} + ${dec(m, 1)} = ${dec(R + m, 1)}px` : `offset ${dec(x, 1)}px · radius ${dec(R, 1)} + ${dec(m, 1)} = ${dec(R + m, 1)}px`;
+    else if (step === 3) txt = fr ? `${Math.round(e / 1.44)} × 1,44 = ${dec(e, 1)}px · rayon ${dec(R + e, 1)}px` : `${Math.round(e / 1.44)} × 1.44 = ${dec(e, 1)}px · radius ${dec(R + e, 1)}px`;
+    else if (step === 4) txt = fr ? `demi-tour : x → 400 − x · 259,5 → 140,5` : `half turn: x → 400 − x · 259.5 → 140.5`;
+    else if (step === 5) txt = fr ? `${Math.round(e2 / 0.1296)} × 0,1296 = ${dec(e2, 1)}px · rayon ${dec(R + e2, 1)}px` : `${Math.round(e2 / 0.1296)} × 0.1296 = ${dec(e2, 1)}px · radius ${dec(R + e2, 1)}px`;
+    else if (step === 6) txt = fr ? `−1 × −1 = 1 · centre en x = 259,5` : `−1 × −1 = 1 · center at x = 259.5`;
+    else txt = fig.querySelectorAll('.caps .cap')[6].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
