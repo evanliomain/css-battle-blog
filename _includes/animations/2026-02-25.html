@@ -1,0 +1,110 @@
+<figure class="anim t0225" data-duration="50" data-scene="t0225" data-wide="-50 -40 500 380" data-off-label="0 310" style="--bg:#fff">
+<style>
+.t0225 .scene .t0225-h,.t0225 .scene .t0225-b,.t0225 .scene .t0225-o{position:absolute;box-sizing:border-box}
+.t0225 .scene .t0225-h{left:150px;top:100px;width:100px;height:100px}
+.t0225 .scene .t0225-b{left:-100px;top:20px;width:300px;height:60px}
+.t0225 .scene .t0225-f{position:absolute;left:-100px;top:-90px;width:600px;height:480px;opacity:0}
+.t0225 .scene .t0225-u{position:absolute;left:-10px;top:18px;width:99px;height:64px;transform:rotate(45deg);transform-origin:60px 32px;opacity:0}
+.t0225 .scene .t0225-o{inset:0;border:calc(1.5px * var(--k, 1)) dashed #14142a}
+.t0225 .scene .t0225-b>.t0225-o{border-color:#fff}
+.t0225 .scene .t0225-a{position:absolute;height:0;border-top:calc(2px * var(--k, 1)) solid #14142a;transform-origin:0 0;opacity:0}
+.t0225 .scene .t0225-a::after{content:"";position:absolute;right:0;top:calc(-1px * var(--k, 1));transform:translateY(-50%);border:calc(5px * var(--k, 1)) solid transparent;border-right-width:0;border-left:calc(8px * var(--k, 1)) solid #14142a}
+.t0225 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0225 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0225 .scene .zlab{font-size:8.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : html est une boîte de 100 × 100 au centre du canevas. Une ombre intérieure la remplit de vert, une ombre extérieure de 336px couvre tout le reste de vieux rose, et elle tourne de 45°. Dedans, body fait 300 × 60 et tourne encore de 45° : il est debout. Son ombre intérieure verte dessine la barre de la flèche, et son ombre extérieure de 19,8px cache une bande de chaque côté. Il reste la pointe et deux triangles.{% else %}Animation: html is a 100 × 100 box in the center of the canvas. An inset shadow fills it with green, an outer shadow of 336px covers all the rest with old rose, and it turns by 45°. Inside it, body is 300 × 60 and turns by another 45°: it stands up. Its green inset shadow draws the bar of the arrow, and its outer shadow of 19.8px hides a band on each side. The tip and two triangles are left.{% endif %}">
+<div class="scene">
+<div class="t0225-f" data-p="f"></div>
+<div class="t0225-h" data-p="h"><div class="t0225-o" data-p="ho"></div><div class="t0225-u" data-p="u"></div><div class="t0225-b" data-p="b"><div class="t0225-o" data-p="bo"></div></div></div>
+<div class="t0225-a" data-p="a1" style="left:0;top:150px"></div>
+<div class="t0225-a" data-p="a2" style="left:200px;top:0;transform:rotate(90deg)"></div>
+<div class="t0225-a" data-p="a3" style="left:150px;top:218px"></div>
+<span class="zlab" data-l="m1" style="--x:70px;--y:150px">150px</span>
+<span class="zlab" data-l="m2" style="--x:200px;--y:45px">25% = 100px</span>
+<span class="zlab" data-l="h" style="--x:200px;--y:172px">html 100 × 100</span>
+<span class="zlab" data-l="in" style="--x:246px;--y:236px">2in = 192px</span>
+<span class="zlab" data-l="out" style="--x:325px;--y:150px">21em = 336px</span>
+<span class="zlab" data-l="r1" style="--x:200px;--y:150px">45°</span>
+<span class="zlab" data-l="tl" style="--x:88px;--y:150px">{% if include.lang == "fr" %}x = 129,3{% else %}x = 129.3{% endif %}</span>
+<span class="zlab" data-l="tr" style="--x:312px;--y:150px">{% if include.lang == "fr" %}x = 270,7{% else %}x = 270.7{% endif %}</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:150px">body 300 × 60</span>
+<span class="zlab" data-l="r2" style="--x:312px;--y:60px">45° + 45° = 90°</span>
+<span class="zlab" data-l="bar" style="--x:200px;--y:96px">192px</span>
+<span class="zlab" data-l="emp" style="--x:200px;--y:240px">{% if include.lang == "fr" %}transparent{% else %}see-through{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:112px;--y:60px">{% if include.lang == "fr" %}19,8px{% else %}19.8px{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:288px;--y:60px">{% if include.lang == "fr" %}19,8px{% else %}19.8px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f59e0b"></i>{% if include.lang == "fr" %}html, ombre inset{% else %}html, inset shadow{% endif %}</span><span><i style="--c:#64748b"></i>{% if include.lang == "fr" %}html, ombre extérieure{% else %}html, outer shadow{% endif %}</span><span><i style="--c:#22d3ee"></i>{% if include.lang == "fr" %}body, ombre inset{% else %}body, inset shadow{% endif %}</span><span><i style="--c:#a855f7"></i>{% if include.lang == "fr" %}body, ombre extérieure{% else %}body, outer shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{box-shadow:<span data-on="2 6">inset 2in 0#bde4c1</span>,<span data-on="3 7">0 0 0 21em#9f6766</span>;<span data-on="4 5">rotate:45deg</span>;<span data-on="1">margin:25%150</span>;*{<span data-on="5" data-tone="2">margin:20-100</span>;<span data-on="7" data-tone="2">font:1q"</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une petite boîte html"><h3>1. Une petite boîte html</h3><p>Les marges laissent à html une boîte de 100 × 100px, au centre du canevas : <code>25%</code> de 400, c'est 100px en haut et en bas.</p></div>
+<div class="cap" data-t="6" data-step="Remplie par une ombre"><h3>2. Remplie par une ombre</h3><p>L'ombre <code>inset</code> entre par la gauche et avance de 192px. La boîte ne fait que 100px : l'ombre la remplit.</p></div>
+<div class="cap" data-t="12" data-step="Le fond, dehors"><h3>3. Le fond, dehors</h3><p>La seconde ombre s'étale de <code>21em</code> tout autour. Sur html, 1em vaut 16px : elle déborde du canevas.</p></div>
+<div class="cap" data-t="18" data-step="Un huitième de tour"><h3>4. Un huitième de tour</h3><p><code>rotate:45deg</code> met le carré sur la pointe. L'ombre tourne avec lui, et elle couvre toujours le canevas.</p></div>
+<div class="cap" data-t="24.5" data-step="Encore un huitième"><h3>5. Encore un huitième</h3><p>body est dans html, donc il est déjà penché. Il tourne à son tour de 45° : ses 300px vont du haut au bas du canevas.</p></div>
+<div class="cap" data-t="32" data-step="La barre de la flèche"><h3>6. La barre de la flèche</h3><p>La gauche de body est maintenant en haut. L'ombre <code>inset</code> remplit 192px sur 300. Dessous, body laisse voir la pointe du carré.</p></div>
+<div class="cap" data-t="38.5" data-step="Un em minuscule"><h3>7. Un em minuscule</h3><p>Avec <code>font:1q"</code>, <code>21em</code> ne fait plus que 19,8px. Cette ombre cache deux bandes du carré. Il reste deux triangles.</p></div>
+<div class="cap" data-t="45" data-step="Résultat" data-live="108 caractères · 100 % identique"><h3>8. Résultat : 108 caractères</h3><p>Deux boîtes, une liste d'ombres et une rotation, chacune utilisée deux fois.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A small html box"><h3>1. A small html box</h3><p>The margins leave html a box of 100 × 100px, in the center of the canvas: <code>25%</code> of 400 is 100px at the top and at the bottom.</p></div>
+<div class="cap" data-t="6" data-step="Filled by a shadow"><h3>2. Filled by a shadow</h3><p>The <code>inset</code> shadow comes in from the left and moves by 192px. The box is only 100px wide: the shadow fills it.</p></div>
+<div class="cap" data-t="12" data-step="The background, outside"><h3>3. The background, outside</h3><p>The second shadow spreads by <code>21em</code> all around. On html, 1em is 16px: it goes past the canvas.</p></div>
+<div class="cap" data-t="18" data-step="An eighth of a turn"><h3>4. An eighth of a turn</h3><p><code>rotate:45deg</code> puts the square on its corner. The shadow turns with it, and still covers the canvas.</p></div>
+<div class="cap" data-t="24.5" data-step="Another eighth"><h3>5. Another eighth</h3><p>body is inside html, so it is already tilted. It turns by 45° too: its 300px go from the top to the bottom of the canvas.</p></div>
+<div class="cap" data-t="32" data-step="The bar of the arrow"><h3>6. The bar of the arrow</h3><p>The left side of body is now at the top. The <code>inset</code> shadow fills 192px out of 300. Below, body lets the tip of the square show.</p></div>
+<div class="cap" data-t="38.5" data-step="A tiny em"><h3>7. A tiny em</h3><p>With <code>font:1q"</code>, <code>21em</code> is only 19.8px. This shadow hides two bands of the square. Two triangles are left.</p></div>
+<div class="cap" data-t="45" data-step="Result" data-live="108 characters · 100% match"><h3>8. Result: 108 characters</h3><p>Two boxes, one list of shadows and one turn, each used twice.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0225 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GREEN = '#bde4c1', ROSE = '#9f6766';
+  const L = { m1: [1.4, 5.9], m2: [2.4, 5.9], h: [3.2, 5.9], in: [7, 11.9], out: [14.6, 17.9], r1: [18.3, 24.4], tl: [21, 24.4], tr: [21, 24.4], b: [25.6, 31.9], r2: [28.6, 31.9], bar: [34, 38.4], emp: [34.8, 38.4], e1: [41.4, 44.9], e2: [41.4, 44.9] };
+  // The same two shadows as in the code: inset offset x, outer spread s
+  const shadows = (x, s, ci, co) => [x > 0 && `inset ${x}px 0 ${ci}`, s > 0 && `0 0 0 ${s}px ${co}`].filter(Boolean).join() || 'none';
+  const arrow = (e, w, o) => { e.style.width = `${w}px`; e.style.opacity = w > 12 ? o : 0; };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 45.4, 47.2));
+    const off = 1 - pr(t, 44.7, 45.4);
+    P.h.style.boxShadow = shadows(192 * pr(t, 6.8, 9.6), 336 * pr(t, 12.4, 15.4), mix(k, '#f59e0b', GREEN), mix(k, '#64748b', ROSE));
+    P.b.style.boxShadow = shadows(192 * pr(t, 32.6, 35), 19.8425 * pr(t, 39.4, 41.4), mix(k, '#22d3ee', GREEN), mix(k, '#a855f7', ROSE));
+    // Once the outer shadow covers the view: no white between the two shadows of html
+    P.f.style.background = mix(k, '#64748b', ROSE);
+    P.f.style.opacity = t >= 15.4 ? 1 : 0;
+    // Same color as the band above it: keeps the edge of the bar even at any scale
+    P.u.style.background = mix(k, '#a855f7', ROSE);
+    P.u.style.opacity = t >= 41.4 ? 1 : 0;
+    P.h.style.transform = `rotate(${45 * pr(t, 18.6, 21)}deg)`;
+    P.b.style.transform = `rotate(${45 * pr(t, 27, 29.6)}deg)`;
+    P.ho.style.opacity = pr(t, 0.4, 1) * off;
+    P.bo.style.opacity = pr(t, 24.9, 25.6) * off;
+    arrow(P.a1, 150 * pr(t, 0.8, 2), 1 - pr(t, 5.6, 5.9));
+    arrow(P.a2, 100 * pr(t, 1.8, 3), 1 - pr(t, 5.6, 5.9));
+    arrow(P.a3, 192 * pr(t, 6.8, 9.6), 1 - pr(t, 11.6, 11.9));
+    labs.forEach((e) => { e.style.opacity = win(t, ...L[e.dataset.l]); });
+    live.textContent = t < 6 ? '400 - 2 × 150 = 100 · 300 - 2 × 100 = 100' : t < 12 ? '2in = 2 × 96 = 192px' : t < 18 ? '21 × 16 = 336px · 100 + 2 × 336 = 772px'
+      : t < 24.5 ? (fr ? '100 × √2 = 141,4px de pointe à pointe' : '100 × √2 = 141.4px from tip to tip') : t < 32 ? '100 + 2 × 100 = 300 · 100 - 2 × 20 = 60' : t < 38.5 ? '300 - 192 = 108px'
+      : t < 45 ? (fr ? '1em = 1q = 0,945px · 21em = 19,8px' : '1em = 1q = 0.945px · 21em = 19.8px') : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
