@@ -1,0 +1,121 @@
+<figure class="anim t0803" data-duration="64" data-scene="t0803" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#243d80">
+<style>
+.t0803 .scene [data-cut]{position:absolute;left:0;top:0;width:400px;height:300px}
+.t0803 .scene [data-cut] i{position:absolute;left:0;top:0;display:block}
+.t0803 .scene [data-page]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t0803 .scene [data-b]{position:absolute;box-sizing:border-box;left:130px;top:80px;width:80px;height:80px;border:calc(2px * var(--k, 1)) dashed #ff7a66;background:rgb(255 122 102 / .28)}
+.t0803 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0803 .scene [data-m]{position:absolute;background:#ff7a66;opacity:0}
+.t0803 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0803 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0803 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu marine, deux cadres carrés blancs et épais, décalés en diagonale, dont les intérieurs communiquent{% else %}On a navy blue background, two thick white square frames, set diagonally, with their insides connected{% endif %}"><div class="scene">
+<div data-cut="white"><i data-s="own"></i><i data-s="moved"></i></div><div data-cut="blue"><i data-s="blue"></i></div>
+<div data-b></div>
+<div data-d="corner" style="left:170.47px;top:120.47px;width:39.53px;height:39.53px"></div><div data-d="pass" style="left:190.47px;top:140.47px;width:19.53px;height:19.53px"></div>
+<div data-m style="left:0;top:119px;width:130px;height:2px"></div><div data-m style="left:210px;top:119px;width:190px;height:2px"></div><div data-m style="left:169px;top:0;width:2px;height:80px"></div><div data-m style="left:169px;top:160px;width:2px;height:140px"></div>
+<div data-page></div>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">243D8 → #243d80</span>
+<span class="zlab" data-l="l2" style="--x:65px;--y:120px">130px</span>
+<span class="zlab" data-l="r2" style="--x:305px;--y:120px">190px</span>
+<span class="zlab" data-l="t2" style="--x:170px;--y:40px">20%</span>
+<span class="zlab" data-l="b2" style="--x:170px;--y:230px">35%</span>
+<span class="zlab" data-l="n2" style="--x:170px;--y:120px">body</span>
+<span class="zlab" data-l="n3" style="--x:170px;--y:120px">body</span>
+<span class="zlab" data-l="w3" style="--x:170px;--y:44px">120 × 120px</span>
+<span class="zlab" data-l="n4" style="--x:170px;--y:100px">body</span>
+<span class="zlab" data-l="w4" style="--x:230px;--y:256px">120 × 120px</span>
+<span class="zlab" data-l="n5" style="--x:170px;--y:100px">body</span>
+<span class="zlab" data-l="k5" style="--x:104px;--y:200px">{% if include.lang == "fr" %}coin caché{% else %}hidden corner{% endif %}</span>
+<span class="zlab" data-l="w6" style="--x:234px;--y:200px">80 × 80px</span>
+<span class="zlab" data-l="n7" style="--x:160px;--y:100px">body</span>
+<span class="zlab" data-l="s7" style="--x:240px;--y:200px">{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span>
+</div>
+</div>
+<div class="legend">
+{%- if include.lang == "fr" %}
+<span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#45c486"></i>ombre blanche sur place</span><span><i style="--c:#f3ac3c"></i>ombre blanche décalée</span><span><i style="--c:#a99bff"></i>ombre bleue</span>
+{%- else %}
+<span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#45c486"></i>white shadow in place</span><span><i style="--c:#f3ac3c"></i>white shadow moved</span><span><i style="--c:#a99bff"></i>blue shadow</span>
+{%- endif %}
+</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;BODY <span data-on="1">bgcolor=243D8</span> style=<span data-on="2">margin:20%190+35%130</span>;box-shadow:<span data-on="6 7">64q+64q#243D83</span>,<span data-on="4 5">64q+64q+0+5vw#FFF</span>,<span data-on="3">0+0+0+5vw#FFF</span>></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une couleur à cinq chiffres"><h3>1. Une couleur à cinq chiffres</h3><p><code>bgcolor</code> est un vieil attribut HTML. Il accepte une couleur sans <code>#</code>, et il ajoute un 0 quand il manque un chiffre. Le canevas devient bleu marine.</p></div>
+<div class="cap" data-t="8" data-step="Un body carré"><h3>2. Un body carré</h3><p>Les quatre marges ne laissent à body que 80 × 80px. body est vide, et on voit le canevas à travers.</p></div>
+<div class="cap" data-t="16" data-step="Le premier cadre"><h3>3. Le premier cadre</h3><p>La dernière ombre de la liste est peinte en premier. Elle ne bouge pas, elle dépasse juste de 20px de chaque côté. Une ombre n'est pas peinte sous sa boîte : l'intérieur reste bleu.</p></div>
+<div class="cap" data-t="25" data-step="Un carré blanc décalé"><h3>4. Un carré blanc décalé</h3><p>La deuxième ombre sort de sous body et va 60,47px plus à droite et plus bas. Elle s'agrandit aussi de 20px de chaque côté. C'est un carré plein, pas encore un cadre.</p></div>
+<div class="cap" data-t="34" data-step="body cache un coin"><h3>5. body cache un coin</h3><p>Cette ombre passe en partie sous body. Elle n'y est pas peinte non plus : son coin en haut à gauche manque (en pointillés).</p></div>
+<div class="cap" data-t="41" data-step="L'ombre bleue"><h3>6. L'ombre bleue</h3><p>La première ombre de la liste est peinte en dernier, par-dessus les autres. Elle a la taille de body et presque la couleur du canevas. Elle vide le deuxième cadre, et elle efface un coin du premier.</p></div>
+<div class="cap" data-t="50" data-step="Les intérieurs se rejoignent"><h3>7. Les intérieurs se rejoignent</h3><p>L'intérieur de body et l'ombre bleue ont un petit carré en commun (en pointillés). C'est là qu'on passe d'un cadre à l'autre.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="105 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 105 caractères</h3><p>Un seul body, trois ombres, et deux cadres ouverts l'un sur l'autre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A five-digit color"><h3>1. A five-digit color</h3><p><code>bgcolor</code> is an old HTML attribute. It takes a color without a <code>#</code>, and it adds a 0 when a digit is missing. The canvas turns navy blue.</p></div>
+<div class="cap" data-t="8" data-step="A square body"><h3>2. A square body</h3><p>The four margins leave only 80 × 80px for body. body is empty, and the canvas shows through it.</p></div>
+<div class="cap" data-t="16" data-step="The first frame"><h3>3. The first frame</h3><p>The last shadow of the list is painted first. It does not move, it just sticks out by 20px on each side. A shadow is not painted under its box: the inside stays blue.</p></div>
+<div class="cap" data-t="25" data-step="A white square, moved"><h3>4. A white square, moved</h3><p>The second shadow comes out from under body and goes 60.47px to the right and down. It also grows by 20px on each side. It is a full square, not a frame yet.</p></div>
+<div class="cap" data-t="34" data-step="body hides a corner"><h3>5. body hides a corner</h3><p>A part of this shadow is under body. It is not painted there either: its top left corner is missing (dashed).</p></div>
+<div class="cap" data-t="41" data-step="The blue shadow"><h3>6. The blue shadow</h3><p>The first shadow of the list is painted last, over the others. It has the size of body and almost the color of the canvas. It empties the second frame, and it erases a corner of the first one.</p></div>
+<div class="cap" data-t="50" data-step="The insides meet"><h3>7. The insides meet</h3><p>The inside of body and the blue shadow have a small square in common (dashed). This is where one frame opens into the other.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="105 characters · 100% match"><h3>8. Result: 105 characters</h3><p>A single body, three shadows, and two frames that open into each other.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0803 = (fig) => {
+  const $ = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live'), page = $('.scene [data-page]'), body = $('.scene [data-b]');
+  const cut = Object.fromEntries($$('.scene [data-cut]').map((e) => [e.dataset.cut, e])), sh = Object.fromEntries($$('.scene [data-s]').map((e) => [e.dataset.s, e]));
+  const corner = $('[data-d="corner"]'), pass = $('[data-d="pass"]'), lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const Q = 64 * 96 / 101.6; /* 64q in px */
+  /* a shadow is not painted under its own box: the layers have a hole where body is */
+  const hole = (d) => `polygon(evenodd,0 0,400px 0,400px 300px,0 300px,0 0,${130 + d}px ${80 + d}px,${210 - d}px ${80 + d}px,${210 - d}px ${160 - d}px,${130 + d}px ${160 - d}px,${130 + d}px ${80 + d}px)`;
+  cut.white.style.clipPath = hole(0);
+  const put = (i, off, spread, color) => {
+    const s = 80 + 2 * spread;
+    i.style.transform = `translate(${130 + off - spread}px,${80 + off - spread}px)`;
+    i.style.width = i.style.height = s + 'px';
+    i.style.backgroundColor = color;
+  };
+  const W = { c1: [3.6, 8], l2: [10.4, 16], r2: [10.4, 16], t2: [11, 16], b2: [11, 16], n2: [12, 16], n3: [16.4, 25], w3: [19.6, 25], n4: [25.4, 34], w4: [30.6, 34], n5: [34.4, 41], k5: [35.4, 41], w6: [45, 50], n7: [51.4, 58], s7: [51.4, 58] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 58.4, 59.8) : 0;
+    /* in the real colors, 3px over the edge of body: no white seam at any scale */
+    cut.blue.style.clipPath = hole(3 * (1 - teach));
+    page.style.opacity = 1 - pr(t, 1.6, 3.2);
+    body.style.opacity = Math.min(pr(t, 8.6, 9.8), 1 - pr(t, 58.4, 59.8));
+    lines.forEach((l) => { l.style.opacity = win(t, 9.8, 16); });
+    put(sh.own, 0, 20 * pr(t, 17, 19.4), mix(teach, '#45c486', '#ffffff'));
+    put(sh.moved, Q * pr(t, 26, 28.4), 20 * pr(t, 28.8, 30.4), mix(teach, '#f3ac3c', '#ffffff'));
+    put(sh.blue, Q * pr(t, 42, 44.6), 0, mix(teach, '#a99bff', '#243d83'));
+    sh.own.style.visibility = t > 17 ? 'visible' : 'hidden';
+    sh.moved.style.visibility = t > 26 ? 'visible' : 'hidden';
+    sh.blue.style.visibility = t > 42 ? 'visible' : 'hidden';
+    corner.style.opacity = win(t, 34.6, 41);
+    pass.style.opacity = win(t, 50.6, 58);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = n(t < 8 ? '243D8 → 243D80'
+      : t < 16 ? '400 − 130 − 190 = 80px · 300 − 80 − 140 = 80px'
+      : t < 25 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px · 80 + 2 × 20 = 120px'
+      : t < 34 ? '64q = 60.47px · 130 + 60.47 − 20 = 170.47'
+      : t < 41 ? '210 − 170.47 = 39.53px'
+      : t < 50 ? '130 + 60.47 = 190.47 · 80 + 60.47 = 140.47'
+      : t < 58 ? '210 − 190.47 = 19.53px'
+      : ($('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
