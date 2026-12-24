@@ -1,0 +1,110 @@
+<figure class="anim t0516" data-duration="67" data-scene="t0516" data-wide="-70 -15 540 450" data-off-label="-65 -10" style="--bg:#5a9f48">
+<style>
+.t0516 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #000;background-origin:border-box;background-repeat:no-repeat}
+.t0516 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t0516 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0516 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0516 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, trois anneaux noirs qui se recouvrent : un large derrière, deux ronds l'un au-dessus de l'autre devant, dont les trous sont reliés{% else %}On a green background, three black overlapping rings: a wide one behind, two round ones in front, one above the other, with their holes joined{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="p1"></div><div data-b="p2"></div><div data-b="h6"></div>
+<div data-d="5" style="left:163px;top:80px;width:74px;height:30px"></div><div data-d="5" style="left:163px;top:190px;width:74px;height:30px"></div>
+<div data-d="7" style="left:100px;top:80px;width:200px;height:288px;border-radius:96px"></div>
+<span class="zlab" data-l="w1" style="--x:200px;--y:62px">200px</span>
+<span class="zlab" data-l="h1" style="--x:328px;--y:150px">140px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:95px">30px</span>
+<span class="zlab" data-l="r1" style="--x:84px;--y:88px">70px</span>
+<span class="zlab" data-l="p2" style="--x:200px;--y:188px">{% if include.lang == "fr" %}1er p{% else %}1st p{% endif %}</span>
+<span class="zlab" data-l="q2" style="--x:200px;--y:328px">{% if include.lang == "fr" %}2e p{% else %}2nd p{% endif %}</span>
+<span class="zlab" data-l="w2" style="--x:322px;--y:328px">124 × 140px</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:40px">{% if include.lang == "fr" %}1er p{% else %}1st p{% endif %}</span>
+<span class="zlab" data-l="q3" style="--x:200px;--y:197px">{% if include.lang == "fr" %}2e p{% else %}2nd p{% endif %}</span>
+<span class="zlab" data-l="w3" style="--x:322px;--y:40px">140 × 140px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:40px">{% if include.lang == "fr" %}1er p{% else %}1st p{% endif %}</span>
+<span class="zlab" data-l="q4" style="--x:200px;--y:260px">{% if include.lang == "fr" %}2e p{% else %}2nd p{% endif %}</span>
+<span class="zlab" data-l="o4" style="--x:200px;--y:150px">30px</span>
+<span class="zlab" data-l="h6" style="--x:200px;--y:138px">h6</span>
+<span class="zlab" data-l="w6" style="--x:200px;--y:205px">50px</span>
+<span class="zlab" data-l="g7" style="--x:200px;--y:388px">{% if include.lang == "fr" %}html sans h6{% else %}html without h6{% endif %}</span>
+<span class="zlab" data-l="k7" style="--x:330px;--y:268px">288px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffa63d"></i>html</span><span><i style="--c:#5fd0ff"></i>{% if include.lang == "fr" %}1er p{% else %}1st p{% endif %}</span><span><i style="--c:#d9a2ff"></i>{% if include.lang == "fr" %}2e p{% else %}2nd p{% endif %}</span><span><i style="--c:#fff06a"></i>h6</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;p>&lt;p><span data-on="6 7">&lt;h6></span>&lt;style><span data-on="1 2">&amp;,p</span>{<span data-on="1 2">border:solid 32q;border-radius:1in</span>;<span data-on="1">margin:80 100</span>;*{<span data-on="5 6" data-tone="2">background:#5A9F48</span>;*{<span data-on="2 6">height:80</span>;<span data-on="6 7">margin:-240 37</span>}p{margin:<span data-on="3">-93-8</span> <span data-on="4">63</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un anneau pour html"><h3>1. html devient un anneau</h3><p>Les marges <code>80 100</code> laissent 200 × 140px à html. Sa bordure fait 30px. <code>1in</code> demande des coins de 96px, mais la boîte est trop basse&nbsp;: ils sont réduits à 70px.</p></div>
+<div class="cap" data-t="9" data-step="Le même anneau pour les p"><h3>2. Les deux p ont le même anneau</h3><p>La règle vise aussi <code>p</code>. Sans leurs marges, les deux p se suivent sous le bord intérieur de html. Ils font 124px de large et 140px de haut. Leur fond n'est pas encore dessiné.</p></div>
+<div class="cap" data-t="18" data-step="Élargir et remonter"><h3>3. Plus larges, et plus haut</h3><p><code>-8</code> ajoute 8px de chaque côté&nbsp;: 140px de large, les p sont ronds. <code>-93</code> remonte le premier de 93px. Le second remonte deux fois plus.</p></div>
+<div class="cap" data-t="27" data-step="Écarter les deux p"><h3>4. 63px pour écarter les p</h3><p><code>63</code> est la marge du bas. Elle s'ajoute au -93 du p suivant&nbsp;: -30px. Le second p recouvre donc le premier de 30px, l'épaisseur d'une bordure.</p></div>
+<div class="cap" data-t="35" data-step="Les fonds cachent les barres"><h3>5. Les fonds cachent les barres</h3><p>Les deux p sont peints après html, et leur fond a la couleur du canevas. Les barres du haut et du bas de html (en pointillés) disparaissent dans leurs trous.</p></div>
+<div class="cap" data-t="43" data-step="h6 relie les trous"><h3>6. h6 relie les deux trous</h3><p>h6 est vide&nbsp;: 50 × 80px, de la couleur du fond. Sans marge verticale, il serait hors du canevas. <code>-240</code> le remonte sur les anneaux, et il ouvre un passage de 50px.</p></div>
+<div class="cap" data-t="53" data-step="h6 retient aussi html"><h3>7. h6 retient aussi html</h3><p>Sans h6, la marge du bas du second p agrandit html&nbsp;: 288px de haut au lieu de 140 (en pointillés). Avec h6 et ses -240px, html garde sa taille.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="135 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 135 caractères</h3><p>Le même anneau trois fois, deux trous qui cachent les barres, et un h6 invisible qui les relie.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A ring for html"><h3>1. html becomes a ring</h3><p>The margins <code>80 100</code> leave 200 × 140px for html. Its border is 30px thick. <code>1in</code> asks for corners of 96px, but the box is too low: they are reduced to 70px.</p></div>
+<div class="cap" data-t="9" data-step="The same ring for the p's"><h3>2. The two p's get the same ring</h3><p>The rule also matches <code>p</code>. Without their margins, the two p's follow each other below the inner edge of html. They are 124px wide and 140px high. Their background is not drawn yet.</p></div>
+<div class="cap" data-t="18" data-step="Wider and higher"><h3>3. Wider, and higher</h3><p><code>-8</code> adds 8px on each side: 140px wide, the p's are round. <code>-93</code> lifts the first one by 93px. The second one goes up twice as much.</p></div>
+<div class="cap" data-t="27" data-step="Space the two p's"><h3>4. 63px to space the p's</h3><p><code>63</code> is the bottom margin. It adds up with the -93 of the next p: -30px. So the second p covers the first one by 30px, the thickness of a border.</p></div>
+<div class="cap" data-t="35" data-step="The backgrounds hide the bars"><h3>5. The backgrounds hide the bars</h3><p>The two p's are painted after html, and their background has the color of the canvas. The top and bottom bars of html (dashed) disappear in their holes.</p></div>
+<div class="cap" data-t="43" data-step="h6 joins the holes"><h3>6. h6 joins the two holes</h3><p>h6 is empty: 50 × 80px, in the color of the background. Without a vertical margin, it would be off the canvas. <code>-240</code> lifts it onto the rings, and it opens a 50px passage.</p></div>
+<div class="cap" data-t="53" data-step="h6 also holds html back"><h3>7. h6 also holds html back</h3><p>Without h6, the bottom margin of the second p makes html grow: 288px high instead of 140 (dashed). With h6 and its -240px, html keeps its size.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="135 characters · 100% match"><h3>8. Result: 135 characters</h3><p>The same ring three times, two holes that hide the bars, and an invisible h6 that joins them.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0516 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#5a9f48', INK = '#000', C = { html: '#ffa63d', p1: '#5fd0ff', p2: '#d9a2ff', h6: '#fff06a' };
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { w1: [2, 9], h1: [2.4, 9], b1: [2.8, 9], r1: [6.4, 9], p2: [11.4, 18], q2: [12.4, 18], w2: [13, 18], p3: [23.8, 27], q3: [23.8, 27], w3: [20.6, 27], p4: [29.8, 35], q4: [29.8, 35], o4: [30.4, 35], h6: [49.2, 53], w6: [49.8, 53], g7: [55, 62], k7: [55.4, 62] };
+  return (t) => {
+    const { html, p1, p2, h6 } = E;
+    const real = 1 - pr(t, 62.4, 63.6), teach = fig.dataset.teach === '1' ? real : 0;
+    /* boxes measured in Chrome with the margins of p added one at a time */
+    const side = 8 * pr(t, 18.8, 20.4), up = 93 * pr(t, 21.4, 23.6), gap = 63 * pr(t, 27.8, 29.6);
+    put(html, 100, 80, 200, 140);
+    put(p1, 138 - side, 118 - up, 124 + 2 * side, 140);
+    put(p2, 138 - side, 258 - 2 * up + gap, 124 + 2 * side, 140);
+    put(h6, 175, 338 - 240 * pr(t, 46, 49), 50, 80);
+    for (const n of ['html', 'p1', 'p2']) { E[n].style.borderWidth = '30px'; E[n].style.borderColor = mix(teach, C[n], INK); }
+    html.style.borderRadius = 70 * pr(t, 4, 6) + 'px';
+    p1.style.borderRadius = p2.style.borderRadius = '96px';
+    /* the background stops under the middle of the border: no seam along the edges */
+    const bg = pr(t, 35.8, 37.4);
+    for (const n of ['p1', 'p2']) {
+      const col = `color-mix(in srgb, ${mix(teach * 0.3, C[n], BG)} ${(bg * 100).toFixed(1)}%, transparent)`;
+      E[n].style.backgroundImage = bg > 0 ? `radial-gradient(circle, ${col} 54px, transparent 55px)` : 'none';
+    }
+    h6.style.backgroundColor = mix(teach * 0.75, C.h6, BG);
+    h6.style.outline = real > 0 ? `calc(1.5px * var(--k, 1)) solid rgb(255 255 255 / ${real.toFixed(3)})` : 'none';
+    html.style.opacity = pr(t, 0.4, 1.4); p1.style.opacity = pr(t, 9.8, 10.8); p2.style.opacity = pr(t, 11, 12); h6.style.opacity = pr(t, 43.8, 44.8);
+    dash.forEach((d) => { d.style.opacity = d.dataset.d === '5' ? win(t, 37.2, 43) : win(t, 54.4, 62); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 100 = 200px · 300 − 2 × 80 = 140px'
+      : t < 18 ? '200 − 2 × 30 − 2 × 8 = 124px · 80 + 2 × 30 = 140px'
+      : t < 27 ? '124 + 2 × 8 = 140px'
+      : t < 35 ? '-93 + 63 = -30px'
+      : t < 43 ? (fr ? 'trou' : 'hole') + c + '140 − 2 × 30 = 80px'
+      : t < 53 ? '124 − 2 × 37 = 50px · 338 − 240 = 98'
+      : t < 62 ? (fr ? 'html sans h6' : 'html without h6') + c + '338 + 30 − 80 = 288px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
