@@ -1,0 +1,106 @@
+<figure class="anim t0708" data-duration="52" data-scene="t0708" data-wide="-160 -200 720 680" data-off-label="-156 -196" style="--bg:#8cb457">
+<style>
+.t0708 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0708 .scene [data-b="body"]{border:0 solid #085328;outline:calc(1.5px * var(--k, 1)) dashed transparent}
+.t0708 .scene [data-b="line"]{height:calc(3px * var(--k, 1));margin-top:calc(-1.5px * var(--k, 1));background:#fff;box-shadow:0 0 0 calc(1px * var(--k, 1)) rgb(20 25 45 / .7)}
+.t0708 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0708 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0708 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0708[data-view="canvas"] .scene .zlab:is([data-l="a4"],[data-l="a6"]){--y:15px!important}
+.t0708[data-view="canvas"] .scene .zlab[data-l="b6"]{--y:285px!important}
+.t0708[data-view="canvas"] .scene .zlab:is([data-l="a3"],[data-l="c3"]){display:none}
+@media (max-width:700px){.t0708 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert foncé, deux barres horizontales vert clair, en haut et en bas, reliées par deux montants verticaux un peu en retrait{% else %}On a dark green background, two light green horizontal bars, at the top and at the bottom, joined by two vertical posts set slightly inward{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="d1"></div><div data-b="d2"></div><div data-b="d3"></div><div data-b="line"></div>
+<div data-d style="left:50px;top:30px;width:300px;height:30px"></div><div data-d style="left:50px;top:240px;width:300px;height:30px"></div><div data-d style="left:80px;top:60px;width:30px;height:180px"></div><div data-d style="left:290px;top:60px;width:30px;height:180px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:118px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 420 × 0px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:105px">90px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:195px">90px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:30px">600 × 180px</span>
+<span class="zlab" data-l="a3" style="--x:-10px;--y:150px">180px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">180px</span>
+<span class="zlab" data-l="c3" style="--x:410px;--y:150px">180px</span>
+<span class="zlab" data-l="d3" style="--x:95px;--y:36px">30px</span>
+<span class="zlab" data-l="e3" style="--x:305px;--y:36px">30px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:6px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 300 × 240px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:-60px">181px</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:360px">181px</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:-122px">662 × 602px</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:6px">{% if include.lang == "fr" %}barres{% else %}bars{% endif %}{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 300 × 30px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:322px">{% if include.lang == "fr" %}montants{% else %}posts{% endif %}{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 30 × 180px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7a66"></i>{% if include.lang == "fr" %}outline de html{% else %}outline of html{% endif %}</span><span><i style="--c:#ffd84d"></i>body</span><span><i style="--c:#5b9dff"></i>{% if include.lang == "fr" %}outline de body{% else %}outline of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">Background:#8cb457</span>;<span data-on="2 5">outlinE:48q </span><span data-on="3">dashed</span><span data-on="7" data-tone="2">#085328</span>;<span data-on="1 4 5">zOom:2</span>;<span data-on="1">margin:75-5</span>;*{<span data-on="4">margin:-30 15</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html est une ligne"><h3>1. html est une ligne</h3><p><code>margin:75-5</code> laisse 0px de haut à html. Il fait 420px de large, à y = 150, au milieu. Son fond va à tout le canevas.</p></div>
+<div class="cap" data-t="8" data-step="Un contour de 90px"><h3>2. Un contour de 90px</h3><p>Le contour (outline) se dessine autour de la boîte. Autour d'une ligne, il fait un bloc de 180px de haut. Je le montre d'abord plein.</p></div>
+<div class="cap" data-t="16" data-step="Trois tirets, deux trous"><h3>3. Trois tirets, deux trous</h3><p><code>dashed</code> coupe ce bloc en trois tirets de 180px. Il reste deux trous de 30px. Les tirets de gauche et de droite dépassent du canevas.</p></div>
+<div class="cap" data-t="25" data-step="body, zoomé deux fois"><h3>4. body, zoomé deux fois</h3><p>body a aussi <code>zoom:2</code>, dans un html déjà zoomé. Ses longueurs comptent quatre fois. Il fait 300 × 240px, et passe sous les tirets de html.</p></div>
+<div class="cap" data-t="34" data-step="Un contour sans trou"><h3>5. Un contour sans trou</h3><p>Le contour de body fait 181px. Il est en tirets aussi, mais il n'y a pas la place pour deux tirets de 362px sur 662px. Il cache tout, tout autour de body.</p></div>
+<div class="cap" data-t="42" data-step="Ce qui reste clair"><h3>6. Ce qui reste clair</h3><p>Le haut et le bas de body dépassent des tirets de html de 30px&nbsp;: ce sont les barres. Les deux trous de 30px sont les montants.</p></div>
+<div class="cap" data-t="47.6" data-step="Résultat" data-live="88 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 88 caractères</h3><p>Tout le vert foncé vient des deux contours. Le vert clair est ce qu'ils laissent voir.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html is a line"><h3>1. html is a line</h3><p><code>margin:75-5</code> leaves html with a height of 0px. It is 420px wide, at y = 150, in the middle. Its background goes to the whole canvas.</p></div>
+<div class="cap" data-t="8" data-step="A 90px outline"><h3>2. A 90px outline</h3><p>The outline is drawn around the box. Around a line, it makes a block 180px high. I show it solid first.</p></div>
+<div class="cap" data-t="16" data-step="Three dashes, two gaps"><h3>3. Three dashes, two gaps</h3><p><code>dashed</code> cuts this block into three 180px dashes. Two gaps of 30px are left. The left and right dashes go past the canvas.</p></div>
+<div class="cap" data-t="25" data-step="body, zoomed twice"><h3>4. body, zoomed twice</h3><p>body has <code>zoom:2</code> too, inside an html that is already zoomed. Its lengths count four times. It is 300 × 240px, and it goes under the dashes of html.</p></div>
+<div class="cap" data-t="34" data-step="An outline with no gap"><h3>5. An outline with no gap</h3><p>The outline of body is 181px thick. It is dashed too, but two dashes of 362px do not fit in 662px. It hides everything around body.</p></div>
+<div class="cap" data-t="42" data-step="What stays light"><h3>6. What stays light</h3><p>body sticks out of the dashes of html by 30px at the top and at the bottom: these are the bars. The two 30px gaps are the posts.</p></div>
+<div class="cap" data-t="47.6" data-step="Result" data-live="88 characters · 100% match"><h3>7. Result: 88 characters</h3><p>All the dark green comes from the two outlines. The light green is what they leave visible.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0708 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#8cb457', INK = '#085328', RED = '#ff7a66', YELLOW = '#ffd84d', BLUE = '#5b9dff';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { a1: [3, 8], a2: [11, 16], b2: [11, 16], c2: [11.6, 16], a3: [19.4, 25], b3: [19.4, 25], c3: [19.4, 25], d3: [20, 25], e3: [20, 25], a4: [29.4, 34], a5: [37.4, 42], b5: [37.4, 42], c5: [38, 42], a6: [43.4, 47.6], b6: [43.4, 47.6] };
+  /* boxes and outlines measured in Chrome: html -10..410 at y = 150, its outline 90px; body 50..350 × 30..270, its outline 181px */
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 48, 49.2) : 0;
+    const l = pr(t, 1, 2.8), o = 90 * pr(t, 9, 11), g = 15 * pr(t, 17.4, 19.2), b = pr(t, 26.6, 29.2), r = 181 * pr(t, 35, 37.2);
+    const { body, d1, d2, d3, line } = E;
+    line.style.transform = `translate(${200 - 210 * l}px,150px)`; line.style.width = 420 * l + 'px';
+    line.style.opacity = Math.min(pr(t, 0.8, 1.2), 1 - pr(t, 42, 42.6));
+    put(d1, -10 - o, 150 - o, g > 0 ? 95 - g : 410 + o, 150 + o);
+    put(d2, 95 + g, 150 - o, 305 - g, 150 + o);
+    put(d3, 305 + g, 150 - o, 410 + o, 150 + o);
+    [d1, d2, d3].forEach((d, i) => { d.style.opacity = o > 0 && (i === 0 || g > 0) ? 1 : 0; d.style.backgroundColor = mix(teach, RED, INK); });
+    const x = -10 + 60 * b, y = 150 - 120 * b;
+    put(body, x - r, y - r, 400 - x + r, 300 - y + r);
+    body.style.borderWidth = r + 'px';
+    body.style.borderColor = mix(teach, BLUE, INK);
+    body.style.backgroundColor = mix(teach, YELLOW, BG);
+    body.style.outlineColor = r > 0 || !b ? 'transparent' : '#101528';
+    body.style.opacity = b > 0 ? 1 : 0;
+    dash.forEach((d) => { d.style.opacity = win(t, 42.8, 48); });
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 8 ? '75 × 2 = 150px · -5 × 2 = -10px'
+      : t < 16 ? '420 + 2 × 90 = 600px'
+      : t < 25 ? '3 × 180 + 2 × 30 = 600px'
+      : t < 34 ? '-30 × 4 = -120px · 15 × 4 = 60px'
+      : t < 42 ? '300 + 2 × 181 = 662px · 2 × 362 = 724px'
+      : t < 47.6 ? (fr ? 'montants' : 'posts') + c + '80 → 110 · 290 → 320'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
