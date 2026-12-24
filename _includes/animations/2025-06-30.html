@@ -1,0 +1,121 @@
+<figure class="anim t0630" data-duration="66" data-scene="t0630" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fade8b">
+<style>
+.t0630 .scene [data-g]{position:absolute;left:0;top:0;width:400px;height:300px}
+.t0630 .scene [data-g] i{position:absolute;display:block;width:50px;height:50px;border-radius:50%;opacity:0}
+.t0630 .scene [data-g=r] i{border-radius:0}
+.t0630 .scene [data-b]{position:absolute;left:0;top:0;box-sizing:border-box;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));border:0 dotted;opacity:0}
+.t0630 .scene [data-d]{position:absolute;box-sizing:border-box;width:50px;height:50px;border-radius:50%;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0630 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0630 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0630 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, trois rangées identiques&nbsp;: un disque rouge, un disque bleu-gris, un carré bleu-gris, un disque bleu-gris et un disque rouge{% else %}On a pale yellow background, three identical rows: a red disc, a blue-gray disc, a blue-gray square, a blue-gray disc and a red disc{% endif %}"><div class="scene">
+<div data-g="h"></div><div data-b="html"></div><div data-b="body"></div><div data-g="b"></div><div data-b="hr"></div><div data-g="r"></div>
+<div data-d style="left:131.67px;top:50px"></div><div data-d style="left:218.33px;top:50px"></div><div data-d style="left:131.67px;top:200px"></div><div data-d style="left:218.33px;top:200px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:34px">310px</span>
+<span class="zlab" data-l="v1" style="--x:324px;--y:150px">200px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:262px">180 × 200px</span>
+<span class="zlab" data-l="c4" style="--x:200px;--y:114px">{% if include.lang == "fr" %}cachés{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:186px">{% if include.lang == "fr" %}cachés{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="r5" style="--x:200px;--y:125px">hr</span>
+<span class="zlab" data-l="s5" style="--x:200px;--y:34px">50 × 150px</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:34px">25 + 25px</span>
+<span class="zlab" data-l="s6" style="--x:200px;--y:262px">50 × 200px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9d63"></i>html</span><span><i style="--c:#7b5be6"></i>body</span><span><i style="--c:#e8620c"></i>{% if include.lang == "fr" %}hr, à gauche{% else %}hr, left{% endif %}</span><span><i style="--c:#ffa45c"></i>{% if include.lang == "fr" %}hr, à droite{% else %}hr, right{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;hr<span data-on="5"> size=152</span>>&lt;style>*{<span data-on="1">margin:50 45</span>;<span data-on="2 3">border:53q dotted</span>;<span data-on="7">color:D24444</span>;<span data-on="4" data-tone="2">background:#FADE8B</span>;*{<span data-on="3 5">margin:-50 15</span>;<span data-on="7">color:556D7F</span>;*{<span data-on="6">border:27q dashed</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>50px en haut et en bas, 45px sur les côtés. Sans doctype, html remplit le reste de la fenêtre&nbsp;: 310 × 200px.</p></div>
+<div class="cap" data-t="8" data-step="Dix points"><h3>2. Dix points</h3><p>La bordure en pointillés fait 50px d'épaisseur. Chaque point est un disque de 50px. Il y en a quatre en haut, quatre en bas, et un au milieu de chaque côté.</p></div>
+<div class="cap" data-t="17" data-step="body passe sur la bordure"><h3>3. body passe sur la bordure</h3><p>La marge de -50px fait monter et descendre body par-dessus la bordure de html. body a la même bordure, mais il est moins large&nbsp;: six points, sur deux colonnes.</p></div>
+<div class="cap" data-t="28" data-step="body cache quatre points"><h3>4. body cache quatre points</h3><p>Le fond de html va à tout le canevas. Celui de body, de la même couleur, cache les quatre points du milieu de html (en tirets).</p></div>
+<div class="cap" data-t="37" data-step="Un hr debout"><h3>5. Un hr debout</h3><p><code>size=152</code> donne 150px de haut à hr. Les marges sont les mêmes que pour body&nbsp;: il reste 50px de large, et hr remonte sur la bordure de body.</p></div>
+<div class="cap" data-t="46" data-step="Deux bordures collées"><h3>6. Deux bordures collées</h3><p>La bordure en tirets fait 25px de chaque côté&nbsp;: elle prend toute la largeur. Les tirets de gauche touchent ceux de droite, et chaque paire fait un carré.</p></div>
+<div class="cap" data-t="55" data-step="Les couleurs"><h3>7. Les couleurs</h3><p>Aucune bordure n'a de couleur écrite. Chacune prend celle de <code>color</code>&nbsp;: rouge pour html, bleu-gris pour body et hr.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="133 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 133 caractères</h3><p>Trois boîtes l'une dans l'autre, et seulement des bordures.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>50px at the top and bottom, 45px on the sides. Without a doctype, html fills the rest of the window: 310 × 200px.</p></div>
+<div class="cap" data-t="8" data-step="Ten dots"><h3>2. Ten dots</h3><p>The dotted border is 50px thick. Each dot is a 50px disc. There are four at the top, four at the bottom, and one in the middle of each side.</p></div>
+<div class="cap" data-t="17" data-step="body climbs over the border"><h3>3. body climbs over the border</h3><p>The margin of -50px takes body up and down over the border of html. body has the same border, but it is narrower: six dots, in two columns.</p></div>
+<div class="cap" data-t="28" data-step="body hides four dots"><h3>4. body hides four dots</h3><p>The background of html goes to the whole canvas. The one of body, in the same color, hides the four middle dots of html (dashed).</p></div>
+<div class="cap" data-t="37" data-step="An hr standing up"><h3>5. An hr standing up</h3><p><code>size=152</code> makes hr 150px tall. The margins are the same as for body: a width of 50px is left, and hr goes up over the border of body.</p></div>
+<div class="cap" data-t="46" data-step="Two borders touching"><h3>6. Two borders touching</h3><p>The dashed border is 25px on each side: it takes the whole width. The dashes on the left touch the ones on the right, and each pair makes a square.</p></div>
+<div class="cap" data-t="55" data-step="The colors"><h3>7. The colors</h3><p>No border has a color of its own in the code. Each one takes the value of <code>color</code>: red for html, blue-gray for body and hr.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="133 characters · 100% match"><h3>8. Result: 133 characters</h3><p>Three boxes, one inside the other, and nothing but borders.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0630 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#fade8b', RED = '#d24444', BLUE = '#556d7f', GREEN = '#1f9d63', LILAC = '#7b5be6', DARK = '#e8620c', LIGHT = '#ffa45c';
+  const dot = (g, x, y) => { const i = document.createElement('i'); i.style.left = x + 'px'; i.style.top = y + 'px'; G[g].append(i); return i; };
+  /* positions measured in Chrome, one border at a time; html clockwise from the top left */
+  const H = [[45, 50], [131.67, 50], [218.33, 50], [305, 50], [305, 125], [305, 200], [218.33, 200], [131.67, 200], [45, 200], [45, 125]].map((p) => dot('h', ...p));
+  const B = [[110, 50], [240, 50], [240, 125], [240, 200], [110, 200], [110, 125]].map((p) => dot('b', ...p));
+  const L = [50, 125, 200].map((y) => dot('r', 175, y)), R = [50, 125, 200].map((y) => dot('r', 200, y));
+  R.forEach((i) => { i.style.width = '25px'; });
+  /* boxes [left, top, right, bottom] */
+  const S = {
+    html: [[0, 0, 400, 300], [45, 50, 355, 250]],
+    body: [[95, 100, 305, 200], [110, 50, 290, 250]],
+    hr: [[160, 100, 240, 250], [175, 50, 225, 200], [175, 50, 225, 250]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, m) => { x += (list[m + 1][j] - list[m][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [2.8, 8], w1: [3.6, 8], v1: [3.6, 8], h2: [8.4, 17], b3: [18, 28], s3: [21.4, 28], c4: [31, 37], d4: [31, 37], r5: [38, 46], s5: [41.6, 46], r6: [50.6, 55], s6: [48.4, 55] };
+  return (t) => {
+    const real = pr(t, 55.6, 57.6), teach = fig.dataset.teach === '1' ? 1 - real : 0;
+    const line = 1 - pr(t, 61.2, 62.4), ink = `rgb(16 21 40 / ${(0.75 * line).toFixed(3)})`;
+    put(E.html, at(S.html, [pr(t, 1, 2.8)]));
+    put(E.body, at(S.body, [pr(t, 18.8, 21.2)]));
+    put(E.hr, at(S.hr, [pr(t, 39, 41.4), pr(t, 46.6, 48.2)]));
+    E.html.style.opacity = pr(t, 0.2, 0.8); E.body.style.opacity = pr(t, 17.4, 18.2); E.hr.style.opacity = pr(t, 37.4, 38.2);
+    [E.html, E.body, E.hr].forEach((e) => { e.style.outlineColor = ink; });
+    const see = win(t, 30.4, 37); /* the dots under body show through */
+    E.body.style.backgroundColor = `color-mix(in srgb, ${mix(teach * 0.3, LILAC, BG)} ${(100 * pr(t, 28.6, 30.2) * (1 - 0.25 * see)).toFixed(1)}%, transparent)`;
+    H.forEach((i, m) => { i.style.opacity = t >= 38 && [1, 2, 6, 7].includes(m) ? 0 : pr(t, 8.8 + m * 0.45, 9.4 + m * 0.45); i.style.background = mix(teach, GREEN, RED); });
+    B.forEach((i, m) => { i.style.opacity = pr(t, 21.6 + m * 0.45, 22.2 + m * 0.45); i.style.background = mix(teach, LILAC, BLUE); });
+    const both = t >= 57.6; /* one single square per pair once the colors are the same: no seam */
+    L.forEach((i, m) => { i.style.opacity = pr(t, 48.4 + m * 0.3, 49 + m * 0.3); i.style.background = mix(teach, DARK, BLUE); i.style.width = both ? '50px' : '25px'; });
+    R.forEach((i, m) => { i.style.opacity = both ? 0 : pr(t, 49.6 + m * 0.3, 50.2 + m * 0.3); i.style.background = mix(teach, LIGHT, BLUE); });
+    /* last step: the real dotted borders take over from the discs */
+    const done = t >= 62.4;
+    G.h.style.visibility = G.b.style.visibility = done ? 'hidden' : 'visible';
+    E.html.style.border = done ? '50px dotted ' + RED : '0'; E.body.style.border = done ? '50px dotted ' + BLUE : '0';
+    /* the four hidden dots are cut away, so that their edges don't bleed around body */
+    E.html.style.clipPath = done ? 'polygon(-2px -2px,60px -2px,60px 100px,250px 100px,250px -2px,312px -2px,312px 202px,250px 202px,250px 100px,60px 100px,60px 202px,-2px 202px)' : 'none';
+    dash.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 45 = 310px · 300 − 2 × 50 = 200px'
+      : t < 17 ? n('53q = 50.08px') + ' → 50px'
+      : t < 28 ? '210 − 2 × 15 = 180px · 100 + 2 × 50 = 200px'
+      : t < 37 ? (fr ? '10 points, 6 visibles' : '10 dots, 6 visible')
+      : t < 46 ? '80 − 2 × 15 = 50px · 152 − 2 = 150px'
+      : t < 55 ? '50 − 2 × 25 = 0 · 150 + 2 × 25 = 200px'
+      : t < 61 ? 'html' + c + '#d24444 · body, hr' + c + '#556d7f'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
