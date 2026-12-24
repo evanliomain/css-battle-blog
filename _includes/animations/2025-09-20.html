@@ -1,0 +1,127 @@
+<figure class="anim t0920" data-duration="62" data-scene="t0920" data-wide="-240 -60 670 420" data-off-label="-234 -54" style="--bg:#492fb0">
+<style>
+.t0920 .scene [data-g]{position:absolute;left:0;top:0;width:400px;height:300px}
+.t0920 .scene [data-i]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0920 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0920 .scene [data-o]{position:absolute;width:calc(7px * var(--k, 1));height:calc(7px * var(--k, 1));margin:calc(-3.5px * var(--k, 1));border-radius:50%;background:#fff;box-shadow:0 0 0 calc(1.5px * var(--k, 1)) #1b2036;opacity:0}
+.t0920 .scene [data-a]{position:absolute;height:calc(2.5px * var(--k, 1));margin-top:calc(-1.25px * var(--k, 1));background:#fff;opacity:0}
+.t0920 .scene [data-a]::after{content:"";position:absolute;top:50%;border:calc(6px * var(--k, 1)) solid transparent;transform:translateY(-50%)}
+.t0920 .scene [data-a=r]::after{right:calc(-2px * var(--k, 1));border-right-width:0;border-left-color:#fff}
+.t0920 .scene [data-a=l]::after{left:calc(-2px * var(--k, 1));border-left-width:0;border-right-color:#fff}
+.t0920 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0920 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0920 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, trois disques roses, chacun traversé par un rectangle rose : vertical à gauche, incliné de 15° au milieu et de 30° à droite{% else %}On a purple background, three pink discs, each crossed by a pink rectangle: upright on the left, tilted by 15° in the middle and by 30° on the right{% endif %}"><div class="scene">
+<div data-g></div>
+<div data-i="0"></div><div data-i="1"></div><div data-i="2"></div>
+<div data-d="tile" style="top:0;height:300px"></div><div data-d="disc" style="left:149.92px;top:99.92px;width:100.16px;height:100.16px;border-radius:50%"></div><div data-d="body" style="left:40px;top:40px;width:320px;height:220px"></div>
+<div data-o style="left:330px;top:150px"></div><div data-o style="left:200px;top:150px"></div><div data-o style="left:70px;top:150px"></div>
+<div data-a="r" style="top:20px"></div><div data-a="l" style="top:246px"></div>
+<span class="zlab" data-l="t1" style="--x:200px;--y:24px">26px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:222px">{% if include.lang == "fr" %}disque&nbsp;: 100px{% else %}disc: 100px{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:24px">26 × 5 = 130px</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:222px">{% if include.lang == "fr" %}disque&nbsp;: 100px{% else %}disc: 100px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:40px">body</span>
+<span class="zlab" data-l="i3"></span>
+<span class="zlab" data-l="i4" style="--x:296px;--y:242px"></span>
+<span class="zlab" data-l="a1" style="--x:172px;--y:20px">265px</span>
+<span class="zlab" data-l="a2" style="--x:150px;--y:246px">{% if include.lang == "fr" %}-444,8px{% else %}-444.8px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:60px;--y:20px">265px</span>
+<span class="zlab" data-l="a4" style="--x:100px;--y:246px">{% if include.lang == "fr" %}-444,8px{% else %}-444.8px{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:-90px;--y:20px">265px</span>
+<span class="zlab" data-l="n1" style="--x:330px;--y:60px">1</span>
+<span class="zlab" data-l="n2" style="--x:200px;--y:60px">2</span>
+<span class="zlab" data-l="n3" style="--x:70px;--y:60px">3</span>
+<span class="zlab" data-l="r1" style="--x:330px;--y:50px">r=30</span>
+<span class="zlab" data-l="r2" style="--x:200px;--y:50px">r=15</span>
+<span class="zlab" data-l="r3" style="--x:70px;--y:50px">{% if include.lang == "fr" %}pas de r{% else %}no r{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#35c3c9"></i>{% if include.lang == "fr" %}canevas (fond de body){% else %}canvas (background of body){% endif %}</span><span><i style="--c:#ffb648"></i>img</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 5">&lt;img</span><span data-on="6"> r=30</span>><span data-on="5">&lt;img</span><span data-on="6"> r=15</span>><span data-on="5">&lt;img</span>>&lt;style>&amp; *{<span data-on="1 4">background:radial-gradient(1q,#DB5EAD 53q,#492FB0)</span><span data-on="1 2">50%/26px</span>;<span data-on="2 3 4" data-tone="2">zoom:5</span>;*{<span data-on="3">padding:3 1</span>;<span data-on="5">margin:1.4-139%0 10.6</span>;<span data-on="6">rotate:attr(r deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un disque dans une bande étroite"><h3>1. Un disque dans une bande étroite</h3><p>Le fond de body va à tout le canevas. C'est un disque de 100px, dans un carreau de 26px de large qui se répète. Sans zoom, chaque carreau ne montre que le milieu du disque.</p></div>
+<div class="cap" data-t="9" data-step="Le carreau grandit, pas le disque"><h3>2. Le carreau grandit, pas le disque</h3><p>Avec <code>zoom:5</code> sur body, le carreau passe à 130px. Le disque, lui, garde son rayon de 50px. Il y a la place pour trois disques entiers.</p></div>
+<div class="cap" data-t="17" data-step="Un img zoomé deux fois"><h3>3. Un img zoomé deux fois</h3><p>img est vide&nbsp;: ses paddings lui donnent 2&nbsp;×&nbsp;6px. Il est dans body, zoomé 5 fois, et il a aussi son propre <code>zoom:5</code>. En tout, 25 fois&nbsp;: 50&nbsp;×&nbsp;150px.</p></div>
+<div class="cap" data-t="26" data-step="Un disque trop grand"><h3>4. Un disque trop grand</h3><p>img a le même fond que body. Mais ici, le disque est zoomé aussi, 25 fois. Son bord sort de la boîte, et img devient tout rose.</p></div>
+<div class="cap" data-t="34" data-step="De droite à gauche"><h3>5. De droite à gauche</h3><p>La marge de droite est négative&nbsp;: elle ramène la suite de la ligne 444,8px en arrière. Chaque img arrive donc 129,8px à gauche du précédent.</p></div>
+<div class="cap" data-t="48" data-step="Un angle par img"><h3>6. Un angle par img</h3><p><code>attr(r deg</code> lit l'attribut <code>r</code> comme un angle. Chaque img tourne autour de son centre. Le dernier n'a pas de <code>r</code>&nbsp;: il reste droit.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="155 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 155 caractères</h3><p>Un seul dégradé, écrit une fois, fait les trois disques et les trois rectangles.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A disc in a narrow strip"><h3>1. A disc in a narrow strip</h3><p>The background of body goes to the whole canvas. It is a 100px disc, in a tile 26px wide that repeats. Without the zoom, each tile only shows the middle of the disc.</p></div>
+<div class="cap" data-t="9" data-step="The tile grows, not the disc"><h3>2. The tile grows, not the disc</h3><p>With <code>zoom:5</code> on body, the tile goes to 130px. The disc keeps its radius of 50px. There is now room for three whole discs.</p></div>
+<div class="cap" data-t="17" data-step="An img zoomed twice"><h3>3. An img zoomed twice</h3><p>img is empty: its paddings make it 2&nbsp;×&nbsp;6px. It is inside body, zoomed 5 times, and it also has its own <code>zoom:5</code>. That is 25 times in all: 50&nbsp;×&nbsp;150px.</p></div>
+<div class="cap" data-t="26" data-step="A disc too big"><h3>4. A disc too big</h3><p>img has the same background as body. But here, the disc is zoomed too, 25 times. Its edge leaves the box, and img is pink all over.</p></div>
+<div class="cap" data-t="34" data-step="From right to left"><h3>5. From right to left</h3><p>The right margin is negative: it takes the rest of the line 444.8px back. So each img lands 129.8px to the left of the one before.</p></div>
+<div class="cap" data-t="48" data-step="One angle per img"><h3>6. One angle per img</h3><p><code>attr(r deg</code> reads the attribute <code>r</code> as an angle. Each img turns around its center. The last one has no <code>r</code>: it stays upright.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="155 characters · 100% match"><h3>7. Result: 155 characters</h3><p>One gradient, written once, makes the three discs and the three rectangles.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0920 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s), $$ = (s) => [...fig.querySelectorAll('.scene ' + s)];
+  const live = fig.querySelector('.live'), canvas = $('[data-g]'), imgs = $$('[data-i]'), dots = $$('[data-o]'), labels = $$('[data-l]');
+  const tile = $('[data-d=tile]'), disc = $('[data-d=disc]'), body = $('[data-d=body]'), ar = $('[data-a=r]'), al = $('[data-a=l]');
+  const L = Object.fromEntries(labels.map((l) => [l.dataset.l, l]));
+  const fr = document.documentElement.lang === 'fr';
+  const num = (v) => v.toLocaleString(fr ? 'fr' : 'en').replace(/\s/g, '\u00a0');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#492fb0', PINK = '#db5ead', TEAL = '#35c3c9', AMBER = '#ffb648', R = 53 * 96 / 101.6;
+  const X = [305, 175, 45], A = [30, 15, 0];
+  const W = { t1: [1.4, 9], d1: [2.2, 9], t2: [12, 17], d2: [12.4, 17], b3: [18, 26], i3: [18.6, 26], i4: [27, 34], a1: [35.4, 39.4], a2: [37.2, 39.4], a3: [40.4, 43.4], a4: [41.8, 43.4], a5: [44.6, 48], n1: [34.4, 48], n2: [40.8, 48], n3: [45, 48], r1: [49, 56], r2: [49.6, 56], r3: [50.2, 56] };
+  /* arrows [start, end, from x, to x]: margins measured in Chrome */
+  const RIGHT = [[34.6, 35.8, 39.4, 40, 305], [39.6, 40.8, 43.4, -89.8, 175.2], [43.8, 45, 48, -219.6, 45.4]];
+  const LEFT = [[36.4, 37.6, 39.4, 355, -89.8], [41.2, 42.2, 43.4, 225.2, -219.6]];
+  const arrow = (e, list, t) => {
+    const a = list.find((v) => t >= v[0] && t < v[2]);
+    if (!a) { e.style.opacity = 0; return; }
+    const x = a[3] + (a[4] - a[3]) * pr(t, a[0], a[1]);
+    e.style.left = Math.min(a[3], x) + 'px'; e.style.width = Math.abs(x - a[3]) + 'px';
+    e.style.opacity = win(t, a[0], a[2]);
+  };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 56.4, 57.6) : 0, line = 1 - pr(t, 56.4, 57.6);
+    const w = 26 + 104 * pr(t, 9.8, 12);
+    canvas.style.background = `radial-gradient(1px, ${mix(teach, TEAL, PINK)} ${R}px, ${BG}) 50% / ${w}px`;
+    tile.style.left = 200 - w / 2 + 'px'; tile.style.width = w + 'px';
+    tile.style.opacity = win(t, 1, 17); disc.style.opacity = win(t, 1.8, 17); body.style.opacity = win(t, 17.4, 48) * 0.7;
+    /* zoom of img: 5 (from body alone), then 25 */
+    const z = 5 + 20 * pr(t, 20.4, 23), ink = mix(teach, AMBER, PINK);
+    const r = R * Math.pow(25, pr(t, 29, 32));
+    imgs.forEach((e, i) => {
+      const k = i ? 25 : z, x = i ? X[i] : 40 + 10.6 * k, y = 40 + 1.4 * k;
+      e.style.width = 2 * k + 'px'; e.style.height = 6 * k + 'px';
+      e.style.transform = `translate(${x}px,${y}px) rotate(${A[i] * pr(t, 49 + i * 0.6, 51 + i * 0.6)}deg)`;
+      e.style.opacity = i === 0 ? pr(t, 17.8, 18.6) : pr(t, i === 1 ? 40.4 : 44.6, i === 1 ? 41 : 45.2);
+      e.style.background = !i && t >= 26 && t < 32 ? `radial-gradient(1px, ${ink} ${r}px, ${mix(0.35 * teach, AMBER, BG)})` : `linear-gradient(${ink}, ${ink})`;
+      e.style.outline = line > 0 ? `calc(1.5px * var(--k, 1)) solid rgb(255 255 255 / ${line.toFixed(3)})` : 'none';
+    });
+    arrow(ar, RIGHT, t); arrow(al, LEFT, t);
+    dots.forEach((d) => { d.style.opacity = win(t, 48.4, 56); });
+    L.i3.textContent = `${num(Math.round(2 * z))} × ${num(Math.round(6 * z))}px`;
+    L.i3.style.setProperty('--x', 40 + 11.6 * z + 'px'); L.i3.style.setProperty('--y', 40 + 7.4 * z + 16 + 'px');
+    L.i4.textContent = (fr ? 'rayon\u00a0: ' : 'radius: ') + num(Math.round(r)) + 'px';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? (fr ? '53q ≈ 50,08px' : '53q ≈ 50.08px')
+      : t < 17 ? '5 × 26 = 130px'
+      : t < 26 ? (t < 21 ? '5 × 2 = 10px · 5 × 6 = 30px' : '25 × 2 = 50px · 25 × 6 = 150px')
+      : t < 34 ? '25 × 53q ≈ ' + num(1252) + 'px'
+      : t < 48 ? (fr ? '265 + 50 − 444,8 = -129,8px' : '265 + 50 − 444.8 = -129.8px')
+      : t < 56 ? '30° · 15° · 0°'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
