@@ -1,0 +1,113 @@
+<figure class="anim t0302" data-duration="60" data-scene="t0302" data-wide="-50 -40 500 380" data-off-label="-44 311" style="--bg:#565b75">
+<style>
+.t0302 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0302 .scene [data-p=turn]{left:100px;top:50px;width:200px;height:200px;transform-origin:50% 50%;z-index:3}
+.t0302 .scene .t0302-o{border:calc(2px * var(--k, 1)) dashed #14142a;outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .85);z-index:52;opacity:0}
+.t0302 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0302 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+@media (max-width:700px){.t0302 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : les marges réduisent html à 320 × 250. Ses bordures gauche et droite, en double, font quatre montants crème. body reçoit la même règle, mais sa police a une taille de 0 : ses marges de côté disparaissent, et il fait 200 × 200. Ses deux bordures font quatre barres debout, puis un quart de tour les couche entre les montants.{% else %}Animation: the margins shrink html to 320 × 250. Its left and right borders, in double, make four cream posts. body gets the same rule, but its font size is 0: its side margins vanish, and it is 200 × 200. Its two borders make four upright bars, then a quarter turn lays them down between the posts.{% endif %}">
+<div class="scene">
+<div data-p="h1"></div>
+<div data-p="h2"></div>
+<div data-p="h3"></div>
+<div data-p="h4"></div>
+<div data-p="turn">
+<div data-p="bg"></div>
+<div data-p="b1"></div>
+<div data-p="b2"></div>
+<div data-p="b3"></div>
+<div data-p="b4"></div>
+<div class="t0302-o" data-p="ob"></div>
+</div>
+<div class="t0302-o" data-p="oh"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">margin:25 5ch</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html : 320 × 250{% else %}html: 320 × 250{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">64q → 60</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">60 = 20 + 20 + 20</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:12px">{% if include.lang == "fr" %}5ch = 40 : body fait 120 × 200{% else %}5ch = 40: body is 120 × 200{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:12px">{% if include.lang == "fr" %}5ch = 0 : body fait 200 × 200{% else %}5ch = 0: body is 200 × 200{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:12px">{% if include.lang == "fr" %}les mêmes bordures{% else %}the same borders{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:12px">rotate:90deg</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:12px">{% if include.lang == "fr" %}même carré, barres couchées{% else %}same square, bars laid down{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f9a8d4"></i>{% if include.lang == "fr" %}bordures de html{% else %}html’s borders{% endif %}</span><span><i style="--c:#f97316"></i>{% if include.lang == "fr" %}bordure gauche de body{% else %}body’s left border{% endif %}</span><span><i style="--c:#bef264"></i>{% if include.lang == "fr" %}bordure droite de body{% else %}body’s right border{% endif %}</span><span><i style="--c:#a78bfa"></i>{% if include.lang == "fr" %}fond de body{% else %}body’s background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="1">background:#565B75</span>;<span data-on="1 4">margin:25 5ch</span>;<span data-on="2 3 5">border-inline:64q <span data-on="3" data-tone="2">double</span>#EED9D9</span>;*{<span data-on="6">rotate:90deg</span>;<span data-on="4" data-tone="2">font:0'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, 320 × 250"><h3>1. html, 320 × 250</h3><p>Le premier <code>*</code> vise tous les éléments, dont html. <code>5ch</code> font ici 40px. Il reste une boîte de 320 × 250. Le fond gris-bleu de html couvre tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Deux bordures de 60px"><h3>2. Deux bordures de 60px</h3><p><code>border-inline</code> met une bordure à gauche et une à droite. <code>64q</code> font 60,47px, et Chrome dessine 60px.</p></div>
+<div class="cap" data-t="16" data-step="double : quatre montants"><h3>3. double : quatre montants</h3><p>Le style <code>double</code> coupe chaque bordure en trois : un trait, un vide, un trait. Chaque partie fait 20px. html dessine donc les quatre montants.</p></div>
+<div class="cap" data-t="24" data-step="body : 5ch tombe à 0"><h3>4. body : 5ch tombe à 0</h3><p>body reçoit la même marge. Avec la police de html, il ferait 120px de large. Mais <code>font:0'</code> lui donne une taille de police de 0 : <code>5ch</code> font 0, et body devient un carré de 200px.</p></div>
+<div class="cap" data-t="35" data-step="Les mêmes bordures"><h3>5. Les mêmes bordures</h3><p><code>64q</code> ne dépend pas de la police. body a donc aussi deux bordures de 60px, et quatre barres debout.</p></div>
+<div class="cap" data-t="42" data-step="Un quart de tour"><h3>6. Un quart de tour</h3><p>body tourne autour de son centre, (200 ; 150). Comme c'est un carré, il retombe au même endroit. La bordure gauche passe en haut, la droite en bas.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="96 caractères · 100 % identique"><h3>7. Résultat : 96 caractères</h3><p>Une seule bordure écrite, dessinée deux fois : debout sur html, couchée sur body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, 320 × 250"><h3>1. html, 320 × 250</h3><p>The first <code>*</code> matches every element, html included. Here, <code>5ch</code> is 40px. A box of 320 × 250 is left. The slate-blue background of html covers the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="Two 60px borders"><h3>2. Two 60px borders</h3><p><code>border-inline</code> puts one border on the left and one on the right. <code>64q</code> is 60.47px, and Chrome draws 60px.</p></div>
+<div class="cap" data-t="16" data-step="double: four posts"><h3>3. double: four posts</h3><p>The <code>double</code> style cuts each border in three: a line, a gap, a line. Each part is 20px wide. So html draws the four posts.</p></div>
+<div class="cap" data-t="24" data-step="body: 5ch drops to 0"><h3>4. body: 5ch drops to 0</h3><p>body gets the same margin. With the font of html, it would be 120px wide. But <code>font:0'</code> gives it a font size of 0: <code>5ch</code> is 0, and body becomes a 200px square.</p></div>
+<div class="cap" data-t="35" data-step="The same borders"><h3>5. The same borders</h3><p><code>64q</code> does not depend on the font. So body has two 60px borders too, and four upright bars.</p></div>
+<div class="cap" data-t="42" data-step="A quarter turn"><h3>6. A quarter turn</h3><p>body turns around its center, (200, 150). It is a square, so it lands in the same place. The left border goes to the top, the right one to the bottom.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="96 characters · 100% match"><h3>7. Result: 96 characters</h3><p>One border in the code, drawn twice: upright on html, lying down on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0302 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const op = (e, o) => { e.style.opacity = o; };
+  const edges = (e, l, t, r, b) => { e.style.left = `${l}px`; e.style.top = `${t}px`; e.style.width = `${r - l}px`; e.style.height = `${b - t}px`; };
+  const C = '#eed9d9', N = '#565b75';
+  const L = { a1: [0.8, 5], a2: [5.6, 8.8], b1: [10.4, 15.7], c1: [18.6, 23.7], d1: [25.6, 29.4], d2: [31.4, 34.7], e1: [35.8, 41.7], f1: [42.6, 47.6], f2: [48.4, 52.8] };
+  // A pair of double borders between l and r: g grows the 60px band, s opens the gap. The band is one piece until s starts.
+  const pair = (p, l, r, t, b, g, s) => {
+    const w = s > 0 ? 31 - 11 * s : 60 * g, v = s > 0 ? w : 0;
+    edges(p[0], l, t, l + w, b); edges(p[1], l + 60 - v, t, l + 60, b);
+    edges(p[2], r - 60, t, r - 60 + v, b); edges(p[3], r - w, t, r, b);
+  };
+  const H = [P.h1, P.h2, P.h3, P.h4], B = [P.b1, P.b2, P.b3, P.b4];
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 53.4, 55.4));
+    // 1. The margins shrink html
+    const m = pr(t, 1.6, 4.6);
+    edges(P.oh, 40 * m, 25 * m, 400 - 40 * m, 300 - 25 * m);
+    op(P.oh, win(t, 0.2, 23.8));
+    // 2 and 3. Its borders, solid, then double
+    pair(H, 40, 360, 25, 275, pr(t, 10, 12.4), pr(t, 16.8, 18.8));
+    H.forEach((e) => { e.style.background = mix(k, '#f9a8d4', C); });
+    // 4. body: 120px wide with a 40px margin, then 200px (in the frame of the turning square)
+    const s = 40 * (1 - pr(t, 29.6, 31.6));
+    edges(P.bg, s, 0, 200 - s, 200); edges(P.ob, s, 0, 200 - s, 200);
+    P.bg.style.background = mix(k, '#a78bfa', N);
+    op(P.bg, pr(t, 24.6, 25.4)); op(P.ob, win(t, 24.6, 53));
+    // 5. Its borders; once laid down, in real colors, they reach 1px under the posts so that no seam shows
+    const a = pr(t, 43.4, 47.4), x = a === 1 ? 1 - k : 0;
+    pair(B, 0, 200, -x, 200 + x, pr(t, 36, 38), pr(t, 38.6, 40.4));
+    B.forEach((e, i) => { e.style.background = mix(k, i < 2 ? '#f97316' : '#bef264', C); });
+    // 6. The quarter turn
+    P.turn.style.transform = `rotate(${90 * a}deg)`;
+    labs.forEach((e) => op(e, win(t, ...L[e.dataset.l])));
+    live.textContent = t < 5 ? '5ch = 5 × 8 = 40' : t < 9 ? '400 - 40 - 40 = 320' : t < 16 ? (fr ? '64q = 60,47px → 60px' : '64q = 60.47px → 60px') : t < 24 ? '60 / 3 = 20'
+      : t < 29.6 ? '200 - 40 - 40 = 120' : t < 35 ? '200 - 0 - 0 = 200' : t < 42 ? '60 / 3 = 20' : t < 53 ? `${Math.round(90 * a)}°` : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
