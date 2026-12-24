@@ -1,0 +1,102 @@
+<figure class="anim t1021" data-duration="56" data-scene="t1021" data-wide="-40 -60 680 420" data-off-label="-36 -56" style="--bg:#7dddeb">
+<style>
+.t1021 .scene [data-b]{position:absolute;left:0;top:0;width:400px;height:300px}
+.t1021 .scene [data-b="html"]{left:10px;width:390px}
+.t1021 .scene [data-b="body"]{left:200px;outline:calc(1.5px * var(--k, 1)) solid transparent;outline-offset:calc(-1.5px * var(--k, 1))}
+.t1021 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #1b2540;opacity:0}
+.t1021 .scene [data-g="tile"]{top:0;height:300px}
+.t1021 .scene [data-g="dot"]{top:150px;width:calc(12px * var(--k, 1));height:calc(12px * var(--k, 1));border-style:solid;border-radius:50%;transform:translate(-50%,-50%)}
+.t1021 .scene [data-g="hid"]{top:60px;width:90px;height:180px;border-radius:0 90px 90px 0}
+.t1021:not([data-view="wide"]) .zlab[data-l="w4"]{visibility:hidden}
+.t1021 .t1021-tip{position:absolute;left:199px;top:141px;width:2px;height:18px;background:#4763b1;opacity:0}
+.t1021 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1021 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1021 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu clair, quatre demi-disques indigo en rangée : les deux de gauche sont bombés vers la droite, les deux de droite vers la gauche{% else %}On a light blue background, four indigo half discs in a row: the two on the left bulge to the right, the two on the right bulge to the left{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div class="t1021-tip"></div>
+<div data-g="tile" style="left:10px;width:100px"></div><div data-g="tile" style="left:110px;width:100px"></div><div data-g="tile" style="left:210px;width:100px"></div><div data-g="tile" style="left:310px;width:90px"></div>
+<div data-g="dot" style="left:10px"></div><div data-g="dot" style="left:110px"></div><div data-g="dot" style="left:210px"></div><div data-g="dot" style="left:310px"></div>
+<div data-g="hid" style="left:210px"></div><div data-g="hid" style="left:310px"></div>
+<span class="zlab" data-l="t1" style="--x:60px;--y:40px">100px</span>
+<span class="zlab" data-l="u1" style="--x:160px;--y:150px">100 × 300px</span>
+<span class="zlab" data-l="d2" style="--x:62px;--y:120px">{% if include.lang == "fr" %}0,945px{% else %}0.945px{% endif %}</span>
+<span class="zlab" data-l="r3" style="--x:52px;--y:150px">90px</span>
+<span class="zlab" data-l="g3" style="--x:255px;--y:150px">180px</span>
+<span class="zlab" data-l="h4" style="--x:105px;--y:30px">html</span>
+<span class="zlab" data-l="b4" style="--x:300px;--y:30px">body</span>
+<span class="zlab" data-l="w4" style="--x:400px;--y:270px">400px</span>
+<span class="zlab" data-l="h5" style="--x:105px;--y:30px">html</span>
+<span class="zlab" data-l="b5" style="--x:300px;--y:30px">body</span>
+<span class="zlab" data-l="h6" style="--x:305px;--y:30px">{% if include.lang == "fr" %}2 cachés{% else %}2 hidden{% endif %}</span>
+<span class="zlab" data-l="o6" style="--x:500px;--y:30px">{% if include.lang == "fr" %}2 hors canevas{% else %}2 off canvas{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#23875a"></i>html</span><span><i style="--c:#d9483b"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>*{*{<span data-on="4">margin:0-50%0 200</span>;<span data-on="5 6">scale:-1</span>}<span data-on="4" data-tone="2">background:</span><span data-on="1">10px/25%</span>radial-gradient(<span data-on="2">1q at 0</span>,<span data-on="3">#4763B1,5lh,#7DDDEB</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Des tuiles de 100px"><h3>1. Des tuiles de 100px</h3><p>L'image de fond de html fait 25&nbsp;% de sa largeur, donc 100px, et toute sa hauteur. Elle commence à x = 10 et se répète.</p></div>
+<div class="cap" data-t="8" data-step="Un cercle minuscule"><h3>2. Un cercle minuscule</h3><p><code>at 0</code> met le centre du dégradé sur le bord gauche de la tuile, à mi-hauteur. Le cercle n'a qu'un rayon de <code>1q</code>, même pas un pixel.</p></div>
+<div class="cap" data-t="16" data-step="Une longueur sans couleur"><h3>3. Une longueur sans couleur</h3><p><code>5lh</code> est seul entre les deux couleurs. Il repousse la seconde à 90px. L'indigo va net jusque-là, et la tuile n'en montre que la moitié droite.</p></div>
+<div class="cap" data-t="25" data-step="body, la même image"><h3>4. body, la même image</h3><p>body commence à x = 200. Sa marge de -50&nbsp;% le fait dépasser à droite, il garde donc 400px de large et les mêmes tuiles. Il couvre la moitié droite de html.</p></div>
+<div class="cap" data-t="34" data-step="body se retourne"><h3>5. body se retourne</h3><p><code>scale:-1</code> retourne body autour de son centre, à x = 400. La boîte reste en place, mais ses demi-disques sont bombés vers la gauche.</p></div>
+<div class="cap" data-t="42" data-step="Deux sur quatre"><h3>6. Deux sur quatre</h3><p>body cache deux demi-disques de html (en pointillés), et deux des siens sont hors du canevas. Il en reste deux par boîte.</p></div>
+<div class="cap" data-t="51" data-step="Résultat" data-live="100 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 100 caractères</h3><p>html montre les deux demi-disques de gauche, body les deux de droite.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="100px tiles"><h3>1. 100px tiles</h3><p>The background image of html takes 25% of its width, so 100px, and its full height. It starts at x = 10 and repeats.</p></div>
+<div class="cap" data-t="8" data-step="A tiny circle"><h3>2. A tiny circle</h3><p><code>at 0</code> puts the center of the gradient on the left edge of the tile, halfway down. The circle only has a radius of <code>1q</code>, not even one pixel.</p></div>
+<div class="cap" data-t="16" data-step="A length without a color"><h3>3. A length without a color</h3><p><code>5lh</code> stands alone between the two colors. It pushes the second one out to 90px. The indigo goes that far with a sharp edge, and the tile only shows its right half.</p></div>
+<div class="cap" data-t="25" data-step="body, the same picture"><h3>4. body, the same picture</h3><p>body starts at x = 200. Its -50% margin lets it stick out on the right, so it keeps a width of 400px and the same tiles. It covers the right half of html.</p></div>
+<div class="cap" data-t="34" data-step="body turns around"><h3>5. body turns around</h3><p><code>scale:-1</code> flips body around its center, at x = 400. The box stays in place, but its half discs now bulge to the left.</p></div>
+<div class="cap" data-t="42" data-step="Two out of four"><h3>6. Two out of four</h3><p>body hides two half discs of html (dashed), and two of its own are off canvas. That leaves two per box.</p></div>
+<div class="cap" data-t="51" data-step="Result" data-live="100 characters · 100% match"><h3>7. Result: 100 characters</h3><p>html shows the two half discs on the left, body the two on the right.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1021 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const html = fig.querySelector('[data-b="html"]'), body = fig.querySelector('[data-b="body"]');
+  const guides = $$('.scene [data-g]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#7dddeb', INK = '#4763b1', GREEN = '#23875a', RED = '#d9483b';
+  /* the background of the official code, with the radius r of the disc in px (a hair under 90 at the end: no stray pixel at the tips when scaled) */
+  const tiles = (ink, r, bg, x) => `${x}px / 100px 300px radial-gradient(circle at 0, ${ink} ${r.toFixed(3)}px, ${bg} 0)`;
+  const W = { t1: [2, 8], u1: [2.6, 8], d2: [9.6, 16], r3: [20.4, 25], g3: [21, 25], h4: [27.6, 34], b4: [27.6, 34], w4: [28.4, 34], h5: [37.6, 42], b5: [37.6, 42], h6: [43.6, 51], o6: [44.4, 51] };
+  const G = { tile: [0.8, 24], dot: [8.6, 17.4], hid: [43, 51] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 51.4, 52.6) : 0;
+    const r = t < 8.6 ? 0 : 0.945 + 89.045 * pr(t, 17, 19.6);
+    const see = win(t, 42.6, 51), line = 1 - pr(t, 51.4, 52.6);
+    html.style.background = tiles(mix(teach, GREEN, INK), r, BG, 0);
+    body.style.background = tiles(mix(teach, RED, INK), 89.99, mix(teach * 0.45, '#ffe3b8', BG), 10);
+    /* where the two middle discs touch: no pale line between them once the stage is scaled */
+    fig.querySelector('.t1021-tip').style.opacity = t >= 52.6 ? 1 : 0;
+    body.style.opacity = pr(t, 25.8, 27.2) * (1 - 0.3 * see);
+    body.style.transform = `scale(${1 - 2 * pr(t, 34.8, 37.4)})`;
+    body.style.outlineColor = `rgb(27 37 64 / ${line.toFixed(3)})`;
+    guides.forEach((g) => { g.style.opacity = win(t, ...G[g.dataset.g]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? (fr ? '25\u00a0%' : '25%') + ' × 400 = 100px'
+      : t < 16 ? '1q = ' + (fr ? '0,945px' : '0.945px')
+      : t < 25 ? '5lh = 5 × 18 = 90px'
+      : t < 34 ? '400 − 200 + 200 = 400px'
+      : t < 42 ? '410 → 390 · 510 → 290'
+      : t < 51 ? 'html' + c + '4 − 2 = 2 · body' + c + '4 − 2 = 2'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
