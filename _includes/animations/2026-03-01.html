@@ -1,0 +1,117 @@
+<figure class="anim t0301" data-duration="60" data-scene="t0301" data-wide="-50 -40 500 380" data-off-label="-44 318" style="--bg:#ac342e">
+<style>
+.t0301 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0301 .scene [data-p=sh]{left:40px;top:70px;width:270px;height:210px}
+.t0301 .scene [data-p=turn]{left:90px;top:20px;width:270px;height:210px;transform-origin:50% 50%;z-index:3}
+.t0301 .scene [data-p=sb]{inset:0}
+.t0301 .scene [data-p=all]{left:0;top:0;width:400px;height:300px;background:#ffedb7;clip-path:polygon(90px 20px,140px 20px,140px 70px,310px 70px,310px 20px,360px 20px,360px 230px,310px 230px,310px 280px,260px 280px,260px 230px,90px 230px,90px 280px,40px 280px,40px 70px,90px 70px);z-index:4;visibility:hidden}
+.t0301 .scene .t0301-o{border:calc(2px * var(--k, 1)) dashed #14142a;outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .85);z-index:52;opacity:0}
+.t0301 .scene .t0301-h{border:calc(2px * var(--k, 1)) dotted #fff;z-index:52;opacity:0}
+.t0301 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0301 .legend .t0301-lh{box-shadow:none;border:2px dotted currentColor;box-sizing:border-box}
+.t0301 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+@media (max-width:700px){.t0301 .scene .zlab{font-size:8px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : les marges réduisent html à 270 × 210. Une ombre intérieure crème le remplit autour d'un trou, puis le trou descend de 80px et sort par le bas : il reste une table à deux pieds. body, de la même taille, est décalé de 50px vers la droite et de 50px vers le haut. Il reçoit la même ombre, puis fait un demi-tour : sa table a les pieds en l'air. Les deux tables se recouvrent et forment la créature.{% else %}Animation: the margins shrink html to 270 × 210. A cream inner shadow fills it around a hole, then the hole moves 80px down and leaves through the bottom: a table with two legs is left. body, the same size, sits 50px further right and 50px higher. It gets the same shadow, then makes a half turn: its table has its legs up. The two tables overlap and form the creature.{% endif %}">
+<div class="scene">
+<div data-p="sh"></div>
+<div data-p="turn">
+<div data-p="sb"></div>
+<div class="t0301-h" data-p="hb"></div>
+<div class="t0301-o" data-p="ob"></div>
+</div>
+<div data-p="all"></div>
+<div class="t0301-h" data-p="hh"></div>
+<div class="t0301-o" data-p="oh"></div>
+<span class="zlab" data-l="a1" style="--x:175px;--y:175px">margin:70 90 5%40</span>
+<span class="zlab" data-l="a2" style="--x:175px;--y:175px">{% if include.lang == "fr" %}html : 270 × 210{% else %}html: 270 × 210{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:175px;--y:175px">{% if include.lang == "fr" %}trou : 170 × 110{% else %}hole: 170 × 110{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:175px;--y:240px">{% if include.lang == "fr" %}80px plus bas{% else %}80px down{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:175px;--y:135px">{% if include.lang == "fr" %}une table, deux pieds{% else %}a table, two legs{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:225px;--y:45px">{% if include.lang == "fr" %}body : 270 × 210{% else %}body: 270 × 210{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:225px;--y:85px">{% if include.lang == "fr" %}la même table{% else %}the same table{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:225px;--y:125px">scale:-1</span>
+<span class="zlab" data-l="f2" style="--x:225px;--y:165px">{% if include.lang == "fr" %}pieds en l'air{% else %}legs up{% endif %}</span>
+<span class="zlab" data-l="f3" style="--x:225px;--y:48px">{% if include.lang == "fr" %}html, vu par le trou{% else %}html, through the hole{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f9a8d4"></i>{% if include.lang == "fr" %}ombre de html{% else %}html’s shadow{% endif %}</span><span><i style="--c:#60a5fa"></i>{% if include.lang == "fr" %}ombre de body{% else %}body’s shadow{% endif %}</span><span><i class="t0301-lh" style="--c:transparent"></i>{% if include.lang == "fr" %}trou de l'ombre{% else %}hole in the shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="2 3 5">box-shadow:inset 0 <span data-on="3" data-tone="2">5pc</span> 0 <span data-on="2" data-tone="2">53q</span>#FFEDB7</span>;<span data-on="1">margin:70 90 5%40</span>;*{<span data-on="4" data-tone="2">background:#AC342E</span>;<span data-on="4">margin:-50-50 50 50</span>;<span data-on="6">scale:-1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, 270 × 210"><h3>1. html, 270 × 210</h3><p>Les marges font 70px en haut, 90px à droite, 20px en bas et 40px à gauche. <code>5%</code>, c'est 5 % des 400px de largeur, même en bas.</p></div>
+<div class="cap" data-t="9" data-step="Une ombre autour d'un trou"><h3>2. Une ombre autour d'un trou</h3><p>L'ombre <code>inset</code> se peint dans la boîte. <code>53q</code> font 50,08px : le trou est plus petit que la boîte de 50px de chaque côté.</p></div>
+<div class="cap" data-t="17.5" data-step="Le trou sort par le bas"><h3>3. Le trou sort par le bas</h3><p><code>5pc</code> font 80px. Le trou descend et dépasse le bas de la boîte de 30px. Il reste un plateau de 130px et deux pieds de 50px de large.</p></div>
+<div class="cap" data-t="27" data-step="body, décalé de 50px"><h3>4. body, décalé de 50px</h3><p>-50 en haut et à droite, 50 en bas et à gauche : body garde la taille de html, 50px plus à droite et 50px plus haut. Son fond part sur le canevas, donc sa boîte reste vide.</p></div>
+<div class="cap" data-t="36" data-step="La même ombre"><h3>5. La même ombre</h3><p>Le premier <code>*</code> vise aussi body. Il dessine la même table, par-dessus celle de html.</p></div>
+<div class="cap" data-t="43" data-step="Un demi-tour"><h3>6. Un demi-tour</h3><p><code>scale:-1</code> retourne body dans les deux sens. Cela revient à un demi-tour autour de son centre, (225 ; 125). Ses pieds pointent vers le haut.</p></div>
+<div class="cap" data-t="54" data-step="Résultat" data-live="112 caractères · 100 % identique"><h3>7. Résultat : 112 caractères</h3><p>Une seule ombre écrite, deux tables. Leur recouvrement fait le corps de la créature.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, 270 × 210"><h3>1. html, 270 × 210</h3><p>The margins are 70px at the top, 90px on the right, 20px at the bottom and 40px on the left. <code>5%</code> is 5% of the 400px width, even at the bottom.</p></div>
+<div class="cap" data-t="9" data-step="A shadow around a hole"><h3>2. A shadow around a hole</h3><p>The <code>inset</code> shadow is painted inside the box. <code>53q</code> is 50.08px: the hole is 50px smaller than the box on each side.</p></div>
+<div class="cap" data-t="17.5" data-step="The hole leaves at the bottom"><h3>3. The hole leaves at the bottom</h3><p><code>5pc</code> is 80px. The hole moves down and goes 30px past the bottom of the box. What is left is a 130px top and two legs, 50px wide.</p></div>
+<div class="cap" data-t="27" data-step="body, moved by 50px"><h3>4. body, moved by 50px</h3><p>-50 at the top and right, 50 at the bottom and left: body keeps the size of html, 50px further right and 50px higher. Its background goes to the canvas, so its box stays empty.</p></div>
+<div class="cap" data-t="36" data-step="The same shadow"><h3>5. The same shadow</h3><p>The first <code>*</code> matches body too. It draws the same table, on top of the one of html.</p></div>
+<div class="cap" data-t="43" data-step="A half turn"><h3>6. A half turn</h3><p><code>scale:-1</code> flips body both ways. This is the same as a half turn around its center, (225, 125). Its legs point up.</p></div>
+<div class="cap" data-t="54" data-step="Result" data-live="112 characters · 100% match"><h3>7. Result: 112 characters</h3><p>One shadow in the code, two tables. Where they overlap, they make the body of the creature.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0301 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const op = (e, o) => { e.style.opacity = o; };
+  const edges = (e, l, t, r, b) => { e.style.left = `${l}px`; e.style.top = `${t}px`; e.style.width = `${r - l}px`; e.style.height = `${b - t}px`; };
+  const C = '#ffedb7';
+  const L = { a1: [0.8, 5], a2: [5.6, 8.8], b1: [12.4, 17.2], c1: [21, 26.6], c2: [22, 26.6], d1: [31, 35.6], e1: [39, 42.7], f1: [43.4, 48], f2: [48.8, 53.6], f3: [48.8, 53.6] };
+  // An inner shadow of spread s, moved d px down, and the outline of its hole; x, y: corner of the box.
+  const shadow = (e, h, x, y, s, d, c) => {
+    e.style.boxShadow = s > 0 ? `inset 0 ${d}px 0 ${s}px ${c}` : 'none';
+    edges(h, x + s, y + s + d, x + 270 - s, y + 210 - s + d);
+  };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 54.4, 56.4));
+    // 1. The margins shrink html
+    const m = pr(t, 1.6, 4.6);
+    edges(P.oh, 40 * m, 70 * m, 400 - 90 * m, 300 - 20 * m);
+    op(P.oh, win(t, 0.2, 35.8));
+    // 2 and 3. The shadow closes in around the hole, then the hole moves down
+    shadow(P.sh, P.hh, 40, 70, 50 * pr(t, 9.8, 12.2), 80 * pr(t, 18.2, 21), mix(k, '#f9a8d4', C));
+    op(P.hh, win(t, 9.6, 27));
+    // 4. body: the box of html, moved 50px right and 50px up
+    const b = pr(t, 28, 30.6);
+    edges(P.ob, -50 * (1 - b), 50 * (1 - b), 270 - 50 * (1 - b), 210 + 50 * (1 - b));
+    op(P.ob, win(t, 27.2, 54));
+    // 5. The same shadow
+    const g = pr(t, 36.6, 38.8);
+    shadow(P.sb, P.hb, 0, 0, 50 * g, 80 * g, mix(k, '#60a5fa', C));
+    op(P.hb, win(t, 36.6, 54));
+    // 6. The half turn
+    const a = pr(t, 44, 48);
+    P.turn.style.transform = a > 0 && a < 1 ? `rotate(${180 * a}deg)` : a === 1 ? 'scale(-1)' : 'none';
+    // 7. In real colors, one shape with the outline of both shadows replaces them, so that no seam shows between them
+    const one = t >= 54 && k === 0;
+    P.all.style.visibility = one ? 'visible' : 'hidden';
+    [P.sh, P.sb].forEach((e) => { e.style.visibility = one ? 'hidden' : 'visible'; });
+    labs.forEach((e) => op(e, win(t, ...L[e.dataset.l])));
+    live.textContent = t < 3.2 ? '400 - 90 - 40 = 270' : t < 9 ? '300 - 70 - 20 = 210' : t < 13 ? (fr ? '53q = 50,08px' : '53q = 50.08px') : t < 17.5 ? '270 - 100 = 170 · 210 - 100 = 110' : t < 27 ? '70 + 50 + 80 = 200'
+      : t < 36 ? '40 + 50 = 90 · 70 - 50 = 20' : t < 43 ? (fr ? 'une ombre, deux boîtes' : 'one shadow, two boxes') : t < 54 ? `${Math.round(180 * a)}°` : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
