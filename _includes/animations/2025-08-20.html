@@ -1,0 +1,147 @@
+<figure class="anim t0820" data-duration="63" data-scene="t0820" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#414b81">
+<style>
+.t0820 .scene [data-e]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0820 .scene [data-e^="dot"]{width:100px;height:100px;border-radius:50%}
+.t0820 .scene [data-e^="box"]{outline:calc(1.5px * var(--k, 1)) solid #fff}
+.t0820 .scene [data-e^="fr"]{outline:calc(1.5px * var(--k, 1)) dashed #fff}
+.t0820 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0820 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0820 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, quatre feuilles jaune pâle, rondes avec un coin carré tourné vers le centre, et un rectangle jaune au milieu{% else %}On a dark blue background, four pale yellow leaves, round with one square corner turned toward the center, and a yellow rectangle in the middle{% endif %}"><div class="scene">
+<div data-e="img"></div>
+<div data-e="sq0"></div><div data-e="sq1"></div><div data-e="sq2"></div><div data-e="sq3"></div>
+<div data-e="fill"></div>
+<div data-e="ti0"></div><div data-e="ti1"></div><div data-e="ti2"></div><div data-e="ti3"></div>
+<div data-e="dot0"></div><div data-e="dot1"></div><div data-e="dot2"></div><div data-e="dot3"></div><div data-e="ring"></div>
+<div data-e="frout"></div><div data-e="frhtml"></div><div data-e="frbody"></div>
+<div data-e="boxhtml"></div><div data-e="boxbody"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:112px">html</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:150px">80 × 50px</span>
+<span class="zlab" data-l="w1" style="--x:80px;--y:150px">160px</span>
+<span class="zlab" data-l="v1" style="--x:200px;--y:62px">125px</span>
+<span class="zlab" data-l="o2" style="--x:200px;--y:75px">100px</span>
+<span class="zlab" data-l="d2" style="--x:110px;--y:75px">100px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:92px">180 × 150px</span>
+<span class="zlab" data-l="n4" style="--x:160px;--y:62px">99px</span>
+<span class="zlab" data-l="e4" style="--x:200px;--y:100px">{% if include.lang == "fr" %}vide{% else %}empty{% endif %}</span>
+<span class="zlab" data-l="f4" style="--x:200px;--y:200px">{% if include.lang == "fr" %}vide{% else %}empty{% endif %}</span>
+<span class="zlab" data-l="h5" style="--x:200px;--y:96px">{% if include.lang == "fr" %}html&nbsp;: pas de --a{% else %}html: no --a{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:204px">--a: 50%/8px</span>
+<span class="zlab" data-l="g6" style="--x:200px;--y:96px">80 × 50px</span>
+<span class="zlab" data-l="t6" style="--x:200px;--y:204px">4 × (40 × 25px)</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ff7a66"></i>outline de html</span><span><i style="--c:#45c486"></i>border-image de html</span><span><i style="--c:#5fd4f0"></i>border-image de body</span>{% else %}<span><i style="--c:#ff7a66"></i>outline of html</span><span><i style="--c:#45c486"></i>border-image of html</span><span><i style="--c:#5fd4f0"></i>border-image of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>&amp;{background:#414B81;<span data-on="1">margin:125 160</span>;<span data-on="2">outline:25vw dotted#FADE8B</span>}*{<span data-on="5 6">*{--a:50%/8px}</span><span data-on="3">border-image:conic-gradient(#FADE8B)</span><span data-on="4">99</span>/<span data-on="5" data-tone="2">var(--a,</span><span data-on="3">53q/53q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une petite boîte html"><h3>1. Une petite boîte html</h3><p>Les marges laissent à html une boîte de 80 × 50px au centre. Rien n'est encore peint, à part le fond du canevas.</p></div>
+<div class="cap" data-t="8" data-step="Quatre points géants"><h3>2. Quatre points géants</h3><p>L'outline fait 100px d'épaisseur, en pointillés. Chaque point fait 100px de large. Il y en a un à chaque coin, et il ne reste pas la place d'en mettre un autre entre deux.</p></div>
+<div class="cap" data-t="18" data-step="Une image autour de html"><h3>3. Une image autour de html</h3><p>L'image est un dégradé d'une seule couleur. Le second <code>53q</code> la fait dépasser de 50,08px de chaque côté de html.</p></div>
+<div class="cap" data-t="27" data-step="Seulement les coins"><h3>4. Seulement les coins</h3><p><code>99</code> coupe à 99px de chaque bord. Les découpes se chevauchent, il ne reste donc rien pour les côtés. Chaque coin est ensuite réduit à 50,08px : c'est le coin carré d'une feuille.</p></div>
+<div class="cap" data-t="39" data-step="Une variable pour body"><h3>5. Une variable pour body</h3><p>body a la même border-image. Mais <code>--a</code> n'existe que dans html : html prend le repli, <code>53q/53q</code>, et body prend <code>50%/8px</code>.</p></div>
+<div class="cap" data-t="48" data-step="Le rectangle du centre"><h3>6. Le rectangle du centre</h3><p>8px de chaque côté effacent la marge de body : l'image retrouve les 80 × 50px de html. Avec 50 %, les quatre coins se touchent et la remplissent.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="140 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 140 caractères</h3><p>Quatre points, quatre coins carrés et un rectangle, avec deux boîtes et sans aucune balise de plus.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A small html box"><h3>1. A small html box</h3><p>The margins leave html a box of 80 × 50px in the center. Nothing is painted yet, except the background of the canvas.</p></div>
+<div class="cap" data-t="8" data-step="Four giant dots"><h3>2. Four giant dots</h3><p>The outline is 100px thick, and dotted. Each dot is 100px wide. There is one at each corner, and no room for another one in between.</p></div>
+<div class="cap" data-t="18" data-step="An image around html"><h3>3. An image around html</h3><p>The image is a gradient with a single color. The second <code>53q</code> makes it stick out by 50.08px on each side of html.</p></div>
+<div class="cap" data-t="27" data-step="Only the corners"><h3>4. Only the corners</h3><p><code>99</code> cuts 99px from each edge. The cuts overlap, so nothing is left for the sides. Each corner is then shrunk to 50.08px: this is the square corner of a leaf.</p></div>
+<div class="cap" data-t="39" data-step="A variable for body"><h3>5. A variable for body</h3><p>body has the same border-image. But <code>--a</code> only exists inside html: html takes the fallback, <code>53q/53q</code>, and body takes <code>50%/8px</code>.</p></div>
+<div class="cap" data-t="48" data-step="The center rectangle"><h3>6. The center rectangle</h3><p>8px on each side cancel the margin of body: the image is back to the 80 × 50px of html. With 50%, the four corners meet and fill it.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="140 characters · 100% match"><h3>7. Result: 140 characters</h3><p>Four dots, four square corners and a rectangle, with two boxes and no extra tag.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0820 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#fade8b', RED = '#ff7a66', GREEN = '#45c486', CYAN = '#5fd4f0';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [3.4, 8], s1: [3.8, 8], w1: [1.6, 8], v1: [2, 8], o2: [9.8, 12.6], d2: [13.6, 18], a3: [21.6, 27], n4: [28.6, 32], e4: [35, 39], f4: [35, 39], h5: [40, 48], b5: [41.4, 48], c5: [42.4, 48], g6: [50.4, 58], t6: [54.4, 58] };
+  return (t) => {
+    const real = pr(t, 58.4, 59.6), line = 1 - real;
+    const teach = fig.dataset.teach === '1' ? line : 0;
+    const red = mix(teach, RED, INK), green = mix(teach, GREEN, INK), cyan = mix(teach, CYAN, INK);
+    /* html: the margins push the box in */
+    const m = pr(t, 1, 3);
+    put(E.boxhtml, 160 * m, 125 * m, 400 - 320 * m, 300 - 250 * m);
+    E.boxhtml.style.opacity = pr(t, 0.3, 0.9) * line;
+    /* outline: ring, then dots; see-through in steps 3 and 4, to show what is under them */
+    const o = 100 * pr(t, 8.6, 9.8);
+    put(E.frout, 160 - o, 125 - o, 80 + 2 * o, 50 + 2 * o);
+    E.frout.style.opacity = win(t, 8.6, 18);
+    const thin = Math.min(pr(t, 18.4, 19.4), 1 - pr(t, 37.4, 38.6));
+    [[60, 25], [240, 25], [60, 175], [240, 175]].forEach(([x, y], i) => {
+      const e = E['dot' + i];
+      put(e, x, y, 100, 100);
+      e.style.backgroundColor = red;
+      e.style.opacity = pr(t, 11 + i * 0.5, 11.6 + i * 0.5) * (1 - 0.7 * thin);
+    });
+    /* border-image area of html */
+    const g = 50 * pr(t, 19.4, 21.4);
+    put(E.frhtml, 160 - g, 125 - g, 80 + 2 * g, 50 + 2 * g);
+    E.frhtml.style.opacity = win(t, 19, 39);
+    put(E.img, 160 - g, 125 - g, 80 + 2 * g, 50 + 2 * g);
+    E.img.style.backgroundColor = green;
+    E.img.style.opacity = 0.75 * Math.min(pr(t, 19, 19.8), 1 - pr(t, 28, 29));
+    /* slices of 99px, shrunk to 50px corners */
+    const s = 99 - 49 * pr(t, 32, 34.4);
+    [[0, 0], [1, 0], [0, 1], [1, 1]].forEach(([i, j], n) => {
+      const e = E['sq' + n];
+      put(e, i ? 290 - s : 110, j ? 225 - s : 75, s, s);
+      e.style.backgroundColor = green;
+      e.style.opacity = pr(t, 28, 29) * (0.45 + 0.55 * pr(t, 33, 34.4));
+      e.style.outline = `calc(1.5px * var(--k, 1)) solid rgb(255 255 255 / ${(line * (1 - pr(t, 37.4, 38.6))).toFixed(3)})`;
+    });
+    /* body and its border-image */
+    put(E.boxbody, 168, 133, 64, 34);
+    E.boxbody.style.opacity = pr(t, 40.6, 41.4) * line;
+    const q = 8 * pr(t, 48.8, 50.2);
+    put(E.frbody, 168 - q, 133 - q, 64 + 2 * q, 34 + 2 * q);
+    E.frbody.style.opacity = win(t, 48.6, 58);
+    [[0, 0], [1, 0], [0, 1], [1, 1]].forEach(([i, j], n) => {
+      const e = E['ti' + n];
+      put(e, 160 + 40 * i, 125 + 25 * j, 40, 25);
+      e.style.backgroundColor = cyan;
+      e.style.opacity = pr(t, 51.4 + n * 0.6, 52 + n * 0.6);
+      e.style.outline = `calc(1px * var(--k, 1)) solid rgb(255 255 255 / ${line.toFixed(3)})`;
+    });
+    /* one block under the four tiles in the real colors: no seam */
+    put(E.fill, 160, 125, 80, 50);
+    E.fill.style.backgroundColor = INK;
+    E.fill.style.opacity = t >= 59.6 ? 1 : 0;
+    if (t >= 59.6) for (let n = 0; n < 4; n++) E['ti' + n].style.opacity = 0;
+    /* at the end, the dots are drawn by a real dotted outline, like in the solution */
+    put(E.ring, 160, 125, 80, 50);
+    E.ring.style.outline = '100px dotted ' + INK;
+    E.ring.style.opacity = t >= 59.6 ? 1 : 0;
+    if (t >= 59.6) for (let n = 0; n < 4; n++) E['dot' + n].style.opacity = 0;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 160 = 80px · 300 − 2 × 125 = 50px'
+      : t < 18 ? '25vw = ' + (fr ? '25\u00a0%' : '25%') + ' × 400 = 100px'
+      : t < 27 ? (fr ? '53q = 50,08px · 80 + 2 × 50,08 = 180,16px' : '53q = 50.08px · 80 + 2 × 50.08 = 180.16px')
+      : t < 39 ? (fr ? '99 + 99 = 198 · plus que 180,16 et que 150,16' : '99 + 99 = 198 · more than 180.16 and 150.16')
+      : t < 48 ? 'html' + c + '53q/53q · body' + c + '50%/8px'
+      : t < 58 ? '64 + 2 × 8 = 80px · 34 + 2 × 8 = 50px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
