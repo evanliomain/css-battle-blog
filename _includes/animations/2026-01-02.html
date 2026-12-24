@@ -1,0 +1,99 @@
+<figure class="anim t0102" data-duration="50" data-scene="t0102" data-wide="-50 -40 500 490" data-off-label="-46 425" style="--bg:#4a9a86">
+<style>
+.t0102 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0102 .scene svg .t0102-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0102 .scene svg .t0102-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t0102 .scene svg .t0102-m{fill:none;stroke:#fff;stroke-width:calc(3px * var(--k, 1))}
+.t0102 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0102 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center}
+@media (max-width:700px){.t0102 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, une rangée de quatre cadres jaune pâle, plus hauts que larges. Chacun contient un disque, en bas, en haut, en bas, puis en haut{% else %}On a green background, a row of four pale yellow frames, taller than wide. Each one holds a disc: low, high, low, then high{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><g data-p="turn"><g data-p="hb"><path class="t0102-u" d="M0 0h400v420h-400Z"/><path class="t0102-o" d="M0 0h400v420h-400Z"/></g><g data-p="bb"><path class="t0102-u" d="M8 20h384v380h-384Z"/><path class="t0102-o" d="M8 20h384v380h-384Z"/></g><g data-p="li"><g><path fill-rule="evenodd" d="M80 20h120v80h-120ZM90 30v60h100v-60Z"/><circle cx="120" cy="60" r="15"/></g><g><path fill-rule="evenodd" d="M80 120h120v80h-120ZM90 130v60h100v-60Z"/><circle cx="120" cy="160" r="15"/></g><g><path fill-rule="evenodd" d="M80 220h120v80h-120ZM90 230v60h100v-60Z"/><circle cx="120" cy="260" r="15"/></g><g><path fill-rule="evenodd" d="M80 320h120v80h-120ZM90 330v60h100v-60Z"/><circle cx="120" cy="360" r="15"/></g></g><g data-p="lb"><path class="t0102-u" d="M80 20h120v80h-120ZM80 120h120v80h-120ZM80 220h120v80h-120ZM80 320h120v80h-120Z"/><path class="t0102-o" d="M80 20h120v80h-120ZM80 120h120v80h-120ZM80 220h120v80h-120ZM80 320h120v80h-120Z"/></g></g><g data-p="mg"><path class="t0102-m" d="M8 60h72M8 54v12M80 54v12M200 60h192M200 54v12M392 54v12M140 100v20M134 100h12M134 120h12M140 200v20M134 200h12M134 220h12M140 300v20M134 300h12M134 320h12"/></g><g data-p="ce"><circle cx="200" cy="210" r="6" fill="#fff" stroke="#101528" stroke-width="2"/></g></svg>
+<span class="zlab" data-l="h" style="--x:320px;--y:12px">html · 400 × 420</span>
+<span class="zlab" data-l="b" style="--x:320px;--y:400px">body · 384 × 380</span>
+<span class="zlab" data-l="n1" style="--x:140px;--y:60px">li</span>
+<span class="zlab" data-l="n2" style="--x:140px;--y:160px">li r</span>
+<span class="zlab" data-l="n3" style="--x:140px;--y:260px">li</span>
+<span class="zlab" data-l="n4" style="--x:140px;--y:360px">li r</span>
+<span class="zlab" data-l="ml" style="--x:44px;--y:84px">72px</span>
+<span class="zlab" data-l="mr" style="--x:296px;--y:84px">50% = 192px</span>
+<span class="zlab" data-l="g1" style="--x:176px;--y:110px">20px</span>
+<span class="zlab" data-l="g2" style="--x:176px;--y:210px">20px</span>
+<span class="zlab" data-l="g3" style="--x:176px;--y:310px">20px</span>
+<span class="zlab" data-l="c" style="--x:270px;--y:210px">{% if include.lang == "fr" %}centre de html{% else %}center of html{% endif %}</span>
+<span class="zlab" data-l="r1" style="--x:350px;--y:228px">li 1</span>
+<span class="zlab" data-l="r2" style="--x:250px;--y:228px">li 2</span>
+<span class="zlab" data-l="r3" style="--x:150px;--y:228px">li 3</span>
+<span class="zlab" data-l="r4" style="--x:50px;--y:228px">li 4</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2747c9"></i>&lt;li></span><span><i style="--c:#a3154f"></i>&lt;li r></span><span><i style="--c:#ffb000"></i>{% if include.lang == "fr" %}puces{% else %}bullets{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;li></span><span data-on="1 5">&lt;li r></span><span data-on="1">&lt;li></span><span data-on="1 5">&lt;li r></span>&lt;style><span data-on="5">[r]{scale:-1}</span>&amp;{<span data-on="6">rotate:90deg</span>;<span data-on="6" data-tone="2">background:#4A9A86</span>;li{<span data-on="3">border:solid+11q</span>;<span data-on="3 4" data-tone="2">color:FAE29E</span>;<span data-on="3">padding:1 4%9</span>;<span data-on="2">margin:20 50%20 72</span>;<span data-on="4">font:25vw/.5'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Quatre éléments de liste"><h3>1. Quatre éléments de liste</h3><p>Ils sont l'un sous l'autre dans body. Voici la page avant que html ne tourne&nbsp;: elle fait 420px de haut, et le dernier élément est sous le canevas.</p></div>
+<div class="cap" data-t="8" data-step="Les marges"><h3>2. Les marges</h3><p>72px à gauche et la moitié de body à droite&nbsp;: il reste 120px. Les marges de 20px entre deux voisins fusionnent&nbsp;: il y a 20px entre eux, et pas 40.</p></div>
+<div class="cap" data-t="16" data-step="Les cadres"><h3>3. Les cadres</h3><p><code>11q</code> donne une bordure de 10px, dans la couleur du texte. Avec une ligne de 50px et <code>padding</code>, chaque cadre fait 80px de haut.</p></div>
+<div class="cap" data-t="23" data-step="Les puces"><h3>4. Les puces</h3><p>Chaque <code>&lt;li></code> a une puce, elle aussi dans la couleur du texte. Avec une police de 100px, c'est un disque de 30px, à gauche dans le cadre.</p></div>
+<div class="cap" data-t="30" data-step="Un demi-tour sur deux"><h3>5. Un demi-tour sur deux</h3><p><code>scale:-1</code> retourne une boîte autour de son centre, comme un demi-tour. Le cadre reste le même. La puce passe de l'autre côté.</p></div>
+<div class="cap" data-t="37" data-step="Un quart de tour"><h3>6. Un quart de tour</h3><p>html tourne autour de son centre, en (200&nbsp;; 210). La colonne devient une rangée, et le premier <code>&lt;li></code> se retrouve à droite. Le fond de html couvre tout le canevas.</p></div>
+<div class="cap" data-t="45" data-step="Résultat" data-live="153 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 153 caractères</h3><p>Une seule règle pour les quatre cadres et leurs disques, un demi-tour pour deux d'entre eux, un quart de tour pour la page.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Four list items"><h3>1. Four list items</h3><p>They sit one below the other in body. This is the page before html turns: it is 420px high, and the last item is below the canvas.</p></div>
+<div class="cap" data-t="8" data-step="The margins"><h3>2. The margins</h3><p>72px on the left and half of body on the right: 120px are left. The 20px margins of two neighbors collapse: there are 20px between them, not 40.</p></div>
+<div class="cap" data-t="16" data-step="The frames"><h3>3. The frames</h3><p><code>11q</code> gives a 10px border, in the text color. With a line of 50px and the <code>padding</code>, each frame is 80px high.</p></div>
+<div class="cap" data-t="23" data-step="The bullets"><h3>4. The bullets</h3><p>Each <code>&lt;li></code> has a bullet, in the text color too. With a 100px font, it is a disc 30px wide, on the left in the frame.</p></div>
+<div class="cap" data-t="30" data-step="A half turn for two"><h3>5. A half turn for two</h3><p><code>scale:-1</code> flips a box around its center, like a half turn. The frame stays the same. The bullet moves to the other side.</p></div>
+<div class="cap" data-t="37" data-step="A quarter turn"><h3>6. A quarter turn</h3><p>html turns around its center, at (200, 210). The column becomes a row, and the first <code>&lt;li></code> ends up on the right. The background of html covers the whole canvas.</p></div>
+<div class="cap" data-t="45" data-step="Result" data-live="153 characters · 100% match"><h3>7. Result: 153 characters</h3><p>One rule for the four frames and their discs, a half turn for two of them, a quarter turn for the page.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0102 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const L = [...P.li.children].map((g, i) => ({ g, frame: g.children[0], dot: g.children[1], cy: 60 + 100 * i, r: i % 2 }));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { h: [0.4, 8], b: [2, 8], n1: [3.6, 8], n2: [4, 8], n3: [4.4, 8], n4: [4.8, 8], ml: [8.6, 16], mr: [9.6, 16], g1: [11.4, 16], g2: [11.8, 16], g3: [12.2, 16], c: [37.4, 39.4], r1: [42, 45], r2: [42, 45], r3: [42, 45], r4: [42, 45] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 : 0;
+    const k = teach * (1 - pr(t, 45.2, 46.8));
+    P.turn.setAttribute('transform', `rotate(${90 * pr(t, 39, 41.8)} 200 210)`);
+    L.forEach((l, i) => {
+      l.frame.style.fill = mix(k, l.r ? '#a3154f' : '#2747c9', '#fae29e');
+      l.dot.style.fill = mix(k, '#ffb000', '#fae29e');
+      l.frame.style.opacity = pr(t, 16.4 + i * 0.4, 17.6 + i * 0.4);
+      l.dot.setAttribute('r', 15 * pr(t, 23.4 + i * 0.4, 24.6 + i * 0.4));
+      l.g.setAttribute('transform', l.r ? `rotate(${180 * pr(t, i === 1 ? 30.8 : 33, i === 1 ? 32.8 : 35)} 140 ${l.cy})` : '');
+    });
+    P.hb.style.opacity = Math.max(1 - pr(t, 7.7, 8), win(t, 37, 45));
+    P.bb.style.opacity = win(t, 1.8, 16);
+    P.lb.style.opacity = win(t, 3.4, 18.8);
+    P.mg.style.opacity = win(t, 8.6, 16);
+    P.ce.style.opacity = win(t, 37.2, 45);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? (fr ? '4 boîtes de 120 × 80px' : '4 boxes of 120 × 80px')
+      : t < 16 ? '384 − 72 − 192 = 120px'
+      : t < 23 ? '10 + 1 + 50 + 9 + 10 = 80px'
+      : t < 30 ? '25vw = 100px'
+      : t < 37 ? (fr ? 'li 2 et li 4 : scale:-1' : 'li 2 and li 4: scale:-1')
+      : t < 45 ? 'rotate:90deg'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
