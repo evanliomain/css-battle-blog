@@ -1,0 +1,98 @@
+<figure class="anim t0101" data-duration="54" data-scene="t0101" data-wide="-30 -30 540 510" data-off-label="-26 454" style="--bg:#f7cb70">
+<style>
+.t0101 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0101 .scene svg .t0101-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0101 .scene svg .t0101-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t0101 .scene svg .t0101-c{fill:#101528;stroke:#fff;stroke-width:calc(2px * var(--k, 1))}
+.t0101[data-view="canvas"] .scene [data-l="m3"]{display:none}
+.t0101 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0101 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center}
+@media (max-width:700px){.t0101 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune ocre, deux X bruns côte à côte, faits chacun de quatre rectangles autour d'un losange vide{% else %}On an ochre yellow background, two brown X shapes side by side, each made of four rectangles around an empty diamond{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><g data-p="i1"><rect x="100" y="70" width="40" height="60"/><rect x="100" y="170" width="40" height="60"/></g><g data-p="i2"><rect x="260" y="70" width="40" height="60"/><rect x="260" y="170" width="40" height="60"/></g><g data-p="i3"><rect x="100" y="70" width="40" height="60"/><rect x="100" y="170" width="40" height="60"/></g><g data-p="i4"><rect x="260" y="70" width="40" height="60"/><rect x="260" y="170" width="40" height="60"/></g><g data-p="pad"><path class="t0101-u" d="M100 130h40v40h-40Z"/><path class="t0101-o" d="M100 130h40v40h-40Z"/></g><g data-p="mar"><path class="t0101-u" d="M8 8H168V230H8ZM168 8H328V230H168Z"/><path class="t0101-o" d="M8 8H168V230H8ZM168 8H328V230H168Z"/></g><g data-p="ghost"><path class="t0101-u" d="M328 8H488V230H328Z"/><path class="t0101-o" d="M328 8H488V230H328Z"/></g><g data-p="edge"><path class="t0101-u" d="M392 -14V254"/><path d="M392 -14V254" style="fill:none;stroke:#c2183a;stroke-width:calc(2.5px * var(--k, 1))"/></g><g data-p="dia"><path class="t0101-u" d="M120 121.72L148.28 150L120 178.28L91.72 150ZM280 121.72L308.28 150L280 178.28L251.72 150Z"/><path class="t0101-o" d="M120 121.72L148.28 150L120 178.28L91.72 150ZM280 121.72L308.28 150L280 178.28L251.72 150Z"/></g><g data-p="ctr"><circle class="t0101-c" cx="120" cy="150" r="4"/><circle class="t0101-c" cx="280" cy="150" r="4"/></g></svg>
+<span class="zlab" data-l="bt" style="--x:190px;--y:100px">40 × 60</span>
+<span class="zlab" data-l="bp" style="--x:190px;--y:150px">40 × 40</span>
+<span class="zlab" data-l="bb" style="--x:190px;--y:200px">40 × 60</span>
+<span class="zlab" data-l="m1" style="--x:88px;--y:32px">160px</span>
+<span class="zlab" data-l="m2" style="--x:248px;--y:32px">160px</span>
+<span class="zlab" data-l="m3" style="--x:432px;--y:272px">{% if include.lang == "fr" %}pas la place{% else %}no room{% endif %}</span>
+<span class="zlab" data-l="n1" style="--x:120px;--y:150px">1 + 3</span>
+<span class="zlab" data-l="n2" style="--x:280px;--y:150px">2 + 4</span>
+<span class="zlab" data-l="r1" style="--x:120px;--y:52px">45°</span>
+<span class="zlab" data-l="r2" style="--x:280px;--y:52px">45°</span>
+<span class="zlab" data-l="s1" style="--x:120px;--y:52px">−45°</span>
+<span class="zlab" data-l="s2" style="--x:280px;--y:52px">−45°</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f62e8"></i>{% if include.lang == "fr" %}images 1 et 2{% else %}images 1 and 2{% endif %}</span><span><i style="--c:#d6246e"></i>{% if include.lang == "fr" %}images 3 et 4{% else %}images 3 and 4{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;body <span data-on="7">bgcolor=F7CB7</span>><span data-on="1 2">&lt;img></span><span data-on="2">&lt;img></span><span data-on="3 5" data-tone="2">&lt;img>&lt;img></span>&lt;style>img{<span data-on="1 6">padding:20</span>;<span data-on="1">border-block:64q solid#7C3219</span>;<span data-on="4">rotate:45deg</span>;<span data-on="2">margin:62 28</span><span data-on="3" data-tone="2">-60%</span><span data-on="2">92</span>;<span data-on="5" data-tone="2">+*+*{rotate:-45deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une image vide"><h3>1. Une image vide</h3><p>L'image n'a pas de fichier&nbsp;: son contenu fait 0 × 0. Le <code>padding</code> l'entoure d'un carré vide, et les deux bordures ajoutent une barre au-dessus et une en dessous.</p></div>
+<div class="cap" data-t="8" data-step="Deux par ligne"><h3>2. Deux par ligne</h3><p>Avec ses marges, chaque image prend 160px. La ligne en a 384, entre les marges de body&nbsp;: la troisième image dépasserait, elle passe donc à la ligne suivante.</p></div>
+<div class="cap" data-t="17" data-step="Une ligne sans hauteur"><h3>3. Une ligne sans hauteur</h3><p>Sans marge en bas, les images 3 et 4 seraient 222px plus bas. La marge de <code>-60%</code> retire toute la hauteur de la première ligne&nbsp;: la seconde commence au même endroit.</p></div>
+<div class="cap" data-t="27" data-step="Un huitième de tour"><h3>4. Un huitième de tour</h3><p>Chaque image tourne autour de son centre. Les images 1 et 2 gardent les 45° de la règle <code>img</code>.</p></div>
+<div class="cap" data-t="34" data-step="L'autre sens"><h3>5. L'autre sens</h3><p><code>+*+*</code> demande deux éléments avant soi&nbsp;: seules les images 3 et 4 en ont deux. Elles tournent de 45° dans l'autre sens.</p></div>
+<div class="cap" data-t="41" data-step="Un losange vide"><h3>6. Un losange vide</h3><p>Les deux images d'un X ont le même centre, donc le même carré vide. Les quatre rectangles ne se touchent que par les coins.</p></div>
+<div class="cap" data-t="48" data-step="Résultat" data-live="142 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 142 caractères</h3><p>Quatre images, une règle, et une rotation inversée pour deux d'entre elles. <code>F7CB7</code> donne le fond <code>#f7cb70</code>.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="An empty image"><h3>1. An empty image</h3><p>The image has no file: its content is 0 × 0. The <code>padding</code> puts an empty square around it, and the two borders add a bar above and a bar below.</p></div>
+<div class="cap" data-t="8" data-step="Two per line"><h3>2. Two per line</h3><p>With its margins, each image takes 160px. The line has 384, between the margins of body: the third image would stick out, so it goes to the next line.</p></div>
+<div class="cap" data-t="17" data-step="A line with no height"><h3>3. A line with no height</h3><p>With no bottom margin, images 3 and 4 would be 222px lower. The margin of <code>-60%</code> takes away the whole height of the first line: the second one starts at the same place.</p></div>
+<div class="cap" data-t="27" data-step="An eighth of a turn"><h3>4. An eighth of a turn</h3><p>Each image turns around its own center. Images 1 and 2 keep the 45° of the <code>img</code> rule.</p></div>
+<div class="cap" data-t="34" data-step="The other way"><h3>5. The other way</h3><p><code>+*+*</code> asks for two elements before: only images 3 and 4 have two. They turn by 45° the other way.</p></div>
+<div class="cap" data-t="41" data-step="An empty diamond"><h3>6. An empty diamond</h3><p>The two images of an X have the same center, so the same empty square. The four rectangles only touch by their corners.</p></div>
+<div class="cap" data-t="48" data-step="Result" data-live="142 characters · 100% match"><h3>7. Result: 142 characters</h3><p>Four images, one rule, and a reversed rotation for two of them. <code>F7CB7</code> gives the background <code>#f7cb70</code>.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0101 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { bt: [2.6, 8], bp: [1.2, 8], bb: [2.6, 8], m1: [9, 17], m2: [10.4, 17], m3: [13, 17], n1: [23.4, 27], n2: [23.4, 27], r1: [29.4, 34], r2: [29.4, 34], s1: [36.4, 41], s2: [36.4, 41] };
+  const put = (e, cx, dy, a) => e.setAttribute('transform', `translate(0 ${dy}) rotate(${a} ${cx} 150)`);
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 48.2, 49.8));
+    P.i1.style.fill = P.i2.style.fill = mix(k, '#2f62e8', '#7c3219');
+    P.i3.style.fill = P.i4.style.fill = mix(k, '#d6246e', '#7c3219');
+    P.i1.style.opacity = pr(t, 1.8, 2.6);
+    P.i2.style.opacity = pr(t, 9.6, 10.4);
+    P.i3.style.opacity = P.i4.style.opacity = pr(t, 17.4, 18.2);
+    const dy = 222 * (1 - pr(t, 20, 23)), a = 45 * pr(t, 27.6, 29.4), b = -45 * pr(t, 34.6, 36.4);
+    put(P.i1, 120, 0, a); put(P.i2, 280, 0, a);
+    put(P.i3, 120, dy, b); put(P.i4, 280, dy, b);
+    P.pad.style.opacity = win(t, 0.3, 8);
+    P.mar.style.opacity = win(t, 8.6, 17);
+    P.edge.style.opacity = P.ghost.style.opacity = win(t, 12.4, 17);
+    P.ctr.style.opacity = win(t, 27.1, 41);
+    P.dia.style.opacity = win(t, 41.4, 48);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 1.8 ? (fr ? 'padding' + c + '20px de chaque côté' : 'padding: 20px on each side')
+      : t < 8 ? '64q → 60px'
+      : t < 12.4 ? '92 + 40 + 28 = 160px'
+      : t < 17 ? '3 × 160 = 480 > 384'
+      : t < 20 ? '62 + 160 = 222px'
+      : t < 27 ? (fr ? '222 − 230,39 < 0' : '222 − 230.39 < 0')
+      : t < 34 ? (fr ? 'images 1 et 2' + c + a.toFixed(0) + '°' : 'images 1 and 2: ' + a.toFixed(0) + '°')
+      : t < 41 ? (fr ? 'images 3 et 4' + c + b.toFixed(0).replace('-0', '0').replace('-', '−') + '°' : 'images 3 and 4: ' + b.toFixed(0).replace('-0', '0').replace('-', '−') + '°')
+      : t < 48 ? (fr ? 'losange' + c + '56,57px de large et de haut' : 'diamond: 56.57px wide and high')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
