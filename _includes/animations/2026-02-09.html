@@ -1,0 +1,132 @@
+<figure class="anim t0209" data-duration="65" data-scene="t0209" data-wide="-50 -40 500 380" data-off-label="-45 312" style="--bg:#8bfa94">
+<style>
+.t0209 .scene>div{position:absolute;box-sizing:border-box}
+.t0209 .scene .t0209-w{left:-300px;top:-400px;width:1000px;height:1100px;background:#fff}
+.t0209 .scene .t0209-b{left:185px;top:75px;width:30px;height:30px}
+.t0209 .scene .t0209-c{position:absolute;inset:0}
+.t0209 .scene .t0209-o{border:calc(2px * var(--k, 1)) dashed #14142a;opacity:0}
+.t0209 .scene .t0209-l{background:#fff;box-shadow:0 0 0 calc(1px * var(--k, 1)) #14142a;opacity:0}
+.t0209 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0209 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0209 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Neuf carrés et neuf disques rouges sur un fond vert clair, en trois rangées où ils alternent : trois boîtes vides projettent les carrés, trois p ronds projettent les disques, et des demi-tours les intercalent{% else %}Nine red squares and nine red discs on a light green background, alternating in three rows: three empty boxes cast the squares, three round p cast the discs, and half turns put them side by side{% endif %}"><div class="scene">
+<div class="t0209-w" data-p="w"></div>
+<div class="t0209-b" data-b="0"><div class="t0209-c"></div></div>
+<div class="t0209-b" data-b="1"><div class="t0209-c"></div></div>
+<div class="t0209-b" data-b="2"><div class="t0209-c"></div></div>
+<div class="t0209-o" data-o="0"></div><div class="t0209-o" data-q="0"></div>
+<div class="t0209-o" data-o="1"></div><div class="t0209-o" data-q="1"></div>
+<div class="t0209-o" data-o="2"></div><div class="t0209-o" data-q="2"></div>
+<div class="t0209-l" data-p="m1" style="left:8px;top:89px;width:177px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0209-l" data-p="m2" style="left:215px;top:89px;width:177px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0209-l" data-p="m3" style="left:199px;top:0px;width:calc(2px * var(--k, 1));height:75px"></div>
+<div class="t0209-l" data-p="g1" style="left:199px;top:105px;width:calc(2px * var(--k, 1));height:30px"></div>
+<div class="t0209-l" data-p="g2" style="left:199px;top:165px;width:calc(2px * var(--k, 1));height:30px"></div>
+<div class="t0209-l" data-p="s1" style="left:50px;top:239px;width:60px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0209-l" data-p="s2" style="left:110px;top:239px;width:60px;height:calc(2px * var(--k, 1))"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:23px">dt &gt; p</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:69px">dd &gt; p</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:115px">dt &gt; p</span>
+<span class="zlab" data-l="m4" style="--x:96px;--y:112px">177px</span>
+<span class="zlab" data-l="m5" style="--x:304px;--y:112px">177px</span>
+<span class="zlab" data-l="m6" style="--x:242px;--y:37px">75px</span>
+<span class="zlab" data-l="g3" style="--x:290px;--y:120px">75 - 45 = 30px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:250px">#8BFA94</span>
+<span class="zlab" data-l="x1" style="--x:110px;--y:54px">-90px</span>
+<span class="zlab" data-l="x2" style="--x:230px;--y:54px">{% if include.lang == "fr" %}+30,24px{% else %}+30.24px{% endif %}</span>
+<span class="zlab" data-l="x3" style="--x:350px;--y:54px">+150px</span>
+<span class="zlab" data-l="r1" style="--x:200px;--y:54px">border-radius:50%</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:54px">{% if include.lang == "fr" %}p : un demi-tour{% else %}p: half a turn{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:324px;--y:272px">{% if include.lang == "fr" %}dd : un demi-tour{% else %}dd: half a turn{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:80px;--y:262px">60px</span>
+<span class="zlab" data-l="d2" style="--x:140px;--y:262px">60px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1d4ed8"></i>{% if include.lang == "fr" %}ombres des dt{% else %}shadows of the dt{% endif %}</span><span><i style="--c:#8ec5ff"></i>{% if include.lang == "fr" %}ombres de leurs p{% else %}shadows of their p{% endif %}</span><span><i style="--c:#a21caf"></i>{% if include.lang == "fr" %}ombres du dd{% else %}shadows of the dd{% endif %}</span><span><i style="--c:#ffb3f5"></i>{% if include.lang == "fr" %}ombres de son p{% else %}shadows of its p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;dt>&lt;p>&lt;dd>&lt;p>&lt;dt>&lt;p></span>&lt;style><span data-on="2">dt,dd{margin:75 177-45}</span><span data-on="7">dd</span>,<span data-on="6">p</span>{<span data-on="6 7">scale:-1</span>}&amp;>*{<span data-on="3">background:#8BFA94;color:#D55E</span>;*{<span data-on="4 5">box-shadow:-5lh 0,32q 0,50vh 0</span>;*{<span data-on="2">height:30</span>;<span data-on="5">border-radius:50%</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les boîtes"><h3>1. Trois boîtes et trois p</h3><p>Chaque dt ou dd ferme celui d'avant. Le navigateur obtient donc dt, dd, dt, avec un p dans chacun.</p></div>
+<div class="cap" data-t="6.5" data-step="Les marges"><h3>2. Une colonne de 30px</h3><p>177px de chaque côté : il reste 30px au milieu. La marge de -45px retire 45px aux 75px de la boîte suivante, et les boîtes sont espacées de 30px.</p></div>
+<div class="cap" data-t="18" data-step="Les couleurs"><h3>3. Le vert part sur le canevas</h3><p>Le fond de body remplit tout le canevas. <code>color</code> passe de body à tout son contenu : il donnera sa couleur aux ombres.</p></div>
+<div class="cap" data-t="24" data-step="Les carrés"><h3>4. Trois ombres par boîte</h3><p>Chaque boîte projette une ombre à gauche et deux à droite. La boîte elle-même est vide : on voit le vert à travers.</p></div>
+<div class="cap" data-t="33" data-step="Les disques"><h3>5. Les p ont les mêmes ombres</h3><p>Un p a la taille de sa boîte, mais il est rond. Ses ombres sont des disques. Pour l'instant, elles tombent sur les carrés.</p></div>
+<div class="cap" data-t="41" data-step="Le demi-tour des p"><h3>6. Un demi-tour pour chaque p</h3><p><code>scale:-1</code> équivaut à un demi-tour autour du centre. Les disques passent de l'autre côté, entre les carrés.</p></div>
+<div class="cap" data-t="49.5" data-step="Le demi-tour du dd"><h3>7. Un autre pour le dd</h3><p>Le dd tourne avec son p. Ses carrés passent de l'autre côté, et ses disques reviennent à leur point de départ : ils ont fait deux demi-tours.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="162 caractères · 100 % identique"><h3>8. Résultat : 162 caractères</h3><p>Neuf carrés et neuf disques : six boîtes vides, et trois ombres pour chacune.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The boxes"><h3>1. Three boxes and three p</h3><p>Each dt or dd closes the one before. So the browser gets dt, dd, dt, with one p inside each.</p></div>
+<div class="cap" data-t="6.5" data-step="The margins"><h3>2. A 30px column</h3><p>177px on each side leaves 30px in the middle. The -45px margin takes 45px off the 75px of the next box, so the boxes are 30px apart.</p></div>
+<div class="cap" data-t="18" data-step="The colors"><h3>3. The green goes to the canvas</h3><p>The background of body fills the whole canvas. <code>color</code> goes from body to everything inside: the shadows will use it.</p></div>
+<div class="cap" data-t="24" data-step="The squares"><h3>4. Three shadows per box</h3><p>Each box casts one shadow to the left and two to the right. The box itself is empty: the green shows through.</p></div>
+<div class="cap" data-t="33" data-step="The discs"><h3>5. The p have the same shadows</h3><p>A p is as big as its box, but round. Its shadows are discs. For now, they land on the squares.</p></div>
+<div class="cap" data-t="41" data-step="The p turn"><h3>6. Half a turn for each p</h3><p><code>scale:-1</code> is the same as half a turn around the center. The discs go to the other side, between the squares.</p></div>
+<div class="cap" data-t="49.5" data-step="The dd turn"><h3>7. Another one for the dd</h3><p>The dd turns with its p inside. Its squares go to the other side, and its discs come back to where they started: they made two half turns.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="162 characters · 100% match"><h3>8. Result: 162 characters</h3><p>Nine squares and nine discs: six empty boxes, with three shadows each.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0209 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const boxes = $$('.scene [data-b]'), outs = $$('.scene [data-o]'), rounds = $$('.scene [data-q]');
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [0.8, 6.6], a2: [1.6, 6.6], a3: [2.4, 6.6], m4: [9, 14.2], m5: [9, 14.2], m6: [11, 17.7], g3: [14.6, 17.7],
+    c1: [20, 23.7], x1: [25.6, 32.8], x2: [27.4, 32.8], x3: [29.2, 32.8], r1: [35, 40.8], t1: [41.6, 49.2], t2: [50.2, 55], d1: [55.4, 59.8], d2: [56, 59.8] };
+  const LINES = { m1: W.m4, m2: W.m5, m3: W.m6, g1: W.g3, g2: W.g3, s1: W.d1, s2: W.d2 };
+  const RED = '#dd5555ee';
+  const SQ = ['#1d4ed8', '#a21caf', '#1d4ed8'], DISC = ['#8ec5ff', '#ffb3f5', '#8ec5ff'];
+  // x, y, width of the boxes without any margin, then y with 75px on top, then with -45px below
+  const X = [8, 48, 8], WD = [384, 344, 384], Y0 = [8, 54, 100], Y1 = [75, 180, 285], Y2 = [75, 135, 195];
+  const OFFS = [-90, 30.2362, 150];
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 60.4, 62));
+    P.w.style.opacity = 1 - pr(t, 18.6, 20.2);
+    const side = pr(t, 7.4, 9), top = pr(t, 9.8, 11.2), pull = pr(t, 13, 14.6);
+    const g = [pr(t, 24.8, 26), pr(t, 26.6, 27.6), pr(t, 28.2, 29.6)];
+    const d = pr(t, 36, 38), round = pr(t, 33.8, 35);
+    const turnP = 180 * pr(t, 42.6, 46), turnD = 180 * pr(t, 51, 55);
+    const list = (m, c) => OFFS.map((x, j) => `${(x * m[j]).toFixed(4)}px 0 ${m[j] > 0 ? c : 'transparent'}`).join();
+    boxes.forEach((b, i) => {
+      const x = X[i] + (185 - X[i]) * side, w = WD[i] + (30 - WD[i]) * side;
+      const y = Y0[i] + (Y1[i] - Y0[i]) * top + (Y2[i] - Y1[i]) * pull;
+      const c = b.firstElementChild;
+      [b, outs[i], rounds[i]].forEach((e) => { e.style.left = x.toFixed(2) + 'px'; e.style.top = y.toFixed(2) + 'px'; e.style.width = w.toFixed(2) + 'px'; e.style.height = '30px'; });
+      b.style.boxShadow = list(g, mix(k, SQ[i], RED));
+      c.style.borderRadius = '50%';
+      c.style.boxShadow = list([d, d, d], mix(k, DISC[i], RED));
+      b.style.transform = i === 1 && turnD > 0 ? (turnD >= 180 ? 'scale(-1)' : `rotate(${turnD.toFixed(3)}deg)`) : 'none';
+      c.style.transform = turnP > 0 ? (turnP >= 180 ? 'scale(-1)' : `rotate(${turnP.toFixed(3)}deg)`) : 'none';
+      outs[i].style.opacity = pr(t, 0.2 + i * 0.8, 0.8 + i * 0.8) * (1 - pr(t, 60.2, 60.8));
+      rounds[i].style.opacity = pr(t, 33.4, 33.8) * (1 - pr(t, 60.2, 60.8));
+      rounds[i].style.borderRadius = (50 * round).toFixed(2) + '%';
+    });
+    Object.keys(LINES).forEach((n) => { P[n].style.opacity = win(t, ...LINES[n]); });
+    labs.forEach((n) => { n.style.opacity = win(t, ...W[n.dataset.l]); });
+    const L = t < 6.5 ? 'dt > p · dd > p · dt > p'
+      : t < 13 ? '400 - 2 × 8 - 2 × 177 = 30px'
+      : t < 18 ? '75 - 45 = 30px'
+      : t < 24 ? (fr ? 'body → canevas' : 'body → canvas')
+      : t < 33 ? (fr ? '-5lh = -90px · 32q = 30,24px · 50vh = 150px' : '-5lh = -90px · 32q = 30.24px · 50vh = 150px')
+      : t < 41 ? (fr ? 'boîte 30 × 30px → rayon 15px' : 'box 30 × 30px → radius 15px')
+      : t < 49.5 ? (fr ? 'disques : -90px → +90px · +150px → -150px' : 'discs: -90px → +90px · +150px → -150px')
+      : t < 60 ? (fr ? 'dd : un demi-tour · son p : deux' : 'dd: one half turn · its p: two') : '';
+    live.textContent = L || fig.querySelector('.caps .cap:last-child').dataset.live || '';
+  };
+};
+</script>
+</figure>
