@@ -1,0 +1,107 @@
+<figure class="anim t1220" data-duration="60" data-scene="t1220" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#1c204e">
+<style>
+.t1220 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1220 .scene svg .t1220-o{fill:none;stroke:#fff;stroke-width:calc(1.5px * var(--k, 1))}
+.t1220 .scene svg .t1220-d{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1220 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1220 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1220 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, un disque blanc entouré d'un anneau orange, avec deux barres verticales bleu nuit comme des yeux{% else %}On a navy background, a white disc inside an orange ring, with two upright navy bars like eyes{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><circle data-p="ho" cx="200" cy="150" fill="#e7772f"/><circle data-p="hw" cx="200" cy="150" fill="#fef7f5"/><circle data-p="unit" class="t1220-o" cx="200" cy="150" r="18" stroke-dasharray="4 3"/><g data-p="body"><path data-p="bo"/><path data-p="bw"/><path data-p="bn" fill-rule="evenodd"/><rect data-p="out" class="t1220-o"/></g><ellipse data-p="lim" class="t1220-d" cx="200" cy="150" rx="100" ry="94.67"/><path data-p="r2" class="t1220-d" d="M200 150H268.2M200 150V250"/><path data-p="r4" class="t1220-d" d="M200 150H312.8"/></svg>
+<span class="zlab" data-l="u1" style="--x:200px;--y:186px">1lh = 6% = 18px</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:133px">{% if include.lang == "fr" %}9.5ex = 68,2px{% else %}9.5ex = 68.2px{% endif %}</span>
+<span class="zlab" data-l="o2" style="--x:200px;--y:265px">25vw = 100px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:26px">body{% if include.lang == "fr" %} : 384 × 284px{% else %}: 384 × 284px{% endif %}</span>
+<span class="zlab" data-l="w4" style="--x:200px;--y:133px">{% if include.lang == "fr" %}9.5ex = 112,8px{% else %}9.5ex = 112.8px{% endif %}</span>
+<span class="zlab" data-l="o4" style="--x:200px;--y:228px">25vw = 100px</span>
+<span class="zlab" data-l="l5" style="--x:200px;--y:138px">{% if include.lang == "fr" %}1lh = 0,94px{% else %}1lh = 0.94px{% endif %}</span>
+<span class="zlab" data-l="h5" style="--x:200px;--y:164px">{% if include.lang == "fr" %}6% = 17,04px{% else %}6% = 17.04px{% endif %}</span>
+<span class="zlab" data-l="s6" style="--x:200px;--y:197px">{% if include.lang == "fr" %}99,84 × 59,64px{% else %}99.84 × 59.64px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e8f"></i>{% if include.lang == "fr" %}body, bleu nuit{% else %}body, navy{% endif %}</span><span><i style="--c:#b9f0d3"></i>{% if include.lang == "fr" %}body, blanc{% else %}body, white{% endif %}</span><span><i style="--c:#ff86b3"></i>{% if include.lang == "fr" %}body, orange{% else %}body, orange{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="3" data-tone="2">*</span>{<span data-on="3">background:</span>radial-gradient(<span data-on="1 5">1lh 6%</span>,<span data-on="2 4">#fef7f5 9.5ex</span>,<span data-on="2 4">#e7772f 0 25vw</span>,<span data-on="2">#1c204e</span>);*{<span data-on="6">scale:.26.21</span>;font:<span data-on="4" data-tone="2">7mm</span>/<span data-on="5" data-tone="2">1Q</span>"</pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un petit cercle sur html"><h3>1. Un petit cercle sur html</h3><p>Le dégradé demande une ellipse&nbsp;: <code>1lh</code> en largeur, <code>6%</code> de la hauteur. Sur html, dans mon Chrome, les deux rayons font 18px&nbsp;: c'est un cercle.</p></div>
+<div class="cap" data-t="8" data-step="Les couleurs vont plus loin"><h3>2. Les couleurs vont plus loin</h3><p>Le blanc va jusqu'à <code>9.5ex</code>, bien après les 18px. L'orange prend la suite jusqu'à <code>25vw</code>, puis vient le bleu nuit.</p></div>
+<div class="cap" data-t="17" data-step="Le même fond sur body"><h3>3. Le même fond sur body</h3><p>Le <code>*</code> vise aussi body. Sa boîte est peinte par-dessus html. Ici, elle a encore la police de html et sa taille d'origine.</p></div>
+<div class="cap" data-t="25" data-step="Plus de place pour l'orange"><h3>4. Plus de place pour l'orange</h3><p>Avec une police de <code>7mm</code>, le blanc dépasse les 100px où l'orange doit finir. L'orange n'a plus de largeur. Ici, <code>1lh</code> reste à 18px.</p></div>
+<div class="cap" data-t="35" data-step="L'ellipse s'étire"><h3>5. L'ellipse s'étire</h3><p>Avec <code>1Q</code>, <code>1lh</code> tombe à 0,94px, mais les <code>6%</code> ne bougent pas. L'ellipse devient 18 fois plus haute que large, et ses bords semblent droits.</p></div>
+<div class="cap" data-t="44" data-step="body rétrécit"><h3>6. body rétrécit</h3><p><code>scale</code> réduit la boîte autour de son centre. Il reste deux bandes bleu nuit, et entre elles, le même blanc que le disque.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="108 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 108 caractères</h3><p>Les vraies couleurs. Les formes sont calées ici sur les bords de la cible&nbsp;: un disque blanc de 140px, deux barres de 20 × 60px.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A small circle on html"><h3>1. A small circle on html</h3><p>The gradient asks for an ellipse: <code>1lh</code> across, <code>6%</code> of the height down. On html, in my Chrome, both radii are 18px: it is a circle.</p></div>
+<div class="cap" data-t="8" data-step="The colors go further"><h3>2. The colors go further</h3><p>White goes up to <code>9.5ex</code>, far past the 18px. Orange takes over up to <code>25vw</code>, then comes the navy.</p></div>
+<div class="cap" data-t="17" data-step="The same background on body"><h3>3. The same background on body</h3><p>The <code>*</code> also matches body. Its box is painted over html. Here, it still has the font of html and its original size.</p></div>
+<div class="cap" data-t="25" data-step="No room for orange"><h3>4. No room for orange</h3><p>With a <code>7mm</code> font, white goes past the 100px where orange has to end. Orange has no width left. Here, <code>1lh</code> is still 18px.</p></div>
+<div class="cap" data-t="35" data-step="The ellipse stretches"><h3>5. The ellipse stretches</h3><p>With <code>1Q</code>, <code>1lh</code> drops to 0.94px, but the <code>6%</code> do not move. The ellipse becomes 18 times taller than it is wide, and its edges look straight.</p></div>
+<div class="cap" data-t="44" data-step="body shrinks"><h3>6. body shrinks</h3><p><code>scale</code> shrinks the box around its center. Two navy strips are left, and between them, the same white as the disc.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="108 characters · 100% match"><h3>7. Result: 108 characters</h3><p>The real colors. Here the shapes are set on the edges of the target: a white disc of 140px, two bars of 20 × 60px.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1220 = (fig) => {
+  const P = Object.fromEntries([...fig.querySelectorAll('.scene [data-p]')].map((e) => [e.dataset.p, e]));
+  const labels = [...fig.querySelectorAll('.scene [data-l]')], live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/(\d)\.(\d+)(?!\d|ex)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const at = (e, o) => { for (const n in o) e.setAttribute(n, o[n]); };
+  /* part of the ellipse (radii r and r * f) inside the 384 x 284 box, scaled around the center of the canvas */
+  const oval = (r, f, sx, sy) => {
+    const h = Math.min(142, r * f), n = 60, a = [], b = [];
+    for (let i = 0; i <= n; i++) {
+      const y = h * Math.sin((i / n - 0.5) * Math.PI), w = r * Math.sqrt(Math.max(0, 1 - (y / (r * f)) ** 2));
+      a.push(`${(200 + w * sx).toFixed(3)} ${(150 + y * sy).toFixed(3)}`);
+      b.unshift(`${(200 - w * sx).toFixed(3)} ${(150 + y * sy).toFixed(3)}`);
+    }
+    return `M${a.concat(b).join('L')}Z`;
+  };
+  const W = { u1: [1.5, 8], w2: [10.6, 17], o2: [12.6, 17], b3: [19, 25], w4: [29, 35], o4: [29.6, 35], l5: [39, 44], h5: [39.4, 44], s6: [47.6, 53] };
+  return (t) => {
+    const end = pr(t, 53.4, 55), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    /* sizes measured in Chrome, then moved to the edges of the target in the last step */
+    P.hw.setAttribute('r', lerp(68.2, 70, end) * pr(t, 8.4, 10.4));
+    P.ho.setAttribute('r', t < 10.4 ? 0 : lerp(68.2, 100, pr(t, 10.4, 12.4)));
+    const s = pr(t, 44.6, 47.2);
+    const sx = lerp(lerp(1, 0.26, s), 100 / 384, end), sy = lerp(lerp(1, 0.21, s), 60 / 284, end);
+    const r = lerp(lerp(68.207, 112.755, pr(t, 25.8, 28.6)), 115.2, end);
+    const f = (17.04 / 18) * Math.pow(18 / 0.944882, pr(t, 35.8, 38.8));
+    const x = 200 - 192 * sx, y = 150 - 142 * sy, w = 384 * sx, h = 284 * sy;
+    P.bo.setAttribute('d', r < 100 ? oval(100, f, sx, sy) : 'M0 0');
+    P.bw.setAttribute('d', oval(r, f, sx, sy));
+    P.bn.setAttribute('d', `M${x} ${y}h${w}v${h}h${-w}Z` + oval(Math.max(r, 100), f, sx, sy));
+    at(P.out, { x, y, width: w, height: h });
+    P.bo.style.fill = mix(teach, '#ff86b3', '#e7772f');
+    P.bw.style.fill = mix(teach, '#b9f0d3', '#fef7f5');
+    P.bn.style.fill = mix(teach, '#2f9e8f', '#1c204e');
+    P.body.style.opacity = pr(t, 17.4, 18.8);
+    P.out.style.opacity = 1 - end;
+    P.unit.style.opacity = win(t, 0.4, 8.6);
+    P.r2.style.opacity = win(t, 12.6, 17);
+    P.lim.style.opacity = P.r4.style.opacity = win(t, 29, 35);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '6% × 300px = 18px'
+      : t < 17 ? num('9.5ex = 68.2px · 25vw = 100px')
+      : t < 25 ? 'body' + c + '400 − 2 × 8 = 384px · 300 − 2 × 8 = 284px'
+      : t < 35 ? num('7mm = 26.46px · 9.5ex = 112.8px')
+      : t < 44 ? num('17.04 / 0.945 = 18')
+      : t < 53 ? num('384 × 0.26 = 99.84px · 284 × 0.21 = 59.64px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
