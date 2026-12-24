@@ -1,0 +1,120 @@
+<figure class="anim t0611" data-duration="74" data-scene="t0611" data-wide="-125 -30 650 460" data-off-label="-120 397" style="--bg:#eed9d9">
+<style>
+.t0611 .scene [data-b],.t0611 .scene .t0611-w,.t0611 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0611 .scene .t0611-w{width:400px;height:300px;background:#fff}
+.t0611 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0611 .scene [data-d]{border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0611 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0611 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0611 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose pâle, trois cartes verticales prune aux coins arrondis, avec chacune un disque et deux barres fines de la couleur du fond{% else %}On a pale pink background, three upright plum cards with rounded corners, each with a disc and two thin bars in the background color{% endif %}"><div class="scene">
+<div class="t0611-w"></div>
+<div data-b="html"></div><div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div><div data-b="p3"></div>
+<div data-d="in" style="top:300px;width:400px;height:84px"></div>
+<div data-d="line" style="left:160px;top:80px;width:80px;height:18px"></div>
+<div data-d="nb" style="left:160px;top:80px;width:4px;height:18px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:120px">html</span>
+<span class="zlab" data-l="i1" style="--x:200px;--y:342px">4in = 384px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:246px">80 × 140px</span>
+<span class="zlab" data-l="l3" style="--x:90px;--y:246px">-29mm</span>
+<span class="zlab" data-l="r3" style="--x:310px;--y:246px">+29mm</span>
+<span class="zlab" data-l="x3" style="--x:-55px;--y:150px">html</span>
+<span class="zlab" data-l="y3" style="--x:455px;--y:150px">html</span>
+<span class="zlab" data-l="n4" style="--x:310px;--y:89px">{% if include.lang == "fr" %}ligne&nbsp;: 18px{% else %}line: 18px{% endif %}</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:120px">p</span>
+<span class="zlab" data-l="t4" style="--x:90px;--y:95px">y = 95</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:162px">50px</span>
+<span class="zlab" data-l="m6" style="--x:255px;--y:160px">30px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:241px">60 × 10px</span>
+<span class="zlab" data-l="f7" style="--x:200px;--y:241px">{% if include.lang == "fr" %}arrondi&nbsp;: 0{% else %}radius: 0{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#a9dfc3"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#8f7bff"></i>{% if include.lang == "fr" %}1ᵉʳ p{% else %}1st p{% endif %}</span><span><i style="--c:#f6c344"></i>{% if include.lang == "fr" %}2ᵉ et 3ᵉ p{% else %}2nd and 3rd p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&nbsp;</span><span data-on="5 6">&lt;p>&lt;p>&lt;p></span>&lt;style><span data-on="1 5 6" data-tone="2">&amp;,p{color:EED9D9}</span>*{box-shadow:<span data-on="1 2 5 6">inset 0 4in</span>,<span data-on="3 5 6">-29mm 0,29mm 0</span>;*{<span data-on="2">margin:80 160</span>;<span data-on="2" data-tone="2">color:66284A</span>;<span data-on="3 5">border-radius:.6em</span>;*{<span data-on="4">margin:-3 15 30</span>;<span data-on="5">height:50;font:900%a</span>;+*{<span data-on="6">margin:10;height:10</span>;<span data-on="7">font:0"</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Le canevas est une ombre"><h3>1. Le canevas est une ombre</h3><p>Sans fond, le canevas est blanc. <code>inset 0 4in</code> fait descendre une ombre intérieure de 384px depuis le haut de html. html fait 300px de haut&nbsp;: l'ombre le remplit.</p></div>
+<div class="cap" data-t="10" data-step="body fait une carte"><h3>2. body fait une carte</h3><p>Ses marges de 80px et 160px laissent 80 × 140px. La même ombre intérieure le remplit, dans sa propre couleur, le prune.</p></div>
+<div class="cap" data-t="19" data-step="Deux copies par boîte"><h3>3. Deux copies par boîte</h3><p>Les deux autres ombres copient la boîte à 29mm, à gauche et à droite. body donne trois cartes. Les copies de html tombent hors du canevas.</p></div>
+<div class="cap" data-t="29" data-step="Une ligne invisible"><h3>4. Une ligne invisible</h3><p>L'espace insécable du début ouvre une ligne de 18px dans body. Le premier p vient dessous, et sa marge de -3px le remonte à y = 95.</p></div>
+<div class="cap" data-t="39" data-step="Le disque"><h3>5. Le disque</h3><p>Le p fait 50 × 50px. Avec une police de 144px, <code>.6em</code> fait 86,4px&nbsp;: le carré devient un disque. Il a aussi ses deux copies, une par carte.</p></div>
+<div class="cap" data-t="49" data-step="Les deux barres"><h3>6. Les deux barres</h3><p><code>+*</code> vise les deux p suivants. 10px de marge laissent 60px de large. Entre le disque et la première barre, c'est la marge de 30px qui compte.</p></div>
+<div class="cap" data-t="59" data-step="Des bouts carrés"><h3>7. Des bouts carrés</h3><p>Les barres ont aussi <code>.6em</code> d'arrondi. <code>font:0"</code> met leur police à 0, et l'arrondi tombe à 0.</p></div>
+<div class="cap" data-t="68" data-step="Résultat" data-live="191 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 191 caractères</h3><p>Cinq boîtes et trois ombres chacune. Aucun fond, aucune bordure.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The canvas is a shadow"><h3>1. The canvas is a shadow</h3><p>With no background, the canvas is white. <code>inset 0 4in</code> pulls an inner shadow 384px down from the top of html. html is 300px high: the shadow fills it.</p></div>
+<div class="cap" data-t="10" data-step="body makes a card"><h3>2. body makes a card</h3><p>Its margins of 80px and 160px leave 80 × 140px. The same inner shadow fills it, in its own color, plum.</p></div>
+<div class="cap" data-t="19" data-step="Two copies per box"><h3>3. Two copies per box</h3><p>The two other shadows copy the box 29mm to the left and to the right. body gives three cards. The copies of html land outside the canvas.</p></div>
+<div class="cap" data-t="29" data-step="An invisible line"><h3>4. An invisible line</h3><p>The no-break space at the start opens an 18px line in body. The first p comes below it, and its margin of -3px moves it up to y = 95.</p></div>
+<div class="cap" data-t="39" data-step="The disc"><h3>5. The disc</h3><p>The p is 50 × 50px. With a font of 144px, <code>.6em</code> is 86.4px: the square becomes a disc. It has its two copies too, one per card.</p></div>
+<div class="cap" data-t="49" data-step="The two bars"><h3>6. The two bars</h3><p><code>+*</code> matches the next two p. Margins of 10px leave a width of 60px. Between the disc and the first bar, the 30px margin is the one that counts.</p></div>
+<div class="cap" data-t="59" data-step="Square ends"><h3>7. Square ends</h3><p>The bars get a radius of <code>.6em</code> too. <code>font:0"</code> sets their font size to 0, and the radius drops to 0.</p></div>
+<div class="cap" data-t="68" data-step="Result" data-live="191 characters · 100% match"><h3>8. Result: 191 characters</h3><p>Five boxes, with three shadows each. No background, no border.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0611 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), white = fig.querySelector('.t0611-w');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', dec = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PINK = '#eed9d9', PLUM = '#66284a', MM = 29 * 96 / 25.4;
+  /* boxes [left, top, width, height, real color, teaching color], measured in Chrome on the official code */
+  const B = {
+    html: [0, 0, 400, 300, PINK, '#a9dfc3'],
+    body: [160, 80, 80, 140, PLUM, '#ff7a66'],
+    p1: [175, 95, 50, 50, PINK, '#8f7bff'],
+    p2: [170, 175, 60, 10, PINK, '#f6c344'],
+    p3: [170, 195, 60, 10, PINK, '#f6c344'],
+  };
+  const W = { h1: [2, 10], i1: [5, 10], b2: [13, 19], s2: [13.4, 19], l3: [22, 29], r3: [22, 29], x3: [23, 29], y3: [23, 29], n4: [31, 39], p4: [33.4, 39], t4: [36, 39], c5: [42, 49], m6: [52.6, 59], b6: [53, 59], f7: [63, 68] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 68.4, 69.6) : 0, line = 1 - pr(t, 68.4, 69.6);
+    /* for each box: when it shows, inner shadow (px down), copies (0 to 1), radius */
+    const st = {
+      html: [pr(t, 0.4, 1.2), 384 * pr(t, 2, 5), pr(t, 20, 22), 0],
+      body: [pr(t, 10.4, 11.2), 384 * pr(t, 11.6, 14.6), pr(t, 20, 22), 9.6 * pr(t, 24.6, 26)],
+      p1: [pr(t, 32.8, 33.4), 384 * pr(t, 39.6, 41.4), pr(t, 44.6, 46.4), 25 * pr(t, 42.2, 44)],
+      p2: [pr(t, 49.4, 50), 384 * pr(t, 50.2, 51.4), pr(t, 53.6, 55.4), 5 * (1 - pr(t, 61, 63))],
+      p3: [pr(t, 49.8, 50.4), 384 * pr(t, 50.6, 51.8), pr(t, 53.6, 55.4), 5 * (1 - pr(t, 61, 63))],
+    };
+    for (const n in B) {
+      const e = E[n], [x, y, w, h, real, tint] = B[n], [show, inner, copy, r] = st[n], col = mix(teach, tint, real);
+      const dy = n === 'p1' ? 3 * (1 - pr(t, 34.6, 35.6)) : 0;
+      e.style.left = x + 'px'; e.style.top = y + dy + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px';
+      e.style.borderRadius = r + 'px';
+      e.style.boxShadow = `inset 0 ${inner.toFixed(2)}px ${col}` + (copy > 0 ? `,${-MM * copy}px 0 ${col},${MM * copy}px 0 ${col}` : '');
+      e.style.opacity = show;
+      e.style.outlineColor = n === 'p1' && t < 41 ? '#fff' : `rgb(16 21 40 / ${(0.75 * line).toFixed(3)})`;
+    }
+    white.style.opacity = t < 6 ? 1 : 0;
+    D.in.style.opacity = win(t, 4.6, 10); D.line.style.opacity = win(t, 29.8, 39); D.nb.style.opacity = win(t, 29.8, 39);
+    D.line.style.borderColor = D.nb.style.borderColor = '#fff';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '4in = 4 × 96 = 384px'
+      : t < 19 ? '400 − 2 × 160 = 80px · 300 − 2 × 80 = 140px'
+      : t < 29 ? dec('29mm ≈ 109.61px') + ' · ' + (fr ? 'arrondi' : 'radius') + c + dec('9.6px')
+      : t < 39 ? '80 + 18 − 3 = 95'
+      : t < 49 ? dec('0.6 × 144 = 86.4px')
+      : t < 59 ? '80 − 2 × 10 = 60px · 145 + 30 = 175'
+      : t < 68 ? dec('0.6 × 0 = 0px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
