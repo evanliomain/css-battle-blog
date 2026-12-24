@@ -1,0 +1,113 @@
+<figure class="anim t0821" data-duration="64" data-scene="t0821" data-wide="-145 -60 690 420" data-off-label="-139 -54" style="--bg:#526766">
+<style>
+.t0821 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #b9c99f;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0821 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t0821 .scene [data-u]{position:absolute;background:#b9c99f;opacity:0}
+.t0821 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0821 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0821 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-vert foncé, deux formes vert clair en miroir&nbsp;: une pilule en haut et un bloc en bas de chaque côté{% else %}On a dark gray-green background, two mirrored light green shapes: a pill at the top and a block at the bottom on each side{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="one"></div><div data-b="two"></div><div data-u style="left:40px;top:150.5px;width:20px;height:49px"></div><div data-u style="left:340px;top:150.5px;width:20px;height:49px"></div><div data-u style="left:-74px;top:40px;width:73px;height:70px"></div><div data-u style="left:401px;top:40px;width:73px;height:70px"></div>
+<div data-d style="left:0;top:50px;width:50px;height:50px"></div><div data-d style="left:350px;top:50px;width:50px;height:50px"></div>
+<span class="zlab" data-l="h1" style="--x:25px;--y:100px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:100px">300px</span>
+<span class="zlab" data-l="v1" style="--x:372px;--y:100px">50px</span>
+<span class="zlab" data-l="b2" style="--x:112px;--y:175px">body</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:128px">50px</span>
+<span class="zlab" data-l="v2" style="--x:287px;--y:175px">125px</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:128px">50 × 50px</span>
+<span class="zlab" data-l="q3" style="--x:325px;--y:128px">300 × 50px</span>
+<span class="zlab" data-l="m4" style="--x:287px;--y:75px">image 1</span>
+<span class="zlab" data-l="r5" style="--x:250px;--y:28px">25px</span>
+<span class="zlab" data-l="a6" style="--x:287px;--y:75px">image 1</span>
+<span class="zlab" data-l="c6" style="--x:112px;--y:75px">image 2</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:28px">{% if include.lang == "fr" %}350px vers la gauche{% else %}350px to the left{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:287px;--y:75px">image 1</span>
+<span class="zlab" data-l="c7" style="--x:112px;--y:75px">image 2</span>
+<span class="zlab" data-l="h7" style="--x:25px;--y:125px">html</span>
+<span class="zlab" data-l="i7" style="--x:374px;--y:125px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3fae78"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#ffc24a"></i>image 1</span><span><i style="--c:#a99bff"></i>image 2</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;img></span><span data-on="6">&lt;img></span>&lt;STYLE>*{<span data-on="7" data-tone="2">background:#526766</span>;<span data-on="1 2 3">border-inline:133q solid#B9C99F</span>;<span data-on="1">margin:0-75 100</span>;*{<span data-on="2">margin:150 0 0</span>;*{<span data-on="4 6">margin:-100-700 0 50</span>;<span data-on="3">padding:25</span>;<span data-on="5">border-radius:1in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html dépasse des deux côtés"><h3>1. html dépasse des deux côtés</h3><p>html a une bordure de 125px à gauche et à droite, et 200px de haut. La marge de -75px pousse chaque côté hors du canevas. Il reste 50px de bordure visibles sur chaque bord.</p></div>
+<div class="cap" data-t="10" data-step="body fait les blocs"><h3>2. body fait les blocs</h3><p>body est entre les bordures de html, avec les mêmes bordures. Sa marge du haut de 150px lui laisse 50px de haut. Ses deux côtés sont les blocs du bas.</p></div>
+<div class="cap" data-t="19" data-step="Une image vide"><h3>3. Une image vide</h3><p>L'image n'a aucun contenu. Le <code>padding</code> de 25px en fait un carré de 50px, et les deux bordures l'allongent à 300px. Ici, ses marges sont encore à 0.</p></div>
+<div class="cap" data-t="28" data-step="L'image monte"><h3>4. L'image monte</h3><p>La marge gauche la pousse de 50px. La marge du haut, négative, la remonte de 100px. Elle dépasse du canevas à droite.</p></div>
+<div class="cap" data-t="36" data-step="Des bouts ronds"><h3>5. Des bouts ronds</h3><p>Le rayon demandé fait 96px, mais l'image n'a que 50px de haut. Le rayon se réduit à 25px, la moitié de la hauteur. Chaque bout devient un demi-cercle.</p></div>
+<div class="cap" data-t="43" data-step="La seconde image va à gauche"><h3>6. La seconde image va à gauche</h3><p>Chaque image prend 50 + 300 − 700 = -350px sur la ligne. La seconde se place donc 350px à gauche de la première. Seuls son centre et son bout de droite sont dans le canevas.</p></div>
+<div class="cap" data-t="52" data-step="Deux carrés cachés"><h3>7. Deux carrés cachés</h3><p>Le centre de chaque image a la couleur du fond. Il tombe sur une bordure de html et en cache un carré de 50px (en pointillés).</p></div>
+<div class="cap" data-t="59" data-step="Résultat" data-live="154 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 154 caractères</h3><p>html fait les bords, body les blocs, et chaque image une pilule et un carré sombre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html sticks out on both sides"><h3>1. html sticks out on both sides</h3><p>html has a 125px border on the left and on the right, and it is 200px high. The margin of -75px pushes each side out of the canvas. 50px of border stay visible on each edge.</p></div>
+<div class="cap" data-t="10" data-step="body makes the blocks"><h3>2. body makes the blocks</h3><p>body sits between the borders of html, with the same borders. Its top margin of 150px leaves it 50px high. Its two sides are the blocks at the bottom.</p></div>
+<div class="cap" data-t="19" data-step="An empty image"><h3>3. An empty image</h3><p>The image has no content. The <code>padding</code> of 25px makes it a 50px square, and the two borders stretch it to 300px. Here, its margins are still 0.</p></div>
+<div class="cap" data-t="28" data-step="The image goes up"><h3>4. The image goes up</h3><p>The left margin pushes it by 50px. The negative top margin lifts it by 100px. It goes past the canvas on the right.</p></div>
+<div class="cap" data-t="36" data-step="Round ends"><h3>5. Round ends</h3><p>The code asks for a 96px radius, but the image is only 50px high. The radius shrinks to 25px, half the height. Each end becomes a half circle.</p></div>
+<div class="cap" data-t="43" data-step="The second image goes left"><h3>6. The second image goes left</h3><p>Each image takes 50 + 300 − 700 = -350px on the line. So the second one lands 350px to the left of the first. Only its center and its right end are inside the canvas.</p></div>
+<div class="cap" data-t="52" data-step="Two hidden squares"><h3>7. Two hidden squares</h3><p>The center of each image has the color of the canvas. It falls on a border of html and hides a 50px square of it (dashed).</p></div>
+<div class="cap" data-t="59" data-step="Result" data-live="154 characters · 100% match"><h3>8. Result: 154 characters</h3><p>html makes the edges, body the blocks, and each image makes a pill and a dark square.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0821 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), under = $$('.scene [data-u]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#526766', INK = '#b9c99f', GREEN = '#3fae78', RED = '#ff7a66', GOLD = '#ffc24a', LILAC = '#a99bff';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [6, 10], w1: [6.4, 10], v1: [6.8, 10], b2: [14.6, 19], w2: [15, 19], v2: [15.4, 19], p3: [20.4, 22.4], q3: [24.6, 28], m4: [32, 36], r5: [39, 43], a6: [47.4, 52], c6: [47.4, 52], d6: [47.8, 52], a7: [53, 59], c7: [53, 59], h7: [53.4, 59], i7: [53.4, 59] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 59.4, 60.6) : 0;
+    const line = 1 - pr(t, 59.4, 60.6), white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const see = win(t, 53, 59); /* the squares hidden in the borders of html show through */
+    const { html, body, one, two } = E;
+    /* boxes measured in Chrome, with the margins at 0, then with those of the code */
+    const m = pr(t, 3.6, 5.6), d = pr(t, 12.2, 14.2), g = pr(t, 22.4, 24.2), l = pr(t, 28.8, 30.2), u = pr(t, 30.2, 31.8), s = pr(t, 44.6, 47);
+    put(html, -75 * m, 0, 400 + 150 * m, 200);
+    put(body, 50, 150 * d, 300, 200 - 150 * d);
+    put(one, 175 + 50 * l, 150 - 100 * u, 50 + 250 * g, 50);
+    put(two, 225 - 350 * s, 50, 300, 50);
+    for (const [e, col, k] of [[html, GREEN, 0], [body, RED, 0.35], [one, GOLD, 0.45], [two, LILAC, 0.45]]) {
+      e.style.borderWidth = '0 125px';
+      e.style.borderColor = mix(teach, col, INK);
+      e.style.outlineColor = white;
+      const paint = mix(teach * k, col, BG);
+      e.style.backgroundColor = e === html ? 'transparent' : e === body ? paint : `color-mix(in srgb, ${paint} ${(100 - 50 * see).toFixed(1)}%, transparent)`;
+    }
+    one.style.borderWidth = `0 ${125 * g}px`;
+    one.style.borderRadius = 25 * pr(t, 36.8, 38.8) + 'px';
+    two.style.borderRadius = '25px';
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 10.4, 11.4); one.style.opacity = pr(t, 19.4, 20.2); two.style.opacity = pr(t, 43.6, 44.2);
+    /* in the final colors, patches of the same green cover the joints between boxes: no seam */
+    under.forEach((e) => { e.style.opacity = t >= 60.6 ? 1 : 0; });
+    dash.forEach((e) => { e.style.opacity = see; });
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 10 ? '400 + 2 × 75 = 550px · 550 − 2 × 125 = 300px'
+      : t < 19 ? '300 − 2 × 125 = 50px · 200 − 150 = 50px'
+      : t < 28 ? '2 × 25 = 50px · 125 + 50 + 125 = 300px'
+      : t < 36 ? '175 + 50 = 225 · 150 − 100 = 50'
+      : t < 43 ? '1in = 96px → 50 ÷ 2 = 25px'
+      : t < 52 ? '50 + 300 − 700 = -350px · 225 − 350 = -125'
+      : t < 59 ? (fr ? 'cachés' : 'hidden') + c + '2 × 50 × 50px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
