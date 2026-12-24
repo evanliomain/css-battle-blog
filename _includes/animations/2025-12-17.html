@@ -1,0 +1,119 @@
+<figure class="anim t1217" data-duration="68" data-scene="t1217" data-wide="-32 -32 464 348" data-off-label="-29 -29" style="--bg:#45b45b">
+<style>
+.t1217 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1217 .scene [data-m]{position:absolute;left:80px;height:0;border-top:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1217 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1217 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1217 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, une fenêtre sombre aux coins arrondis, avec trois pastilles verte, jaune et rouge en haut à gauche, et trois barres jaune, rouge et verte alignées à droite{% else %}On a green background, a dark window with rounded corners, with a green, a yellow and a red dot at the top left, and a yellow, a red and a green bar aligned on the right{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="i1"></div><div data-b="i2"></div><div data-b="i3"></div><div data-b="h1"></div><div data-b="h2"></div><div data-b="h4"></div>
+<div data-m style="top:119px;width:160px"></div><div data-m style="top:149px;width:120px"></div><div data-m style="top:179px;width:80px"></div>
+<span class="zlab" data-l="html1" style="--x:200px;--y:14px">html</span>
+<span class="zlab" data-l="body1" style="--x:200px;--y:228px">body</span>
+<span class="zlab" data-l="img1" style="--x:138px;--y:38px">3 × img</span>
+<span class="zlab" data-l="h11" style="--x:200px;--y:79px">h1</span>
+<span class="zlab" data-l="h21" style="--x:200px;--y:121px">h2</span>
+<span class="zlab" data-l="h41" style="--x:200px;--y:162px">h4</span>
+<span class="zlab" data-l="top2" style="--x:200px;--y:30px">50 + 10 = 60px</span>
+<span class="zlab" data-l="left2" style="--x:36px;--y:150px">60 + 10</span>
+<span class="zlab" data-l="wid2" style="--x:200px;--y:228px">260px</span>
+<span class="zlab" data-l="dot3" style="--x:224px;--y:80px">20 × 20px</span>
+<span class="zlab" data-l="rad3" style="--x:48px;--y:48px">20px</span>
+<span class="zlab" data-l="m1" style="--x:160px;--y:120px">160px</span>
+<span class="zlab" data-l="m2" style="--x:140px;--y:150px">120px</span>
+<span class="zlab" data-l="m4" style="--x:120px;--y:180px">80px</span>
+<span class="zlab" data-l="n1" style="--x:280px;--y:120px">h1</span>
+<span class="zlab" data-l="n2" style="--x:260px;--y:150px">h2</span>
+<span class="zlab" data-l="n4" style="--x:240px;--y:180px">h4</span>
+<span class="zlab" data-l="f5" style="--x:320px;--y:272px">#45B45B</span>
+<span class="zlab" data-l="y6" style="--x:120px;--y:48px">[y]</span>
+<span class="zlab" data-l="z6" style="--x:216px;--y:120px">[y]</span>
+<span class="zlab" data-l="y7" style="--x:150px;--y:48px">[y]+*</span>
+<span class="zlab" data-l="z7" style="--x:164px;--y:150px">[y]+*</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#a99bff"></i>body</span><span><i style="--c:#6fc3ff"></i>img</span><span><i style="--c:#ff9ccb"></i>h1, h2, h4</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;img>&lt;img </span><span data-on="1 6">y</span><span data-on="1">>&lt;img>&lt;h1 </span><span data-on="1 6">y</span><span data-on="1">>&lt;h2>&lt;h4></span>&lt;style>*{<span data-on="1">padding:10</span>;<span data-on="5">background:var(--b,#45B45B)</span>}&amp;>*{<span data-on="3">&amp;,img{margin:0 10 4%0;border-radius:5vw}</span><span data-on="2">margin:50 60;background:#194247</span>}<span data-on="6">[y]{--b:#FABC0D</span>;<span data-on="7">+*{--b:#E3473C</span>;<span data-on="4">~*{margin:10 0 0 5em</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Six éléments vides"><h3>1. Six éléments vides</h3><p>body contient trois images sans fichier et trois titres sans texte. <code>padding:10</code> leur donne 20px de haut. Les images font aussi 20px de large, les titres prennent toute la largeur.</p></div>
+<div class="cap" data-t="10" data-step="La fenêtre"><h3>2. La fenêtre</h3><p>body reçoit ses marges et son fond sombre. Le padding de html ajoute 10px de chaque côté. Les marges par défaut des titres poussent encore body un peu trop bas.</p></div>
+<div class="cap" data-t="19" data-step="Les pastilles"><h3>3. Les pastilles</h3><p>Une seule règle arrondit body et les images. 20px, c'est trop pour une boîte de 20px : le rayon est réduit à 10px, et l'image devient un disque. 10px de marge séparent les disques.</p></div>
+<div class="cap" data-t="29" data-step="Les barres"><h3>4. Les barres</h3><p>Les trois titres ont la même marge gauche, <code>5em</code>. Mais 1em est la taille de police du titre : 32px, 24px ou 16px. Plus le titre est grand, plus la barre est courte.</p></div>
+<div class="cap" data-t="41" data-step="La couleur de repli"><h3>5. La couleur de repli</h3><p>Tous les fonds lisent <code>--b</code>. Elle n'existe pas encore, tous prennent donc le vert de repli : html, les pastilles et les barres. Seul body a son propre fond.</p></div>
+<div class="cap" data-t="49" data-step="Le jaune"><h3>6. Le jaune</h3><p>L'attribut <code>y</code> est sur la deuxième image et sur h1. La même règle colore donc une pastille et une barre.</p></div>
+<div class="cap" data-t="56" data-step="Le rouge"><h3>7. Le rouge</h3><p><code>[y]+*</code> vise l'élément qui suit un <code>[y]</code> : la troisième image et h2. La première image et h4 gardent le vert.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="206 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 206 caractères</h3><p>body fait la fenêtre, trois images font les pastilles, trois titres font les barres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Six empty elements"><h3>1. Six empty elements</h3><p>body holds three images without a file and three headings without text. <code>padding:10</code> makes them 20px high. The images are 20px wide too, the headings take the full width.</p></div>
+<div class="cap" data-t="10" data-step="The window"><h3>2. The window</h3><p>body gets its margins and its dark background. The padding of html adds 10px on each side. The default margins of the headings still push the bottom of body a little too low.</p></div>
+<div class="cap" data-t="19" data-step="The dots"><h3>3. The dots</h3><p>One rule rounds body and the images. 20px is too much for a 20px box: the radius is cut down to 10px, and the image becomes a disc. A margin of 10px keeps the discs apart.</p></div>
+<div class="cap" data-t="29" data-step="The bars"><h3>4. The bars</h3><p>The three headings have the same left margin, <code>5em</code>. But 1em is the font size of the heading: 32px, 24px or 16px. The bigger the heading, the shorter the bar.</p></div>
+<div class="cap" data-t="41" data-step="The fallback color"><h3>5. The fallback color</h3><p>Every background reads <code>--b</code>. It does not exist yet, so they all take the green fallback: html, the dots and the bars. Only body has its own background.</p></div>
+<div class="cap" data-t="49" data-step="Yellow"><h3>6. Yellow</h3><p>The attribute <code>y</code> is on the second image and on h1. So the same rule colors a dot and a bar.</p></div>
+<div class="cap" data-t="56" data-step="Red"><h3>7. Red</h3><p><code>[y]+*</code> matches the element right after a <code>[y]</code>: the third image and h2. The first image and h4 stay green.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="206 characters · 100% match"><h3>8. Result: 206 characters</h3><p>body makes the window, three images make the dots, three headings make the bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1217 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GREEN = '#45b45b', DARK = '#194247', YELLOW = '#fabc0d', RED = '#e3473c';
+  const LILAC = '#a99bff', BLUE = '#6fc3ff', PINK = '#ff9ccb';
+  /* boxes [left, top, right, bottom], measured in Chrome with the rules added one at a time; the last bars are where Chrome paints them (109.6 is painted at 110) */
+  const S = {
+    body: [[18, 18, 382, 282], [70, 60, 330, 245.4], [70, 60, 330, 255], [70, 60, 330, 240]],
+    i1: [[28, 28, 48, 48], [80, 70, 100, 90], [80, 70, 100, 90], [80, 70, 100, 90]],
+    i2: [[48, 28, 68, 48], [100, 70, 120, 90], [110, 70, 130, 90], [110, 70, 130, 90]],
+    i3: [[68, 28, 88, 48], [120, 70, 140, 90], [140, 70, 160, 90], [140, 70, 160, 90]],
+    h1: [[28, 69.4, 372, 89.4], [80, 111.4, 320, 131.4], [80, 121, 320, 141], [240, 110, 320, 130]],
+    h2: [[28, 110.9, 372, 130.9], [80, 152.9, 320, 172.9], [80, 162.5, 320, 182.5], [200, 140, 320, 160]],
+    h4: [[28, 152.1, 372, 172.1], [80, 194.1, 320, 214.1], [80, 203.7, 320, 223.7], [160, 170, 320, 190]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { html1: [1, 10], body1: [1.8, 10], img1: [3, 10], h11: [4.2, 10], h21: [4.6, 10], h41: [5, 10], top2: [13.4, 19], left2: [13.8, 19], wid2: [14.2, 19], dot3: [23.4, 29], rad3: [22.4, 29], m1: [33.4, 41], m2: [34.2, 41], m4: [35, 41], n1: [32.6, 41], n2: [32.6, 41], n4: [32.6, 41], f5: [44, 49], y6: [51.6, 56], z6: [51.6, 56], y7: [58.6, 63], z7: [58.6, 63] };
+  return (t) => {
+    const k = [pr(t, 10.8, 13.2), pr(t, 20, 22.2), pr(t, 30, 32.6)];
+    const on = fig.dataset.teach === '1' ? 1 : 0, teach = on * (1 - pr(t, 41.6, 43.4));
+    const y = pr(t, 50, 51.4), r = pr(t, 57, 58.4);
+    const line = `rgb(255 255 255 / ${(1 - pr(t, 41.6, 43.4)).toFixed(3)})`;
+    const real = { i1: GREEN, i2: mix(y, YELLOW, GREEN), i3: mix(r, RED, GREEN), h1: mix(y, YELLOW, GREEN), h2: mix(r, RED, GREEN), h4: GREEN };
+    for (const n in E) {
+      const e = E[n], img = n[0] === 'i';
+      put(e, at(S[n], k));
+      e.style.outlineColor = line;
+      e.style.backgroundColor = n === 'body' ? mix(teach * 0.35, LILAC, mix(k[0], DARK, GREEN)) : mix(teach, img ? BLUE : PINK, real[n]);
+      e.style.borderRadius = n === 'body' ? 20 * k[1] + 'px' : img ? 10 * k[1] + 'px' : '0';
+      e.style.opacity = n === 'body' ? pr(t, 1.2, 2.2) : img ? pr(t, 2.4, 3.4) : pr(t, 3.6, 4.6);
+    }
+    lines.forEach((l, i) => { l.style.opacity = win(t, 33 + i * 0.8, 41); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '10 + 0 + 10 = 20px'
+      : t < 19 ? '400 − 2 × (60 + 10) = 260px'
+      : t < 29 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px'
+      : t < 41 ? '5 × 32 = 160px · 5 × 24 = 120px · 5 × 16 = 80px'
+      : t < 49 ? 'var(--b,#45B45B) → #45B45B'
+      : t < 56 ? '[y] → img 2, h1'
+      : t < 63 ? '[y]+* → img 3, h2'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
