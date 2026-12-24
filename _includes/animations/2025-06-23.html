@@ -1,0 +1,126 @@
+<figure class="anim t0623" data-duration="68" data-scene="t0623" data-wide="-60 -45 520 390" data-off-label="-56 -41" style="--bg:#fff">
+<style>
+.t0623 .scene [data-b],.t0623 .scene [data-s],.t0623 .scene [data-p]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0623 .scene [data-p]{width:400px;height:300px}
+.t0623 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0;border:calc(1.5px * var(--k, 1)) solid #1b2036}
+.t0623 .scene [data-o="body"]{border-style:dashed}
+.t0623 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0623 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0623 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, une forme jaune pâle à quatre lobes arrondis, avec un disque rouge au centre{% else %}On a green background, a pale yellow shape with four rounded lobes, with a red disc in the center{% endif %}"><div class="scene">
+<div data-p></div><div data-b="html"></div><div data-s></div><div data-b="body"></div>
+<div data-o="html"></div><div data-o="body"></div>
+<span class="zlab" data-l="n1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="w1" style="--x:70px;--y:150px">140px</span>
+<span class="zlab" data-l="x1" style="--x:330px;--y:150px">140px</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:35px">70px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:252px">70px</span>
+<span class="zlab" data-l="n2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="t2" style="--x:290px;--y:74px">20px</span>
+<span class="zlab" data-l="d2" style="--x:290px;--y:226px">20px</span>
+<span class="zlab" data-l="w2" style="--x:96px;--y:150px">-20px</span>
+<span class="zlab" data-l="x2" style="--x:304px;--y:150px">-20px</span>
+<span class="zlab" data-l="r3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 30,2px{% else %}radius: 30.2px{% endif %}</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:52px">html</span>
+<span class="zlab" data-l="b4" style="--x:314px;--y:150px">body</span>
+<span class="zlab" data-l="r4" style="--x:200px;--y:195px">{% if include.lang == "fr" %}rayon&nbsp;: 30,2px{% else %}radius: 30.2px{% endif %}</span>
+<span class="zlab" data-l="w5" style="--x:140px;--y:150px">120px</span>
+<span class="zlab" data-l="h5" style="--x:200px;--y:70px">160px</span>
+<span class="zlab" data-l="s6" style="--x:92px;--y:36px">{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span>
+<span class="zlab" data-l="o6" style="--x:200px;--y:195px">{% if include.lang == "fr" %}trou{% else %}hole{% endif %}</span>
+<span class="zlab" data-l="l7" style="--x:90px;--y:150px">20px</span>
+<span class="zlab" data-l="m7" style="--x:310px;--y:150px">20px</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:195px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#7cc4ff"></i>{% if include.lang == "fr" %}html et la page{% else %}html and the page{% endif %}</span><span><i style="--c:#c9a2ff"></i>body</span><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2 7">margin:20-20</span>;<span data-on="4 5" data-tone="2">background:radial-gradient(1q,#D24444 32q,#FADE8B)</span>;<span data-on="3">border-radius:32q</span>}&amp;{<span data-on="1">margin:70 140</span>;<span data-on="6">box-shadow:0 0 0 9in#5A9F48</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p><code>&amp;</code> vise html. 140px à gauche et à droite, 70px en haut et en bas : html fait 120 × 160px, au milieu du canevas.</p></div>
+<div class="cap" data-t="8" data-step="body, l'inverse de html"><h3>2. body, l'inverse de html</h3><p>body garde les marges de <code>*</code>. Les 20px lui retirent 40px de haut. Les -20px lui ajoutent 40px de large. Il fait 160 × 120px.</p></div>
+<div class="cap" data-t="18" data-step="Les mêmes arrondis"><h3>3. Les mêmes arrondis</h3><p><code>32q</code> fait 30,24px. <code>*</code> donne ce rayon aux huit coins, quatre sur html et quatre sur body.</p></div>
+<div class="cap" data-t="26" data-step="Un disque dans chaque boîte"><h3>4. Un disque dans chaque boîte</h3><p>Le dégradé est rouge jusqu'à <code>32q</code>, puis jaune d'un coup. Chaque boîte a son disque. Les deux boîtes ont le même centre, les disques aussi.</p></div>
+<div class="cap" data-t="36" data-step="Le fond de html va à la page"><h3>5. Le fond de html va à la page</h3><p>body est mis de côté. Le fond de html se répète sur tout le canevas, tous les 120px en largeur et tous les 160px en hauteur.</p></div>
+<div class="cap" data-t="46" data-step="Une ombre percée"><h3>6. Une ombre percée</h3><p>L'ombre de html s'étale de <code>9in</code>, soit 864px de chaque côté. Elle n'est pas peinte sous sa boîte : on y voit encore la page.</p></div>
+<div class="cap" data-t="56" data-step="body par-dessus"><h3>7. body par-dessus</h3><p>body est peint après l'ombre. Il ajoute 20px à gauche et à droite, et son disque couvre celui de la page.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="134 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 134 caractères</h3><p>Un trou de 120 × 160px, une boîte de 160 × 120px, et le même fond dans les deux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p><code>&amp;</code> matches html. 140px on the left and right, 70px at the top and bottom: html is 120 × 160px, in the middle of the canvas.</p></div>
+<div class="cap" data-t="8" data-step="body, the other way round"><h3>2. body, the other way round</h3><p>body keeps the margins of <code>*</code>. The 20px make it 40px less tall. The -20px make it 40px wider. It is 160 × 120px.</p></div>
+<div class="cap" data-t="18" data-step="The same round corners"><h3>3. The same round corners</h3><p><code>32q</code> is 30.24px. <code>*</code> gives this radius to eight corners, four on html and four on body.</p></div>
+<div class="cap" data-t="26" data-step="A disc in each box"><h3>4. A disc in each box</h3><p>The gradient is red up to <code>32q</code>, then yellow at once. Each box has its disc. The two boxes have the same center, and so do the discs.</p></div>
+<div class="cap" data-t="36" data-step="html's background goes to the page"><h3>5. html's background goes to the page</h3><p>body is put aside. The background of html repeats over the whole canvas, every 120px across and every 160px down.</p></div>
+<div class="cap" data-t="46" data-step="A shadow with a hole"><h3>6. A shadow with a hole</h3><p>The shadow of html spreads by <code>9in</code>, which is 864px on each side. It is not painted under its own box: the page still shows there.</p></div>
+<div class="cap" data-t="56" data-step="body on top"><h3>7. body on top</h3><p>body is painted after the shadow. It adds 20px on the left and right, and its disc covers the one of the page.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="134 characters · 100% match"><h3>8. Result: 134 characters</h3><p>A hole of 120 × 160px, a box of 160 × 120px, and the same background in both.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0623 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s);
+  const live = fig.querySelector('.live');
+  const page = $('[data-p]'), shade = $('[data-s]');
+  const B = { html: $('[data-b="html"]'), body: $('[data-b="body"]') }, O = { html: $('[data-o="html"]'), body: $('[data-o="body"]') };
+  const L = Object.fromEntries([...fig.querySelectorAll('.scene [data-l]')].map((e) => [e.dataset.l, e]));
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', dec = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const RED = '#d24444', INK = '#fade8b', GREEN = '#5a9f48', COL = { html: '#7cc4ff', body: '#c9a2ff', shadow: '#45c486' };
+  const R = 32 * 96 / 101.6; /* 32q in px */
+  const put = (e, [x, y, w, h], r) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.borderRadius = r + 'px'; };
+  /* labels: [appears, disappears] */
+  const W = { n1: [3.4, 8], w1: [2.4, 8], x1: [2.4, 8], t1: [2.9, 8], d1: [2.9, 8], n2: [9.2, 18], t2: [12, 18], d2: [12, 18], w2: [14.6, 18], x2: [14.6, 18],
+    r3: [21, 26], h4: [27.4, 36], b4: [30.6, 36], r4: [32.4, 36], w5: [41, 46], h5: [41.6, 46], s6: [51, 56], o6: [51.6, 56], l7: [59, 63], m7: [59, 63], b7: [58.4, 63] };
+  return (t) => {
+    const end = 1 - pr(t, 63.4, 64.8), teach = fig.dataset.teach === '1' ? end : 0;
+    const m = pr(t, 0.6, 2.2), my = pr(t, 10, 11.6), mx = pr(t, 12.8, 14.4), r = R * pr(t, 18.8, 20.6);
+    /* measured boxes: html 140,70 120 × 160 and body 120,90 160 × 120 */
+    const box = { html: [140 * m, 70 * m, 400 - 280 * m, 300 - 140 * m], body: [140 - 20 * mx, 70 + 20 * my, 120 + 40 * mx, 160 - 40 * my] };
+    const fill = { html: mix(teach, COL.html, INK), body: mix(teach, COL.body, INK) };
+    const disc = { html: R * pr(t, 27, 28.6), body: R * pr(t, 31.2, 32.4) };
+    const grad = (n) => `radial-gradient(circle at center,${RED} ${disc[n]}px,${fill[n]} ${disc[n]}px)`;
+    const seen = { html: pr(t, 0, 0.5), body: pr(t, 8.4, 9.2) };
+    const aside = Math.min(pr(t, 36.4, 37.6), 1 - pr(t, 56.6, 58)); /* body put aside in steps 5 and 6 */
+    for (const n of ['html', 'body']) {
+      put(B[n], box[n], r); put(O[n], box[n], r);
+      B[n].style.background = disc[n] > 0 ? grad(n) : fill[n];
+      O[n].style.opacity = seen[n] * end;
+    }
+    /* before step 4 the boxes are see-through; in step 4 body waits until the disc of html has been seen */
+    const flat = 0.5 * (1 - pr(t, 26.2, 27));
+    B.html.style.opacity = t < 27 ? seen.html * (0.5 + 0.5 * pr(t, 26.2, 27)) : t < 38 ? 1 : 0;
+    B.body.style.opacity = t < 27 ? seen.body * flat : pr(t, 29.8, 31) * (1 - aside);
+    /* step 5: the background of html leaves its box and tiles the canvas */
+    const g = pr(t, 38, 40.4);
+    page.style.opacity = t >= 38 ? 1 : 0;
+    page.style.background = `${grad('html')} 140px 70px/120px 160px`;
+    page.style.clipPath = g >= 1 ? 'none' : `inset(${70 * (1 - g)}px ${140 * (1 - g)}px round ${R * (1 - g)}px)`;
+    /* step 6: the spread, 0 to 864px, slower while it is on the canvas */
+    const s = 200 * pr(t, 47, 50) + 664 * pr(t, 49.6, 51);
+    put(shade, box.html, r);
+    shade.style.opacity = s > 0 ? 1 : 0;
+    shade.style.boxShadow = `0 0 0 ${s.toFixed(2)}px ${mix(teach, COL.shadow, GREEN)}`;
+    Object.keys(L).forEach((n) => { L[n].style.opacity = win(t, ...W[n]); });
+    live.textContent = t < 8 ? '400 − 2 × 140 = 120px · 300 − 2 × 70 = 160px'
+      : t < 18 ? '120 + 2 × 20 = 160px · 160 − 2 × 20 = 120px'
+      : t < 26 ? dec('32 × 0.945 = 30.24px')
+      : t < 36 ? (fr ? 'centre' : 'center') + c + (fr ? '(200 ; 150)' : '(200, 150)')
+      : t < 46 ? (fr ? 'centres' : 'centers') + c + 'x = 80, 200, 320 · y = -10, 150, 310'
+      : t < 56 ? (fr ? 'étalement' : 'spread') + c + Math.round(s) + 'px · 9 × 96 = 864px'
+      : t < 63 ? '160 − 120 = 40px = 2 × 20px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
