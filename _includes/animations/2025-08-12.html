@@ -1,0 +1,115 @@
+<figure class="anim t0812" data-duration="59" data-scene="t0812" data-wide="-50 -40 500 380" data-off-label="-44 -36" style="--bg:#7e6293">
+<style>
+.t0812 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0812 .scene .t0812-i{border-style:solid}
+.t0812 .scene .t0812-t{border:calc(1.5px * var(--k, 1)) dashed #1b2036;z-index:20;opacity:0}
+.t0812 .scene .t0812-m{background:#1b2036;z-index:21;opacity:0}
+.t0812 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0812 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0812 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, un signe pour cent blanc : une barre penchée aux bouts horizontaux, un anneau étroit en haut à gauche et un autre en bas à droite{% else %}On a purple background, a white percent sign: a slanted bar with horizontal ends, one narrow ring at the top left and another one at the bottom right{% endif %}"><div class="scene">
+<div data-p="g" style="left:8px;top:8px;width:227px;height:242px"></div>
+<div class="t0812-i" data-p="i1"></div>
+<div class="t0812-i" data-p="i2"></div>
+<div data-p="p" style="left:95px;top:120px;width:210px;height:60px"></div>
+<div class="t0812-t" data-p="b1" style="left:75px;top:50px;width:90px;height:120px"></div>
+<div class="t0812-t" data-p="r" style="left:95px;top:120px;width:210px;height:60px;rotate:105deg"></div>
+<div class="t0812-m" data-p="x" style="left:75px;top:149px;width:250px;height:calc(2px * var(--k, 1));rotate:59.98deg"></div>
+<span class="zlab" data-l="a1" style="--x:222px;--y:110px">{% if include.lang == "fr" %}trou : 30 × 60{% else %}hole: 30 × 60{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:120px;--y:65px">30px</span>
+<span class="zlab" data-l="a3" style="--x:120px;--y:186px">90 × 120</span>
+<span class="zlab" data-l="c1" style="--x:120px;--y:34px">{% if include.lang == "fr" %}rayon : 192 → 45px{% else %}radius: 192 → 45px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:214px;--y:110px">{% if include.lang == "fr" %}trou : 15px{% else %}hole: 15px{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:41px;--y:110px">67</span>
+<span class="zlab" data-l="g2" style="--x:120px;--y:28px">42</span>
+<span class="zlab" data-l="g3" style="--x:200px;--y:110px">70</span>
+<span class="zlab" data-l="g4" style="--x:120px;--y:210px">80</span>
+<span class="zlab" data-l="p1" style="--x:200px;--y:150px">210 × 60</span>
+<span class="zlab" data-l="x1" style="--x:288px;--y:276px">{% if include.lang == "fr" %}axe 26 45 -68{% else %}axis 26 45 -68{% endif %}</span>
+<span class="zlab" data-l="q1" style="--x:88px;--y:204px">{% if include.lang == "fr" %}210 → 207,6px{% else %}210 → 207.6px{% endif %}</span>
+<span class="zlab" data-l="q2" style="--x:226px;--y:28px">{% if include.lang == "fr" %}60 → 30,8px{% else %}60 → 30.8px{% endif %}</span>
+<span class="zlab" data-l="q3" style="--x:305px;--y:72px">rotate:105deg</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffb02e"></i>image 1</span><span><i style="--c:#ff6fa8"></i>image 2</span><span><i style="--c:#b9a6c5"></i>{% if include.lang == "fr" %}marges de l'image 1{% else %}margins of image 1{% endif %}</span><span><i style="--c:#5ed6c0"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 3">&lt;img a&gt;</span><span data-on="3">&lt;img&gt;</span><span data-on="4">&lt;p&gt;</span>&lt;style&gt;<span data-on="3">[a]{margin:42 70 80 67}</span>img{<span data-on="2">border-radius:2in</span>;<span data-on="1">padding:30 15</span>}&amp;&gt;*{<span data-on="7" data-tone="2">background:#7E6293</span>;*{<span data-on="1 4 7">border:solid 32q#FfF</span>}p{<span data-on="4">margin:-130 87</span>;<span data-on="5 6">rotate:26 45-68 86rad</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une image vide"><h3>1. Une image vide</h3><p>L'image n'a pas de fichier&nbsp;: son contenu fait 0 × 0. Le padding ouvre un rectangle de 30 × 60px. La bordure ajoute 30px de chaque côté.</p></div>
+<div class="cap" data-t="8" data-step="Un rayon trop grand"><h3>2. Un rayon trop grand</h3><p><code>2in</code> font 192px, bien trop pour cette boîte. Le navigateur réduit le rayon à 45px, la moitié de la largeur. À l'intérieur de la bordure, il reste 15px&nbsp;: le trou est arrondi aussi.</p></div>
+<div class="cap" data-t="16" data-step="Les marges"><h3>3. Les marges placent la seconde</h3><p>Les deux images sont sur la même ligne, posées sur le même bas. 70px de marge les séparent. Les 80px sous la première font descendre la seconde de 80px.</p></div>
+<div class="cap" data-t="24" data-step="Le paragraphe"><h3>4. Un p tout en bordures</h3><p>p n'a rien à afficher&nbsp;: ses bordures du haut et du bas se touchent et donnent une bande pleine de 60px. La marge de -130px la remonte. Son centre arrive en (200&nbsp;; 150).</p></div>
+<div class="cap" data-t="31.5" data-step="86 radians"><h3>5. 86 radians</h3><p>p tourne autour d'un axe qui s'enfonce dans l'écran. Un tour fait 6,28rad et ramène p au départ. 86rad, c'est 13 tours pour rien, puis 4,32rad qui comptent.</p></div>
+<div class="cap" data-t="43.5" data-step="La barre penchée"><h3>6. Un parallélogramme</h3><p>Le côté de 210px penche de 15° et ne raccourcit presque pas. Celui de 60px tombe à 30,8px, à l'horizontale. En pointillés, une rotation à plat&nbsp;: un rectangle bien trop épais.</p></div>
+<div class="cap" data-t="50.5" data-step="Les couleurs"><h3>7. Les vraies couleurs</h3><p>Une seule bordure blanche pour les trois éléments. Les images n'ont pas de fond&nbsp;: dans leurs trous, on voit le violet du canevas.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="165 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 165 caractères</h3><p>Trois éléments sans contenu, une bordure, et une rotation en 3D.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="An empty image"><h3>1. An empty image</h3><p>The image has no file: its content is 0 × 0. The padding opens a 30 × 60px rectangle. The border adds 30px on every side.</p></div>
+<div class="cap" data-t="8" data-step="A radius too large"><h3>2. A radius too large</h3><p><code>2in</code> is 192px, far too much for this box. The browser brings the radius down to 45px, half of the width. Inside the border, 15px are left: the hole is round too.</p></div>
+<div class="cap" data-t="16" data-step="The margins"><h3>3. The margins place the second one</h3><p>Both images are on the same line, resting on the same bottom. A 70px margin sets them apart. The 80px below the first one push the second one 80px down.</p></div>
+<div class="cap" data-t="24" data-step="The paragraph"><h3>4. A p made of borders</h3><p>p has nothing to display: its top and bottom borders touch, and make a solid 60px band. The -130px margin pulls it up. Its center lands on (200, 150).</p></div>
+<div class="cap" data-t="31.5" data-step="86 radians"><h3>5. 86 radians</h3><p>p turns around an axis that goes into the screen. One turn is 6.28rad, and brings p back to the start. 86rad is 13 turns for nothing, then 4.32rad that count.</p></div>
+<div class="cap" data-t="43.5" data-step="The slanted bar"><h3>6. A parallelogram</h3><p>The 210px side leans by 15° and hardly gets shorter. The 60px side shrinks to 30.8px, and is horizontal. The dashes show a flat rotation: a rectangle, far too thick.</p></div>
+<div class="cap" data-t="50.5" data-step="The colors"><h3>7. The real colors</h3><p>One white border for the three elements. The images have no background: their holes show the purple of the canvas.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="165 characters · 100% match"><h3>8. Result: 165 characters</h3><p>Three elements with no content, one border, and one rotation in 3D.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0812 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [1.4, 7.9], a2: [4.4, 7.9], a3: [5, 7.9], b1: [8.2, 15.9], c1: [11.4, 15.9], c2: [12.2, 15.9],
+    g1: [17.4, 23.8], g2: [17.4, 23.8], g3: [17.4, 23.8], g4: [17.4, 23.8], p1: [27.6, 31.3], x: [32, 43.3], x1: [32, 43.3],
+    q1: [44, 50.3], q2: [44, 50.3], r: [45.4, 50.3], q3: [45.4, 50.3] };
+  const labels = $$('.scene [data-l]');
+  const dot = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const TURN = 2 * Math.PI, REST = 86 - 13 * TURN;
+  const img = (e, cx, cy, b, r, line) => {
+    const S = e.style, w = 30 + 2 * b, h = 60 + 2 * b;
+    S.left = cx - w / 2 + 'px'; S.top = cy - h / 2 + 'px'; S.width = w + 'px'; S.height = h + 'px';
+    S.borderWidth = b + 'px'; S.borderColor = line; S.borderRadius = r + 'px';
+  };
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 50.8, 52.4));
+    img(P.i1, 120, 110, 30 * pr(t, 2.6, 4.4), 45 * pr(t, 9, 11.2), mix(k, '#ffb02e', '#ffffff'));
+    P.i1.style.background = `rgb(255 255 255 / ${(0.45 * pr(t, 0.4, 1.2) * (1 - pr(t, 8, 9))).toFixed(3)})`;
+    img(P.i2, 280, 190, 30, 45, mix(k, '#ff6fa8', '#ffffff'));
+    P.i2.style.opacity = pr(t, 19, 20.2);
+    P.g.style.background = 'rgb(255 255 255 / .45)';
+    P.g.style.opacity = pr(t, 16.3, 17.3) * (1 - pr(t, 23.6, 24.4));
+    /* one full turn, then the 13th and the last 4.32rad: the turns in between look the same */
+    const one = TURN * pr(t, 32.6, 36.6), last = REST * pr(t, 38.6, 42.4);
+    P.p.style.background = mix(k, '#5ed6c0', '#ffffff');
+    P.p.style.opacity = pr(t, 24.4, 25);
+    P.p.style.translate = `0 ${130 * (1 - pr(t, 25.4, 27.2))}px`;
+    P.p.style.rotate = `26 45 -68 ${one + last}rad`;
+    for (const n of ['b1', 'x', 'r']) P[n].style.opacity = win(t, ...W[n]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = dot(t < 8 ? '15 + 15 + 2 × 30 = 90 · 30 + 30 + 2 × 30 = 120'
+      : t < 16 ? '90 / 2 = 45px · 45 − 30 = 15px'
+      : t < 24 ? '75 + 90 + 70 = 235 · 50 + 80 = 130'
+      : t < 31.5 ? '384 − 2 × 87 = 210 · 250 − 130 = 120'
+      : t < 36.8 ? `${one.toFixed(2)}rad`
+      : t < 38.5 ? '13 × 6.28 = 81.68rad'.replace('6.28', '2π')
+      : t < 43.5 ? `81.68 + ${last.toFixed(2)} = ${(81.68 + last).toFixed(2)}rad`
+      : t < 50.5 ? '210 → 207.6px · 60 → 30.8px'
+      : t < 55 ? (fr ? 'cible\u00a0: barre de y = 50 à 250' : 'target: bar from y = 50 to 250')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
