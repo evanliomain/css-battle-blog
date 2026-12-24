@@ -105,7 +105,7 @@ body est peint par-dessus html. Son disque couvre le bas du disque jaune. Partou
 
 Ci-dessous, « la même image » veut dire qu'aucun pixel ne change, par rapport à mon rendu du code officiel.
 
-- Un dégradé pour deux boîtes. Avec un `background` complet pour html et un autre pour body, sans variable, la même image prend 164 caractères.
+- Un dégradé pour deux boîtes. Avec un `background` pour html et un autre pour body, `radial-gradient(1Q,#401c1d 38.9q,#0000)0 60Q`, la même image prend 137 caractères. Avec les deux dégradés dans un seul `background`, sur html, elle en prend 124.
 - La règle imbriquée vient en premier : rien n'est donc à fermer après le `background`. Avec `*{--x:0 60Q;font:0/7Q""` à la fin, dans une règle à part, la même image prend 112 caractères.
 - La valeur de repli de `var()` contient le rose de html. Avec `#9336` seul à sa place (103 caractères), body prend aussi le rose et son disque reste au milieu : 108 526 pixels changent.
 - C'est la `font` qui rend les deux disques différents. Sans elle (99 caractères), body dessine une seconde fois le disque jaune et son anneau, 60Q plus bas, et 20 312 pixels changent.

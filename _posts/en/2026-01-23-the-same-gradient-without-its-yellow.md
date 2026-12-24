@@ -105,7 +105,7 @@ body is painted over html. Its disc covers the bottom of the yellow one. Everywh
 
 Below, "the same picture" means that no pixel changes, compared with my render of the official code.
 
-- One gradient for two boxes. With a full `background` for html and another for body, and no variable, the same picture takes 164 characters.
+- One gradient for two boxes. With a `background` for html and another for body, `radial-gradient(1Q,#401c1d 38.9q,#0000)0 60Q`, the same picture takes 137 characters. With the two gradients in a single `background` on html, it takes 124.
 - The nested rule comes first, so nothing has to be closed after the `background`. With `*{--x:0 60Q;font:0/7Q""` at the end, as a rule of its own, the same picture takes 112 characters.
 - The fallback of `var()` holds the pink of html. With `#9336` alone in its place (103 characters), body gets the pink too and its disc stays in the middle: 108,526 pixels change.
 - The `font` is what makes the two discs different. Without it (99 characters), body draws the yellow disc and its ring a second time, 60Q lower, and 20,312 pixels change.
