@@ -1,0 +1,107 @@
+<figure class="anim t0822" data-duration="68" data-scene="t0822" data-wide="-70 -330 540 860" data-off-label="-64 -325" style="--bg:#fff">
+<style>
+.t0822 .scene [data-b],.t0822 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0822 .scene [data-g]{border:calc(2px * var(--k, 1)) dashed var(--c);opacity:0}
+.t0822 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0822 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0822 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond blanc, deux bandes verticales roses, et une pilule noire horizontale qui passe devant elles au milieu{% else %}On a white background, two pink vertical bands, and a black horizontal pill that goes over them in the middle{% endif %}"><div class="scene">
+<div data-b="up"></div><div data-b="html"></div><div data-b="body"></div>
+<div data-g="html" style="--c:#0b5c50"></div><div data-g="body" style="--c:#6a2bb8"></div><div data-g="under1" style="--c:#fff"></div><div data-g="under2" style="--c:#fff"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html · 140px</span>
+<span class="zlab" data-l="l2" style="--x:105px;--y:100px">{% if include.lang == "fr" %}50,08px{% else %}50.08px{% endif %}</span>
+<span class="zlab" data-l="r2" style="--x:295px;--y:100px">{% if include.lang == "fr" %}50,08px{% else %}50.08px{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:150px">#e007 → #f78888</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:150px">body · 300 × 50px</span>
+<span class="zlab" data-l="h5" style="--x:200px;--y:-226px">{% if include.lang == "fr" %}ombre 2 de html{% else %}html's shadow 2{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:-138px">{% if include.lang == "fr" %}ombre 2 de body{% else %}body's shadow 2{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:150px">{% if include.lang == "fr" %}ombre 2 de body{% else %}body's shadow 2{% endif %}</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:225px">288px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:438px">body</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:60px">{% if include.lang == "fr" %}html en premier{% else %}html first{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:150px">{% if include.lang == "fr" %}puis body{% else %}then body{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#12a08c"></i>{% if include.lang == "fr" %}html, ombre 1{% else %}html, shadow 1{% endif %}</span><span><i style="--c:#2f66d8"></i>{% if include.lang == "fr" %}html, ombre 2{% else %}html, shadow 2{% endif %}</span><span><i style="--c:#b07cff"></i>{% if include.lang == "fr" %}body, ombre 1{% else %}body, shadow 1{% endif %}</span><span><i style="--c:#e8622c"></i>{% if include.lang == "fr" %}body, ombre 2{% else %}body, shadow 2{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:0 130</span>;box-shadow:<span data-on="2 4">0 0 0 53q</span><span data-on="3 4">#e007</span>,<span data-on="5 7">0-3in</span>;*{<span data-on="6">margin:413-80-163</span>;<span data-on="4">border-radius:1in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une colonne vide"><h3>1. Une colonne vide</h3><p>Les marges de 130px laissent à html une colonne de 140px au centre. Elle n'a pas de fond&nbsp;: elle ne se voit pas.</p></div>
+<div class="cap" data-t="7" data-step="Une ombre de chaque côté"><h3>2. Une ombre de chaque côté</h3><p>La première ombre dépasse de html de <code>53q</code> tout autour. Elle n'est pas peinte sous la boîte. Dans le canevas, il en reste deux bandes.</p></div>
+<div class="cap" data-t="16" data-step="Un rouge transparent"><h3>3. Un rouge transparent</h3><p>Dans <code>#e007</code>, <code>e00</code> est un rouge vif et le dernier <code>7</code> règle l'opacité, 7/15. Sur le blanc, ce rouge devient rose.</p></div>
+<div class="cap" data-t="24" data-step="body a la même ombre"><h3>4. body a la même ombre</h3><p>body fait 300 × 50px, avec des bouts ronds. <code>*</code> lui donne la même ombre rose. S'il restait au milieu du canevas, elle se verrait.</p></div>
+<div class="cap" data-t="33" data-step="Une ombre 288px plus haut"><h3>5. Une ombre 288px plus haut</h3><p><code>0-3in</code> ajoute à chaque boîte une ombre noire, 288px plus haut. Celle de html sort par le haut. Ce qui en reste dans le canevas est sous html, et n'est pas peint.</p></div>
+<div class="cap" data-t="44" data-step="body descend de 288px"><h3>6. body descend de 288px</h3><p>La marge du haut passe à 413px. body sort par le bas avec son ombre rose, et son ombre noire arrive au milieu du canevas.</p></div>
+<div class="cap" data-t="54" data-step="Le noir par-dessus"><h3>7. Le noir par-dessus</h3><p>body est peint après html. Son ombre noire est opaque, elle cache les deux bandes là où elle les croise (en pointillés).</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="91 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 91 caractères</h3><p>Quatre ombres, deux visibles&nbsp;: la rose de html et la noire de body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="An empty column"><h3>1. An empty column</h3><p>The 130px margins leave html a 140px column in the center. It has no background, so it does not show.</p></div>
+<div class="cap" data-t="7" data-step="A shadow on each side"><h3>2. A shadow on each side</h3><p>The first shadow goes past html by <code>53q</code> all around. It is not painted under the box. On the canvas, two bands are left.</p></div>
+<div class="cap" data-t="16" data-step="A see-through red"><h3>3. A see-through red</h3><p>In <code>#e007</code>, <code>e00</code> is a bright red and the last <code>7</code> sets the opacity, 7/15. Over white, this red turns pink.</p></div>
+<div class="cap" data-t="24" data-step="body has the same shadow"><h3>4. body has the same shadow</h3><p>body is 300 × 50px, with round ends. <code>*</code> gives it the same pink shadow. If it stayed in the middle of the canvas, that shadow would show.</p></div>
+<div class="cap" data-t="33" data-step="A shadow 288px higher"><h3>5. A shadow 288px higher</h3><p><code>0-3in</code> gives each box a black shadow, 288px higher. The one of html leaves by the top. What is left of it on the canvas is under html, and is not painted.</p></div>
+<div class="cap" data-t="44" data-step="body goes down by 288px"><h3>6. body goes down by 288px</h3><p>The top margin becomes 413px. body leaves by the bottom with its pink shadow, and its black shadow lands in the middle of the canvas.</p></div>
+<div class="cap" data-t="54" data-step="Black on top"><h3>7. Black on top</h3><p>body is painted after html. Its black shadow is opaque, so it hides the two bands where they cross (dashed).</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="91 characters · 100% match"><h3>8. Result: 91 characters</h3><p>Four shadows, two of them visible: the pink one of html and the black one of body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0822 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e])), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace('.', ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const fade = (c, o) => (o >= 1 ? c : `color-mix(in srgb, ${c} ${(o * 100).toFixed(1)}%, transparent)`);
+  const GREEN = '#12a08c', BLUE = '#2f66d8', VIOLET = '#b07cff', ORANGE = '#e8622c', PINK = '#e007', Q = 53 * 96 / 101.6;
+  const put = (e, x, y, w, h, r = 0) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.borderRadius = r + 'px'; };
+  put(G.under1, 80, 125, 50, 50); put(G.under2, 270, 125, 50, 50);
+  const W = { h1: [3.4, 7], l2: [10.6, 16], r2: [10.6, 16], c3: [20.6, 24], b4: [26.4, 33], h5: [38, 44], b5: [38, 44], p6: [49.4, 54], d6: [49.4, 54], b6: [49.4, 54], h7: [55, 62], b7: [56.4, 62] };
+  return (t) => {
+    const end = 1 - pr(t, 62.4, 63.6), T = fig.dataset.teach === '1';
+    const real = Math.min(pr(t, 16.3, 17.2), 1 - pr(t, 24.2, 25)); /* step 3 is in the real colors */
+    const teach = T ? end : 0, first = T ? end * (1 - real) : 0;
+    const k = pr(t, 1, 3), s = Q * pr(t, 8, 10.4), up = 288 * pr(t, 34.4, 37.6), down = pr(t, 45.4, 49);
+    /* html (130 to 270) and body (50 to 350), measured in Chrome: html goes from 300 to 713px high when body goes down */
+    const h = [130 * k, 0, 400 - 260 * k, 300 + 413 * down];
+    const b = [50, 125 + 288 * down, 300, 50, 25];
+    /* html's black shadow is a box of its own, cut where html starts: no dark line along the edges of html.
+       In the canvas view, html starts 3px higher, so that no edge falls on the top of the canvas */
+    const lift = fig.dataset.view === 'canvas' ? 3 : 0;
+    put(E.up, 130, -up, 140, Math.max(0, up - lift));
+    E.up.style.backgroundColor = mix(teach, BLUE, '#000');
+    put(E.html, h[0], -lift, h[2], h[3] + lift); put(G.html, ...h); put(E.body, ...b); put(G.body, ...b);
+    /* step 3: from an opaque red to the opacity of the code */
+    const solid = win(t, 16.3, 20.6) * (1 - pr(t, 18, 20.4));
+    const pink = solid > 0 ? `rgb(238 0 0 / ${(7 / 15 + (8 / 15) * solid).toFixed(4)})` : PINK;
+    const see = win(t, 55, 62), on = pr(t, 24.6, 25.8);
+    E.html.style.boxShadow = s > 0 ? `0 0 0 ${s}px ${mix(first, GREEN, pink)}` : 'none';
+    E.body.style.boxShadow = `0 0 0 ${Q}px ${mix(teach, VIOLET, PINK)}` + (up > 0 ? `,0 ${-up}px ${fade(mix(teach, ORANGE, '#000'), 1 - 0.3 * see)}` : '');
+    E.body.style.opacity = on;
+    G.html.style.opacity = pr(t, 0.3, 1) * end; G.body.style.opacity = on * end;
+    G.under1.style.opacity = G.under2.style.opacity = see;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 7 ? '400 − 2 × 130 = 140px'
+      : t < 16 ? n('53q = 50.08px')
+      : t < 24 ? '238 × 7/15 + 255 × 8/15 = 247'
+      : t < 33 ? '140 + 2 × 80 = 300px · 300 − 125 − 125 = 50px'
+      : t < 44 ? '-3in = -3 × 96 = -288px'
+      : t < 54 ? '413 − 288 = 125 · 300 − 413 + 163 = 50px'
+      : t < 62 ? (fr ? 'au-dessus\u00a0: ombre 2 de body' : "on top: body's shadow 2")
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
