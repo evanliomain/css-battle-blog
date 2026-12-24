@@ -1,0 +1,119 @@
+<figure class="anim t0729" data-duration="74" data-scene="t0729" data-wide="-60 -185 520 545" data-off-label="-56 -181" style="--bg:#d94e4e">
+<style>
+.t0729 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #010201;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0729 .scene [data-m]{position:absolute;left:200px;top:140px;height:110px;border-left:calc(2px * var(--k, 1)) dashed #fff;margin-left:calc(-1px * var(--k, 1));opacity:0}
+.t0729 .scene [data-n]{position:absolute;box-sizing:border-box;left:75px;top:160px;width:250px;height:18px;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0729 .scene [data-s]{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;opacity:0}
+.t0729 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0729 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0729 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rouge corail, la moitié basse d'un grand anneau jaune, devant une colonne noire croisée en bas par une barre qui remonte à ses deux bouts{% else %}On a coral red background, the lower half of a big yellow ring, in front of a black column crossed near the bottom by a bar that turns up at both ends{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-m></div><div data-b="body"></div><div data-n></div><div data-b="p"></div>
+<svg data-s viewBox="0 0 400 300" aria-hidden="true"><path d="M169.6 90A95 95 0 0 0 230.4 90Z" fill="none" stroke="#fff" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+<span class="zlab" data-l="h1" style="--x:200px;--y:115px">html</span>
+<span class="zlab" data-l="w1" style="--x:305px;--y:195px">50 + 50px</span>
+<span class="zlab" data-l="b2" style="--x:92px;--y:140px">body</span>
+<span class="zlab" data-l="w2" style="--x:320px;--y:140px">310px</span>
+<span class="zlab" data-l="b3" style="--x:60px;--y:140px">body</span>
+<span class="zlab" data-l="w3" style="--x:340px;--y:140px">30px</span>
+<span class="zlab" data-l="v3" style="--x:290px;--y:251px">30px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:30px">p</span>
+<span class="zlab" data-l="b4" style="--x:60px;--y:195px">body</span>
+<span class="zlab" data-l="y4" style="--x:200px;--y:-125px">y = -163</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:30px">p</span>
+<span class="zlab" data-l="n5" style="--x:200px;--y:192px">{% if include.lang == "fr" %}ligne&nbsp;: 18px{% else %}line: 18px{% endif %}</span>
+<span class="zlab" data-l="y5" style="--x:200px;--y:-125px">y = -145</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:143px">125px</span>
+<span class="zlab" data-l="i6" style="--x:200px;--y:60px">95px</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:20px">p</span>
+<span class="zlab" data-l="s7" style="--x:200px;--y:64px">{% if include.lang == "fr" %}html, sous p{% else %}html, under p{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#7db7ff"></i>body</span><span><i style="--c:#c9a6ff"></i>p</span><span><i style="--c:#ffd27a"></i>{% if include.lang == "fr" %}ligne de l'espace insécable{% else %}line of the no-break space{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&nbsp;</span><span data-on="4">&lt;p></span>&lt;style>*{<span data-on="1" data-tone="2">color:10201</span>;<span data-on="1">border:53q solid;margin:90 150 0</span>;*{<span data-on="7">background:#D94E4E</span>;<span data-on="2">margin:20-155</span>;<span data-on="3">border-width:0 30 30</span>;p{<span data-on="4" data-tone="2">color:FEFF58</span>;<span data-on="6">border-radius:9in</span>;<span data-on="4">height:240</span>;<span data-on="4 5">margin:-323 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, tout en bordure"><h3>1. html, tout en bordure</h3><p>Les marges laissent 100px de large à html. Ses bordures gauche et droite prennent 50px chacune&nbsp;: elles se touchent et forment une colonne pleine.</p></div>
+<div class="cap" data-t="10" data-step="body sort de html"><h3>2. body sort de html</h3><p>L'intérieur de html fait 0px de large. Avec -155px de chaque côté, body fait 310px de large. Il a encore la bordure de 50px, et html s'allonge pour le contenir.</p></div>
+<div class="cap" data-t="19" data-step="Une barre et deux bouts"><h3>3. Une barre et deux bouts</h3><p><code>border-width:0 30 30</code> retire la bordure du haut. Il reste la barre et ses deux bouts. Le fond de body va au canevas, la colonne reste donc visible.</p></div>
+<div class="cap" data-t="29" data-step="p monte, body aussi"><h3>4. p monte, body aussi</h3><p>p arrive avec sa marge de -323px. Ici, je n'ai pas encore mis le premier caractère. La marge de p se fond avec celle de body, et body monte avec p.</p></div>
+<div class="cap" data-t="40" data-step="L'espace insécable"><h3>5. L'espace insécable</h3><p>Il crée une ligne de 18px en haut de body. Les deux marges ne se touchent plus. body reprend sa place, et seul p reste en haut.</p></div>
+<div class="cap" data-t="51" data-step="Un demi-cercle"><h3>6. Un demi-cercle</h3><p><code>9in</code> est ramené à 125px, la moitié de la largeur de p. Le centre de l'arrondi du bas tombe à y = 0, sur le bord haut du canevas.</p></div>
+<div class="cap" data-t="60" data-step="Ce que p cache"><h3>7. Ce que p cache</h3><p>La colonne commence à y = 90, l'intérieur de l'anneau descend à y = 95. Le fond de p, de la couleur du canevas, cache cette fine tranche (contour blanc).</p></div>
+<div class="cap" data-t="69" data-step="Résultat" data-live="171 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 171 caractères</h3><p>html fait la colonne, body la barre et ses deux bouts, p l'anneau. L'espace insécable garde body à sa place.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, all border"><h3>1. html, all border</h3><p>The margins leave a width of 100px for html. Its left and right borders take 50px each: they touch and make a solid column.</p></div>
+<div class="cap" data-t="10" data-step="body leaves html"><h3>2. body leaves html</h3><p>The inside of html is 0px wide. With -155px on each side, body is 310px wide. It still has the 50px border, and html gets longer to hold it.</p></div>
+<div class="cap" data-t="19" data-step="A bar and two ends"><h3>3. A bar and two ends</h3><p><code>border-width:0 30 30</code> removes the top border. The bar and its two ends are left. The background of body goes to the canvas, so the column stays visible.</p></div>
+<div class="cap" data-t="29" data-step="p goes up, body too"><h3>4. p goes up, body too</h3><p>p comes with its margin of -323px. Here, I have not added the first character yet. The margin of p merges with the one of body, and body goes up with p.</p></div>
+<div class="cap" data-t="40" data-step="The no-break space"><h3>5. The no-break space</h3><p>It makes a line of 18px at the top of body. The two margins no longer touch. body goes back to its place, and only p stays up.</p></div>
+<div class="cap" data-t="51" data-step="A half circle"><h3>6. A half circle</h3><p><code>9in</code> is reduced to 125px, half the width of p. The center of the bottom curve lands at y = 0, on the top edge of the canvas.</p></div>
+<div class="cap" data-t="60" data-step="What p hides"><h3>7. What p hides</h3><p>The column starts at y = 90, the inside of the ring goes down to y = 95. The background of p, in the color of the canvas, hides that thin slice (white outline).</p></div>
+<div class="cap" data-t="69" data-step="Result" data-live="171 characters · 100% match"><h3>8. Result: 171 characters</h3><p>html makes the column, body the bar and its two ends, p the ring. The no-break space keeps body in its place.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0729 = (fig) => {
+  const $ = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live'), mid = $('.scene [data-m]'), line = $('.scene [data-n]'), slice = $('.scene [data-s]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#d94e4e', INK = '#010201', SUN = '#feff58', GREEN = '#45c486', BLUE = '#7db7ff', LILAC = '#c9a6ff', SAND = '#ffd27a';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [150, 90, 250, 300], [150, 90, 250, 348], [150, 90, 250, 300]],
+    body: [[45, 160, 355, 278], [45, 160, 355, 230], [45, -163, 355, 230], [45, 160, 355, 230]],
+    p: [[75, 160, 325, 430], [75, -163, 325, 107], [75, -145, 325, 125]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [5, 10], w1: [6, 10], b2: [13, 19], w2: [13.6, 19], b3: [23, 29], w3: [23.6, 29], v3: [23.6, 29], p4: [34, 40], b4: [34, 40], y4: [34.6, 40], p5: [44.6, 51], n5: [44, 51], y5: [45.2, 51], r6: [54.6, 60], i6: [54.6, 60], p7: [61.8, 69], s7: [62.4, 69] };
+  return (t) => {
+    const m = pr(t, 2, 4.6), g = pr(t, 10.8, 12.4), w = pr(t, 20, 22.4);
+    const up = pr(t, 31, 33.8), back = pr(t, 41.8, 44);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 69.4, 70.6) : 0;
+    const out = 1 - pr(t, 69.4, 70.6), white = `rgb(255 255 255 / ${out.toFixed(3)})`;
+    const see = win(t, 60.6, 69); /* the slice of the column shows through p */
+    const { html, body, p } = E;
+    put(html, at(S.html, [m, g, w])); put(body, at(S.body, [w, up, back])); put(p, at(S.p, [up, back]));
+    const green = mix(teach, GREEN, INK);
+    html.style.borderWidth = '50px'; html.style.borderColor = green;
+    html.style.backgroundColor = m >= 1 ? green : 'transparent';
+    const side = 50 - 20 * w;
+    body.style.borderWidth = `${50 - 50 * w}px ${side}px ${side}px`;
+    body.style.borderColor = mix(teach, BLUE, INK);
+    p.style.borderWidth = '0 30px 30px';
+    p.style.borderColor = mix(teach, LILAC, SUN);
+    p.style.borderRadius = 125 * pr(t, 52, 54.4) + 'px';
+    p.style.backgroundColor = see > 0 ? `color-mix(in srgb, ${BG} ${(100 - 75 * see).toFixed(1)}%, transparent)` : BG;
+    html.style.outlineColor = body.style.outlineColor = p.style.outlineColor = white;
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 10.6, 11.8); p.style.opacity = pr(t, 29.6, 30.8);
+    mid.style.opacity = win(t, 4.8, 10.4); slice.style.opacity = see;
+    line.style.opacity = Math.min(pr(t, 40.6, 41.6), 1 - pr(t, 59.7, 60));
+    line.style.backgroundColor = teach > 0 ? SAND : 'transparent';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 150 = 100px = 50 + 50px'
+      : t < 19 ? '0 + 2 × 155 = 310px'
+      : t < 29 ? 'body' + c + '110 − 2 × 20 = 70px'
+      : t < 40 ? '90 + 50 + 20 − 323 = -163'
+      : t < 51 ? '160 + 18 − 323 = -145'
+      : t < 60 ? '-145 + 270 = 125 · 125 − 125 = 0'
+      : t < 69 ? '125 − 30 = 95 > 90'
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
