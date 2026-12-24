@@ -1,0 +1,101 @@
+<figure class="anim t0701" data-duration="60" data-scene="t0701" data-wide="-95 -50 590 400" data-off-label="-91 -46" style="--bg:#51a498">
+<style>
+.t0701 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0701 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;outline:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t0701 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0701 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0701 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0701[data-view="canvas"] .scene :is([data-l="b4"],[data-l="b5"]){--x:20px!important}
+.t0701[data-view="canvas"] .scene [data-l="s4"]{--x:54px!important}
+@media (max-width:700px){.t0701 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert d'eau, trois formes bleu nuit : un demi-disque en haut, un rectangle vertical à droite et un demi-disque tourné vers le bas{% else %}On a sea-green background, three dark navy shapes: a half-disc at the top, an upright rectangle on the right and a half-disc turned downwards at the bottom{% endif %}"><div class="scene">
+<div data-b="hs"></div><div data-b="bs"></div><div data-b="bb"></div>
+<div data-o="html"></div><div data-o="body"></div>
+<div data-d="h" style="left:120px;top:90px;width:80px;height:140px"></div><div data-d="b" style="left:40px;top:90px;width:160px;height:140px"></div>
+<span class="zlab" data-l="h1" style="--x:80px;--y:130px">html</span>
+<span class="zlab" data-l="s1" style="--x:80px;--y:190px">80 × 220px</span>
+<span class="zlab" data-l="h2" style="--x:80px;--y:160px">html</span>
+<span class="zlab" data-l="s2" style="--x:160px;--y:160px">+ 80px</span>
+<span class="zlab" data-l="r3" style="--x:160px;--y:32px">{% if include.lang == "fr" %}42q = 39,69px{% else %}42q = 39.69px{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:-4px;--y:112px">body</span>
+<span class="zlab" data-l="s4" style="--x:10px;--y:208px">240 × 140px</span>
+<span class="zlab" data-l="c4" style="--x:160px;--y:160px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:-4px;--y:112px">body</span>
+<span class="zlab" data-l="n5" style="--x:120px;--y:160px">{% if include.lang == "fr" %}pas peint{% else %}not painted{% endif %}</span>
+<span class="zlab" data-l="s5" style="--x:240px;--y:160px">80px</span>
+<span class="zlab" data-l="c6" style="--x:300px;--y:253px">{% if include.lang == "fr" %}#113b sur #51a498{% else %}#113b over #51a498{% endif %}</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ffb84d"></i>ombre de html</span><span><i style="--c:#c3b5ff"></i>ombre de body</span><span><i style="--c:#a5e6d8"></i>fond de body</span>{% else %}<span><i style="--c:#ffb84d"></i>shadow of html</span><span><i style="--c:#c3b5ff"></i>shadow of body</span><span><i style="--c:#a5e6d8"></i>background of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"> &lt;style><span data-on="4">*{</span><span data-on="1 4">margin:40-80</span>;<span data-on="4">background:#51A498</span>;<span data-on="2 5 6">box-shadow:5pc 0#113b</span>}<span data-on="1">&amp;{</span><span data-on="1">margin:50 70%30 40</span>;<span data-on="3">border-radius:42q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, 80px de large"><h3>1. html, 80px de large</h3><p><code>*</code> donne à html des marges de 40px et -80px : html ferait alors 560px de large. La règle <code>&amp;</code> vient après et les remplace : html fait 80 × 220px. Son fond remplit tout le canevas.</p></div>
+<div class="cap" data-t="11" data-step="L'ombre de html"><h3>2. L'ombre de html</h3><p>L'ombre a la taille de html, sans flou. <code>5pc</code> la décale de 80px vers la droite, juste la largeur de la boîte. Les deux se touchent sans se recouvrir.</p></div>
+<div class="cap" data-t="19" data-step="Des coins arrondis"><h3>3. Des coins arrondis</h3><p><code>42q</code> fait 39,69px, presque la moitié des 80px. Le haut et le bas de html deviennent des demi-disques, et son ombre aussi.</p></div>
+<div class="cap" data-t="27" data-step="body cache le milieu"><h3>4. body cache le milieu</h3><p>body garde la marge <code>40-80</code> : 40px de moins en haut et en bas, 80px de plus de chaque côté. Son fond a la couleur du canevas et cache 140px de l'ombre de html.</p></div>
+<div class="cap" data-t="37" data-step="L'ombre de body"><h3>5. L'ombre de body</h3><p>body a la même ombre, elle aussi 80px à droite. La partie sous sa propre boîte n'est pas peinte. Il reste le rectangle, de 80 × 140px.</p></div>
+<div class="cap" data-t="46" data-step="Un bleu translucide"><h3>6. Un bleu translucide</h3><p><code>#113b</code>, c'est <code>#113</code> avec une opacité de 73 %. Sur le vert, cela donne <code>#21384d</code> dans mon Chrome. Les deux ombres ne se superposent jamais, il n'y a donc qu'un seul bleu.</p></div>
+<div class="cap" data-t="54" data-step="Résultat" data-live="102 caractères · 100 % identique"><h3>7. Résultat : 102 caractères</h3><p>html fait les deux demi-disques, body les sépare et fait le rectangle.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, 80px wide"><h3>1. html, 80px wide</h3><p><code>*</code> gives a 40px and -80px margin to html, which would then be 560px wide. The <code>&amp;</code> rule comes later and replaces it: html is 80 × 220px. Its background fills the whole canvas.</p></div>
+<div class="cap" data-t="11" data-step="The shadow of html"><h3>2. The shadow of html</h3><p>The shadow has the size of html, with no blur. <code>5pc</code> moves it 80px to the right, exactly the width of the box. The two touch and don't overlap.</p></div>
+<div class="cap" data-t="19" data-step="Round corners"><h3>3. Round corners</h3><p><code>42q</code> is 39.69px, almost half of the 80px. The top and the bottom of html become half-discs, and its shadow does the same.</p></div>
+<div class="cap" data-t="27" data-step="body hides the middle"><h3>4. body hides the middle</h3><p>body keeps the <code>40-80</code> margin: 40px less at the top and at the bottom, 80px more on each side. Its background has the color of the canvas and hides 140px of the shadow of html.</p></div>
+<div class="cap" data-t="37" data-step="The shadow of body"><h3>5. The shadow of body</h3><p>body has the same shadow, also 80px to the right. The part under its own box is not painted. What is left is the rectangle, 80 × 140px.</p></div>
+<div class="cap" data-t="46" data-step="A translucent blue"><h3>6. A translucent blue</h3><p><code>#113b</code> is <code>#113</code> with an opacity of 73%. Over the green, it gives <code>#21384d</code> in my Chrome. The two shadows never overlap, so there is a single blue.</p></div>
+<div class="cap" data-t="54" data-step="Result" data-live="102 characters · 100% match"><h3>7. Result: 102 characters</h3><p>html makes the two half-discs, body cuts them apart and makes the rectangle.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0701 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (n) => Object.fromEntries($$(`.scene [data-${n}]`).map((e) => [e.dataset[n], e]));
+  const B = by('b'), O = by('o'), Dash = by('d'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#51a498', INK = '#21384d', FULL = '#111133', AMBER = '#ffb84d', LILAC = '#c3b5ff', MINT = '#a5e6d8';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  /* boxes measured in Chrome: html with the margins of * alone, then with its own; body with its 40 -80 margins */
+  const H0 = [-80, 40, 560, 220], H = [40, 50, 80, 220];
+  const W = { h1: [6, 11], s1: [6.4, 11], h2: [11.4, 19], s2: [14.2, 19], r3: [21.6, 27], b4: [29, 37], s4: [29.4, 37], c4: [31.6, 37], b5: [37.4, 46], n5: [41.2, 46], s5: [40.8, 46], c6: [50.4, 54] };
+  return (t) => {
+    const k = pr(t, 3.4, 5.8), sh = pr(t, 12.2, 14.2), rad = 39.685 * pr(t, 19.8, 21.6), bd = pr(t, 27.6, 28.8), cov = pr(t, 29.6, 31.2), sb = pr(t, 38.4, 40.6);
+    const end = pr(t, 54.4, 55.6), teach = fig.dataset.teach === '1' ? 1 - pr(t, 46.4, 47.4) : 0;
+    const full = pr(t, 46.4, 47.4) * (1 - pr(t, 48.4, 50.2)); /* step 6: first the color without its transparency */
+    const ink = mix(full, FULL, INK);
+    const box = H0.map((v, i) => v + (H[i] - v) * k);
+    put(O.html, ...box); O.html.style.borderRadius = rad + 'px'; O.html.style.opacity = pr(t, 0.4, 1.2) * (1 - end);
+    /* a shadow is never painted under its own box: while it slides, only the part past the box shows */
+    put(B.hs, 40 + 80 * sh, 50, 80, 220); B.hs.style.borderRadius = rad + 'px';
+    B.hs.style.clipPath = sh < 1 ? `inset(0 0 0 ${80 - 80 * sh}px)` : 'none';
+    B.hs.style.backgroundColor = mix(teach, AMBER, ink); B.hs.style.opacity = sh > 0 ? 1 : 0;
+    put(O.body, -40, 90, 240, 140); O.body.style.opacity = bd * (1 - end);
+    put(B.bb, -40, 90, 240, 140); B.bb.style.backgroundColor = mix(teach, MINT, BG); B.bb.style.opacity = cov;
+    put(B.bs, -40 + 80 * sb, 90, 240, 140); B.bs.style.clipPath = `inset(0 0 0 ${240 - 80 * sb}px)`;
+    B.bs.style.backgroundColor = mix(teach, LILAC, ink); B.bs.style.opacity = sb > 0 ? 1 : 0;
+    Dash.h.style.opacity = win(t, 31.2, 37); Dash.b.style.opacity = win(t, 40.8, 46);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 11 ? '400 − 40 − 280 = 80px · 300 − 50 − 30 = 220px'
+      : t < 19 ? '5pc = 5 × 16 = 80px'
+      : t < 27 ? (fr ? '2 × 39,69 = 79,38px < 80px' : '2 × 39.69 = 79.38px < 80px')
+      : t < 37 ? '80 + 2 × 80 = 240px · 220 − 2 × 40 = 140px'
+      : t < 46 ? '240 − 160 = 80px'
+      : t < 54 ? '#113b → #21384d'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
