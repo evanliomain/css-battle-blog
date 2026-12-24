@@ -1,0 +1,106 @@
+<figure class="anim t1216" data-duration="63" data-scene="t1216" data-wide="-30 -24 460 348" data-off-label="-27 -21" style="--bg:#c06c88">
+<style>
+.t1216 .scene [data-body]{position:absolute;left:80px;top:70px;width:240px;height:160px;background:#411c56}
+.t1216 .scene [data-line]{position:absolute;left:80px;top:70px;width:240px;height:18px;background:rgb(255 255 255 / .35);transform-origin:0 0;opacity:0}
+.t1216 .scene [data-p]{position:absolute;left:170px;top:0;width:60px;height:40px;transform-origin:30px 20px}
+.t1216 .scene [data-p] i{position:absolute;box-sizing:border-box;left:0;top:0;width:60px;height:40px;opacity:0;border:calc(1.5px * var(--k, 1)) solid transparent}
+.t1216 .scene [data-p] b{position:absolute;box-sizing:border-box;inset:0;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1216 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1216 .legend i.t1216-box{box-shadow:none;outline:2px dashed currentColor;outline-offset:-1px}
+.t1216 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1216 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond mauve, un grand rectangle violet foncé avec six rectangles vert pâle, trois couchés et trois debout, sur deux rangées{% else %}On a mauve background, a large dark purple rectangle with six pale green rectangles, three lying and three standing, in two rows{% endif %}"><div class="scene">
+<div data-body></div><div data-line></div>
+<div data-p="1"><i></i><i></i><i></i><b></b></div><div data-p="2"><i></i><i></i><i></i><b></b></div>
+<span class="zlab" data-l="h1" style="--x:40px;--y:30px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="n2" style="--x:120px;--y:79px">18px</span>
+<span class="zlab" data-l="p2" style="--x:200px;--y:110px">p 1</span>
+<span class="zlab" data-l="q2" style="--x:200px;--y:190px">p 2</span>
+<span class="zlab" data-l="a3" style="--x:270px;--y:142px">74q 0</span>
+<span class="zlab" data-l="b3" style="--x:130px;--y:142px">-74q 0</span>
+<span class="zlab" data-l="c3" style="--x:210px;--y:222px">11q 5pc</span>
+<span class="zlab" data-l="a4" style="--x:275px;--y:222px">74q 0</span>
+<span class="zlab" data-l="b4" style="--x:130px;--y:222px">-74q 0</span>
+<span class="zlab" data-l="c4" style="--x:280px;--y:270px">11q 5pc</span>
+<span class="zlab" data-l="a5" style="--x:255px;--y:262px">74q 0</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:79px">-74q 0</span>
+<span class="zlab" data-l="c5" style="--x:120px;--y:158px">11q 5pc</span>
+<span class="zlab" data-l="d6" style="--x:280px;--y:140px">--b</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#45c486"></i>ombres du premier p</span><span><i style="--c:#ff9a5c"></i>ombres du second p</span><span><i class="t1216-box" style="--c:transparent"></i>boîte des p</span>{% else %}<span><i style="--c:#45c486"></i>shadows of the first p</span><span><i style="--c:#ff9a5c"></i>shadows of the second p</span><span><i class="t1216-box" style="--c:transparent"></i>box of each p</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2" data-tone="2"> </span><span data-on="2">&lt;p>&lt;p></span>&lt;style>&amp;{<span data-on="1">background:#C06C88</span>;>*{<span data-on="1">margin:70 80</span>;<span data-on="1">background:#411C56</span>;*{<span data-on="2">height:40;margin:1.5 90 40</span>;<span data-on="3 7">color:B7D7CD</span>;<span data-on="3 4">box-shadow:var(--b,74q 0),-74q 0,11q 5pc</span>;+*{<span data-on="5">rotate:90deg</span>;<span data-on="6">--b:-11q -5pc</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux fonds"><h3>1. Deux fonds</h3><p>html a le fond mauve. body a le fond violet. Ses marges lui laissent 240px de large. En mode quirks, il remplit aussi la hauteur&nbsp;: 160px.</p></div>
+<div class="cap" data-t="8" data-step="Deux paragraphes vides"><h3>2. Deux paragraphes vides</h3><p>Les deux p font 60 × 40px et n'ont pas de fond. L'espace insécable ouvre body avec une ligne de 18px. Sans elle, le premier p commencerait tout en haut de body.</p></div>
+<div class="cap" data-t="18" data-step="Trois ombres"><h3>3. Trois ombres</h3><p>Le premier p a trois ombres de sa taille&nbsp;: une à droite, une à gauche, une en bas. <code>--b</code> n'est pas définie, la première prend donc la valeur de repli, <code>74q 0</code>.</p></div>
+<div class="cap" data-t="28" data-step="La même liste, plus bas"><h3>4. La même liste, plus bas</h3><p>Le second p est 80px plus bas. Avec la même liste, il aurait les mêmes ombres, 80px plus bas aussi.</p></div>
+<div class="cap" data-t="37" data-step="Un quart de tour"><h3>5. Un quart de tour</h3><p><code>rotate:90deg</code> tourne le second p avec ses ombres. Elles passent de 60 × 40px à 40 × 60px, et leurs décalages tournent aussi. Une ombre est encore mal placée, sous body.</p></div>
+<div class="cap" data-t="47" data-step="Une ombre remplacée"><h3>6. Une ombre remplacée</h3><p>Sur le second p, <code>--b</code> remplace la première ombre. Son décalage pointe vers le haut et un peu à gauche. Après le quart de tour, elle est à droite et un peu plus haut.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="182 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 182 caractères</h3><p>Six rectangles, tous des ombres. Les deux p qui les portent ne se voient pas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two backgrounds"><h3>1. Two backgrounds</h3><p>html has the mauve background. body has the purple one. Its margins leave it 240px of width. In quirks mode, it fills the height too: 160px.</p></div>
+<div class="cap" data-t="8" data-step="Two empty paragraphs"><h3>2. Two empty paragraphs</h3><p>Both p are 60 × 40px and have no background. The no-break space opens body with a line of 18px. Without it, the first p would start at the very top of body.</p></div>
+<div class="cap" data-t="18" data-step="Three shadows"><h3>3. Three shadows</h3><p>The first p has three shadows of its own size: one on the right, one on the left, one below. <code>--b</code> is not defined, so the first one takes the fallback, <code>74q 0</code>.</p></div>
+<div class="cap" data-t="28" data-step="The same list, lower"><h3>4. The same list, lower</h3><p>The second p is 80px lower. With the same list, it would have the same shadows, 80px lower too.</p></div>
+<div class="cap" data-t="37" data-step="A quarter turn"><h3>5. A quarter turn</h3><p><code>rotate:90deg</code> turns the second p with its shadows. They go from 60 × 40px to 40 × 60px, and their offsets turn too. One shadow is still in the wrong place, below body.</p></div>
+<div class="cap" data-t="47" data-step="One shadow replaced"><h3>6. One shadow replaced</h3><p>On the second p, <code>--b</code> replaces the first shadow. Its offset points up and a little to the left. After the quarter turn, it is on the right and a little higher.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="182 characters · 100% match"><h3>7. Result: 182 characters</h3><p>Six rectangles, all of them shadows. The two p that carry them do not show.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1216 = (fig) => {
+  const $ = (s) => fig.querySelector(s), live = $('.live');
+  const body = $('[data-body]'), line = $('[data-line]'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const P = [1, 2].map((n) => { const e = $(`[data-p="${n}"]`); return { e, s: [...e.querySelectorAll('i')], b: e.querySelector('b') }; });
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#b7d7cd', TONE = ['#45c486', '#ff9a5c'];
+  /* offsets in whole px, where the target has its edges */
+  const OFF = [[70, 0], [-70, 0], [10, 80]], NEW = [-10, -80];
+  const W = { h1: [1, 8], b1: [3, 8], n2: [12.2, 18], p2: [9.2, 18], q2: [10, 18], a3: [20, 28], b3: [22, 28], c3: [24, 28], a4: [31, 37], b4: [31.3, 37], c4: [31.6, 37], a5: [41, 48], b5: [41, 47], c5: [41, 47], d6: [51.4, 57] };
+  return (t) => {
+    const end = pr(t, 57.6, 59), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const push = pr(t, 11.4, 12.8), turn = pr(t, 38, 40.6), swap = pr(t, 48.6, 51);
+    body.style.opacity = pr(t, 1.8, 2.8);
+    line.style.opacity = win(t, 11.2, 18); line.style.transform = `scaleY(${push})`;
+    const top = 70 + 20 * push;
+    P.forEach(({ e, s, b }, n) => {
+      e.style.transform = `translate(0,${top + 80 * n}px)` + (n ? ` rotate(${90 * turn}deg)` : '');
+      b.style.opacity = pr(t, 8.6 + n * 0.8, 9.6 + n * 0.8) * (1 - end);
+      s.forEach((i, j) => {
+        const a = n ? 28.8 + j * 0.3 : 18.8 + j * 2, k = pr(t, a, a + 1.6);
+        let [x, y] = OFF[j];
+        if (n && !j) { x += (NEW[0] - x) * swap; y += (NEW[1] - y) * swap; }
+        i.style.transform = `translate(${x * k}px,${y * k}px)`;
+        i.style.opacity = Math.min(1, k * 4);
+        i.style.backgroundColor = mix(teach, TONE[n], INK);
+        i.style.borderColor = `rgb(255 255 255 / ${(0.9 * (1 - end)).toFixed(3)})`;
+        i.style.borderWidth = t >= 59 ? '0' : '';
+      });
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 80 = 240px · 300 − 2 × 70 = 160px'
+      : t < 18 ? (fr ? '70 + 18 + 1,5 = 89,5px' : '70 + 18 + 1.5 = 89.5px') + ' · 240 − 2 × 90 = 60px'
+      : t < 28 ? (fr ? '74q = 69,92px · 11q = 10,39px · 5pc = 80px' : '74q = 69.92px · 11q = 10.39px · 5pc = 80px')
+      : t < 37 ? '40 + 40 = 80px'
+      : t < 47 ? (fr ? '(69,92 ; 0) → (0 ; 69,92)' : '(69.92, 0) → (0, 69.92)')
+      : t < 57 ? (fr ? '(-10,39 ; -80) → (80 ; -10,39)' : '(-10.39, -80) → (80, -10.39)')
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
