@@ -1,0 +1,123 @@
+<figure class="anim t0829" data-duration="68" data-scene="t0829" data-wide="-80 -230 560 760" data-off-label="-76 -226" style="--bg:#7c7565">
+<style>
+.t0829 .scene [data-w]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t0829 .scene [data-b]{position:absolute;left:70px;top:30px;width:260px;height:240px}
+.t0829 .scene [data-b] s{position:absolute;inset:0}
+.t0829 .scene [data-b] i{position:absolute;box-sizing:border-box}
+.t0829 .scene [data-h],.t0829 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #1b2036;opacity:0}
+.t0829 .scene [data-h]{border-color:#1b2036;outline:calc(2px * var(--k, 1)) dotted rgb(255 255 255 / .8);outline-offset:0}
+.t0829 .scene [data-m]{position:absolute;left:-60px;top:-210px;width:520px;height:720px;background:#f1e1be;clip-path:polygon(evenodd,260px 0,520px 0,520px 240px,390px 240px,390px 480px,260px 480px,260px 720px,0 720px,0 480px,130px 480px,130px 240px,260px 240px,260px 0,215px 315px,305px 315px,305px 405px,215px 405px,215px 315px,260px 0);visibility:hidden}
+.t0829 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0829 .legend i.t0829-box{box-shadow:none;outline:2px dashed currentColor;outline-offset:-1px}
+.t0829 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0829 .scene [data-l="c6"]{--y:390px}
+.t0829[data-view="canvas"] .scene [data-l="c6"]{--y:286px}
+@media (max-width:700px){.t0829 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-brun, un cadre crème autour d'un carré gris-brun, avec une barre crème en haut à droite et une autre en bas à gauche{% else %}On a gray-brown background, a cream frame around a gray-brown square, with a cream bar at the top right and another one at the bottom left{% endif %}"><div class="scene">
+<div data-w></div>
+<div data-b="html"><s><i></i></s><i></i><i></i></div><div data-b="body"><s><i></i></s><i></i><i></i></div>
+<div data-m></div>
+<div data-h></div>
+<div data-d="html" style="left:70px;top:30px;width:260px;height:240px"></div><div data-d="body" style="left:76px;top:36px;width:248px;height:228px"></div>
+<div data-d="o" style="left:245px;top:30px;width:85px;height:75px"></div><div data-d="o" style="left:70px;top:195px;width:85px;height:75px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="x1" style="--x:35px;--y:150px">70px</span>
+<span class="zlab" data-l="y1" style="--x:200px;--y:14px">30px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">html + body</span>
+<span class="zlab" data-l="s3" style="--x:300px;--y:14px">138q -15em</span>
+<span class="zlab" data-l="x4" style="--x:112px;--y:190px">90q</span>
+<span class="zlab" data-l="y4" style="--x:240px;--y:67px">79q</span>
+<span class="zlab" data-l="a5" style="--x:300px;--y:14px">html + body</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:67px">html + body</span>
+<span class="zlab" data-l="a6" style="--x:300px;--y:14px">html</span>
+<span class="zlab" data-l="b6" style="--x:112px;--y:67px">html</span>
+<span class="zlab" data-l="c6" style="--x:100px">body</span>
+<span class="zlab" data-l="d6" style="--x:287px;--y:232px">body</span>
+<span class="zlab" data-l="a7" style="--x:287px;--y:67px">× 2</span>
+<span class="zlab" data-l="b7" style="--x:112px;--y:232px">× 2</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#3f74dc"></i>ombres de html</span><span><i style="--c:#e8743b"></i>ombres de body</span><span><i class="t0829-box" style="--c:transparent"></i>les boîtes</span>{% else %}<span><i style="--c:#3f74dc"></i>shadows of html</span><span><i style="--c:#e8743b"></i>shadows of body</span><span><i class="t0829-box" style="--c:transparent"></i>the boxes</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE><span data-on="5">*</span>{<span data-on="3 4">color:F1E1BE</span>;<span data-on="1">margin:30 70</span>;box-shadow:<span data-on="3 5">138q -15em</span>,<span data-on="4 5">inset 90q 79q</span>;*{<span data-on="2" data-tone="2">background:#7C7565</span>;<span data-on="2">margin:0</span>;<span data-on="6 7">scale:-1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p>Ses marges font 30px en haut et en bas, 70px sur les côtés. Il reste une boîte de 260 × 240px. html n'a pas de fond.</p></div>
+<div class="cap" data-t="7" data-step="body, au même endroit"><h3>2. body, au même endroit</h3><p>Avec <code>margin:0</code>, body remplit toute la boîte de html. Comme html n'a pas de fond, celui de body va sur tout le canevas. body ne le peint pas une seconde fois.</p></div>
+<div class="cap" data-t="16" data-step="Une ombre à l'extérieur"><h3>3. Une ombre à l'extérieur</h3><p>C'est une copie de html, 130px à droite et 240px plus haut. 240px, c'est la hauteur de html&nbsp;: le bas de l'ombre s'arrête à y = 30, là où la boîte commence. Une barre reste visible.</p></div>
+<div class="cap" data-t="25" data-step="Une ombre à l'intérieur"><h3>4. Une ombre à l'intérieur</h3><p>Avec <code>inset</code>, l'ombre remplit la boîte, sauf un trou de la même taille (en pointillés). Le trou va 85px à droite et 75px plus bas. Il reste un L à l'envers.</p></div>
+<div class="cap" data-t="35" data-step="Les mêmes ombres sur body"><h3>5. Les mêmes ombres sur body</h3><p><code>*</code> vise aussi body. Il a donc les deux mêmes ombres, exactement par-dessus celles de html.</p></div>
+<div class="cap" data-t="43" data-step="Un demi-tour"><h3>6. Un demi-tour</h3><p><code>scale:-1</code> retourne body de gauche à droite et de haut en bas. Sa boîte ne bouge pas, mais sa barre passe en bas à gauche, et son L à droite et en bas.</p></div>
+<div class="cap" data-t="53" data-step="Un cadre fermé"><h3>7. Un cadre fermé</h3><p>Les deux L se recouvrent dans deux coins. body est peint après html, mais la couleur est la même. Au centre, aucune ombre&nbsp;: on y voit le canevas.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="109 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 109 caractères</h3><p>Deux boîtes au même endroit, deux ombres chacune, et un demi-tour.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p>Its margins are 30px at the top and at the bottom, 70px on the sides. A box of 260 × 240px is left. html has no background.</p></div>
+<div class="cap" data-t="7" data-step="body, in the same place"><h3>2. body, in the same place</h3><p>With <code>margin:0</code>, body fills the whole box of html. As html has no background, the one of body goes to the whole canvas. body does not paint it a second time.</p></div>
+<div class="cap" data-t="16" data-step="A shadow outside"><h3>3. A shadow outside</h3><p>It is a copy of html, 130px to the right and 240px higher. 240px is the height of html: the bottom of the shadow stops at y = 30, where the box starts. A bar stays visible.</p></div>
+<div class="cap" data-t="25" data-step="A shadow inside"><h3>4. A shadow inside</h3><p>With <code>inset</code>, the shadow fills the box, except for a hole of the same size (dashed). The hole goes 85px to the right and 75px down. An upside-down L is left.</p></div>
+<div class="cap" data-t="35" data-step="The same shadows on body"><h3>5. The same shadows on body</h3><p><code>*</code> matches body too. So it has the same two shadows, exactly on top of the ones of html.</p></div>
+<div class="cap" data-t="43" data-step="Half a turn"><h3>6. Half a turn</h3><p><code>scale:-1</code> flips body from left to right and from top to bottom. Its box does not move, but its bar goes to the bottom left, and its L to the right and the bottom.</p></div>
+<div class="cap" data-t="53" data-step="A closed frame"><h3>7. A closed frame</h3><p>The two Ls overlap in two corners. body is painted after html, but the color is the same. There is no shadow in the center: the canvas shows.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="109 characters · 100% match"><h3>8. Result: 109 characters</h3><p>Two boxes in the same place, two shadows each, and half a turn.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0829 = (fig) => {
+  const $ = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)], live = $('.live');
+  const P = ['html', 'body'].map((n) => { const e = $(`[data-b="${n}"]`); return { e, s: e.querySelector('s'), i: [...e.querySelectorAll('i')] }; });
+  const page = $('[data-w]'), hole = $('[data-h]'), over = $$('[data-d="o"]'), whole = $('[data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f1e1be', TONE = ['#3f74dc', '#e8743b'];
+  /* a shadow is never painted under its own box: everything but the box */
+  const OUT = 'polygon(evenodd,-600px -600px,900px -600px,900px 900px,-600px 900px,-600px -600px,0 0,260px 0,260px 240px,0 240px,0 0)';
+  const W = { h1: [1.6, 7], x1: [2.4, 7], y1: [2.4, 7], b2: [9.4, 16], s3: [21.6, 25], x4: [30, 35], y4: [30, 35], a5: [38, 43], b5: [38, 43], a6: [49, 53], b6: [49, 53], c6: [49.4, 53], d6: [49.4, 53], a7: [55, 62], b7: [55, 62] };
+  const box = (e, x, y, w, h) => Object.assign(e.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+  return (t) => {
+    const end = pr(t, 62.4, 63.8), done = t >= 63.8, teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    page.style.opacity = 1 - pr(t, 10.6, 12.4);
+    const ox = pr(t, 17.4, 19), oy = pr(t, 19, 21.2), ix = pr(t, 26.6, 28), iy = pr(t, 28, 29.4);
+    const fx = 1 - 2 * pr(t, 44.2, 46.2), fy = 1 - 2 * pr(t, 46.6, 48.6);
+    P.forEach(({ e, s, i }, b) => {
+      e.style.display = done ? 'none' : 'block';
+      s.style.clipPath = OUT;
+      box(i[0], b ? 130 : 130 * ox, b ? -240 : -240 * oy, 260, 240);
+      box(i[1], 0, 0, b ? 85 : 85 * ix, 240);
+      box(i[2], 0, 0, 260, b ? 75 : 75 * iy);
+      i.forEach((x) => { x.style.background = mix(teach, TONE[b], INK); });
+      i[0].style.visibility = b || t > 17.4 ? 'visible' : 'hidden';
+      if (b) {
+        e.style.transform = `scale(${fx},${fy})`;
+        e.style.opacity = pr(t, 36, 37.4) * (1 - 0.3 * teach); /* slightly see-through, to show html below */
+      }
+    });
+    /* at the end, one single shape: no line where the pieces meet */
+    whole.style.visibility = done ? 'visible' : 'hidden';
+    hole.style.opacity = Math.min(pr(t, 25.4, 26), 1 - pr(t, 34, 35));
+    box(hole, 70 + 85 * ix, 30 + 75 * iy, 260, 240);
+    $('[data-d="html"]').style.opacity = pr(t, 0.4, 1.4) * (1 - end);
+    $('[data-d="body"]').style.opacity = pr(t, 7.6, 8.8) * (1 - pr(t, 16, 16.8));
+    over.forEach((d) => { d.style.opacity = win(t, 54, 62.4); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 7 ? '400 − 2 × 70 = 260px · 300 − 2 × 30 = 240px'
+      : t < 16 ? 'html = body' + c + '260 × 240px'
+      : t < 25 ? n('138q = 130.39px · 15em = 15 × 16 = 240px')
+      : t < 35 ? n('90q = 85.04px · 79q = 74.65px')
+      : t < 43 ? (fr ? '2 boîtes × 2 ombres' : '2 boxes × 2 shadows')
+      : t < 53 ? n(fr ? '(130.39 ; -240) → (-130.39 ; 240)' : '(130.39, -240) → (-130.39, 240)')
+      : t < 62 ? n('260 − 2 × 85.04 = 89.92px · 240 − 2 × 74.65 = 90.7px')
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
