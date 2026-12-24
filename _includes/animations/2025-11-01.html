@@ -1,0 +1,112 @@
+<figure class="anim t1101" data-duration="62" data-scene="t1101" data-wide="-100 -20 600 420" data-off-label="-94 -14" style="--bg:#243d83">
+<style>
+.t1101 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1101 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1101 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1101 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu marine, trois colonnes jaunes posées sur un socle large : celles des côtés sont plus larges au pied, celle du milieu est plus large en haut{% else %}On a navy blue background, three yellow columns on a wide base: the side ones are wider at the foot, the middle one is wider at the top{% endif %}"><div class="scene">
+<div data-b="html-l"></div><div data-b="html-r"></div><div data-b="html"></div>
+<div data-b="body-l"></div><div data-b="body-r"></div><div data-b="body"></div>
+<div data-b="img-l"></div><div data-b="img-r"></div><div data-b="img"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:230px">html</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:190px">320 × 40px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:190px">html</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:32px">body</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:110px">40 × 40px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:32px">body</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:140px">{% if include.lang == "fr" %}120px plus bas{% else %}120px lower{% endif %}</span>
+<span class="zlab" data-l="o4" style="--x:200px;--y:350px">{% if include.lang == "fr" %}ombres de html{% else %}shadows of html{% endif %}</span>
+<span class="zlab" data-l="i5" style="--x:200px;--y:32px">img</span>
+<span class="zlab" data-l="s5" style="--x:260px;--y:130px">30 × 160px</span>
+<span class="zlab" data-l="i6" style="--x:200px;--y:32px">img</span>
+<span class="zlab" data-l="c6" style="--x:292px;--y:110px">15ch = 120px</span>
+<span class="zlab" data-l="c7" style="--x:290px;--y:272px">15ch = 0</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#b9a8ff"></i>img</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;img></span>&lt;style>*{<span data-on="1">background:#243d83;margin:210 40 50</span>;<span data-on="2">color:F0CD48</span>;box-shadow:<span data-on="2 3">inset 0 2in</span>,<span data-on="4 6" data-tone="2">122Q 15ch,-122Q 15ch</span>;*{<span data-on="3">margin:-160 140 160</span>;*{<span data-on="5">margin:0 5-200;padding:80 15</span>;<span data-on="6">font:0"</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La place de html"><h3>1. La place de html</h3><p>Les marges laissent à html une boîte de 320 × 40px, en bas du canevas. Son fond bleu marine s'étend à tout le canevas.</p></div>
+<div class="cap" data-t="8" data-step="Une ombre qui remplit"><h3>2. Une ombre qui remplit</h3><p>L'ombre intérieure descend de <code>2in</code>, soit 192px. La boîte ne fait que 40px de haut&nbsp;: l'ombre la remplit en entier. C'est le socle.</p></div>
+<div class="cap" data-t="16" data-step="body monte"><h3>3. body monte</h3><p>body est dans html. Ses marges le remontent de 160px et lui laissent 40 × 40px. La même ombre le remplit&nbsp;: c'est la tête de la colonne du milieu.</p></div>
+<div class="cap" data-t="25" data-step="Deux copies plus bas"><h3>4. Deux copies plus bas</h3><p>Les deux autres ombres copient chaque boîte à gauche et à droite, 120px plus bas. Celles de body font les pieds. Celles de html tombent sous le canevas.</p></div>
+<div class="cap" data-t="35" data-step="Une image sans image"><h3>5. Une image sans image</h3><p>img n'a rien à afficher. Son padding suffit à lui donner 30 × 160px. L'ombre intérieure la remplit aussi&nbsp;: c'est la colonne du milieu.</p></div>
+<div class="cap" data-t="44" data-step="Un ch qui vaut 0"><h3>6. Un ch qui vaut 0</h3><p>Avec la police de body, les copies de img seraient 120px trop bas. <code>font:0"</code> met la police à 0&nbsp;: <code>15ch</code> tombe à 0, et les copies remontent à la hauteur de img.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="167 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 167 caractères</h3><p>html fait le socle, body la tête et les pieds, et img les trois colonnes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The place of html"><h3>1. The place of html</h3><p>The margins leave html a box of 320 × 40px, at the bottom of the canvas. Its navy background spreads to the whole canvas.</p></div>
+<div class="cap" data-t="8" data-step="A shadow that fills"><h3>2. A shadow that fills</h3><p>The inset shadow goes down by <code>2in</code>, which is 192px. The box is only 40px high, so the shadow fills all of it. This is the base.</p></div>
+<div class="cap" data-t="16" data-step="body goes up"><h3>3. body goes up</h3><p>body is inside html. Its margins move it up by 160px and leave it 40 × 40px. The same shadow fills it: this is the head of the middle column.</p></div>
+<div class="cap" data-t="25" data-step="Two copies, lower"><h3>4. Two copies, lower</h3><p>The two other shadows copy each box to the left and to the right, 120px lower. Those of body make the feet. Those of html land below the canvas.</p></div>
+<div class="cap" data-t="35" data-step="An image with no image"><h3>5. An image with no image</h3><p>img has nothing to show. Its padding is enough to make it 30 × 160px. The inset shadow fills it too: this is the middle column.</p></div>
+<div class="cap" data-t="44" data-step="A ch worth 0"><h3>6. A ch worth 0</h3><p>With the font of body, the copies of img would be 120px too low. <code>font:0"</code> sets the font size to 0: <code>15ch</code> drops to 0, and the copies go up, level with img.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="167 characters · 100% match"><h3>7. Result: 167 characters</h3><p>html makes the base, body the head and the feet, and img the three columns.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1101 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f0cd48', C = { html: '#45c486', body: '#ff7a66', img: '#b9a8ff' };
+  const DX = 115.276; /* 122Q */
+  /* boxes [left, top, width, height], measured in Chrome */
+  const lerp = (a, b, k) => a.map((v, j) => v + (b[j] - v) * k);
+  const put = (e, [x, y, w, h]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [3.4, 8], s1: [4, 8], h2: [9, 16], b3: [21, 25], s3: [21.6, 25], b4: [25.4, 35], d4: [29.4, 35], o4: [29.8, 35], i5: [38.6, 44], s5: [39.2, 44], i6: [44.4, 56], c6: [46.6, 49.4], c7: [52.2, 56] };
+  return (t) => {
+    const end = pr(t, 56.4, 57.6), done = t >= 57.6;
+    const teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const line = `rgb(255 255 255 / ${(1 - end).toFixed(3)})`;
+    const box = {
+      html: lerp([0, 0, 400, 300], [40, 210, 320, 40], pr(t, 1.4, 3.4)),
+      body: lerp([40, 210, 320, 40], [180, 50, 40, 40], pr(t, 17.8, 20.6)),
+      img: lerp([185, 50, 0, 0], [185, 50, 30, 160], pr(t, 36.2, 38.4)),
+    };
+    const show = { html: pr(t, 0.2, 0.9), body: pr(t, 16.4, 17.2), img: pr(t, 35.4, 36.2) };
+    /* the inset shadow comes down from the top edge, by 192px at the end */
+    const inset = { html: 192 * pr(t, 9.4, 13), body: 192, img: 192 };
+    const out = { html: pr(t, 26, 29), body: pr(t, 26, 29), img: pr(t, 44.8, 46.4) };
+    const down = { html: 120 * out.html, body: 120 * out.body, img: 120 * out.img * (1 - pr(t, 49.6, 52)) };
+    for (const n of ['html', 'body', 'img']) {
+      const [x, y, w, h] = box[n], col = mix(teach, C[n], INK), f = Math.min(h, inset[n]);
+      const over = done && n !== 'html' ? 6 : 0; /* 6px over the base: no seam in the final colors */
+      const e = E[n];
+      put(e, [x, y, w, h + (n === 'img' ? over : 0)]);
+      e.style.background = f >= h ? col : `linear-gradient(${col} ${f}px, transparent 0)`;
+      e.style.outlineColor = line; e.style.opacity = show[n];
+      for (const [s, q] of [['-l', -1], ['-r', 1]]) {
+        const o = E[n + s];
+        put(o, [x + q * DX * out[n], y + down[n], w, h + over]);
+        o.style.background = mix(teach * 0.72, C[n], teach > 0 ? `color-mix(in srgb, #243d83 ${(teach * 100).toFixed(1)}%, ${INK})` : INK);
+        o.style.outlineColor = line; o.style.opacity = out[n] > 0 ? 1 : 0;
+      }
+    }
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 40 = 320px · 300 − 210 − 50 = 40px'
+      : t < 16 ? '2in = 2 × 96 = 192px > 40px'
+      : t < 25 ? '320 − 2 × 140 = 40px · 210 − 160 = 50px'
+      : t < 35 ? (fr ? '122Q = 115,28px · 15ch = 15 × 8 = 120px' : '122Q = 115.28px · 15ch = 15 × 8 = 120px')
+      : t < 44 ? '2 × 15 = 30px · 2 × 80 = 160px'
+      : t < 49.4 ? '15ch = 15 × 8 = 120px'
+      : t < 56 ? '15ch = 15 × 0 = 0'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
