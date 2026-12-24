@@ -1,0 +1,133 @@
+<figure class="anim t1225" data-duration="50" data-scene="t1225" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#10092d">
+<style>
+.t1225 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1225 .scene svg.t1225-top{z-index:52}
+.t1225 .scene svg .t1225-b{shape-rendering:crispEdges}
+.t1225 .scene svg .t1225-o{fill:none;stroke-width:calc(2px * var(--k, 1))}
+.t1225 .scene svg .t1225-u{fill:none;stroke:#101528;stroke-width:calc(4px * var(--k, 1))}
+.t1225 .scene svg .t1225-l{fill:none;stroke:#fff;stroke-width:calc(2px * var(--k, 1))}
+.t1225 .scene svg .t1225-h{fill:#fff;stroke:#101528;stroke-width:1px;paint-order:stroke}
+.t1225 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1225 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1225 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet très sombre, un sapin en pixels : un carré jaune au sommet, puis quatre barres vertes de plus en plus larges, claires et foncées en alternance{% else %}On a very dark purple background, a pixel Christmas tree: a yellow square at the top, then four green bars, wider and wider, light and dark in turn{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"></svg>
+<svg class="t1225-top" viewBox="0 0 400 300" aria-hidden="true"></svg>
+<span class="zlab" data-l="g1" style="--x:226px;--y:88px">20</span>
+<span class="zlab" data-l="g2" style="--x:150px;--y:134px">−15</span>
+<span class="zlab" data-l="g2" style="--x:250px;--y:134px">−15</span>
+<span class="zlab" data-l="w0" style="--x:300px;--y:70px">html{% if include.lang == "fr" %} : {% else %}: {% endif %}20px</span>
+<span class="zlab" data-l="w1" style="--x:310px;--y:110px">body{% if include.lang == "fr" %} : {% else %}: {% endif %}50px</span>
+<span class="zlab" data-l="w2" style="--x:320px;--y:150px">dl{% if include.lang == "fr" %} : {% else %}: {% endif %}80px</span>
+<span class="zlab" data-l="w3" style="--x:330px;--y:190px">dt{% if include.lang == "fr" %} : {% else %}: {% endif %}110px</span>
+<span class="zlab" data-l="w4" style="--x:340px;--y:230px">dl{% if include.lang == "fr" %} : {% else %}: {% endif %}140px</span>
+<span class="zlab" data-l="c1" style="--x:310px;--y:150px">#1D4</span>
+<span class="zlab" data-l="c1" style="--x:340px;--y:230px">#1D4</span>
+<span class="zlab" data-l="c2" style="--x:310px;--y:150px">#1D47</span>
+<span class="zlab" data-l="c2" style="--x:340px;--y:230px">#1D47</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7eb6"></i>html</span><span><i style="--c:#e9e3d0"></i>body</span><span><i style="--c:#3fc1e8"></i>{% if include.lang == "fr" %}premier dl{% else %}first dl{% endif %}</span><span><i style="--c:#b89cff"></i>dt</span><span><i style="--c:#ff6b4a"></i>second dl</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;dl>&lt;dt>&lt;dl></span>&lt;style>*{<span data-on="2">border-top:solid 5vw;color:FFCA00</span>;<span data-on="5 6">background:#10092D</span>;<span data-on="1">margin:60 190</span>;*{<span data-on="3 4">margin:20-15</span>;<span data-on="3 4" data-tone="2">color:1BBC63</span>;<span data-on="5" data-tone="2">dl{color:#1D47</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une colonne de 20px"><h3>1. Une colonne de 20px</h3><p>html a une marge de 190px de chaque côté. Il lui reste 20px de large, au milieu du canevas. Il commence à y = 60. Sa hauteur vient des boîtes qui arrivent aux étapes suivantes.</p></div>
+<div class="cap" data-t="8.5" data-step="L'étoile"><h3>2. L'étoile</h3><p>5vw, c'est 5&nbsp;% de 400px&nbsp;: 20px. La bordure du haut de html est donc un carré de 20px. Elle prend la couleur du texte, le jaune.</p></div>
+<div class="cap" data-t="15" data-step="body dépasse de 15px"><h3>3. body dépasse de 15px</h3><p>body est dans html. Il commence 20px sous l'étoile, et sa marge de −15px le fait dépasser de chaque côté&nbsp;: 50px de large. Il reçoit aussi la bordure, en vert.</p></div>
+<div class="cap" data-t="25" data-step="Trois boîtes de plus"><h3>4. Trois boîtes de plus</h3><p>dl, dt et dl suivent la même règle, chacun dans le précédent. Chaque barre est 40px plus bas et 30px plus large que celle du dessus.</p></div>
+<div class="cap" data-t="34" data-step="Le second vert"><h3>5. Le second vert</h3><p>Les deux dl changent de couleur. #1D4 est un vert vif. Le 7 à la fin le rend translucide, à 46,7&nbsp;%. Sur le fond sombre, il devient #106b38.</p></div>
+<div class="cap" data-t="43" data-step="Résultat" data-live="130 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 130 caractères</h3><p>Le fond de html couvre tout le canevas. Les autres boîtes ont le même fond&nbsp;: on ne voit que leurs bordures.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A column of 20px"><h3>1. A column of 20px</h3><p>html has a margin of 190px on each side. That leaves it 20px of width, in the middle of the canvas. It starts at y = 60. Its height comes from the boxes that arrive in the next steps.</p></div>
+<div class="cap" data-t="8.5" data-step="The star"><h3>2. The star</h3><p>5vw is 5% of 400px: 20px. So the top border of html is a 20px square. It takes the color of the text, yellow.</p></div>
+<div class="cap" data-t="15" data-step="body sticks out by 15px"><h3>3. body sticks out by 15px</h3><p>body is inside html. It starts 20px below the star, and its margin of −15px makes it stick out on each side: 50px wide. It gets the border too, in green.</p></div>
+<div class="cap" data-t="25" data-step="Three more boxes"><h3>4. Three more boxes</h3><p>dl, dt and dl follow the same rule, each inside the one before. Every bar is 40px lower and 30px wider than the one above.</p></div>
+<div class="cap" data-t="34" data-step="The second green"><h3>5. The second green</h3><p>Both dl change color. #1D4 is a bright green. The 7 at the end makes it translucent, at 46.7%. Over the dark background, it becomes #106b38.</p></div>
+<div class="cap" data-t="43" data-step="Result" data-live="130 characters · 100% match"><h3>6. Result: 130 characters</h3><p>The background of html covers the whole canvas. The other boxes have the same background: only their borders show.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1225 = (fig) => {
+  const [base, top] = fig.querySelectorAll('.scene svg');
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const labels = [...fig.querySelectorAll('.scene span[data-l]')];
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  const add = (p, tag, cls) => { const e = document.createElementNS(NS, tag); if (cls) e.setAttribute('class', cls); p.append(e); return e; };
+  const BG = '#10092d', LIGHT = '#1bbc63', VIVID = '#11dd44', DARK = '#106b38';
+  /* x, y, width, height, teaching color, box in, box moves, bar grows */
+  const X = [
+    [190, 60, 20, 200, '#ff7eb6', 5.4, 0, 9.4],
+    [175, 100, 50, 140, '#e9e3d0', 15.6, 17.4, 21.4],
+    [160, 140, 80, 100, '#3fc1e8', 25.5, 26, 27.2],
+    [145, 180, 110, 60, '#b89cff', 28, 28.5, 29.7],
+    [130, 220, 140, 20, '#ff6b4a', 30.5, 31, 32.2]
+  ].map((b) => {
+    const o = { b, box: add(base, 'rect', 't1225-b'), bar: add(base, 'rect', 't1225-b'), line: add(base, 'rect', 't1225-o') };
+    o.line.setAttribute('stroke', b[4]);
+    return o;
+  });
+  const set = (e, x, y, w, h) => { e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('width', Math.max(0, w)); e.setAttribute('height', Math.max(0, h)); };
+  /* x1, y1, x2, y2, start, end of the move, hidden at, label, label x, label y */
+  const A = [
+    [0, 170, 190, 170, 0.8, 2.6, 8.5, '190', 95, 190],
+    [400, 170, 210, 170, 0.8, 2.6, 8.5, '190', 305, 190],
+    [200, 0, 200, 60, 3.4, 4.8, 8.5, '60', 226, 28]
+  ].map((a) => {
+    const g = add(top, 'g'), u = add(g, 'path', 't1225-u'), l = add(g, 'path', 't1225-l'), h = add(g, 'path', 't1225-h');
+    h.setAttribute('d', 'M1 0L-9 -5V5Z');
+    const s = document.createElement('span');
+    s.className = 'zlab'; s.textContent = a[7];
+    s.style.setProperty('--x', a[8] + 'px'); s.style.setProperty('--y', a[9] + 'px');
+    scene.append(s);
+    return { a, g, u, l, h, s, r: Math.atan2(a[3] - a[1], a[2] - a[0]) * 180 / Math.PI };
+  });
+  const W = { g1: [17, 25], g2: [19, 25], w0: [11, 15], w1: [22.6, 34], w2: [27.8, 34], w3: [30.3, 34], w4: [32.8, 34], c1: [36, 38.2], c2: [38.6, 43] };
+  return (t) => {
+    const T = fig.dataset.teach === '1' ? 1 : 0, teach = T * (1 - pr(t, 43.3, 44.6));
+    const own = T * (1 - pr(t, 34.2, 35.2));
+    const k1 = pr(t, 35.2, 36.2), k2 = pr(t, 38, 40);
+    const green = k2 > 0 ? mix(k2, DARK, VIVID) : mix(k1, VIVID, LIGHT);
+    X.forEach(({ b, box, bar, line }, i) => {
+      const [x, y, w, h, col, tin, tmove, tbar] = b, on = pr(t, tin, tin + 0.5);
+      const slow = i === 1, down = i ? pr(t, tmove - (slow ? 1 : 0), tmove + (slow ? 0.4 : 0.6)) : 1, wide = i ? pr(t, slow ? 18.6 : tmove + 0.5, slow ? 20 : tmove + 1.1) : 1;
+      const bx = lerp(x + 15, x, wide), bw = lerp(w - 30, w, wide), by = lerp(y - 20, y, down), hh = lerp(h + 20, h, down);
+      set(box, bx, by, bw, hh); set(line, bx, by, bw, hh);
+      box.style.fill = mix(0.28 * teach, col, BG); box.style.opacity = on;
+      line.style.opacity = on * teach;
+      set(bar, bx, by, bw, 20 * pr(t, tbar, tbar + 0.8));
+      const real = i === 0 ? '#ffca00' : i === 2 || i === 4 ? green : LIGHT;
+      bar.style.fill = i ? mix(own, col, real) : real;
+    });
+    A.forEach((o) => {
+      const [x1, y1, x2, y2, s, e, z] = o.a, k = pr(t, s, e), x = lerp(x1, x2, k), y = lerp(y1, y2, k), v = win(t, s, z);
+      o.g.style.opacity = v; o.s.style.opacity = Math.min(v, pr(t, e - 0.4, e));
+      const d = `M${x1} ${y1}L${x} ${y}`;
+      o.u.setAttribute('d', d); o.l.setAttribute('d', d);
+      o.h.style.transform = `translate(${x}px,${y}px) rotate(${o.r}deg) scale(var(--k, 1))`;
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8.5 ? '400 − 190 − 190 = 20px'
+      : t < 15 ? '5vw = 20px'
+      : t < 25 ? '15 + 20 + 15 = 50px'
+      : t < 34 ? '20, 50, 80, 110, 140px'
+      : t < 38 ? '#1D4 = #11dd44'
+      : t < 43 ? n('#11dd44 × 46.7% → #106b38').replace('%', fr ? '\u00a0%' : '%')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
