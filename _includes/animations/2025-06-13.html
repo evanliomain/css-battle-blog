@@ -1,0 +1,109 @@
+<figure class="anim t0613" data-duration="74" data-scene="t0613" data-wide="-14 -14 680 680" data-off-label="4 330" style="--bg:#ebf6f0">
+<style>
+.t0613 .scene [data-b]{position:absolute;box-sizing:border-box;left:5px;top:20px;width:390px;overflow:hidden;background:linear-gradient(90deg,transparent 260px,var(--t0613-r) 260px);--t0613-r:#d95362;--t0613-p:#ebf6f0;outline:calc(1.5px * var(--k, 1)) solid transparent;outline-offset:calc(-1.5px * var(--k, 1))}
+.t0613 .scene [data-b] i{position:absolute;left:0;top:0;width:260px;height:260px;background:radial-gradient(circle at var(--t0613-x,129.8px) 129.8px,var(--t0613-p) 79.8px,var(--t0613-r) 80.2px 129.8px,var(--t0613-p) 130.2px)}
+.t0613 .scene [data-b=p]{--t0613-x:130.2px}
+.t0613 .scene [data-b=body]{height:260px}
+.t0613 .scene [data-s]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #1b2036;opacity:0}
+.t0613 .scene [data-s=tile]{left:5px;top:20px;width:260px;height:260px}
+.t0613 .scene [data-s=ring]{left:390px;top:390px;width:260px;height:260px;border:0;border-radius:50%;background:radial-gradient(circle,transparent 79.5px,#8d6be0 80.5px)}
+.t0613 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0613 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0613 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert très pâle, un ruban rouge rosé épais fait deux grands arcs imbriqués, avec un rectangle en haut à gauche et un autre en bas à droite{% else %}On a very pale green background, a thick rosy red ribbon makes two big interlocked arcs, with a rectangle at the top left and another at the bottom right{% endif %}"><div class="scene">
+<div data-s="ring"></div>
+<div data-b="body"><i></i></div><div data-b="p"><i></i></div>
+<div data-s="tile"></div>
+<span class="zlab" data-l="t1" style="--x:135px;--y:150px">160px</span>
+<span class="zlab" data-l="u1" style="--x:135px;--y:45px">50px</span>
+<span class="zlab" data-l="t2" style="--x:135px;--y:150px">260px</span>
+<span class="zlab" data-l="u2" style="--x:330px;--y:150px">130px</span>
+<span class="zlab" data-l="m3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}miroir de body{% else %}mirror of body{% endif %}</span>
+<span class="zlab" data-l="n3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}miroir de html{% else %}mirror of html{% endif %}</span>
+<span class="zlab" data-l="p4" style="--x:330px;--y:85px">p</span>
+<span class="zlab" data-l="b4" style="--x:330px;--y:215px">body</span>
+<span class="zlab" data-l="m5" style="--x:200px;--y:85px">{% if include.lang == "fr" %}miroir de p{% else %}mirror of p{% endif %}</span>
+<span class="zlab" data-l="q6" style="--x:200px;--y:63px">{% if include.lang == "fr" %}4 × 21,7 = 86,8px{% else %}4 × 21.7 = 86.8px{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:85px">{% if include.lang == "fr" %}6 × 21,7 = 130,2px{% else %}6 × 21.7 = 130.2px{% endif %}</span>
+<span class="zlab" data-l="h7" style="--x:520px;--y:520px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#8d6be0"></i>html</span><span><i style="--c:#2f86c9"></i>body</span><span><i style="--c:#e08a1e"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4 6">&lt;p>.</span>&lt;style>*{background:<span data-on="1">radial-gradient(1q,#EBF6F0 5pc,#0000 0 130px,#EBF6F0)</span>0 0/<span data-on="2 7">65em 65em</span> <span data-on="2">space</span><span data-on="1 2" data-tone="2">#D95362</span>;<span data-on="3 5">scale:-1 1</span>;+*{<span data-on="2" data-tone="2">margin:5%5</span>;<span data-on="6">font:25%/21.7'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une tuile, un anneau"><h3>1. Une tuile, un anneau</h3><p>Le dégradé peint un disque pâle de 80px de rayon, puis rien jusqu'à 130px, puis encore du pâle. Le rouge de la boîte se voit dans le trou&nbsp;: un anneau de 50px d'épaisseur.</p></div>
+<div class="cap" data-t="9" data-step="Une seule tuile entière"><h3>2. Une seule tuile entière</h3><p><code>65em</code> fait 260px sur body, et body fait 390px de large. <code>space</code> ne peint que des tuiles entières. Les 130 derniers pixels restent donc rouges.</p></div>
+<div class="cap" data-t="18" data-step="Deux miroirs s'annulent"><h3>3. Deux miroirs s'annulent</h3><p><code>scale:-1 1</code> échange la gauche et la droite. body l'a, et html, qui le contient, l'a aussi. Après deux miroirs, body est revenu au point de départ.</p></div>
+<div class="cap" data-t="28" data-step="p couvre le haut"><h3>4. p couvre le haut</h3><p>p a le même fond et la même largeur, mais il ne fait que 130px de haut. Il montre la moitié haute de la tuile, et cache la moitié haute de body.</p></div>
+<div class="cap" data-t="36" data-step="Un troisième miroir"><h3>5. Un troisième miroir</h3><p>p est dans body, qui est dans html. Avec son propre miroir, cela fait trois. p finit retourné&nbsp;: son demi-anneau passe à droite, son rectangle à gauche.</p></div>
+<div class="cap" data-t="44" data-step="Une ligne de 130px"><h3>6. Une ligne de 130px</h3><p>p a la hauteur d'une ligne de texte&nbsp;: le point. <code>25%</code> de 16px font 4px, et la tuile s'en sert. Mais mon Chrome agrandit la police à 6px, et la ligne la suit.</p></div>
+<div class="cap" data-t="54" data-step="L'anneau de html"><h3>7. L'anneau de html</h3><p>html a le même fond, mais son em fait 16px. Sa tuile fait 1&nbsp;040px, et son anneau tombe en bas à droite, hors du canevas. Sur le canevas, il ne reste que le vert pâle.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="143 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 143 caractères</h3><p>body fait l'arc du bas et le rectangle de droite. p fait l'arc du haut et le rectangle de gauche.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One tile, one ring"><h3>1. One tile, one ring</h3><p>The gradient paints a pale disc with a radius of 80px, then nothing until 130px, then pale again. The red of the box shows through the hole: a ring 50px thick.</p></div>
+<div class="cap" data-t="9" data-step="Only one whole tile"><h3>2. Only one whole tile</h3><p><code>65em</code> is 260px on body, and body is 390px wide. <code>space</code> only paints whole tiles. So the last 130px stay red.</p></div>
+<div class="cap" data-t="18" data-step="Two mirrors cancel out"><h3>3. Two mirrors cancel out</h3><p><code>scale:-1 1</code> swaps left and right. body has it, and html, which contains body, has it too. After two mirrors, body is back where it started.</p></div>
+<div class="cap" data-t="28" data-step="p covers the top"><h3>4. p covers the top</h3><p>p has the same background and the same width, but it is only 130px high. It shows the top half of the tile, and hides the top half of body.</p></div>
+<div class="cap" data-t="36" data-step="A third mirror"><h3>5. A third mirror</h3><p>p is inside body, which is inside html. With its own mirror, that makes three. p ends up flipped: its half ring goes to the right, its rectangle to the left.</p></div>
+<div class="cap" data-t="44" data-step="A line 130px high"><h3>6. A line 130px high</h3><p>p is as high as one line of text: the dot. <code>25%</code> of 16px is 4px, and the tile uses that. But my Chrome enlarges the font to 6px, and the line follows it.</p></div>
+<div class="cap" data-t="54" data-step="The ring of html"><h3>7. The ring of html</h3><p>html has the same background, but its em is 16px. Its tile is 1,040px wide, and its ring lands off the canvas, at the bottom right. On the canvas, only pale green is left.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="143 characters · 100% match"><h3>8. Result: 143 characters</h3><p>body makes the lower arc and the right rectangle. p makes the upper arc and the left rectangle.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0613 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const S = Object.fromEntries($$('.scene [data-s]').map((e) => [e.dataset.s, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PALE = '#ebf6f0', RED = '#d95362', BLUE = '#2f86c9', ORANGE = '#e08a1e';
+  /* measured in Chrome: body 5..395 × 20..280, p 5..395 × 20..150.2; every mirror turns around x = 200 */
+  const W = { t1: [1.4, 9], u1: [2.2, 9], t2: [9.6, 18], u2: [12.6, 18], m3: [19, 22.4], n3: [23, 27.6], p4: [31, 36], b4: [31, 36], m5: [37.2, 43.6], q6: [46.8, 49.4], r6: [51.2, 54], h7: [56, 65] };
+  const n = (k) => k + (fr ? (k > 1 ? ' miroirs' : ' miroir') : k > 1 ? ' mirrors' : ' mirror');
+  return (t) => {
+    const line = 1 - pr(t, 65.4, 66.6);
+    const teach = fig.dataset.teach === '1' ? line : 0;
+    const { body, p } = E;
+    const strip = pr(t, 10.4, 12);
+    body.style.opacity = pr(t, 0.3, 1.2);
+    body.style.clipPath = strip < 1 ? `inset(0 ${130 * (1 - strip)}px 0 0)` : t >= 66.6 ? 'inset(129px 0 0 0)' : 'none'; /* at the end, body is cut under p: no seam along its edges */
+    body.style.transform = `scaleX(${(1 - 2 * pr(t, 19.4, 21.8)) * (1 - 2 * pr(t, 23.4, 25.8))})`;
+    p.style.opacity = pr(t, 28.8, 30.4);
+    p.style.transform = `scaleX(${1 - 2 * pr(t, 37.8, 40.4)})`;
+    p.style.height = 130 - 43.2 * (pr(t, 45, 46.6) - pr(t, 49.6, 51)) + 'px';
+    const paint = (e, col) => {
+      e.style.setProperty('--t0613-r', mix(teach, col, RED));
+      e.style.setProperty('--t0613-p', mix(teach * 0.2, col, PALE));
+      e.style.outlineColor = `rgb(27 32 54 / ${(line * 0.6).toFixed(3)})`;
+    };
+    paint(body, BLUE); paint(p, ORANGE);
+    S.tile.style.opacity = win(t, 1.2, 18);
+    S.ring.style.opacity = win(t, 55, 65.8);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '5pc = 80px · 130 − 80 = 50px'
+      : t < 18 ? '65 × 4 = 260px · 390 − 260 = 130px'
+      : t < 28 ? 'body' + c + n(t < 19.4 ? 0 : t < 23.4 ? 1 : 2)
+      : t < 36 ? 'p' + c + n(2)
+      : t < 44 ? 'p' + c + n(t < 37.8 ? 2 : 3)
+      : t < 54 ? (t > 46.8 && t < 49.4 ? (fr ? '4 × 21,7 = 86,8px' : '4 × 21.7 = 86.8px') : fr ? '6 × 21,7 = 130,2px' : '6 × 21.7 = 130.2px')
+      : t < 65 ? (fr ? '65 × 16 = 1\u00a0040px' : '65 × 16 = 1,040px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
