@@ -1,0 +1,104 @@
+<figure class="anim t0521" data-duration="66" data-scene="t0521" data-wide="-130 -110 660 520" data-off-label="-124 -106" style="--bg:#c53025">
+<style>
+.t0521 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #eddf5a;background-clip:padding-box}
+.t0521 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0521 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0521 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0521 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune, une croix rouge dont la barre horizontale prend toute la largeur, et quatre barres rouges contre les bords gauche et droit{% else %}On a yellow background, a red cross whose horizontal bar takes the full width, and four red bars against the left and right edges{% endif %}"><div class="scene">
+<div data-b="p1"></div><div data-b="p2"></div><div data-b="p3"></div><div data-b="p4"></div><div data-b="body"></div><div data-b="html"></div>
+<div data-d="hid" style="left:-4px;top:-54px;width:144px;height:104px"></div><div data-d="hid" style="left:260px;top:-54px;width:144px;height:104px"></div><div data-d="hid" style="left:-4px;top:250px;width:144px;height:104px"></div><div data-d="hid" style="left:260px;top:250px;width:144px;height:104px"></div>
+<div data-d="mar" style="left:-64px;top:50px;width:264px;height:144px"></div><div data-d="mar" style="left:200px;top:50px;width:264px;height:144px"></div>
+<div data-d="gap" style="left:180px;top:50px;width:40px;height:200px"></div><div data-d="gap" style="left:0;top:130px;width:400px;height:40px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:13px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 50px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 528 × 200px</span>
+<span class="zlab" data-l="z0" style="--x:101px;--y:140px">180px</span>
+<span class="zlab" data-l="o0" style="--x:216px;--y:140px">50px</span>
+<span class="zlab" data-l="z1" style="--x:68px;--y:122px">144px</span>
+<span class="zlab" data-l="o1" style="--x:160px;--y:122px">40px</span>
+<span class="zlab" data-l="w1" style="--x:68px;--y:122px">264px</span>
+<span class="zlab" data-l="w2" style="--x:332px;--y:122px">264px</span>
+<span class="zlab" data-l="r1" style="--x:68px;--y:70px">y = -54 → 90</span>
+<span class="zlab" data-l="r2" style="--x:68px;--y:230px">y = 210 → 354</span>
+<span class="zlab" data-l="t6" style="--x:200px;--y:37px">{% if include.lang == "fr" %}body devant p{% else %}body over p{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:80px">40px</span>
+<span class="zlab" data-l="g2" style="--x:80px;--y:150px">40px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#5aa9ff"></i>{% if include.lang == "fr" %}outline de html{% else %}html outline{% endif %}</span><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}outline de body{% else %}body outline{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}outline des p{% else %}p outline{% endif %}</span><span><i style="--c:#ff9d7a"></i>{% if include.lang == "fr" %}fond des p{% else %}p background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 4">&lt;p>&lt;p>&lt;p>&lt;p></span>&lt;style>*{<span data-on="1 2">margin:25-32</span>;<span data-on="1 2 6">outline:53q solid#EDDF5A</span>;<span data-on="1 7" data-tone="2">background:#C53025</span>;p{<span data-on="4">float:left</span>;<span data-on="3">zoom:.8</span>;<span data-on="4 5">margin:-130 75 280</span>;<span data-on="3">padding:90</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html&nbsp;: un outline de 50px"><h3>1. html&nbsp;: un outline de 50px</h3><p>Le fond rouge de html va à tout le canevas. Son outline est autour de sa boîte. Avec des marges de 25px en haut et en bas, on n'en voit que la moitié.</p></div>
+<div class="cap" data-t="8" data-step="body&nbsp;: la même règle"><h3>2. body&nbsp;: la même règle</h3><p>Les marges s'ajoutent à celles de html. body fait 528px de large et va de y = 50 à y = 250. Son outline remplit le haut et le bas du canevas.</p></div>
+<div class="cap" data-t="17" data-step="Un p, puis le zoom"><h3>3. Un p, puis le zoom</h3><p>p est vide&nbsp;: ses 90px de padding en font un carré de 180px. <code>zoom:.8</code> réduit tout, l'outline aussi. Voici le premier p, sans ses marges du haut et du bas.</p></div>
+<div class="cap" data-t="27" data-step="Deux p par rangée"><h3>4. Deux p par rangée</h3><p>Avec ses marges de côté, un p prend 264px. Deux p font 528px, juste la largeur de body (en pointillés). Les deux autres passent à la rangée suivante.</p></div>
+<div class="cap" data-t="36" data-step="Les rangées s'écartent"><h3>5. Les rangées s'écartent</h3><p>La marge de -130 remonte chaque rangée, celle de 280 pousse la suivante. L'écart est aussi de 264px. html grandit, et le bas de son outline sort du canevas.</p></div>
+<div class="cap" data-t="46" data-step="body passe devant"><h3>6. body passe devant</h3><p>L'outline de body est peint après les p. Sur le canevas, il cache tout ce qui dépasse de body (en pointillés). De chaque p, il ne reste qu'une barre de 40px de haut.</p></div>
+<div class="cap" data-t="54" data-step="L'espace entre les outlines"><h3>7. L'espace entre les outlines</h3><p>Les outlines des p ne se touchent pas. Ils laissent 40px dans les deux sens, et le rouge de body s'y voit&nbsp;: c'est la croix.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="128 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 128 caractères</h3><p>Tout le jaune vient des outlines, tout le rouge vient des fonds.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html: a 50px outline"><h3>1. html: a 50px outline</h3><p>The red background of html goes to the whole canvas. Its outline is around its box. With margins of 25px at the top and at the bottom, only half of it shows.</p></div>
+<div class="cap" data-t="8" data-step="body: the same rule"><h3>2. body: the same rule</h3><p>The margins add up with those of html. body is 528px wide and goes from y = 50 to y = 250. Its outline fills the top and the bottom of the canvas.</p></div>
+<div class="cap" data-t="17" data-step="One p, then the zoom"><h3>3. One p, then the zoom</h3><p>p is empty: its 90px of padding make it a 180px square. <code>zoom:.8</code> shrinks everything, the outline too. This is the first p, without its top and bottom margins.</p></div>
+<div class="cap" data-t="27" data-step="Two p per row"><h3>4. Two p per row</h3><p>With its side margins, a p takes 264px. Two of them make 528px, just the width of body (dashed). The two others go to the next row.</p></div>
+<div class="cap" data-t="36" data-step="The rows move apart"><h3>5. The rows move apart</h3><p>The margin of -130 lifts each row, the one of 280 pushes the next row down. The step is 264px here too. html grows, and the bottom of its outline leaves the canvas.</p></div>
+<div class="cap" data-t="46" data-step="body goes on top"><h3>6. body goes on top</h3><p>The outline of body is painted after the p. On the canvas, it hides all that sticks out of body (dashed). Only a bar 40px high is left of each p.</p></div>
+<div class="cap" data-t="54" data-step="The gap between the outlines"><h3>7. The gap between the outlines</h3><p>The outlines of the p do not touch. They leave 40px both ways, and the red of body shows there: this is the cross.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="128 characters · 100% match"><h3>8. Result: 128 characters</h3><p>All the yellow comes from outlines, all the red comes from backgrounds.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0521 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', dec = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const INK = '#eddf5a', BG = '#c53025', BLUE = '#5aa9ff', GREEN = '#45c486', LILAC = '#a99bff', PEACH = '#ff9d7a';
+  /* box x, y, width, height + outline width, measured in Chrome with the declarations added one at a time */
+  const put = (e, x, y, w, h, o) => { e.style.transform = `translate(${x - o}px,${y - o}px)`; e.style.width = w + 2 * o + 'px'; e.style.height = h + 2 * o + 'px'; e.style.borderWidth = o + 'px'; };
+  const W = { h1: [2, 8], b2: [10.5, 17], z0: [19, 21.6], o0: [19, 21.6], z1: [24, 27], o1: [24, 27], w1: [30.6, 36], w2: [30.6, 36], r1: [41, 46], r2: [41, 46], t6: [49, 54], g1: [56, 61], g2: [56, 61] };
+  return (t) => {
+    const z = pr(t, 21.8, 23.8), v = pr(t, 37.4, 40.4), g2 = pr(t, 29.4, 30.4);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const { html, body, p1, p2, p3, p4 } = E;
+    const bottom = lerp(lerp(275, 338, g2), 578, v);
+    put(html, -32, 25, 464, bottom - 25, 50); html.style.borderColor = mix(teach, BLUE, INK); html.style.opacity = pr(t, 0.4, 1.4);
+    put(body, -64, 50, 528, 200, 50); body.style.borderColor = mix(teach, GREEN, INK); body.style.opacity = pr(t, 8.6, 9.8);
+    put(p1, lerp(11, -4, z), lerp(50, -54, v), lerp(180, 144, z), lerp(180, 144, z), lerp(50, 40, z));
+    put(p2, 260, lerp(50, -54, v), 144, 144, 40);
+    put(p3, -4, lerp(194, 210, v), 144, 144, 40);
+    put(p4, 260, lerp(194, 210, v), 144, 144, 40);
+    [p1, p2, p3, p4].forEach((p, i) => {
+      p.style.borderColor = mix(teach, LILAC, INK);
+      p.style.backgroundColor = mix(teach, PEACH, BG);
+      p.style.opacity = i ? pr(t, 27.4 + i * 0.7, 28.4 + i * 0.7) : pr(t, 17.6, 18.6);
+    });
+    dash.forEach((d) => { d.style.opacity = d.dataset.d === 'hid' ? win(t, 47, 54) : d.dataset.d === 'mar' ? win(t, 30.6, 36) : win(t, 55, 61); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? dec('53q = 50.08px')
+      : t < 17 ? '400 + 4 × 32 = 528px · 300 − 4 × 25 = 200px'
+      : t < 27 ? dec('0.8 × 180 = 144px · 0.8 × 50 = 40px')
+      : t < 36 ? '60 + 144 + 60 = 264px · 2 × 264 = 528px'
+      : t < 46 ? '-104 + 144 + 224 = 264px'
+      : t < 54 ? '90 − 50 = 40px · 250 − 210 = 40px'
+      : t < 61 ? '264 − 144 − 2 × 40 = 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
