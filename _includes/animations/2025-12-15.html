@@ -1,0 +1,114 @@
+<figure class="anim t1215" data-duration="65" data-scene="t1215" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#0b2429">
+<style>
+.t1215 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:30px solid #ce6f4a;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1215 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1215 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1215 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1215 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, un dossier orange aux coins arrondis, avec un onglet en haut à gauche et une fente horizontale{% else %}On a dark blue background, an orange folder with round corners, with a tab at the top left and a horizontal gap{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d="gap" style="left:90px;top:110px;width:220px;height:20px"></div><div data-d="corner" style="left:90px;top:80px;width:20px;height:20px"></div>
+<span class="zlab" data-l="h1" data-w="1 8" style="--x:200px;--y:14px">html</span>
+<span class="zlab" data-l="b1" data-w="2.6 8" style="--x:200px;--y:46px">body</span>
+<span class="zlab" data-l="h2" data-w="11.6 17" style="--x:200px;--y:66px">220px</span>
+<span class="zlab" data-l="i2" data-w="11.6 17" style="--x:338px;--y:150px">140px</span>
+<span class="zlab" data-l="b2" data-w="11.6 17" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="h3" data-w="20.4 26" style="--x:338px;--y:95px">30px</span>
+<span class="zlab" data-l="i3" data-w="20.4 26" style="--x:338px;--y:230px">120px</span>
+<span class="zlab" data-l="b3" data-w="20.4 26" style="--x:200px;--y:140px">body</span>
+<span class="zlab" data-l="b4" data-w="33 37" style="--x:160px;--y:36px">140 × 60px</span>
+<span class="zlab" data-l="c4" data-w="33 37" style="--x:160px;--y:80px">body</span>
+<span class="zlab" data-l="i4" data-w="33 37" style="--x:200px;--y:170px">html</span>
+<span class="zlab" data-l="g5" data-w="40.4 46" style="--x:342px;--y:120px">{% if include.lang == "fr" %}19,8px{% else %}19.8px{% endif %}</span>
+<span class="zlab" data-l="b5" data-w="40.4 46" style="--x:160px;--y:80px">body</span>
+<span class="zlab" data-l="h5" data-w="40.4 46" style="--x:200px;--y:190px">html</span>
+<span class="zlab" data-l="r6" data-w="48.8 53" style="--x:334px;--y:80px">20px</span>
+<span class="zlab" data-l="s6" data-w="48.8 53" style="--x:252px;--y:54px">20px</span>
+<span class="zlab" data-l="t6" data-w="48.8 53" style="--x:334px;--y:250px">20px</span>
+<span class="zlab" data-l="h7" data-w="54 60" style="--x:186px;--y:96px">{% if include.lang == "fr" %}coin de html{% else %}corner of html{% endif %}</span>
+<span class="zlab" data-l="b7" data-w="54 60" style="--x:160px;--y:62px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:#0b2429;<span data-on="1">border:32Q solid#ce6f4a</span>;margin:<span data-on="4">-60 80</span> <span data-on="5">9%</span><span data-on="4">0</span>;<span data-on="6 7">border-radius:5vw</span>}&amp;{<span data-on="3">border-width:30 0 120</span>;<span data-on="2">margin:80 90</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes, une bordure"><h3>1. Deux boîtes, une bordure</h3><p><code>*</code> vise html et body. Les deux ont une bordure de 30px. Ici, toutes les marges sont encore à 0, et aucun coin n'est arrondi.</p></div>
+<div class="cap" data-t="8" data-step="Les marges de html"><h3>2. Les marges de html</h3><p><code>&amp;</code> vise seulement html. 90px de chaque côté laissent 220px de large. 80px en haut et en bas laissent 140px.</p></div>
+<div class="cap" data-t="17" data-step="Un dos fin, un devant épais"><h3>3. Un dos fin, un devant épais</h3><p>html a maintenant 30px en haut, rien sur les côtés, 120px en bas. Il grandit pour loger ses bordures et body.</p></div>
+<div class="cap" data-t="26" data-step="body devient l'onglet"><h3>4. body devient l'onglet</h3><p>80px à droite laissent 140px de large. Puis -60px font monter body, par-dessus la bordure du haut de html. Il ne reste rien dans html&nbsp;: ses deux bordures se touchent.</p></div>
+<div class="cap" data-t="37" data-step="La marge ouvre la fente"><h3>5. La marge ouvre la fente</h3><p>La marge du bas de body fait 9&nbsp;% des 220px de html. Elle écarte les deux bordures de html. La fente montre le fond.</p></div>
+<div class="cap" data-t="46" data-step="Des coins arrondis"><h3>6. Des coins arrondis</h3><p>Les deux boîtes ont un rayon de 20px. Les bords de la fente restent droits&nbsp;: ici, seuls les coins extérieurs d'une boîte sont arrondis.</p></div>
+<div class="cap" data-t="53" data-step="Sous l'onglet"><h3>7. Sous l'onglet</h3><p>html a aussi un coin arrondi en haut à gauche (en pointillés). L'onglet le couvre, et le côté gauche du dossier paraît droit.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="124 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 124 caractères</h3><p>html fait le dos et le devant, body fait l'onglet, et sa marge fait la fente.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes, one border"><h3>1. Two boxes, one border</h3><p><code>*</code> matches html and body. Both get a 30px border. Here, all the margins are still 0, and the corners are square.</p></div>
+<div class="cap" data-t="8" data-step="The margins of html"><h3>2. The margins of html</h3><p><code>&amp;</code> matches html only. 90px on each side leave a width of 220px. 80px at the top and at the bottom leave 140px.</p></div>
+<div class="cap" data-t="17" data-step="A thin back, a thick front"><h3>3. A thin back, a thick front</h3><p>html now has 30px at the top, nothing on the sides, 120px at the bottom. It gets taller, to make room for its borders and for body.</p></div>
+<div class="cap" data-t="26" data-step="body becomes the tab"><h3>4. body becomes the tab</h3><p>80px on the right leave a width of 140px. Then -60px move body up, over the top border of html. Nothing is left inside html: its two borders touch.</p></div>
+<div class="cap" data-t="37" data-step="The margin opens the gap"><h3>5. The margin opens the gap</h3><p>The bottom margin of body is 9% of the 220px of html. It pushes the two borders of html apart. The gap shows the background.</p></div>
+<div class="cap" data-t="46" data-step="Round corners"><h3>6. Round corners</h3><p>Both boxes get a radius of 20px. The sides of the gap stay straight: only the outer corners of a box are round here.</p></div>
+<div class="cap" data-t="53" data-step="Under the tab"><h3>7. Under the tab</h3><p>html has a round corner at the top left too (dashed). The tab covers it, so the left side of the folder looks straight.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="124 characters · 100% match"><h3>8. Result: 124 characters</h3><p>html makes the back and the front, body makes the tab, and its margin makes the gap.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1215 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const html = fig.querySelector('[data-b="html"]'), body = fig.querySelector('[data-b="body"]');
+  const gap = fig.querySelector('[data-d="gap"]'), corner = fig.querySelector('[data-d="corner"]');
+  const labels = $$('.scene [data-l]').map((e) => [e, ...e.dataset.w.split(' ').map(Number)]);
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#0b2429', INK = '#ce6f4a', GREEN = '#45c486', RED = '#ff7a66';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [90, 80, 310, 220], [90, 80, 310, 290], [90, 80, 310, 290], [90, 80, 310, 230], [90, 80, 310, 250]],
+    body: [[30, 30, 370, 270], [120, 110, 280, 190], [90, 110, 310, 170], [90, 110, 230, 170], [90, 50, 230, 110], [90, 50, 230, 110]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  return (t) => {
+    const k = [pr(t, 9, 11.2), pr(t, 18, 20), pr(t, 27, 28.8), pr(t, 30.2, 32.6), pr(t, 38, 40)];
+    const end = pr(t, 60.4, 61.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const see = win(t, 53.4, 60); /* the corner of html shows through the tab */
+    const r = 20 * pr(t, 46.8, 48.4), white = `rgb(255 255 255 / ${(1 - end).toFixed(3)})`;
+    put(html, at(S.html, k)); put(body, at(S.body, k));
+    html.style.borderWidth = `30px ${30 * (1 - k[1])}px ${30 + 90 * k[1]}px`;
+    html.style.borderColor = mix(teach, GREEN, INK);
+    /* while the two borders of html touch, no background shows between them */
+    html.style.backgroundColor = k[3] >= 1 && k[4] <= 0 ? mix(teach, GREEN, INK) : mix(teach * 0.25, GREEN, BG);
+    html.style.borderRadius = r + 'px';
+    body.style.borderColor = mix(teach, RED, INK);
+    body.style.backgroundColor = mix(teach * 0.25, RED, BG);
+    /* in the final colors, the two bottom corners of the tab lie on html: square them and cut them just above its edge, so that no edge shows */
+    body.style.clipPath = end >= 1 ? 'inset(0 0 6px 0)' : 'none';
+    body.style.borderRadius = end >= 1 ? '20px 20px 0 0' : r + 'px';
+    html.style.outlineColor = body.style.outlineColor = white;
+    html.style.opacity = pr(t, 0.3, 1.1); body.style.opacity = pr(t, 1.7, 2.6) * (1 - 0.55 * see);
+    gap.style.opacity = win(t, 40.2, 46); corner.style.opacity = see;
+    labels.forEach(([e, a, b]) => { e.style.opacity = win(t, a, b); });
+    live.textContent = t < 8 ? '32Q = ' + (fr ? '30,24px → 30px' : '30.24px → 30px')
+      : t < 17 ? '400 − 2 × 90 = 220px · 300 − 2 × 80 = 140px'
+      : t < 26 ? '30 + 60 + 120 = 210px'
+      : t < 37 ? (t < 29.8 ? '220 − 80 = 140px' : '110 − 60 = 50px')
+      : t < 46 ? (fr ? '9\u00a0% × 220 = 19,8px' : '9% × 220 = 19.8px')
+      : t < 53 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px'
+      : t < 60 ? (fr ? 'body est peint après html' : 'body is painted after html')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
