@@ -1,0 +1,105 @@
+<figure class="anim t1117" data-duration="67" data-scene="t1117" data-wide="-50 -66 500 432" data-off-label="-46 -62" style="--bg:#fef7f5">
+<style>
+.t1117 .scene [data-b],.t1117 .scene [data-e]{position:absolute;box-sizing:border-box}
+.t1117 .scene [data-e]{inset:0;border:0 solid #555fd9}
+.t1117 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1117:not([data-view="wide"]) .scene [data-l="h7"]{--x:360px!important;--y:14px!important}
+.t1117 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1117 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1117 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose très pâle, une épaisse ligne bleu-violet qui serpente à angles droits, de haut en bas{% else %}On a very pale pink background, a thick blue-violet line that snakes down in square turns{% endif %}"><div class="scene">
+<div data-b="html"><i data-e="html"></i><div data-b="body"><i data-e="body"></i><div data-b="p"><i data-e="p"></i></div></div></div>
+<div data-d style="left:350px;top:90px;width:20px;height:120px"></div><div data-d style="left:80px;top:130px;width:20px;height:40px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:12px">html</span>
+<span class="zlab" data-l="i1" style="--x:200px;--y:150px">340 × 240px</span>
+<span class="zlab" data-l="b2" style="--x:300px;--y:150px">body</span>
+<span class="zlab" data-l="s2" style="--x:175px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 290 × 160px{% else %}body: 290 × 160px{% endif %}</span>
+<span class="zlab" data-l="p3" style="--x:300px;--y:150px">p</span>
+<span class="zlab" data-l="s3" style="--x:160px;--y:150px">{% if include.lang == "fr" %}p&nbsp;: 257 × 80px{% else %}p: 257 × 80px{% endif %}</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:12px">html</span>
+<span class="zlab" data-l="b5" style="--x:225px;--y:60px">body</span>
+<span class="zlab" data-l="p6" style="--x:208px;--y:150px">p</span>
+<span class="zlab" data-l="h7" style="--x:408px;--y:150px">html</span>
+<span class="zlab" data-l="b7" style="--x:48px;--y:150px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9d68"></i>html</span><span><i style="--c:#e8702a"></i>body</span><span><i style="--c:#a03bc9"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span>&lt;style>*{<span data-on="4 5 6">scale:-1</span>;<span data-on="7">background:#fef7f5</span>;<span data-on="1">margin:30</span>;<span data-on="1" data-tone="2">border:solid#555fd9;border-width:20 0 20 2.5ch</span>;<span data-on="2">padding:20 120</span>;*{<span data-on="2 3">margin:0-70 0-140</span>;*{<span data-on="3" data-tone="2">font:2ex"</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre sans côté droit"><h3>1. Un cadre sans côté droit</h3><p>html est à 30px de chaque bord. Sa bordure de 20px n'a pas de côté droit. Les demi-tours viendront plus tard&nbsp;: ici, rien n'est encore retourné.</p></div>
+<div class="cap" data-t="8" data-step="body se cale à gauche"><h3>2. body se cale à gauche</h3><p>Sans marge, body commencerait à x = 170 et dépasserait du canevas. Ses -140px le ramènent sur le bord gauche de html, dont il couvre le côté. Ses -70px l'élargissent jusqu'à x = 320.</p></div>
+<div class="cap" data-t="19" data-step="p se cale aussi"><h3>3. p se cale aussi</h3><p>La même marge ramène p à x = 30. Sa police plus petite fait passer son côté de 20px à 17px dans mon Chrome. Les trois boîtes forment un peigne.</p></div>
+<div class="cap" data-t="29" data-step="html fait un demi-tour"><h3>4. html fait un demi-tour</h3><p><code>scale:-1</code> retourne html autour de son centre, avec tout ce qu'il contient. Tous les côtés passent à droite.</p></div>
+<div class="cap" data-t="37" data-step="body en fait un de plus"><h3>5. body en fait un de plus</h3><p>body a le même <code>scale:-1</code>. Il tourne autour de son propre centre et emporte p. Son côté revient à gauche.</p></div>
+<div class="cap" data-t="45" data-step="p en fait un troisième"><h3>6. p en fait un troisième</h3><p>p tourne à son tour, sur place. Son côté repasse à droite. Les côtés alternent&nbsp;: droite, gauche, droite.</p></div>
+<div class="cap" data-t="53" data-step="Ce qui est caché"><h3>7. Ce qui est caché</h3><p>Chaque fond couvre une partie du côté de la boîte du dessous (en pointillés). Sinon, ces deux morceaux fermeraient les espaces entre les barres.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="143 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 143 caractères</h3><p>Trois cadres ouverts, retournés une, deux et trois fois, forment une seule ligne.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A frame with no right side"><h3>1. A frame with no right side</h3><p>html is 30px away from each edge. Its 20px border has no right side. The half turns come later: here, nothing is turned yet.</p></div>
+<div class="cap" data-t="8" data-step="body lines up on the left"><h3>2. body lines up on the left</h3><p>Without a margin, body would start at x = 170 and go past the canvas. Its -140px bring it back to the left edge of html, and it covers that side. Its -70px widen it to x = 320.</p></div>
+<div class="cap" data-t="19" data-step="p lines up too"><h3>3. p lines up too</h3><p>The same margin brings p back to x = 30. Its smaller font takes its side from 20px down to 17px in my Chrome. The three boxes make a comb.</p></div>
+<div class="cap" data-t="29" data-step="html makes a half turn"><h3>4. html makes a half turn</h3><p><code>scale:-1</code> turns html around its center, with everything inside it. All the sides go to the right.</p></div>
+<div class="cap" data-t="37" data-step="body makes one more"><h3>5. body makes one more</h3><p>body has the same <code>scale:-1</code>. It turns around its own center and takes p along. Its side is back on the left.</p></div>
+<div class="cap" data-t="45" data-step="p makes a third one"><h3>6. p makes a third one</h3><p>p turns too, without leaving its place. Its side goes back to the right. The sides alternate: right, left, right.</p></div>
+<div class="cap" data-t="53" data-step="What is hidden"><h3>7. What is hidden</h3><p>Each background covers a part of the side of the box below (dashed). Otherwise, these two pieces would close the gaps between the bars.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="143 characters · 100% match"><h3>8. Result: 143 characters</h3><p>Three open frames, turned once, twice and three times, make a single line.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1117 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const B = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const E = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const BG = '#fef7f5', INK = '#555fd9', COL = { html: '#1f9d68', body: '#e8702a', p: '#a03bc9' };
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const put = (e, x, y, w, h, turn) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.rotate = 180 * turn + 'deg'; };
+  const W = { h1: [2, 8], i1: [2.4, 8], b2: [9.6, 11.6], s2: [16, 19], p3: [20.6, 22.4], s3: [25.6, 29], h4: [33.4, 37], b5: [41.4, 45], p6: [49.4, 53], h7: [55.6, 62], b7: [56.2, 62] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 62.4, 63.6) : 0;
+    const see = t < 62 ? win(t, 53.8, 62) : 0; /* the hidden parts of the sides show through */
+    const left = pr(t, 11.6, 13.4), wide = pr(t, 14.2, 15.6), pl = pr(t, 22.4, 24), pf = pr(t, 24.4, 25.2);
+    /* boxes measured in Chrome without the half turns; each one is placed inside its parent */
+    put(B.html, 30, 30, 340, 240, pr(t, 29.8, 33));
+    put(B.body, 140 * (1 - left), 40, 260 + 30 * wide, 160, pr(t, 37.8, 41));
+    put(B.p, 140 * (1 - pl), 40, 260 - 3 * pf, 80, pr(t, 45.8, 49));
+    B.html.style.opacity = pr(t, 0.4, 1.4); B.body.style.opacity = pr(t, 8.4, 9.4); B.p.style.opacity = pr(t, 19.4, 20.4);
+    for (const n in B) {
+      /* the background starts under the border, not at its outer edge: no pale line between two blue shapes */
+      const g = `color-mix(in srgb, ${mix(teach * 0.2, COL[n], BG)} ${(100 - (n === 'html' ? 0 : 45) * see).toFixed(1)}%, transparent)`;
+      B[n].style.background = `linear-gradient(${g},${g}) 10px 10px / calc(100% - 10px) calc(100% - 20px) no-repeat`;
+      E[n].style.borderColor = mix(teach, COL[n], INK);
+      E[n].style.borderWidth = `20px 0 20px ${n === 'p' ? 20 - 3 * pf : 20}px`;
+    }
+    /* once the turns are over, the hidden parts are cut under the box that covers them: no seam along the edges */
+    const cut = (w, h, a) => `polygon(0 0,${w}px 0,${w}px ${h}px,0 ${h}px,0 ${h - a}px,21px ${h - a}px,21px ${a}px,0 ${a}px)`;
+    E.html.style.clipPath = t >= 41 && !see ? cut(340, 240, 50) : 'none';
+    E.body.style.clipPath = t >= 49 && !see ? cut(290, 160, 50) : 'none';
+    dash.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 30 = 340 · 300 − 2 × 30 = 240'
+      : t < 19 ? '30 + 20 + 120 − 140 = 30 · 80 + 140 + 70 = 290px'
+      : t < 29 ? '17 + 2 × 120 = 257px · 2 × 20 + 2 × 20 = 80px'
+      : t < 37 ? 'html' + c + '180°'
+      : t < 45 ? 'body' + c + '2 × 180° = 360°'
+      : t < 53 ? 'p' + c + '3 × 180° = 540°'
+      : t < 62 ? (fr ? 'cachés' : 'hidden') + c + '20 × 120px · 20 × 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
