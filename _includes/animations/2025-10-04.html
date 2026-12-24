@@ -1,0 +1,136 @@
+<figure class="anim t1004" data-duration="63" data-scene="t1004" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fff">
+<style>
+.t1004 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #4763b1}
+.t1004 .scene [data-b] i{position:absolute;left:0;right:0;border:calc(1.5px * var(--k, 1)) dashed #101528}
+.t1004 .scene>svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1004 .scene svg path{fill:none;stroke:#101528;stroke-width:calc(1.5px * var(--k, 1))}
+.t1004 .caps code{white-space:nowrap}
+.t1004 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1004 .legend .t1004-box{background:none;border:1.5px dashed currentColor;box-shadow:none;box-sizing:border-box}
+.t1004 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1004 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond blanc, quatre barres bleues séparées, en haut, en bas, à gauche et à droite, autour d’un petit carré bleu{% else %}On a white background, four separate blue bars, at the top, at the bottom, on the left and on the right, around a small blue square{% endif %}"><div class="scene">
+<div data-b="html"><i></i></div><div data-b="body"><i></i></div><div data-b="h2"><i></i></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-p="dim"/></svg>
+<span class="zlab" data-l="a1" style="--x:70px;--y:10px">html · 20px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:30px">body · 20px</span>
+<span class="zlab" data-l="c1" style="--x:330px;--y:70px">h2 · 30px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:175px">html · 260 × 210px</span>
+<span class="zlab" data-l="l2" style="--x:35px;--y:150px">70px</span>
+<span class="zlab" data-l="r2" style="--x:365px;--y:150px">70px</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:18px">40px</span>
+<span class="zlab" data-l="u2" style="--x:200px;--y:276px">50px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:150px">body · 160 × 310px</span>
+<span class="zlab" data-l="l3" style="--x:95px;--y:120px">50px</span>
+<span class="zlab" data-l="r3" style="--x:305px;--y:120px">50px</span>
+<span class="zlab" data-l="t3" style="--x:96px;--y:24px">-70px</span>
+<span class="zlab" data-l="u3" style="--x:304px;--y:268px">-70px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:202px">h2 · 60 × 60px</span>
+<span class="zlab" data-l="l4" style="--x:145px;--y:150px">50px</span>
+<span class="zlab" data-l="r4" style="--x:255px;--y:150px">50px</span>
+<span class="zlab" data-l="t4" style="--x:200px;--y:84px">110px</span>
+<span class="zlab" data-l="u4" style="--x:200px;--y:268px">110px</span>
+<span class="zlab" data-l="m5" style="--x:0px;--y:0px">{% if include.lang == "fr" %}haut{% else %}top{% endif %}</span>
+<span class="zlab" data-l="n5" style="--x:0px;--y:0px">{% if include.lang == "fr" %}bas{% else %}bottom{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:90px">{% if include.lang == "fr" %}body&nbsp;: 90deg{% else %}body: 90deg{% endif %}</span>
+<span class="zlab" data-l="m6" style="--x:0px;--y:0px">{% if include.lang == "fr" %}haut{% else %}top{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:90px">90deg + 90deg = 180deg</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2ba56c"></i>html</span><span><i style="--c:#ee7440"></i>body</span><span><i style="--c:#8146cf"></i>{% if include.lang == "fr" %}h2, haut{% else %}h2, top{% endif %}</span><span><i style="--c:#bd98ee"></i>{% if include.lang == "fr" %}h2, bas{% else %}h2, bottom{% endif %}</span><span><i class="t1004-box"></i>{% if include.lang == "fr" %}boîtes{% else %}boxes{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 4">&lt;h2></span>&lt;style>*{<span data-on="1">border-block:2.5ch solid#4763b1</span>;<span data-on="2 3 4">margin:var(--m,40 70)50</span>;*{<span data-on="5 6">rotate:90deg</span>;<span data-on="3" data-tone="2">--m:-70</span>;*{<span data-on="4" data-tone="2">--m:110</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure, trois boîtes"><h3>1. Une bordure, trois boîtes</h3><p>html, body et h2 ont les mêmes bordures en haut et en bas. <code>2.5ch</code> suit la police&nbsp;: 20px sur html et body, 30px dans le titre. Ici, toutes les marges sont encore à 0.</p></div>
+<div class="cap" data-t="9" data-step="html&nbsp;: 40 70, puis 50"><h3>2. html&nbsp;: 40 70, puis 50</h3><p><code>--m</code> n'existe pas sur html, c'est donc le repli qui sert&nbsp;: <code>40 70 50</code>. Cela fait 40px en haut, 70px sur les côtés et 50px en bas.</p></div>
+<div class="cap" data-t="19" data-step="body&nbsp;: -70, puis 50"><h3>3. body&nbsp;: -70, puis 50</h3><p><code>--m</code> est maintenant un seul nombre, et le même 50 devient la marge des côtés. Les -70px font dépasser body de html, en haut et en bas.</p></div>
+<div class="cap" data-t="29" data-step="h2&nbsp;: 110, puis 50"><h3>4. h2&nbsp;: 110, puis 50</h3><p>Le titre est vide&nbsp;: il ne reste que ses deux bordures, qui se touchent. Elles font un carré. Ses marges de 110px poussent body à 320px, et html à 220px.</p></div>
+<div class="cap" data-t="39" data-step="Un quart de tour"><h3>5. Un quart de tour</h3><p>body tourne autour de son centre et emporte h2. Ses deux barres sont maintenant debout, à gauche et à droite. La bordure du haut arrive à droite.</p></div>
+<div class="cap" data-t="48" data-step="Encore un pour h2"><h3>6. Encore un pour h2</h3><p>h2 a le même <code>rotate</code>. Les rotations s'additionnent, ce qui fait 180deg, et ses deux bordures échangent leurs places. Un carré reste pareil après cela.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="101 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 101 caractères</h3><p>html fait les barres couchées, body les barres debout, et h2 le carré.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One border, three boxes"><h3>1. One border, three boxes</h3><p>html, body and h2 get the same top and bottom borders. <code>2.5ch</code> follows the font: 20px on html and body, 30px in the title. Here, all the margins are still 0.</p></div>
+<div class="cap" data-t="9" data-step="html: 40 70, then 50"><h3>2. html: 40 70, then 50</h3><p><code>--m</code> does not exist on html, so the fallback is used: <code>40 70 50</code>. That is 40px at the top, 70px on the sides and 50px at the bottom.</p></div>
+<div class="cap" data-t="19" data-step="body: -70, then 50"><h3>3. body: -70, then 50</h3><p><code>--m</code> is now a single number, so the same 50 becomes the side margins. The -70px make body stick out of html at the top and at the bottom.</p></div>
+<div class="cap" data-t="29" data-step="h2: 110, then 50"><h3>4. h2: 110, then 50</h3><p>The title is empty: only its two borders are left, and they touch. They make a square. Its margins of 110px push body to 320px, and html to 220px.</p></div>
+<div class="cap" data-t="39" data-step="A quarter turn"><h3>5. A quarter turn</h3><p>body turns around its center and takes h2 along. Its two bars are now standing, on the left and on the right. The top border ends up on the right.</p></div>
+<div class="cap" data-t="48" data-step="Another one for h2"><h3>6. Another one for h2</h3><p>h2 has the same <code>rotate</code>. The turns add up to 180deg, and its two borders swap places. A square looks the same after that.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="101 characters · 100% match"><h3>7. Result: 101 characters</h3><p>html makes the lying bars, body the standing ones, and h2 the square.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1004 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), dim = fig.querySelector('.scene [data-p]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const lab = Object.fromEntries(labels.map((l) => [l.dataset.l, l]));
+  const fr = document.documentElement.lang === 'fr';
+  const num = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#4763b1', GREEN = '#2ba56c', ORANGE = '#ee7440', VIOLET = '#8146cf', PALE = '#bd98ee';
+  /* boxes [left, top, right, bottom] before rotation, measured in Chrome with the margins added one box at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [70, 40, 330, 250], [70, 40, 330, 250], [70, 40, 330, 260]],
+    body: [[0, 20, 400, 280], [70, 60, 330, 230], [120, -10, 280, 300], [120, -10, 280, 310]],
+    h2: [[0, 40, 400, 100], [70, 80, 330, 140], [120, 10, 280, 70], [170, 120, 230, 180]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2], b, deg) => {
+    e.style.transform = `translate(${x}px,${y}px)` + (deg ? ` rotate(${deg}deg)` : '');
+    e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px';
+    e.style.borderBlockWidth = b + 'px';
+    e.firstChild.style.top = e.firstChild.style.bottom = -b + 'px';
+  };
+  const hd = (x, x2, y) => `M${x} ${y}H${x2}M${x} ${y - 5}V${y + 5}M${x2} ${y - 5}V${y + 5}`;
+  const vd = (x, y, y2) => `M${x} ${y}V${y2}M${x - 5} ${y}H${x + 5}M${x - 5} ${y2}H${x + 5}`;
+  const DIM = [
+    [12.4, 19, hd(0, 70, 150) + hd(330, 400, 150) + vd(200, 0, 40) + vd(200, 250, 300)],
+    [22.4, 29, hd(70, 120, 120) + hd(280, 330, 120) + vd(96, -10, 60) + vd(304, 230, 300)],
+    [32.4, 39, hd(120, 170, 150) + hd(230, 280, 150) + vd(200, 10, 120) + vd(200, 180, 290)],
+  ];
+  const W = { a1: [1, 9], b1: [2, 9], c1: [3, 9], a2: [12.4, 19], l2: [12.4, 19], r2: [12.4, 19], t2: [12.4, 19], u2: [12.4, 19],
+    a3: [22.4, 29], l3: [22.4, 29], r3: [22.4, 29], t3: [22.4, 29], u3: [22.4, 29], a4: [32.4, 39], l4: [32.4, 39], r4: [32.4, 39], t4: [32.4, 39], u4: [32.4, 39],
+    m5: [39.4, 48], n5: [39.4, 48], a5: [43.4, 48], m6: [48.2, 57], a6: [52.4, 57] };
+  const move = (l, r, deg) => { const a = (deg * Math.PI) / 180; l.style.setProperty('--x', 200 + r * Math.sin(a) + 'px'); l.style.setProperty('--y', 150 - r * Math.cos(a) + 'px'); };
+  return (t) => {
+    const k = [pr(t, 9.8, 12), pr(t, 19.8, 22), pr(t, 29.8, 32)];
+    const q = 90 * pr(t, 40.6, 43.2), q2 = 90 * pr(t, 49.6, 52.2);
+    const out = 1 - pr(t, 57.4, 58.6), teach = fig.dataset.teach === '1' ? out : 0;
+    const { html, body, h2 } = E;
+    put(html, at(S.html, k), 20, 0); put(body, at(S.body, k), 20, q); put(h2, at(S.h2, k), 30, q + q2);
+    html.style.borderColor = mix(teach, GREEN, INK);
+    body.style.borderColor = mix(teach, ORANGE, INK);
+    h2.style.borderTopColor = mix(teach, VIOLET, INK);
+    h2.style.borderBottomColor = mix(teach, PALE, INK);
+    /* same color under the line where the two borders of h2 meet: no seam */
+    h2.style.background = teach ? 'none' : INK;
+    html.style.opacity = pr(t, 0.3, 1); body.style.opacity = pr(t, 1.3, 2); h2.style.opacity = pr(t, 2.3, 3);
+    [html, body, h2].forEach((e) => { e.firstChild.style.opacity = out; });
+    const d = DIM.find(([a, b]) => t >= a && t < b);
+    dim.style.opacity = d ? win(t, d[0], d[1]) : 0;
+    if (d) dim.setAttribute('d', d[2]);
+    move(lab.m5, 150, q); move(lab.n5, -150, q); move(lab.m6, 15, q + q2);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? num('2.5 × 8px = 20px · 2.5 × 12px = 30px')
+      : t < 19 ? '400 − 2 × 70 = 260px · 300 − 40 − 50 = 210px'
+      : t < 29 ? '260 − 2 × 50 = 160px · 170 + 2 × 70 = 310px'
+      : t < 39 ? '160 − 2 × 50 = 60px · 110 + 60 + 110 = 280px'
+      : t < 48 ? '160 × 320px → 320 × 160px'
+      : t < 57 ? '90deg + 90deg = 180deg'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
