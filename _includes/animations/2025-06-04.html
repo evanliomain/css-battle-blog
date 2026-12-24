@@ -1,0 +1,106 @@
+<figure class="anim t0604" data-duration="66" data-scene="t0604" data-wide="-190 -290 780 1125" data-off-label="-184 -284" style="--bg:#5a9f48">
+<style>
+.t0604 .scene [data-b]{position:absolute;left:0;top:0}
+.t0604 .scene [data-b="canvas"]{left:-190px;top:-290px;width:780px;height:1125px;background-size:750px 548px}
+.t0604 .scene [data-b="body"]{left:150px;top:52px;width:100px;height:768px;background-size:300px 768px}
+.t0604 .scene [data-o]{position:absolute;box-sizing:border-box;opacity:0;border:calc(2px * var(--k, 1)) solid var(--t0604-c)}
+.t0604 .scene [data-o="tile"],.t0604 .scene [data-o^="c"]{border-style:dashed}
+.t0604 .scene [data-o^="c"]{border-radius:50%}
+.t0604 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0604 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, un anneau noir coupé par le haut du canevas et ouvert en bas, puis un petit arc noir plus bas{% else %}On a green background, a black ring cut by the top of the canvas and open at the bottom, then a small black arc lower down{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="body"></div>
+<div data-o="tile" style="--t0604-c:#fff"></div>
+<div data-o="html" style="--t0604-c:#ffc04d;left:75px;top:32px;width:250px;height:548px"></div>
+<div data-o="body" style="--t0604-c:#d9c2ff;left:150px;top:52px;width:100px;height:768px"></div>
+<div data-o="c1" style="--t0604-c:#d9c2ff;left:70px;top:0;width:260px;height:260px"></div>
+<div data-o="c2" style="--t0604-c:#d9c2ff;left:100px;top:30px;width:200px;height:200px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:12px">html 250 × 548px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:650px">body 100 × 768px</span>
+<span class="zlab" data-l="t2" style="--x:450px;--y:70px">750 × 548px</span>
+<span class="zlab" data-l="c2" style="--x:450px;--y:306px">{% if include.lang == "fr" %}(450 ; 306){% else %}(450, 306){% endif %}</span>
+<span class="zlab" data-l="r3" style="--x:450px;--y:306px">{% if include.lang == "fr" %}1Q = 0,945px{% else %}1Q = 0.945px{% endif %}</span>
+<span class="zlab" data-l="y4" style="--x:450px;--y:20px">y = 0</span>
+<span class="zlab" data-l="x5" style="--x:200px;--y:20px">x = 200</span>
+<span class="zlab" data-l="y6" style="--x:200px;--y:130px">y = 130</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:420px">body</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:175px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffc04d"></i>html</span><span><i style="--c:#d9c2ff"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="6">*</span>{<span data-on="1">margin:8%75-260</span>;background:<span data-on="5">500vw</span> <span data-on="4 6">-81mm</span>/<span data-on="2">300%</span><span data-on="2">radial-gradient(</span><span data-on="2 3">1Q</span>,<span data-on="2">#5a9f48 25vw,#282828 0 130px</span>,<span data-on="3" data-tone="2">#5a9f48</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html et body ont les mêmes marges. En haut, <code>8%</code> compte sur la largeur du parent&nbsp;: 32px pour html, 20px pour body. En bas, -260px les allongent sous le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Un anneau par tuile"><h3>2. Un anneau par tuile</h3><p>Le fond de html couvre tout le canevas. Sa tuile fait <code>300%</code> de la largeur de html&nbsp;: 750px. L'anneau est au milieu, noir de 100 à 130px du centre. Ici, la tuile n'est pas encore décalée.</p></div>
+<div class="cap" data-t="18" data-step="Le rôle de 1Q"><h3>3. Le rôle de <code>1Q</code></h3><p>Le dernier vert n'a pas de position&nbsp;: il se place au rayon du dégradé. Avec un grand rayon, le noir s'étale en fondu. Avec <code>1Q</code>, ce vert est ramené à 130px, et le bord est net.</p></div>
+<div class="cap" data-t="28" data-step="81mm vers le haut"><h3>4. 81mm vers le haut</h3><p><code>-81mm</code> remonte la tuile de 306px. Le centre de l'anneau arrive sur le bord haut du canevas&nbsp;: on ne voit que la moitié du bas.</p></div>
+<div class="cap" data-t="36" data-step="500vw vers la droite"><h3>5. 500vw vers la droite</h3><p><code>500vw</code> fait 2000px. Le fond se répète tous les 750px&nbsp;: après deux tours et 500px de plus, un anneau est centré sur le canevas.</p></div>
+<div class="cap" data-t="46" data-step="Le même fond sur body"><h3>6. Le même fond sur body</h3><p>body commence 20px plus bas, et il fait 220px de plus en hauteur. Le centre de son anneau est donc 130px plus bas. body ne fait que 100px de large&nbsp;: il n'en montre qu'un petit arc.</p></div>
+<div class="cap" data-t="55" data-step="body coupe l'anneau"><h3>7. body coupe l'anneau</h3><p>body est peint par-dessus html, et son vert est opaque. Il cache le bas du grand anneau. Ses deux côtés font les coupes verticales.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="107 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 107 caractères</h3><p>Une règle, un dégradé, deux boîtes&nbsp;: un anneau ouvert et un petit arc.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html and body have the same margins. At the top, <code>8%</code> counts from the width of the parent: 32px for html, 20px for body. At the bottom, -260px makes them longer, below the canvas.</p></div>
+<div class="cap" data-t="9" data-step="One ring per tile"><h3>2. One ring per tile</h3><p>The background of html covers the whole canvas. Its tile is <code>300%</code> of the width of html: 750px. The ring is in the middle, black from 100 to 130px away from the center. Here, the tile is not moved yet.</p></div>
+<div class="cap" data-t="18" data-step="What 1Q is for"><h3>3. What <code>1Q</code> is for</h3><p>The last green has no position: it sits at the radius of the gradient. With a large radius, the black fades out slowly. With <code>1Q</code>, this green is pushed to 130px, and the edge is sharp.</p></div>
+<div class="cap" data-t="28" data-step="81mm up"><h3>4. 81mm up</h3><p><code>-81mm</code> moves the tile up by 306px. The center of the ring lands on the top edge of the canvas: only its lower half is visible.</p></div>
+<div class="cap" data-t="36" data-step="500vw to the right"><h3>5. 500vw to the right</h3><p><code>500vw</code> is 2000px. The background repeats every 750px: after two turns and 500px more, a ring is centered on the canvas.</p></div>
+<div class="cap" data-t="46" data-step="The same background on body"><h3>6. The same background on body</h3><p>body starts 20px lower, and it is 220px taller than html. So the center of its ring is 130px lower. body is only 100px wide: it shows just a small arc of it.</p></div>
+<div class="cap" data-t="55" data-step="body cuts the ring"><h3>7. body cuts the ring</h3><p>body is painted over html, and its green is opaque. It hides the bottom of the big ring. Its two sides make the vertical cuts.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="107 characters · 100% match"><h3>8. Result: 107 characters</h3><p>One rule, one gradient, two boxes: an open ring and a small arc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0604 = (fig) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const live = fig.querySelector('.live');
+  const B = by('b'), O = by('o'), Z = by('l');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GREEN = '#5a9f48', INK = '#282828', AMBER = '#ffc04d', LILAC = '#d9c2ff';
+  const UP = -306; /* -81mm = -306.14px, rounded: the centers land on y = 0 and y = 130 */
+  const ring = (r, g, k) => `radial-gradient(circle ${r}px, ${g} 100px, ${k} 0 130px, ${g})`;
+  const W = { h1: [1.6, 9], b1: [2.6, 9], t2: [12, 18], c2: [13, 18], r3: [24.5, 28], y4: [31.4, 36], x5: [42.6, 46], y6: [49.6, 55], b6: [47.4, 55], b7: [56, 61] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.2, 62.4) : 0;
+    /* step 3: the gradient radius goes from farthest-corner (464px) to 1Q */
+    const far = Math.hypot(375, 274), q = 96 / 101.6;
+    const r = t < 18 || t > 28 ? q : t < 21 ? q + (far - q) * pr(t, 18.4, 20) : far + (q - far) * pr(t, 21.6, 24.4);
+    const y = UP * pr(t, 28.8, 31), x = 2000 * pr(t, 36.8, 42.2);
+    B.canvas.style.backgroundImage = ring(r, GREEN, mix(teach, AMBER, INK));
+    B.canvas.style.backgroundPosition = `${75 + 190 + x}px ${32 + 290 + y}px`;
+    B.canvas.style.opacity = pr(t, 9.6, 11);
+    const see = win(t, 55.6, 61); /* body lets the hidden part of the big ring show through */
+    B.body.style.backgroundImage = ring(q, mix(teach * 0.3, LILAC, GREEN), mix(teach, LILAC, INK));
+    B.body.style.backgroundPosition = `2000px ${UP}px`;
+    B.body.style.opacity = pr(t, 46.8, 48) * (1 - 0.45 * see);
+    const line = 1 - pr(t, 61.2, 62.4);
+    O.html.style.opacity = pr(t, 0.4, 1.4) * (t < 9 ? 1 : 1 - 0.4 * pr(t, 9, 10)) * line;
+    O.body.style.opacity = Math.max(pr(t, 1.4, 2.4) * (1 - pr(t, 9, 9.6)), pr(t, 46.4, 47.2)) * line;
+    const end = t > 40;
+    O.tile.style.cssText = `--t0604-c:#fff;left:${end ? -175 : 75}px;top:${32 + y}px;width:750px;height:548px;opacity:${end ? win(t, 42.4, 46.4) : win(t, 11, 37)}`;
+    O.c1.style.opacity = O.c2.style.opacity = win(t, 48.4, 55.4);
+    for (const l in Z) Z[l].style.opacity = win(t, ...W[l]);
+    live.textContent = t < 9 ? (fr ? '8\u00a0% × 400 = 32px · 8\u00a0% × 250 = 20px' : '8% × 400 = 32px · 8% × 250 = 20px')
+      : t < 18 ? '3 × 250 = 750px · 25vw = 100px'
+      : t < 28 ? (fr ? 'rayon' : 'radius') + c + (r < 1 ? (fr ? '0,945' : '0.945') : r.toFixed(0)) + 'px'
+      : t < 36 ? '32 − 306 + 548 / 2 = 0'
+      : t < 46 ? '2000 = 2 × 750 + 500'
+      : t < 55 ? '52 − 306 + 768 / 2 = 130'
+      : t < 61 ? '250 − 150 = 100px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
