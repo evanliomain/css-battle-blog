@@ -1,0 +1,108 @@
+<figure class="anim t1028" data-duration="66" data-scene="t1028" data-wide="-50 -50 500 400" data-off-label="-46 -46" style="--bg:#c06c88">
+<style>
+.t1028 .scene [data-b]{position:absolute;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1028 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;z-index:20}
+.t1028 .scene svg *{fill:none;stroke:#101528;stroke-width:1.5px;vector-effect:non-scaling-stroke;opacity:0}
+.t1028 .scene svg ellipse{stroke-dasharray:4 3}
+.t1028 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1028 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1028 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose mauve, un disque jaune posé sur une bande jaune horizontale, avec un trou rond coupé en deux par une barre verticale jaune{% else %}On a mauve pink background, a yellow disc on a horizontal yellow band, with a round hole split in two by a vertical yellow bar{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><ellipse data-e="h" cx="200" cy="150" rx="16" ry="16"/><ellipse data-e="b" cx="200" cy="150" rx="16" ry="16"/><ellipse data-e="c" cx="200" cy="150" rx="13.23" ry="13.23"/><path data-p="s1" d="M213 150H315"/><path data-p="s2" d="M224.7 174.7L320 205"/><path data-p="s3" d="M256.6 93.4H320"/><path data-p="w" d="M200 201V211M200 206H243.2M243.2 201V211"/><path data-p="g" d="M200 180V215"/><path data-p="o" d="M225 158L325 215"/></svg>
+<span class="zlab" data-l="e1" style="--x:200px;--y:112px">{% if include.lang == "fr" %}rayons 16 × 16px{% else %}radii 16 × 16px{% endif %}</span>
+<span class="zlab" data-l="s1" style="--x:338px;--y:150px">{% if include.lang == "fr" %}13,23px{% else %}13.23px{% endif %}</span>
+<span class="zlab" data-l="s2" style="--x:338px;--y:205px">{% if include.lang == "fr" %}34,97px{% else %}34.97px{% endif %}</span>
+<span class="zlab" data-l="s3" style="--x:338px;--y:93px">80px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:212px">body 260 × 80px</span>
+<span class="zlab" data-l="e4" style="--x:200px;--y:40px">{% if include.lang == "fr" %}rayons 10,4 × 864px{% else %}radii 10.4 × 864px{% endif %}</span>
+<span class="zlab" data-l="w5" style="--x:221px;--y:232px">{% if include.lang == "fr" %}43,2px{% else %}43.2px{% endif %}</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:92px">html</span>
+<span class="zlab" data-l="l6" style="--x:104px;--y:150px">body</span>
+<span class="zlab" data-l="r6" style="--x:296px;--y:150px">body</span>
+<span class="zlab" data-l="g6" style="--x:200px;--y:218px">body</span>
+<span class="zlab" data-l="o6" style="--x:338px;--y:220px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}html, disque{% else %}html, disc{% endif %}</span><span><i style="--c:#b8f0d2"></i>{% if include.lang == "fr" %}html, centre{% else %}html, center{% endif %}</span><span><i style="--c:#4f8dff"></i>{% if include.lang == "fr" %}body, barre{% else %}body, bar{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}body, bande{% else %}body, band{% endif %}</span><span><i style="--c:#843552"></i>{% if include.lang == "fr" %}body, rose{% else %}body, pink{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{background:radial-gradient(<span data-on="1 4">4%1em</span>,<span data-on="2">#F4DA64,14q</span>,<span data-on="5">#0000.0.1ch</span>,<span data-on="2">#C06C88 0 37q</span>,<span data-on="2 4">#F4DA64 0 5em</span>,<span data-on="2">#C06C88</span>);*{<span data-on="3">margin:110 70</span>;<span data-on="4 5" data-tone="2">font:9in'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un petit cercle"><h3>1. Un petit cercle</h3><p>L'ellipse du dégradé a deux rayons : <code>4%</code> de la largeur, et <code>1em</code> en hauteur. Sur html, les deux font 16px : c'est un cercle.</p></div>
+<div class="cap" data-t="8" data-step="Le disque et son trou"><h3>2. Le disque et son trou</h3><p>Les couleurs vont bien plus loin que ces 16px. Jaune, puis rose, puis jaune, puis rose partout. html dessine un disque avec un trou rond.</p></div>
+<div class="cap" data-t="20" data-step="body se resserre"><h3>3. body se resserre</h3><p>body a le même dégradé. Ses marges le réduisent à 260 × 80px, au même centre. Ici, il a encore la même police que html.</p></div>
+<div class="cap" data-t="30" data-step="em passe à 864px"><h3>4. em passe à 864px</h3><p><code>9in</code> fait 864px. L'ellipse de body devient immense en hauteur : le centre jaune se change en barre. <code>5em</code> pousse aussi le jaune jusqu'aux deux bouts.</p></div>
+<div class="cap" data-t="42" data-step="Une fenêtre s'ouvre"><h3>5. Une fenêtre s'ouvre</h3><p><code>.1ch</code> suit aussi la police. La partie transparente va maintenant jusqu'à 43,2px. Elle prend toute la place du rose de body, et le trou rond de html apparaît.</p></div>
+<div class="cap" data-t="52" data-step="Qui peint quoi"><h3>6. Qui peint quoi</h3><p>html donne le disque et le trou. body donne la bande et la barre. La barre cache le petit rond jaune au centre de html (en pointillés).</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="128 caractères · 100 % identique"><h3>7. Résultat : 128 caractères</h3><p>Un seul dégradé, deux tailles de police.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A small circle"><h3>1. A small circle</h3><p>The ellipse of the gradient has two radii: <code>4%</code> of the width across, and <code>1em</code> down. On html, both are 16px: a circle.</p></div>
+<div class="cap" data-t="8" data-step="The disc and its hole"><h3>2. The disc and its hole</h3><p>The colors go much further than these 16px. Yellow, then pink, then yellow, then pink everywhere. html draws a disc with a round hole.</p></div>
+<div class="cap" data-t="20" data-step="body gets smaller"><h3>3. body gets smaller</h3><p>body has the same gradient. Its margins shrink it to 260 × 80px, around the same center. Here, it still has the same font as html.</p></div>
+<div class="cap" data-t="30" data-step="em goes to 864px"><h3>4. em goes to 864px</h3><p><code>9in</code> is 864px. The ellipse of body gets extremely tall: the yellow center turns into a bar. <code>5em</code> also pushes the yellow out to both ends.</p></div>
+<div class="cap" data-t="42" data-step="A window opens"><h3>5. A window opens</h3><p><code>.1ch</code> follows the font too. The see-through part now goes up to 43.2px. It takes all the room of the pink of body, and the round hole of html appears.</p></div>
+<div class="cap" data-t="52" data-step="Who paints what"><h3>6. Who paints what</h3><p>html gives the disc and the hole. body gives the band and the bar. The bar hides the small yellow dot at the center of html (dashed).</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="128 characters · 100% match"><h3>7. Result: 128 characters</h3><p>One gradient, two font sizes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1028 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const html = fig.querySelector('[data-b=html]'), body = fig.querySelector('[data-b=body]');
+  const el = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const paths = $$('.scene [data-p]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const Y = '#f4da64', P = '#c06c88';
+  const Q14 = 14 * 96 / 101.6, Q37 = 37 * 96 / 101.6;
+  /* same stops as the official code, already pushed to the end of the one before */
+  const grad = (rx, ry, clear, r1, r2, r3, c1, pink, c2, out) => {
+    const a = Math.max(r1, clear), b = Math.max(a, r2), c = Math.max(b, r3);
+    return `radial-gradient(${rx}px ${ry}px at 50% 50%, ${c1} ${r1}px, #0000 0 ${a}px, ${pink} 0 ${b}px, ${c2} 0 ${c}px, ${out} 0)`;
+  };
+  const W = { e1: [1.6, 8], s1: [10.6, 20], s2: [13.2, 20], s3: [16, 20], b3: [25, 30], e4: [36, 42], w5: [46.4, 52], d6: [53, 60], o6: [53.8, 60], l6: [54.6, 60], r6: [54.6, 60], g6: [55.4, 60] };
+  const PW = { s1: W.s1, s2: W.s2, s3: W.s3, w: W.w5, g: W.g6, o: W.o6 };
+  return (t) => {
+    const off = pr(t, 60.4, 61.6), teach = fig.dataset.teach === '1' ? 1 - off : 0;
+    const k = pr(t, 22, 24.6), f = pr(t, 32, 35.6), g = pr(t, 43.6, 46.2);
+    const w = 400 - 140 * k, h = 300 - 220 * k, em = 16 * Math.pow(54, f), ch = 0.8 * Math.pow(54, g);
+    const p1 = pr(t, 9, 10.6), p2 = pr(t, 11.4, 13.2), p3 = pr(t, 14, 16);
+    html.style.width = '400px'; html.style.height = '300px';
+    html.style.background = grad(16, 16, 0, Q14 * p1, Q37 * p2, 80 * p3, mix(teach, '#b8f0d2', Y), P, mix(teach, '#45c486', Y), P);
+    body.style.width = w + 'px'; body.style.height = h + 'px';
+    body.style.transform = `translate(${70 * k}px,${110 * k}px)`;
+    const bp = mix(teach, '#843552', P);
+    body.style.background = grad(0.04 * w, em, ch, Q14, Q37, 5 * em, mix(teach, '#4f8dff', Y), bp, mix(teach, '#a99bff', Y), bp);
+    body.style.opacity = pr(t, 20.6, 21.6);
+    html.style.outlineColor = 'transparent';
+    body.style.outlineColor = `rgb(255 255 255 / ${(1 - off).toFixed(3)})`;
+    el.h.style.opacity = win(t, 0.8, 10);
+    el.b.style.opacity = win(t, 24.4, 42);
+    el.b.setAttribute('rx', 0.04 * w); el.b.setAttribute('ry', em);
+    el.c.style.opacity = win(t, 52.6, 60);
+    paths.forEach((p) => { p.style.opacity = win(t, ...PW[p.dataset.p]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? (fr ? '4\u00a0% × 400 = 16px · 1em = 16px' : '4% × 400 = 16px · 1em = 16px')
+      : t < 20 ? n('14q = 13.23px · 37q = 34.97px · 5em = 80px')
+      : t < 30 ? '400 − 2 × 70 = 260px · 300 − 2 × 110 = 80px'
+      : t < 42 ? '1em = 864px · 5em = 4' + (fr ? '\u00a0' : ',') + '320px'
+      : t < 52 ? n('.1ch: 0.8px → 43.2px').replace(':', fr ? '\u00a0:' : ':').replace(',1ch', '.1ch')
+      : t < 60 ? (fr ? 'html dessous, body dessus' : 'html below, body on top')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
