@@ -1,0 +1,109 @@
+<figure class="anim t0724" data-duration="68" data-scene="t0724" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#328fc1">
+<style>
+.t0724 .scene [data-b],.t0724 .scene [data-r]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0724 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1) / var(--t0724-z, 1))}
+.t0724 .t0724-lens{position:absolute;box-sizing:border-box;left:256px;top:14px;width:136px;height:272px;overflow:hidden;background:#328fc1;box-shadow:0 0 0 calc(2px * var(--k, 1)) #fff;opacity:0}
+.t0724 .t0724-in{--t0724-z:2.5;position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;transform:translate(68px,136px) scale(2.5) translate(-200px,-150px)}
+.t0724 .scene [data-r=c]{left:180px;top:103px;width:40px;height:40px;border-radius:50%;border:calc(.8px * var(--k, 1)) dashed #101528;opacity:0}
+.t0724 .scene [data-r=l]{left:180px;top:123px;width:20px;height:0;border-top:calc(.8px * var(--k, 1)) solid #101528;opacity:0}
+.t0724 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0724 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0724 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, un petit verre marron foncé, plus haut que large, au creux bleu à fond rond{% else %}On a blue background, a small dark brown glass, taller than wide, with a blue hollow that has a round bottom{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div class="t0724-lens"><div class="t0724-in"><div data-b="body"></div><div data-b="p"></div><div data-r="c"></div><div data-r="l"></div></div></div>
+<span class="zlab" data-l="z" style="--x:226px;--y:24px">{% if include.lang == "fr" %}× 2,5{% else %}× 2.5{% endif %}</span>
+<span class="zlab" data-l="h1" style="--x:260px;--y:292px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="p1" style="--x:200px;--y:44px">p</span>
+<span class="zlab" data-l="l2" style="--x:86px;--y:150px">5 + 170px</span>
+<span class="zlab" data-l="r2" style="--x:314px;--y:150px">170 + 5px</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:50px">5 + 93px</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:250px">93 + 5px</span>
+<span class="zlab" data-l="b3" style="--x:184px;--y:222px">50 × 104px</span>
+<span class="zlab" data-l="c3" style="--x:324px;--y:252px">{% if include.lang == "fr" %}8,5px{% else %}8.5px{% endif %}</span>
+<span class="zlab" data-l="p4" style="--x:324px;--y:76px">40 × 10px</span>
+<span class="zlab" data-l="p5" style="--x:324px;--y:82px">40 × 40px</span>
+<span class="zlab" data-l="r6" style="--x:299px;--y:68px">20px</span>
+<span class="zlab" data-l="e7" style="--x:234px;--y:82px">5px</span>
+<span class="zlab" data-l="t7" style="--x:324px;--y:46px">5px</span>
+<span class="zlab" data-l="b7" style="--x:324px;--y:200px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#a99bff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 4">&lt;p></span>&lt;style>*{<span data-on="1 7" data-tone="2">background:#328FC1</span>;<span data-on="4 5">padding:5</span>;<span data-on="3 6">border-radius:0 0 9q 9q</span>}<span data-on="2">&amp;>*{margin:93 170</span>;<span data-on="3">background:#3D2525</span>}<span data-on="5 6">p{zoom:4</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois boîtes bleues"><h3>1. Trois boîtes bleues</h3><p><code>*</code> donne le même fond bleu, le même padding et les mêmes coins à html, body et p. p est vide&nbsp;: son padding seul lui donne 10px de haut.</p></div>
+<div class="cap" data-t="9" data-step="body se resserre"><h3>2. body se resserre</h3><p><code>&amp;>*</code> vise body, l'enfant de html. Ses marges s'ajoutent aux 5px de padding de html. Il reste une boîte de 50 × 104px au centre.</p></div>
+<div class="cap" data-t="18" data-step="body devient marron"><h3>3. body devient marron</h3><p>Un second fond remplace le bleu, pour body seulement. Ses deux coins du bas ont un rayon de 9q, soit 8,5px. À droite, la loupe montre la forme en plus grand.</p></div>
+<div class="cap" data-t="27" data-step="p est une bande"><h3>4. p est une bande</h3><p>Le padding de body laisse 40px de large à p, avec 5px de marron au-dessus et de chaque côté. Sans zoom, p ne fait que 10px de haut.</p></div>
+<div class="cap" data-t="35" data-step="Un padding quatre fois plus grand"><h3>5. Un padding quatre fois plus grand</h3><p><code>zoom:4</code> fait passer le padding de p de 5 à 20px. p fait maintenant 40px de haut. Sa largeur ne change pas&nbsp;: elle vient de body.</p></div>
+<div class="cap" data-t="44" data-step="Des coins trop grands"><h3>6. Des coins trop grands</h3><p>Le zoom multiplie aussi le rayon&nbsp;: 34px par coin. Deux coins de 34px ne tiennent pas dans 40px. Le navigateur les réduit à 20px, et le bas de p devient un demi-disque.</p></div>
+<div class="cap" data-t="54" data-step="Ce que p cache"><h3>7. Ce que p cache</h3><p>p a la couleur du canevas. Il cache le haut de body, sauf un bord marron de 5px en haut et sur les côtés.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="110 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 110 caractères</h3><p>body fait le verre, et p, agrandi par le zoom, fait le creux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three blue boxes"><h3>1. Three blue boxes</h3><p><code>*</code> gives the same blue background, the same padding and the same corners to html, body and p. p is empty: its padding alone makes it 10px high.</p></div>
+<div class="cap" data-t="9" data-step="body shrinks"><h3>2. body shrinks</h3><p><code>&amp;>*</code> matches body, the child of html. Its margins add up with the 5px of padding of html. A box of 50 × 104px is left in the center.</p></div>
+<div class="cap" data-t="18" data-step="body turns brown"><h3>3. body turns brown</h3><p>A second background replaces the blue, for body only. Its two bottom corners have a radius of 9q, or 8.5px. On the right, the magnifier shows the shape bigger.</p></div>
+<div class="cap" data-t="27" data-step="p is a strip"><h3>4. p is a strip</h3><p>The padding of body leaves a width of 40px for p, with 5px of brown above it and on each side. Without the zoom, p is only 10px high.</p></div>
+<div class="cap" data-t="35" data-step="A padding four times bigger"><h3>5. A padding four times bigger</h3><p><code>zoom:4</code> takes the padding of p from 5 to 20px. p is now 40px high. Its width does not change: it comes from body.</p></div>
+<div class="cap" data-t="44" data-step="Corners that are too big"><h3>6. Corners that are too big</h3><p>The zoom multiplies the radius too: 34px per corner. Two corners of 34px do not fit in 40px. The browser shrinks them to 20px, and the bottom of p becomes a half disc.</p></div>
+<div class="cap" data-t="54" data-step="What p hides"><h3>7. What p hides</h3><p>p has the color of the canvas. It hides the top of body, except a brown edge of 5px at the top and on the sides.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="110 characters · 100% match"><h3>8. Result: 110 characters</h3><p>body makes the glass, and p, enlarged by the zoom, makes the hollow.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0724 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), lens = fig.querySelector('.t0724-lens');
+  const [html] = $$('.scene [data-b=html]'), bodies = $$('.scene [data-b=body]'), ps = $$('.scene [data-b=p]');
+  const rad = $$('.scene [data-r]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#328fc1', INK = '#3d2525', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff';
+  const R = 9 * 96 / 101.6; /* 9q in px */
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const lerp = (a, b, k) => a.map((v, j) => v + (b[j] - v) * k);
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  put(html, [0, 0, 400, 300]);
+  const W = { z: [20, 62], h1: [1, 9], b1: [2.6, 9], p1: [4.2, 9], l2: [12.6, 18], r2: [12.6, 18], t2: [13.2, 18], d2: [13.2, 18], b3: [21, 27], c3: [21.8, 27], p4: [28.4, 35], p5: [39, 44], r6: [48.6, 54], e7: [56, 62], t7: [56, 62], b7: [56, 62] };
+  return (t) => {
+    const k = pr(t, 9.8, 12.2), brown = pr(t, 18.6, 20), pad = pr(t, 36, 38.6), rz = pr(t, 45, 48);
+    const line = 1 - pr(t, 62.2, 63.4), teach = fig.dataset.teach === '1' ? line : 0;
+    const see = win(t, 54.8, 62), white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const b = lerp([13, 13, 387, 287], [175, 98, 225, 202], k);
+    const p = lerp([18, 18, 382, 28], [180, 103, 220, 113], k); p[3] += 30 * pad;
+    html.style.background = teach ? mix(teach * 0.3 * (1 - k), GREEN, BG) : BG;
+    html.style.outlineColor = mix(teach, GREEN, 'transparent');
+    html.style.borderRadius = '0';
+    bodies.forEach((e) => { put(e, b); e.style.borderRadius = `0 0 ${R}px ${R}px`; e.style.outlineColor = white;
+      e.style.background = mix(teach * 0.45, RED, mix(brown, INK, BG)); e.style.opacity = pr(t, 1.8, 2.6); });
+    ps.forEach((e) => { put(e, p); const r = R * (1 + 3 * rz); e.style.borderRadius = `0 0 ${r}px ${r}px`; e.style.outlineColor = white;
+      e.style.background = `color-mix(in srgb, ${mix(teach * 0.75, LILAC, BG)} ${(100 - 50 * see).toFixed(1)}%, transparent)`; e.style.opacity = pr(t, 3.4, 4.2); });
+    lens.style.opacity = win(t, 19.6, 62.6);
+    rad.forEach((e) => { e.style.opacity = win(t, 48, 54); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? 'p' + c + '5 + 5 = 10px'
+      : t < 18 ? '400 − 2 × 175 = 50px · 300 − 2 × 98 = 104px'
+      : t < 27 ? (fr ? '9q = 8,5px' : '9q = 8.5px')
+      : t < 35 ? '50 − 2 × 5 = 40px'
+      : t < 44 ? '4 × 5 = 20px · 20 + 20 = 40px'
+      : t < 54 ? '34 + 34 = 68px > 40px → 20 + 20px'
+      : t < 62 ? (fr ? 'cachés' : 'hidden') + c + (fr ? '1\u00a0458 pixels' : '1,458 pixels')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
