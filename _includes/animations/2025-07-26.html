@@ -1,0 +1,101 @@
+<figure class="anim t0726" data-duration="68" data-scene="t0726" data-wide="-60 -40 520 410" data-off-label="-56 -36" style="--bg:#ffffff">
+<style>
+.t0726 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:55px solid;opacity:0}
+.t0726 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0726 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0726 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0726 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond blanc, trois barres violettes aux coins arrondis, empilées : la plus foncée et la plus étroite en haut, la plus claire et la plus large en bas{% else %}On a white background, three stacked purple bars with round corners: the darkest and narrowest at the top, the lightest and widest at the bottom{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d="hole" style="left:155px;top:125px;width:90px;height:70px"></div><div data-d="hole" style="left:135px;top:165px;width:130px;height:35px"></div>
+<div data-d="mid" style="left:60px;top:205px;width:280px;height:0;border-width:calc(2px * var(--k, 1)) 0 0"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:205px">html<br>200 × 270px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:205px">body<br>240 × 190px</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:205px">p<br>280 × 110px</span>
+<span class="zlab" data-l="m4" style="--x:200px;--y:45px">{% if include.lang == "fr" %}html : -90px · body : -45px{% else %}html: -90px · body: -45px{% endif %}</span>
+<span class="zlab" data-l="r5" style="--x:33px;--y:140px">{% if include.lang == "fr" %}8,5px{% else %}8.5px{% endif %}</span>
+<span class="zlab" data-l="u5" style="--x:200px;--y:178px">55px</span>
+<span class="zlab" data-l="v5" style="--x:200px;--y:232px">55px</span>
+<span class="zlab" data-l="h6" style="--x:200px;--y:145px">html</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:182px">body</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:90px">5528A5</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:130px">6855BF</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:205px">9D8DEC</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2fae74"></i>html</span><span><i style="--c:#f0803c"></i>body</span><span><i style="--c:#4b8df0"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span>&lt;style>*{<span data-on="1">margin:70 100</span>;<span data-on="5">border-radius:9q</span>;<span data-on="1 5 6">border:solid 59q</span>;<span data-on="7" data-tone="2">color:5528A5</span>;*{margin:<span data-on="2 3">-15-75</span><span data-on="4">-60</span>;<span data-on="7" data-tone="2">color:6855BF</span>;*{<span data-on="7" data-tone="2">color:9D8DEC</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, un cadre"><h3>1. html, un cadre</h3><p>100px de marge de chaque côté laissent 200px de large. La bordure fait 55px, et l'intérieur est vide. Sans le <code>-60</code>, qui viendra plus tard, html dépasse en bas du canevas.</p></div>
+<div class="cap" data-t="9" data-step="body, plus large"><h3>2. body, plus large</h3><p>Il reste 90px entre les bordures de html. Les -75px élargissent body des deux côtés. En haut, -15px le font monter sur la bordure de html, dont 40px restent visibles.</p></div>
+<div class="cap" data-t="18" data-step="p, sans intérieur"><h3>3. p, sans intérieur</h3><p>Les mêmes marges élargissent p de la même façon. p est vide, sa hauteur est donc de 0. Ses bordures du haut et du bas se touchent et font une barre pleine de 110px.</p></div>
+<div class="cap" data-t="27" data-step="Le bas remonte"><h3>4. Le bas remonte</h3><p>Avec <code>-60</code> à la place de -15 en bas, body perd 45px. html les perd aussi, plus 45px par la marge de body. Les deux finissent derrière p.</p></div>
+<div class="cap" data-t="37" data-step="L'épaisseur et les coins"><h3>5. L'épaisseur et les coins</h3><p><code>59q</code> font 55,75px, et mon Chrome arrondit la bordure à 55px. <code>9q</code> font environ 8,5px : c'est le rayon des coins des trois boîtes.</p></div>
+<div class="cap" data-t="46" data-step="Deux trous cachés"><h3>6. Deux trous cachés</h3><p>Rien n'a de fond. html a un trou de 90 × 70px, body un trou de 130 × 35px (en pointillés). body et p sont peints par-dessus et les cachent.</p></div>
+<div class="cap" data-t="55" data-step="La couleur du texte"><h3>7. La couleur du texte</h3><p>La bordure n'a pas de couleur à elle, elle prend donc celle du texte. Chaque niveau change <code>color</code>, et la bordure suit.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="119 caractères · 100 % identique"><h3>8. Résultat : 119 caractères</h3><p>Trois boîtes, trois bordures, et aucun fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a frame"><h3>1. html, a frame</h3><p>A 100px margin on each side leaves a width of 200px. The border is 55px thick, and the inside is empty. Without the <code>-60</code>, which comes later, html goes past the bottom of the canvas.</p></div>
+<div class="cap" data-t="9" data-step="body, wider"><h3>2. body, wider</h3><p>90px are left between the borders of html. The -75px widen body on both sides. At the top, -15px move it up over the border of html, and 40px of that border stay visible.</p></div>
+<div class="cap" data-t="18" data-step="p, with no inside"><h3>3. p, with no inside</h3><p>The same margins widen p in the same way. p is empty, so its height is 0. Its top and bottom borders touch, and make a solid bar of 110px.</p></div>
+<div class="cap" data-t="27" data-step="The bottom moves up"><h3>4. The bottom moves up</h3><p>With <code>-60</code> in place of -15 at the bottom, body loses 45px. html loses them too, plus 45px from the margin of body. Both now end behind p.</p></div>
+<div class="cap" data-t="37" data-step="Thickness and corners"><h3>5. Thickness and corners</h3><p><code>59q</code> is 55.75px, and my Chrome rounds the border down to 55px. <code>9q</code> is about 8.5px: the radius of the corners of the three boxes.</p></div>
+<div class="cap" data-t="46" data-step="Two hidden holes"><h3>6. Two hidden holes</h3><p>Nothing has a background. html has a hole of 90 × 70px, body a hole of 130 × 35px (dashed). body and p are painted over them and hide them.</p></div>
+<div class="cap" data-t="55" data-step="The text color"><h3>7. The text color</h3><p>The border has no color of its own, so it takes the color of the text. Each level changes <code>color</code>, and the border follows.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="119 characters · 100% match"><h3>8. Result: 119 characters</h3><p>Three boxes, three borders, and no background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0726 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const holes = $$('.scene [data-d=hole]'), mid = fig.querySelector('.scene [data-d=mid]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const TEACH = { html: '#2fae74', body: '#f0803c', p: '#4b8df0' }, REAL = { html: '#5528a5', body: '#6855bf', p: '#9d8dec' };
+  /* boxes [left, top, right, bottom], measured in Chrome: with margin:-15-75, then with margin:-15-75-60 */
+  const S = { html: [[100, 70, 300, 340], [100, 70, 300, 250]], body: [[80, 110, 320, 300], [80, 110, 320, 255]], p: [[60, 150, 340, 260], [60, 150, 340, 260]] };
+  const IN = { html: 0.4, body: 9.6, p: 18.6 };
+  const W = { h1: [2, 9], b2: [12, 18], p3: [21, 27], m4: [32.4, 37], r5: [40, 46], u5: [38, 46], v5: [38.4, 46], h6: [48.6, 55], b6: [48.6, 55], h7: [56, 63], b7: [57, 63], p7: [58, 63] };
+  return (t) => {
+    const up = pr(t, 29, 32);
+    const teach = fig.dataset.teach === '1' ? 1 : 0;
+    const to = { html: pr(t, 55.8, 56.6), body: pr(t, 56.8, 57.6), p: pr(t, 57.8, 58.6) };
+    const see = { html: 0, body: win(t, 46.8, 55), p: Math.max(win(t, 27.4, 37), win(t, 46.8, 55)) };
+    for (const n in S) {
+      const e = E[n], [a, b] = S[n], [x, y, x2, y2] = a.map((v, i) => v + (b[i] - v) * up);
+      e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px';
+      e.style.borderColor = mix(teach * (1 - to[n]), TEACH[n], REAL[n]);
+      e.style.borderRadius = 8.504 * pr(t, 39, 40.4) + 'px';
+      e.style.opacity = pr(t, IN[n], IN[n] + 1) * (1 - 0.55 * see[n]);
+    }
+    /* p has no inside: the same color under its two borders avoids a seam where they touch */
+    E.p.style.backgroundColor = E.p.style.borderColor;
+    holes.forEach((d) => { d.style.opacity = win(t, 47.6, 55); });
+    mid.style.opacity = Math.max(win(t, 20.4, 27), win(t, 37.4, 46));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 100 = 200px'
+      : t < 18 ? '90 + 2 × 75 = 240px · 70 + 55 − 15 = 110'
+      : t < 27 ? '130 + 2 × 75 = 280px · 110 + 55 − 15 = 150'
+      : t < 37 ? 'html' + c + '340 → 250 · body' + c + '300 → 255'
+      : t < 46 ? (fr ? '59q = 55,75px → 55px · 9q ≈ 8,5px' : '59q = 55.75px → 55px · 9q ≈ 8.5px')
+      : t < 55 ? '200 − 2 × 55 = 90px · 240 − 2 × 55 = 130px'
+      : t < 63 ? (fr ? 'bordure = couleur du texte' : 'border = text color')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
