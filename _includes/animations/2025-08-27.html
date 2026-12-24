@@ -1,0 +1,98 @@
+<figure class="anim t0827" data-duration="59" data-scene="t0827" data-wide="-40 -30 480 360" data-off-label="-36 -26" style="--bg:#3f4869">
+<style>
+.t0827 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0827 .scene [data-b="g"]{left:0;top:0;width:400px;height:300px}
+.t0827 .scene [data-b="hb"]{left:95px;top:30px;width:250px;height:210px;border:10px solid;opacity:0}
+.t0827 .scene [data-b="b"]{left:200px;top:70px;width:80px;height:100px;border:0 solid;opacity:0;background-origin:border-box;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0827 .scene [data-b="c"]{border:calc(2px * var(--k, 1)) dashed #fff;border-radius:50%;opacity:0}
+.t0827 .scene [data-p]{position:absolute;width:calc(9px * var(--k, 1));height:calc(9px * var(--k, 1));border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 calc(1.5px * var(--k, 1)) #101528;opacity:0}
+.t0827 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0827 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0827 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, un anneau rouge dont le quart en haut à droite est remplacé par un bloc à angle droit, séparé du reste par deux fentes{% else %}On a slate blue background, a red ring whose top right quarter is replaced by a block with a square corner, set apart by two slits{% endif %}"><div class="scene">
+<div data-b="g"></div><div data-b="hb"></div><div data-b="b"></div><div data-b="c"></div>
+<i data-p="h" style="left:220px;top:135px;background:#ffd35c"></i><i data-p="c" style="left:200px;top:150px;background:#fff"></i>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">40px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:64px">{% if include.lang == "fr" %}69,84px{% else %}69.84px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:64px">{% if include.lang == "fr" %}rouge dès 40px{% else %}red from 40px{% endif %}</span>
+<span class="zlab" data-l="h3" style="--x:220px;--y:15px">html{% if include.lang == "fr" %} {% else %}{% endif %}: 250 × 210px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:171px">{% if include.lang == "fr" %}200 ; 150{% else %}200, 150{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:240px;--y:54px">body{% if include.lang == "fr" %} {% else %}{% endif %}: 80 × 100px</span>
+<span class="zlab" data-l="s5" style="--x:110px;--y:255px">html{% if include.lang == "fr" %} {% else %}{% endif %}: 144px</span>
+<span class="zlab" data-l="b5" style="--x:300px;--y:255px">body{% if include.lang == "fr" %} {% else %}{% endif %}: 1296px</span>
+<span class="zlab" data-l="l6" style="--x:142px;--y:54px">{% if include.lang == "fr" %}bord gauche{% else %}left border{% endif %}</span>
+<span class="zlab" data-l="m6" style="--x:292px;--y:206px">{% if include.lang == "fr" %}bord bas{% else %}bottom border{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}fond de html{% else %}html background{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}fond de body{% else %}body background{% endif %}</span><span><i style="--c:#ffd35c"></i>{% if include.lang == "fr" %}bordures{% else %}borders{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="3 4">margin:30 55 60 95</span>;background:radial-gradient(<span data-on="1">1q</span>,<span data-on="1">#3F4869 40px</span>,<span data-on="2">0</span>,<span data-on="1">#E25C57</span><span data-on="1 5">.97ch</span>,<span data-on="1">#3F4869</span>)<span data-on="3">fixed</span>;<span data-on="6" data-tone="2">border:solid 11q#3F4869</span>;<span data-on="5">font:9em'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un dégradé en longueurs fixes"><h3>1. Un dégradé en longueurs fixes</h3><p>Bleu jusqu'à 40px du centre, rouge à <code>.97ch</code>, puis bleu d'un coup. Ici, le <code>0</code> n'est pas encore là : le bleu passe au rouge peu à peu.</p></div>
+<div class="cap" data-t="9" data-step="Un 0 tout seul"><h3>2. Un 0 tout seul</h3><p>Sans couleur, ce <code>0</code> dit où se trouve le milieu du passage du bleu au rouge. Il ne peut pas être avant 40px, il se cale donc à 40px. Le passage devient un bord net.</p></div>
+<div class="cap" data-t="18" data-step="Centré sur la fenêtre"><h3>3. Centré sur la fenêtre</h3><p>Le milieu de html (point jaune) n'est pas celui du canevas. Avec <code>fixed</code>, le dégradé se centre sur la fenêtre (point blanc), pas sur la boîte.</p></div>
+<div class="cap" data-t="27" data-step="body montre le même anneau"><h3>4. body montre le même anneau</h3><p>body a la même règle, donc le même centre. Si sa police était celle de html, il montrerait le même quart d'anneau. Je le dessine d'abord sans bordure.</p></div>
+<div class="cap" data-t="35" data-step="Une police neuf fois plus grande"><h3>5. Une police neuf fois plus grande</h3><p><code>9em</code> compte deux fois : 144px sur html, 1296px sur body. L'anneau de body s'élargit d'autant. Son trou reste à 40px, et le rouge remplit le reste de la boîte.</p></div>
+<div class="cap" data-t="45" data-step="Les bordures coupent"><h3>6. Les bordures coupent</h3><p>Les bordures ont la couleur du canevas. Celles de body à gauche et en bas ouvrent deux fentes de 10px. Les autres tombent sur du bleu.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="133 caractères · 100 % identique"><h3>7. Résultat : 133 caractères</h3><p>html fait l'anneau, body fait le bloc et les deux fentes, avec une seule règle.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A gradient in fixed lengths"><h3>1. A gradient in fixed lengths</h3><p>Blue up to 40px from the center, red at <code>.97ch</code>, then blue at once. Here the <code>0</code> is not there yet: the blue fades into the red.</p></div>
+<div class="cap" data-t="9" data-step="A lone 0"><h3>2. A lone 0</h3><p>With no color, this <code>0</code> says where the middle of the change from blue to red is. It cannot come before 40px, so it moves to 40px. The fade becomes a sharp edge.</p></div>
+<div class="cap" data-t="18" data-step="Centered on the window"><h3>3. Centered on the window</h3><p>The middle of html (yellow dot) is not the middle of the canvas. With <code>fixed</code>, the gradient is centered on the window (white dot), not on the box.</p></div>
+<div class="cap" data-t="27" data-step="body shows the same ring"><h3>4. body shows the same ring</h3><p>body has the same rule, so the same center. If its font were the one of html, it would show the same quarter of the ring. I draw it without its border first.</p></div>
+<div class="cap" data-t="35" data-step="A font nine times larger"><h3>5. A font nine times larger</h3><p><code>9em</code> counts twice: 144px on html, 1296px on body. The ring of body gets wider by as much. Its hole stays at 40px, and red fills the rest of the box.</p></div>
+<div class="cap" data-t="45" data-step="The borders cut"><h3>6. The borders cut</h3><p>The borders have the color of the canvas. The left and bottom ones of body open two 10px slits. The others fall on blue.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="133 characters · 100% match"><h3>7. Result: 133 characters</h3><p>html makes the ring, body makes the block and the two slits, with a single rule.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0827 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { g, hb, b, c } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dots = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e])), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', col = fr ? '\u00a0: ' : ': ';
+  const n = (x, d) => { const s = x.toFixed(d); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, z) => ease(Math.min(1, Math.max(0, (t - a) / (z - a))));
+  const win = (t, a, z) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, z - 0.3, z));
+  const mix = (k, a, z) => (k <= 0 ? z : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${z})`);
+  const BG = '#3f4869', INK = '#e25c57', GREEN = '#45c486', LILAC = '#a99bff', YELLOW = '#ffd35c';
+  const R = 69.84; /* .97ch on html, measured; body: 628.56 */
+  const W = { a1: [1.6, 9], a2: [2.6, 9], a3: [14, 18], h3: [19, 27], c3: [21, 27], b4: [28.4, 35], s5: [36, 45], b5: [36.6, 45], l6: [47.4, 53], m6: [48, 53] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 53.4, 54.6) : 0;
+    const line = 1 - pr(t, 53.4, 54.6), done = t >= 54.6;
+    const hint = 54.92 - 14.92 * pr(t, 10.6, 13.6); /* no hint = a hint halfway */
+    const r = R * Math.pow(9, pr(t, 38, 43)), bw = 10 * pr(t, 45.8, 47.2);
+    g.style.background = `radial-gradient(circle at 200px 150px,${BG} 40px,${hint}px,${mix(teach, GREEN, INK)} ${R}px,${BG} ${R}px)`;
+    const tint = mix(teach * 0.3, LILAC, BG);
+    b.style.backgroundImage = `radial-gradient(circle at 0px 80px,${tint} 40px,40px,${mix(teach, LILAC, INK)} ${r}px,${tint} ${r}px)`;
+    b.style.backgroundClip = done ? 'padding-box' : 'border-box';
+    b.style.opacity = pr(t, 27.4, 28.4);
+    b.style.borderWidth = bw + 'px'; b.style.borderColor = mix(teach, YELLOW, BG);
+    b.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    hb.style.opacity = done ? 0 : pr(t, 18.4, 19.4); hb.style.borderColor = mix(teach, YELLOW, BG);
+    c.style.cssText += `;left:${200 - r}px;top:${150 - r}px;width:${2 * r}px;height:${2 * r}px`;
+    c.style.opacity = win(t, 36.6, 43.4);
+    dots.h.style.opacity = win(t, 19.6, 27); dots.c.style.opacity = win(t, 20.6, 27);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? `.97ch = ${n(0.97, 2)} × 72px = ${n(R, 2)}px`
+      : t < 18 ? (fr ? 'milieu du passage' : 'middle of the fade') + col + n(hint, 1) + 'px'
+      : t < 27 ? '400 − 55 − 95 = 250px · 300 − 30 − 60 = 210px'
+      : t < 35 ? '230 − 55 − 95 = 80px · 190 − 30 − 60 = 100px'
+      : t < 45 ? (fr ? 'rayon du rouge sur body' : 'radius of the red on body') + col + n(r, 2) + 'px'
+      : t < 53 ? (fr ? 'bloc visible' : 'visible block') + col + '80 − 20 = 60px · 100 − 20 = 80px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
