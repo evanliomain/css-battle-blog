@@ -1,0 +1,118 @@
+<figure class="anim t1105" data-duration="68" data-scene="t1105" data-wide="-350 -60 1100 520" data-off-label="-344 -54" style="--bg:#a7c2f8">
+<style>
+.t1105 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1105 .scene svg.t1105-top{z-index:52}
+.t1105 .scene svg .t1105-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t1105 .scene svg .t1105-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1105 .scene .off-lab.in-canvas{top:326px!important}
+.t1105 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1105 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1105 .scene .zlab{font-size:8.5px;padding:0 3px}.t1105 .scene .off-lab.in-canvas{top:363px!important}}
+@media (min-width:701px){.t1105{container-type:inline-size}.t1105 .anim-col{grid-template-columns:minmax(0,1fr)}.t1105[data-view="wide"] .stage{width:100cqw}.t1105[data-view="wide"] .anim-side{margin-top:calc(100cqw * 520 / 1100 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert très sombre, un portique bleu clair : une barre en haut, deux montants, et deux pieds courts qui dépassent des montants{% else %}On a very dark green background, a light blue portico: a bar at the top, two legs, and two short feet that stick out of the legs{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect data-f="w" x="-360" y="-70" width="1120" height="540" fill="#fff"/><path data-f="h" fill-rule="evenodd"/><path data-f="b"/><path data-f="p"/></svg>
+<svg class="t1105-top" viewBox="0 0 400 300" aria-hidden="true"><g data-g="hi"><path class="t1105-u"/><path class="t1105-o"/></g><g data-g="bo"><path class="t1105-u"/><path class="t1105-o"/></g><g data-g="left"><path class="t1105-u"/><path class="t1105-o"/></g></svg>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f8a5b"></i>html</span><span><i style="--c:#c4500f"></i>body</span><span><i style="--c:#7a3fd0"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p></span>&lt;style>*{<span data-on="2 5">border:solid 5vw</span>;<span data-on="2" data-tone="2">color:0B2429</span>;+*{<span data-on="1">background:#26E6</span>;<span data-on="4">border:dashed 40vw</span>;<span data-on="3">margin:40-350-140</span>;<span data-on="6">scale:81%1</span>;<span data-on="5" data-tone="2">padding:0 271</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une feuille bleu clair"><h3>1. Une feuille bleu clair</h3><p>Seul body a un fond, donc ce fond va à tout le canevas. C'est un bleu translucide, posé sur du blanc. Tout le reste sera peint en sombre par-dessus.</p></div>
+<div class="cap" data-t="9" data-step="Un cadre : html"><h3>2. Un cadre&nbsp;: html</h3><p>html remplit le canevas. Sa bordure de 20px fait un cadre sombre. Il reste 360&nbsp;×&nbsp;260px à l'intérieur (en pointillés).</p></div>
+<div class="cap" data-t="17" data-step="La grande boîte de body"><h3>3. La grande boîte de body</h3><p>body part de l'intérieur de html. Sa marge du haut le fait descendre de 40px. Les marges négatives l'agrandissent de 350px de chaque côté et de 140px en bas.</p></div>
+<div class="cap" data-t="28" data-step="Une bordure à trous"><h3>4. Une bordure à trous</h3><p>La bordure de body fait 160px d'épaisseur. Avec dashed, ses tirets font 320px de long, et il reste des trous de 50px. Entre le haut et le bas, 40px restent libres.</p></div>
+<div class="cap" data-t="38" data-step="p, entre les pieds"><h3>5. p, entre les pieds</h3><p>p est vide&nbsp;: ses deux bordures de 20px font un bloc de 40px de haut. Le padding de body le réduit de 740 à 198px de large.</p></div>
+<div class="cap" data-t="48" data-step="Rétrécir en largeur"><h3>6. Rétrécir en largeur</h3><p><code>scale:81%1</code> réduit les largeurs de body et de p, pas les hauteurs. Les trous passent de 50 à 40,5px, et p de 198 à 160,38px.</p></div>
+<div class="cap" data-t="56" data-step="Ce qui reste clair"><h3>7. Ce qui reste clair</h3><p>La barre est l'espace entre html et body. Les montants sont les trous des tirets. Les pieds sont l'intérieur de body, de chaque côté de p.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="123 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 123 caractères</h3><p>Trois bordures sombres, et le portique est ce qu'elles ne couvrent pas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A light blue sheet"><h3>1. A light blue sheet</h3><p>Only body has a background, so it goes to the whole canvas. It is a translucent blue, over white. All the rest will be painted on top, in the dark color.</p></div>
+<div class="cap" data-t="9" data-step="A frame: html"><h3>2. A frame: html</h3><p>html fills the canvas. Its 20px border makes a dark frame. 360&nbsp;×&nbsp;260px are left inside (dashed outline).</p></div>
+<div class="cap" data-t="17" data-step="The big box of body"><h3>3. The big box of body</h3><p>body starts from the inside of html. Its top margin moves its top edge down by 40px. The negative margins make it grow by 350px on each side and by 140px at the bottom.</p></div>
+<div class="cap" data-t="28" data-step="A border with gaps"><h3>4. A border with gaps</h3><p>The border of body is 160px thick. With dashed, its dashes are 320px long, and gaps of 50px are left. Between the top and the bottom, 40px stay free.</p></div>
+<div class="cap" data-t="38" data-step="p, between the feet"><h3>5. p, between the feet</h3><p>p is empty: its two 20px borders make a block, 40px high. The padding of body narrows it from 740 to 198px.</p></div>
+<div class="cap" data-t="48" data-step="Narrower"><h3>6. Narrower</h3><p><code>scale:81%1</code> reduces the widths of body and p, not the heights. The gaps go from 50 to 40.5px, and p from 198 to 160.38px.</p></div>
+<div class="cap" data-t="56" data-step="What stays light"><h3>7. What stays light</h3><p>The bar is the space between html and body. The legs are the gaps between the dashes. The feet are the inside of body, on each side of p.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="123 characters · 100% match"><h3>8. Result: 123 characters</h3><p>Three dark borders, and the portico is what they do not cover.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1105 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const F = Object.fromEntries($$('.scene [data-f]').map((e) => [e.dataset.f, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const rect = (l, t, r, b) => `M${l} ${t}H${r}V${b}H${l}Z`;
+  const INK = '#0b2429';
+  /* text, x, y, shown from, to */
+  const L = [
+    ['html', 200, 10, 10.6, 17], ['360 × 260', 200, 150, 12, 17],
+    ['40', 200, 40, 19.6, 28], ['−350', -155, 150, 21.4, 28], ['−350', 555, 150, 21.4, 28], ['−140', 200, 395, 23.4, 28], ['body', 200, 200, 24.4, 28],
+    ['320', -170, 140, 33, 38], ['50', 15, 140, 33.4, 38], ['320', 200, 140, 33, 38], ['50', 385, 140, 33.4, 38], ['320', 570, 140, 33, 38],
+    ['740', 200, 240, 39.6, 41.6], ['198', 200, 240, 43.8, 48],
+    [num('× 0.81'), 200, 140, 48.6, 56], [num('40.5'), 50.15, 140, 51.4, 56], [num('40.5'), 349.85, 140, 51.4, 56], [num('160.38'), 200, 240, 51.4, 56],
+    [fr ? 'barre' : 'bar', 200, 40, 57, 63], [fr ? 'montant' : 'leg', 50, 140, 57.6, 63], [fr ? 'montant' : 'leg', 350, 140, 57.6, 63], [fr ? 'pied' : 'foot', 70, 240, 58.2, 63], [fr ? 'pied' : 'foot', 330, 240, 58.2, 63]
+  ].map(([text, x, y, a, b]) => {
+    const s = document.createElement('span');
+    s.className = 'zlab'; s.textContent = text;
+    s.style.setProperty('--x', x + 'px'); s.style.setProperty('--y', y + 'px');
+    scene.append(s);
+    return { s, a, b };
+  });
+  const outline = (g, d) => [...g.children].forEach((p) => p.setAttribute('d', d));
+  F.h.setAttribute('d', rect(0, 0, 400, 300) + rect(20, 20, 380, 280));
+  outline(G.hi, rect(20, 20, 380, 280));
+  /* the light shape, with the edges of the target */
+  outline(G.left, 'M20 20H380V60H370V220H380V260H370V280H330V260H280V220H330V60H70V220H120V260H70V280H30V260H20V220H30V60H20Z');
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 63.4, 65) : 0;
+    F.w.style.opacity = 1 - pr(t, 2, 5);
+    F.h.style.fill = mix(teach, '#1f8a5b', INK);
+    F.b.style.fill = mix(teach, '#c4500f', INK);
+    F.p.style.fill = mix(teach, '#7a3fd0', INK);
+    F.h.style.opacity = pr(t, 9.6, 10.8);
+    G.hi.style.opacity = win(t, 11.6, 18.4);
+    /* body, before the scale: x from -330 to 730, y from 60 to 420 */
+    const sx = lerp(1, 0.81, pr(t, 49, 51.4)), X = (v) => 200 + (v - 200) * sx;
+    const top = 20 + 40 * pr(t, 18.2, 19.6), side = 350 * pr(t, 19.8, 21.4), bottom = 280 + 140 * pr(t, 21.8, 23.4);
+    outline(G.bo, rect(X(20 - side), top, X(380 + side), bottom));
+    G.bo.style.opacity = win(t, 17.6, 56);
+    /* dashes: the gaps of 50px open around x = 15 and x = 385 */
+    const g = 25 * pr(t, 30.6, 32.6);
+    const half = (y1, y2) => (g > 0 ? rect(X(-330), y1, X(15 - g), y2) + rect(X(15 + g), y1, X(385 - g), y2) + rect(X(385 + g), y1, X(730), y2) : rect(X(-330), y1, X(730), y2));
+    F.b.setAttribute('d', half(60, 220) + half(260, 420) + rect(X(-330), 60, X(-170), 420) + rect(X(570), 60, X(730), 420));
+    F.b.style.opacity = pr(t, 28.6, 30);
+    const p = 271 * pr(t, 41.6, 43.6);
+    /* in the real colors, p also goes 1px under the middle dashes: no seam along its edges */
+    F.p.setAttribute('d', rect(X(-170 + p), 220, X(570 - p), 260) + (teach === 0 ? rect(X(101), 219, X(299), 261) : ''));
+    F.p.style.opacity = pr(t, 38.6, 39.6);
+    G.left.style.opacity = win(t, 56.6, 63.2);
+    L.forEach((o) => { o.s.style.opacity = win(t, o.a, o.b); });
+    live.textContent = t < 9 ? (fr ? '#26E6 sur du blanc = #a7c2f8' : '#26E6 over white = #a7c2f8')
+      : t < 17 ? '5vw = ' + (fr ? '5\u00a0%' : '5%') + ' × 400 = 20px'
+      : t < 28 ? '360 + 2 × 350 = 1060px · 260 − 40 + 140 = 360px'
+      : t < 38 ? '3 × 320 + 2 × 50 = 1060px'
+      : t < 48 ? '1060 − 2 × 160 − 2 × 271 = 198px'
+      : t < 56 ? num('50 × 0.81 = 40.5px · 198 × 0.81 = 160.38px')
+      : t < 63 ? (fr ? 'barre' : 'bar') + c + '20 + 40 = 60 · ' + (fr ? 'pieds' : 'feet') + c + '60 + 160 = 220'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
