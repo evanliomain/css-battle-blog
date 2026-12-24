@@ -1,0 +1,116 @@
+<figure class="anim t0222" data-duration="52" data-scene="t0222" data-wide="-40 -30 500 380" data-off-label="-32 -24" style="--bg:#b5bd49">
+<style>
+.t0222 .scene .t0222-w{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t0222 .scene .t0222-b{position:absolute;left:100px;top:50.1px;width:200px;height:199.8px;overflow:hidden;border-radius:198px 0 0 0/197.8px 0 0 0;opacity:0}
+.t0222 .scene .t0222-b i{position:absolute;box-shadow:0 0 0 400px var(--t0222-c)}
+.t0222 .scene .t0222-g{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed var(--t0222-o,#14142a);opacity:0}
+.t0222 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0222 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0222 .scene .zlab{font-size:8.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un quart d'ellipse percé d'un trou, puis son miroir par-dessus : ensemble, ils dessinent une robe sombre à col en V{% else %}A quarter ellipse with a hole, then its mirror image on top: together they draw a dark V-neck dress{% endif %}"><div class="scene">
+<div class="t0222-w" data-p="w"></div>
+<div class="t0222-b" data-p="h"><i></i></div>
+<div class="t0222-b" data-p="b"><i></i></div>
+<div class="t0222-g" data-p="gb"></div>
+<div class="t0222-g" data-p="ge" style="left:100px;top:50.1px;width:396px;height:395.6px;border-radius:50%"></div>
+<div class="t0222-g" data-p="gh"></div>
+<div class="t0222-g" data-p="gm"></div>
+<span class="zlab" data-l="a" style="--x:200px;--y:150px">html = body = 400 × 300</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:150px">{% if include.lang == "fr" %}200 × 199,8{% else %}200 × 199.8{% endif %}</span>
+<span class="zlab" data-l="r1" style="--x:199px;--y:34px">198px</span>
+<span class="zlab" data-l="r2" style="--x:72px;--y:149px">{% if include.lang == "fr" %}197,8px{% else %}197.8px{% endif %}</span>
+<span class="zlab" data-l="m" style="--x:262px;--y:220px">{% if include.lang == "fr" %}trou{% else %}hole{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:335px;--y:74px">{% if include.lang == "fr" %}+63px ; +43px{% else %}+63px, +43px{% endif %}</span>
+<span class="zlab" data-l="c" style="--x:262px;--y:205px">{% if include.lang == "fr" %}trou{% else %}hole{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:262px;--y:137px">95px</span>
+<span class="zlab" data-l="c2" style="--x:181px;--y:190px">87px</span>
+<span class="zlab" data-l="h1" style="--x:262px;--y:226px">{% if include.lang == "fr" %}trou de html{% else %}html's hole{% endif %}</span>
+<span class="zlab" data-l="h2" style="--x:140px;--y:190px">{% if include.lang == "fr" %}trou de body{% else %}body's hole{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:247px;--y:205px">body</span>
+<span class="zlab" data-l="f2" style="--x:153px;--y:205px">html</span>
+<span class="zlab" data-l="n1" style="--x:338px;--y:166px">{% if include.lang == "fr" %}encoche{% else %}notch{% endif %}</span>
+<span class="zlab" data-l="n2" style="--x:62px;--y:166px">{% if include.lang == "fr" %}encoche{% else %}notch{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#e4572e"></i>{% if include.lang == "fr" %}ombre de html{% else %}html's shadow{% endif %}</span><span><i style="--c:#2f6fed"></i>{% if include.lang == "fr" %}ombre de body{% else %}body's shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="2">scale:.5.666</span>;<span data-on="3 5">border-radius:99%0 0</span>;<span data-on="4">box-shadow:inset </span><span data-on="4">7lh 69Q</span> 0 <span data-on="4" data-tone="2">90Q</span>#11092d;*{<span data-on="1">background:#b5bd49</span>;<span data-on="6 7">scale:-1 1</span>;<span data-on="1" data-tone="2">margin:0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Le fond"><h3>1. Le fond</h3><p>Avec <code>margin:0</code> sur body, html et body remplissent tous les deux le canevas. Le vert de body part sur tout le canevas, car html n'a pas de fond. Les deux boîtes restent transparentes.</p></div>
+<div class="cap" data-t="6.5" data-step="Deux échelles collées"><h3>2. Deux échelles collées</h3><p><code>.5.666</code> se lit .5 et .666. html est dessiné à la moitié de sa largeur et aux deux tiers de sa hauteur, autour de son centre. body suit, car il est dedans.</p></div>
+<div class="cap" data-t="12.5" data-step="Un seul coin rond"><h3>3. Un seul coin rond</h3><p>Trois valeurs : 99 % pour le coin en haut à gauche, 0 pour les trois autres. Le coin prend presque toute la boîte, qui devient un quart d'ellipse.</p></div>
+<div class="cap" data-t="19" data-step="Un trou déplacé"><h3>4. Un trou déplacé</h3><p>L'ombre interne remplit la boîte, sauf un trou. Au départ, le trou est une copie de la boîte. Il part vers la droite et vers le bas, puis perd 90Q de chaque côté.</p></div>
+<div class="cap" data-t="27.5" data-step="Le trou est rond aussi"><h3>5. Le trou est rond aussi</h3><p>Le trou garde un coin rond. Je le dessine comme la cible le montre. Les pointillés montrent la partie du trou qui sort de la boîte.</p></div>
+<div class="cap" data-t="33" data-step="Le miroir"><h3>6. Le miroir</h3><p>body a la même boîte et la même ombre. <code>scale:-1 1</code> le retourne de gauche à droite, par-dessus html.</p></div>
+<div class="cap" data-t="40.5" data-step="Chacun bouche l'autre"><h3>7. Chacun bouche l'autre</h3><p>body couvre presque tout le trou de html. À travers le trou de body, on voit l'ombre de html. Seules deux petites encoches restent vertes.</p></div>
+<div class="cap" data-t="47" data-step="Résultat" data-live="121 caractères · 100 % identique"><h3>8. Résultat : 121 caractères</h3><p>Une ombre, deux boîtes, un miroir.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The background"><h3>1. The background</h3><p>With <code>margin:0</code> on body, html and body both fill the canvas. body's green goes to the whole canvas, because html has no background. Both boxes stay transparent.</p></div>
+<div class="cap" data-t="6.5" data-step="Two scales in one"><h3>2. Two scales in one</h3><p><code>.5.666</code> reads as .5 and .666. html is drawn at half its width and two thirds of its height, around its center. body follows, because it is inside.</p></div>
+<div class="cap" data-t="12.5" data-step="One round corner"><h3>3. One round corner</h3><p>Three values: 99% for the top left corner, 0 for the other three. The corner takes almost the whole box, so the box becomes a quarter of an ellipse.</p></div>
+<div class="cap" data-t="19" data-step="A moved hole"><h3>4. A moved hole</h3><p>The inset shadow fills the box, except a hole. The hole starts as a copy of the box. It moves right and down, then loses 90Q on each side.</p></div>
+<div class="cap" data-t="27.5" data-step="The hole is round too"><h3>5. The hole is round too</h3><p>The hole keeps one round corner. I draw it as the target shows it. The dashed line shows the part of the hole that is outside the box.</p></div>
+<div class="cap" data-t="33" data-step="The mirror"><h3>6. The mirror</h3><p>body has the same box and the same shadow. <code>scale:-1 1</code> flips it left to right, on top of html.</p></div>
+<div class="cap" data-t="40.5" data-step="Each fills the other"><h3>7. Each fills the other</h3><p>body covers most of html's hole. Through body's hole, html's shadow shows. Only two small notches stay green.</p></div>
+<div class="cap" data-t="47" data-step="Result" data-live="121 characters · 100% match"><h3>8. Result: 121 characters</h3><p>One shadow, two boxes, one mirror.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0222 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const scene = fig.querySelector('.scene');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#11092d', X = 0.5, Y = 0.666, Q = 96 / 101.6;
+  // Everything is in canvas px: html's px, times .5 across and .666 down
+  const put = (e, x, y, w, h, rx, ry) => { e.style.left = `${x}px`; e.style.top = `${y}px`; e.style.width = `${w}px`; e.style.height = `${h}px`; e.style.borderRadius = `${rx}px 0 0 0/${ry}px 0 0 0`; };
+  const L = { a: [0.8, 6.4], b: [9, 12.4], r1: [15.6, 18.9], r2: [15.6, 18.9], m: [21, 27.4], d1: [22.6, 24.4], c: [28, 32.9], c1: [28.8, 32.9], c2: [28.8, 32.9],
+    h1: [37.4, 40.4], h2: [37.4, 40.4], f1: [41.2, 46.9], f2: [41.2, 46.9], n1: [42.8, 46.9], n2: [42.8, 46.9] };
+  return (t) => {
+    const on = fig.dataset.teach === '1' ? 1 : 0;
+    const k = on * (1 - pr(t, 47.3, 48.8));
+    P.w.style.opacity = 1 - pr(t, 2.6, 4.6);
+    scene.style.setProperty('--t0222-o', on || t < 19 ? '#14142a' : '#fff');
+    // The box: 400 × 300, then scaled, then its round corner
+    const s = pr(t, 7, 8.8), w = 400 - 200 * s, h = 300 - 100.2 * s, r = pr(t, 13, 15);
+    put(P.gb, 200 - w / 2, 150 - h / 2, w, h, 198 * r, 197.8 * r);
+    P.gb.style.opacity = win(t, 0.2, 34);
+    P.ge.style.opacity = win(t, 14.8, 19);
+    // The hole: a copy of the box, moved by 7lh and 69Q, then 90Q smaller on each side
+    const m = pr(t, 20.8, 22.4), c = pr(t, 24.4, 26.2) * 90 * Q;
+    const x = (126 * m + c) * X, y = (69 * Q * m + c) * Y, hw = (400 - 2 * c) * X, hh = (300 - 2 * c) * Y;
+    for (const e of [P.h.firstElementChild, P.b.firstElementChild]) put(e, x, y, hw, hh, (396 - c) * X, (297 - c) * Y);
+    put(P.gh, 100 + x, 50.1 + y, hw, hh, (396 - c) * X, (297 - c) * Y);
+    P.gh.style.opacity = win(t, 20.2, 34);
+    P.h.style.opacity = t >= 19.5 ? 1 : 0;
+    P.h.style.setProperty('--t0222-c', mix(k, '#e4572e', NAVY));
+    // body: the same shape, flipped
+    const f = 1 - 2 * pr(t, 35, 37);
+    P.b.style.opacity = pr(t, 33.8, 34.6);
+    P.b.style.transform = `scaleX(${f})`;
+    P.b.style.setProperty('--t0222-c', mix(k, '#2f6fed', NAVY));
+    put(P.gm, 205.52, 150.16, 94.48, 86.53, 95.3, 86.53);
+    P.gm.style.opacity = win(t, 37.2, 47);
+    labs.forEach((e) => { e.style.opacity = win(t, ...L[e.dataset.l]); });
+    live.textContent = t < 6.5 ? (fr ? 'fond de body → canevas' : "body's background → canvas") : t < 12.5 ? (fr ? '400 × 0,5 = 200 · 300 × 0,666 = 199,8' : '400 × .5 = 200 · 300 × .666 = 199.8')
+      : t < 19 ? (fr ? '200 × 99\u00a0% = 198 · 199,8 × 99\u00a0% = 197,8' : '200 × 99% = 198 · 199.8 × 99% = 197.8')
+      : t < 24.4 ? (fr ? '7lh = 126px · 69Q = 65,2px' : '7lh = 126px · 69Q = 65.2px') : t < 27.5 ? (fr ? '90Q = 85px de chaque côté' : '90Q = 85px on each side')
+      : t < 33 ? (fr ? 'le trou\u00a0: 115 × 86,5px' : 'the hole: 115 × 86.5px') : t < 40.5 ? 'x → 400 - x' : t < 47 ? 'html + body' : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
