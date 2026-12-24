@@ -1,0 +1,109 @@
+<figure class="anim t1120" data-duration="70" data-scene="t1120" data-wide="-24 -18 448 336" style="--bg:#eedada">
+<style>
+.t1120 .scene [data-w]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1120 .scene [data-b]{position:absolute;box-sizing:border-box;left:175px;top:125px;width:50px;height:50px}
+.t1120 .scene [data-b] i{position:absolute;box-sizing:border-box;border-style:dashed;border-width:calc(1.5px * var(--k, 1));border-radius:inherit}
+.t1120 .scene [data-b="html"] i{inset:0}
+.t1120 .scene [data-b="body"] i{inset:3px}
+.t1120 .scene [data-m]{position:absolute;background:#6b7390;opacity:0}
+.t1120 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1120 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1120 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose pâle, quatre demi-pilules autour d'un carré vide : deux orange à gauche et à droite, deux vert-gris en haut et en bas{% else %}On a pale pink background, four half pills around an empty square: two orange ones on the left and right, two gray-green ones at the top and bottom{% endif %}"><div class="scene">
+<div data-w></div>
+<div data-m style="left:0;top:149.5px;width:175px;height:1px"></div><div data-m style="left:225px;top:149.5px;width:175px;height:1px"></div><div data-m style="left:199.5px;top:0;width:1px;height:125px"></div><div data-m style="left:199.5px;top:175px;width:1px;height:125px"></div>
+<div data-b="html"><i></i></div><div data-b="body"><i></i></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:192px">{% if include.lang == "fr" %}html · 49,6 × 50,4px{% else %}html · 49.6 × 50.4px{% endif %}</span>
+<span class="zlab" data-l="l1" style="--x:87px;--y:150px">{% if include.lang == "fr" %}175,2px{% else %}175.2px{% endif %}</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:62px">{% if include.lang == "fr" %}124,8px{% else %}124.8px{% endif %}</span>
+<span class="zlab" data-l="r2" style="--x:146px;--y:112px">{% if include.lang == "fr" %}25,2px{% else %}25.2px{% endif %}</span>
+<span class="zlab" data-l="f2" style="--x:276px;--y:150px">{% if include.lang == "fr" %}côté plat{% else %}flat side{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:84px;--y:150px">-53q 0</span>
+<span class="zlab" data-l="b3" style="--x:274px;--y:100px">0 -6.3ch</span>
+<span class="zlab" data-l="c3" style="--x:274px;--y:200px">0 6.3ch</span>
+<span class="zlab" data-l="e4" style="--x:312px;--y:150px">body · em = ch = 0</span>
+<span class="zlab" data-l="a5" style="--x:84px;--y:150px">-53q 0</span>
+<span class="zlab" data-l="z5" style="--x:306px;--y:150px">body · 6.3ch = 0</span>
+<span class="zlab" data-l="s6" style="--x:318px;--y:200px">body · scale:-1</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:255px">{% if include.lang == "fr" %}fond de body, sur tout le canevas{% else %}background of body, on the whole canvas{% endif %}</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#2f6fd0"></i>html et ses ombres</span><span><i style="--c:#c2408f"></i>body et son ombre visible</span>{% else %}<span><i style="--c:#2f6fd0"></i>html and its shadows</span><span><i style="--c:#c2408f"></i>body and its visible shadow</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>*{<span data-on="3">color:668884</span>;<span data-on="1 4">margin:7.8em 21.9ch</span>;<span data-on="2">border-radius:1in 0 0 1in</span>;box-shadow:<span data-on="3 5">-53q 0#C67455</span>,<span data-on="3 5">0-6.3ch,0 6.3ch</span>;*{<span data-on="7">background:#A443</span>;<span data-on="6">scale:-1</span>;<span data-on="4 5" data-tone="2">font:0'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, au milieu"><h3>1. html, au milieu</h3><p>Les marges de html font 124,8px en haut et en bas, et 175,2px sur les côtés. Elles laissent une petite boîte au milieu du canevas. Cette boîte n'a pas de fond.</p></div>
+<div class="cap" data-t="9" data-step="Arrondi à gauche"><h3>2. Arrondi à gauche</h3><p><code>1in</code> fait 96px, c'est trop pour cette boîte. Le navigateur réduit le rayon des deux coins de gauche à 25,2px, la moitié de la hauteur. Le côté droit reste plat.</p></div>
+<div class="cap" data-t="18" data-step="Trois copies de html"><h3>3. Trois copies de html</h3><p>Chaque ombre est une copie de la boîte, décalée : une à gauche, une en haut, une en bas. Trois des quatre formes sont là.</p></div>
+<div class="cap" data-t="28" data-step="Un body sans marges"><h3>4. Un body sans marges</h3><p>body reçoit la même règle. Mais <code>font:0'</code> met sa taille de police à 0, donc <code>7.8em</code> et <code>21.9ch</code> valent 0 aussi. body remplit exactement html.</p></div>
+<div class="cap" data-t="37" data-step="Une seule ombre sort"><h3>5. Une seule ombre sort</h3><p>body a les trois mêmes ombres. <code>-53q</code> ne dépend pas de la police : cette copie tombe sur celle de html. Les deux autres sont décalées de 0, et restent sous la boîte.</p></div>
+<div class="cap" data-t="47" data-step="body fait un demi-tour"><h3>6. body fait un demi-tour</h3><p><code>scale:-1</code> retourne body, avec ses ombres. La boîte est au centre, elle reste donc en place. Sa copie passe à droite, côté rond vers l'extérieur.</p></div>
+<div class="cap" data-t="57" data-step="Un rouge transparent"><h3>7. Un rouge transparent</h3><p><code>#A443</code> est un rouge avec une opacité de 20 %. html n'a pas de fond, celui de body va donc à tout le canevas. Sur du blanc, il donne un rose pâle.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="144 caractères · 100 % identique"><h3>8. Résultat : 144 caractères</h3><p>html dessine trois demi-pilules, et body dessine la dernière.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, in the middle"><h3>1. html, in the middle</h3><p>The margins of html are 124.8px at the top and bottom, and 175.2px on the sides. They leave a small box in the middle of the canvas. It has no background.</p></div>
+<div class="cap" data-t="9" data-step="Round on the left"><h3>2. Round on the left</h3><p><code>1in</code> is 96px, too much for this box. The browser reduces both left corners to a radius of 25.2px, half the height. The right side stays flat.</p></div>
+<div class="cap" data-t="18" data-step="Three copies of html"><h3>3. Three copies of html</h3><p>Each shadow is a copy of the box, moved aside: one to the left, one up, one down. Three of the four shapes are there.</p></div>
+<div class="cap" data-t="28" data-step="A body without margins"><h3>4. A body without margins</h3><p>body gets the same rule. But <code>font:0'</code> sets its font size to 0, so <code>7.8em</code> and <code>21.9ch</code> are 0 too. body fills html exactly.</p></div>
+<div class="cap" data-t="37" data-step="One shadow comes out"><h3>5. One shadow comes out</h3><p>body has the same three shadows. <code>-53q</code> has nothing to do with the font: this copy lands on the one of html. The two others are moved by 0, and stay under the box.</p></div>
+<div class="cap" data-t="47" data-step="body makes a half turn"><h3>6. body makes a half turn</h3><p><code>scale:-1</code> turns body around, with its shadows. The box is in the center, so it stays in place. Its copy goes to the right, round side out.</p></div>
+<div class="cap" data-t="57" data-step="A see-through red"><h3>7. A see-through red</h3><p><code>#A443</code> is a red with an opacity of 20%. html has no background, so the one of body goes to the whole canvas. Over white, it gives a pale pink.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="144 characters · 100% match"><h3>8. Result: 144 characters</h3><p>html draws three half pills, and body draws the last one.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1120 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const cover = fig.querySelector('.scene [data-w]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replaceAll('.', ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const ORANGE = '#c67455', GREEN = '#668884', BLUE = '#2f6fd0', PINK = '#c2408f', GRAY = '#4a5270';
+  /* real box-shadows on two 50 × 50px boxes: a shadow is never painted under its own box */
+  const W = { h1: [2.4, 9], l1: [3, 9], t1: [3, 9], r2: [12, 18], f2: [12.6, 18], a3: [20.6, 28], b3: [22.8, 28], c3: [25, 28], e4: [30, 37], a5: [40, 47], z5: [42, 47], s6: [47.4, 57], p7: [60, 65] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 65.4, 66.6) : 0;
+    const line = 1 - pr(t, 65.4, 66.6);
+    const { html, body } = E;
+    const left = pr(t, 19, 20.6), up = pr(t, 21.2, 22.8), down = pr(t, 23.4, 25), bl = pr(t, 38.4, 40);
+    const r = 25 * pr(t, 10, 12);
+    html.style.borderRadius = `${r}px 0 0 ${r}px`;
+    body.style.borderRadius = '25px 0 0 25px';
+    const o = mix(teach, BLUE, ORANGE), g = mix(teach, BLUE, GREEN);
+    html.style.boxShadow = [[-50 * left, 0, o], [0, -50 * up, g], [0, 50 * down, g]].filter((s) => s[0] || s[1]).map((s) => `${s[0]}px ${s[1]}px ${s[2]}`).join(',') || 'none';
+    body.style.boxShadow = bl > 0 ? `${-50 * bl}px 0 ${mix(teach, PINK, ORANGE)}` : 'none';
+    const turn = pr(t, 48.4, 51.4);
+    body.style.transform = turn >= 1 ? 'scale(-1)' : `rotate(${180 * turn}deg)`;
+    html.firstChild.style.borderColor = mix(teach, BLUE, GRAY);
+    body.firstChild.style.borderColor = mix(teach, PINK, GRAY);
+    html.firstChild.style.opacity = Math.min(pr(t, 0.6, 1.6), line);
+    body.firstChild.style.opacity = Math.min(pr(t, 28.8, 29.8), line);
+    cover.style.opacity = 1 - pr(t, 58.2, 60);
+    lines.forEach((l) => { l.style.opacity = win(t, 2.4, 9); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? num('400 − 2 × 175.2 = 49.6px · 300 − 2 × 124.8 = 50.4px')
+      : t < 18 ? num('96px → 50.4 / 2 = 25.2px')
+      : t < 28 ? num('-53q = -50.1px') + ' · 6.3ch = ' + num('50.4px')
+      : t < 37 ? 'body' + c + 'font-size 0 · 7.8em = 0 · 21.9ch = 0'
+      : t < 47 ? num('-53q = -50.1px') + ' · 6.3ch = 0'
+      : t < 57 ? num('-50.1px × -1 = 50.1px')
+      : t < 65 ? '#A443 = #AA444433 → #eedada'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
