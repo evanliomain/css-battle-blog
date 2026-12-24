@@ -1,0 +1,111 @@
+<figure class="anim t0614" data-duration="70" data-scene="t0614" data-wide="-50 -40 500 380" style="--bg:#6592cf">
+<style>
+.t0614 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:60px double #f7cb71;opacity:0}
+.t0614 .scene [data-b] i{position:absolute;inset:0 -60px -60px;outline:calc(1.5px * var(--k, 1)) dashed #fff;outline-offset:calc(1px * var(--k, 1))}
+.t0614 .scene [data-d]{position:absolute;box-sizing:border-box;width:20px;height:20px;outline:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0614 .scene svg{left:0;top:0;width:400px;height:300px;fill:none;overflow:visible}
+.t0614 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0614 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0614 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, une spirale carrée jaune d'or au trait épais{% else %}On a blue background, a golden yellow square spiral with a thick line{% endif %}"><div class="scene">
+<div data-b="html"><i></i></div><div data-b="body"><i></i></div><div data-b="p"><i></i></div>
+<div data-d style="left:250px;top:80px"></div><div data-d style="left:170px;top:160px"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-s="ink" d="M230 150H180V110H260V190H140V70H300V230H100V60" stroke="#f7cb71" stroke-width="20" stroke-miterlimit="10"/><path data-s="trace" pathLength="1" d="M230 150H180V110H260V190H140V70H300V230H100V60" stroke="#1b2036" stroke-width="3"/></svg>
+<span class="zlab" data-l="a1" style="--x:120px;--y:42px">20 + 20 + 20px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">220 × 180px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:110px">html</span>
+<span class="zlab" data-l="b3" style="--x:220px;--y:42px">body 180 × 140px</span>
+<span class="zlab" data-l="b4" style="--x:220px;--y:42px">body</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:260px">p 140 × 60px</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:260px">p</span>
+<span class="zlab" data-l="h7" style="--x:350px;--y:90px">html</span>
+<span class="zlab" data-l="b7" style="--x:58px;--y:170px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3fe0a0"></i>html</span><span><i style="--c:#ff6f5c"></i>body</span><span><i style="--c:#5b2fd6"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p></span>&lt;style>*{<span data-on="1">margin:60 90</span>;<span data-on="7">background:#6592CF</span>;<span data-on="1">border:64q double#F7CB71</span>;<span data-on="2">border-top:0</span>;*{<span data-on="4 6">scale:-1</span>;<span data-on="3 5">margin:0-60-20-20</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure, deux traits"><h3>1. Une bordure, deux traits</h3><p>La bordure fait 60px d'épaisseur. <code>double</code> la coupe en trois parts égales&nbsp;: un trait, un vide, un trait. Voici celle de html, avant qu'elle perde son côté haut.</p></div>
+<div class="cap" data-t="9" data-step="Pas de bordure en haut"><h3>2. Pas de bordure en haut</h3><p><code>border-top:0</code> ouvre les deux traits vers le haut. html porte maintenant deux U, l'un dans l'autre.</p></div>
+<div class="cap" data-t="17" data-step="body, une boîte plus petite"><h3>3. body, une boîte plus petite</h3><p>body a la même bordure. Ses marges négatives le font déborder sur les bordures de html, de 20px à gauche et en bas, et de 60px à droite. <code>scale</code> n'est pas encore là.</p></div>
+<div class="cap" data-t="27" data-step="body se retourne"><h3>4. body se retourne</h3><p><code>scale:-1</code> retourne la boîte dans les deux sens. Cela revient à un demi-tour autour de son centre. body s'ouvre maintenant vers le bas.</p></div>
+<div class="cap" data-t="36" data-step="p suit body"><h3>5. p suit body</h3><p>p est dans body, il est donc retourné avec lui. Ses marges sont les mêmes, mais les 60px sont maintenant à gauche. p est vide&nbsp;: seule sa bordure du bas lui donne une hauteur.</p></div>
+<div class="cap" data-t="46" data-step="p se retourne encore"><h3>6. p se retourne encore</h3><p>p a aussi son propre <code>scale:-1</code>. Deux demi-tours s'annulent&nbsp;: p s'ouvre vers le haut, comme html. Ses traits prolongent ceux de body.</p></div>
+<div class="cap" data-t="55" data-step="Ce que cachent les fonds"><h3>7. Ce que cachent les fonds</h3><p>Presque tous les traits recouverts tombent sous un autre trait. Il ne reste que deux carrés de 20px. Le fond de body cache un carré de html, le fond de p cache un carré de body.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="110 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 110 caractères</h3><p>Trois boîtes et une seule bordure font une ligne continue, du centre jusqu'en haut à gauche.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One border, two lines"><h3>1. One border, two lines</h3><p>The border is 60px thick. <code>double</code> cuts it into three equal parts: a line, a gap, a line. This is the one of html, before it loses its top side.</p></div>
+<div class="cap" data-t="9" data-step="No border at the top"><h3>2. No border at the top</h3><p><code>border-top:0</code> opens both lines at the top. html now has two U shapes, one inside the other.</p></div>
+<div class="cap" data-t="17" data-step="body, a smaller box"><h3>3. body, a smaller box</h3><p>body has the same border. Its negative margins push it over the borders of html, by 20px on the left and at the bottom, and by 60px on the right. <code>scale</code> is not there yet.</p></div>
+<div class="cap" data-t="27" data-step="body turns over"><h3>4. body turns over</h3><p><code>scale:-1</code> flips the box both ways. It is the same as a half turn around its center. body now opens at the bottom.</p></div>
+<div class="cap" data-t="36" data-step="p follows body"><h3>5. p follows body</h3><p>p is inside body, so it is flipped with it. Its margins are the same, but the 60px are now on the left. p is empty: only its bottom border gives it a height.</p></div>
+<div class="cap" data-t="46" data-step="p turns over again"><h3>6. p turns over again</h3><p>p has its own <code>scale:-1</code> too. Two half turns cancel out: p opens at the top, like html. Its lines carry on from the ones of body.</p></div>
+<div class="cap" data-t="55" data-step="What the backgrounds hide"><h3>7. What the backgrounds hide</h3><p>Almost all the covered lines are under another line. Only two 20px squares are not. The background of body hides one that belongs to html, the background of p hides one that belongs to body.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="110 characters · 100% match"><h3>8. Result: 110 characters</h3><p>Three boxes and a single border make one unbroken line, from the center to the top left.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0614 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const P = Object.fromEntries($$('.scene [data-s]').map((e) => [e.dataset.s, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#6592cf', INK = '#f7cb71', COL = { html: '#3fe0a0', body: '#ff6f5c', p: '#5b2fd6' };
+  /* boxes [left, top, width, height], measured in Chrome */
+  const S = { html: [90, 60, 220, 180], body: [130, 60, 180, 140], p: [130, 140, 140, 60] };
+  for (const n in S) { const [x, y, w, h] = S[n]; Object.assign(E[n].style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' }); }
+  P.trace.style.strokeDasharray = '1 1';
+  const W = { a1: [1.6, 17], b1: [3, 9], b2: [11.6, 17], b3: [18.6, 27], b4: [27.4, 36], p5: [37.6, 46], p6: [46.4, 55], h7: [57, 62], b7: [57, 62] };
+  return (t) => {
+    const real = pr(t, 62.3, 63.5), teach = fig.dataset.teach === '1' ? 1 - real : 0;
+    const see = win(t, 56, 62); /* the backgrounds of body and p become transparent */
+    const done = t >= 63.5;
+    for (const n in E) {
+      const s = E[n].style;
+      s.borderColor = mix(teach, COL[n], INK);
+      s.backgroundColor = n === 'html' ? 'transparent' : see > 0 ? `color-mix(in srgb, ${BG} ${(100 - 100 * see).toFixed(1)}%, transparent)` : BG;
+      s.visibility = done ? 'hidden' : 'visible';
+      s.borderTopWidth = '0px';
+      E[n].firstChild.style.opacity = 1 - real;
+    }
+    /* html: the top side goes away in step 2 */
+    const top = 60 * (1 - pr(t, 10, 11.4));
+    E.html.style.borderTopWidth = top + 'px';
+    E.html.firstChild.style.top = -top + 'px';
+    E.html.style.opacity = pr(t, 0.3, 1.3);
+    E.body.style.opacity = pr(t, 17.6, 18.6);
+    E.p.style.opacity = pr(t, 36.6, 37.6);
+    E.body.style.rotate = 180 * pr(t, 28, 31) + 'deg';
+    E.p.style.rotate = 180 + 180 * pr(t, 47, 50) + 'deg';
+    dash.forEach((d) => { d.style.opacity = see; });
+    P.ink.style.visibility = done ? 'visible' : 'hidden';
+    P.trace.style.strokeDashoffset = 1 - Math.min(1, Math.max(0, (t - 63.8) / 3.6));
+    P.trace.style.opacity = t > 63.8 ? 1 - pr(t, 67.8, 68.6) : 0;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? (fr ? '64q = 60,47px → 60px' : '64q = 60.47px → 60px') + ' · 60 / 3 = 20px'
+      : t < 17 ? 'html' + c + '300 − 2 × 60 = 180px'
+      : t < 27 ? '100 + 20 + 60 = 180px · 120 + 20 = 140px'
+      : t < 36 ? 'scale:-1 = rotate:180deg'
+      : t < 46 ? '60 + 20 + 60 = 140px · 0 + 60 = 60px'
+      : t < 55 ? '180° + 180° = 360°'
+      : t < 62 ? '2 × 20 × 20px = 800 pixels'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
