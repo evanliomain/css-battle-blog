@@ -1,0 +1,138 @@
+<figure class="anim t0706" data-duration="62" data-scene="t0706" data-wide="-260 -40 920 390" data-off-label="-256 -36" style="--bg:#556d7f">
+<style>
+.t0706 .scene [data-b],.t0706 .scene [data-f],.t0706 .scene [data-h],.t0706 .scene [data-s]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0706 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t0706 .scene [data-h]{border:calc(2px * var(--k, 1)) dashed #fff}
+.t0706 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0706 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0706[data-step="3"] .scene .off-lab.in-canvas{display:none}
+.t0706[data-view="canvas"] .scene :is([data-l="g5"],[data-l="k5"]){display:none}
+.t0706[data-view="canvas"] .scene [data-l="b3"]{--y:288px!important}
+.t0706[data-view="canvas"] .scene [data-l="v4"]{--x:28px!important}
+.t0706[data-view="canvas"] .scene [data-l="z4"]{--x:372px!important}
+@media (max-width:700px){.t0706 .scene .zlab{font-size:9.5px;padding:0 3px}.t0706 .scene [data-l="d1"]{--y:239px!important}.t0706 .scene [data-l="w2"]{--x:64px!important}.t0706 .scene [data-l="x2"]{--x:336px!important}}
+@media (min-width:701px){.t0706{container-type:inline-size}.t0706 .anim-col{grid-template-columns:minmax(0,1fr)}.t0706[data-view="wide"] .stage{width:100cqw}.t0706[data-view="wide"] .anim-side{margin-top:calc(100cqw * 390 / 920 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, une large croix jaune pâle au centre, et un petit bloc de la même couleur contre le bord gauche et contre le bord droit{% else %}On a slate blue background, a wide pale yellow cross in the center, and a small block of the same color against the left edge and against the right edge{% endif %}"><div class="scene">
+<div data-s="h1"></div><div data-s="h2"></div>
+<div data-f="html"></div><div data-b="html"></div>
+<div data-s="b1"></div><div data-s="b2"></div>
+<div data-f="body"></div><div data-b="body"></div>
+<div data-h="html"></div><div data-h="body"></div>
+<span class="zlab" data-l="n1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="w1" style="--x:62px;--y:150px">125px</span>
+<span class="zlab" data-l="x1" style="--x:338px;--y:150px">125px</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:40px">80px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:252px">80px</span>
+<span class="zlab" data-l="n2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:102px">45px</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:198px">45px</span>
+<span class="zlab" data-l="w2" style="--x:84px;--y:104px">-65px</span>
+<span class="zlab" data-l="x2" style="--x:316px;--y:104px">-65px</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:252px">{% if include.lang == "fr" %}trou de html{% else %}hole of html{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:300px">{% if include.lang == "fr" %}trou de body{% else %}hole of body{% endif %}</span>
+<span class="zlab" data-l="l4" style="--x:-100px;--y:150px">body, -300px</span>
+<span class="zlab" data-l="r4" style="--x:500px;--y:150px">body, +300px</span>
+<span class="zlab" data-l="g4" style="--x:50px;--y:197px">20px</span>
+<span class="zlab" data-l="k4" style="--x:350px;--y:197px">20px</span>
+<span class="zlab" data-l="v4" style="--x:20px;--y:104px">40px</span>
+<span class="zlab" data-l="z4" style="--x:380px;--y:104px">40px</span>
+<span class="zlab" data-l="l5" style="--x:-100px;--y:101px">html, -300px</span>
+<span class="zlab" data-l="r5" style="--x:500px;--y:101px">html, +300px</span>
+<span class="zlab" data-l="g5" style="--x:-12.5px;--y:242px">25px</span>
+<span class="zlab" data-l="k5" style="--x:412.5px;--y:242px">25px</span>
+<span class="zlab" data-l="h6" style="--x:200px;--y:40px">{% if include.lang == "fr" %}fond de html : le canevas{% else %}html's background: the canvas{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:150px">{% if include.lang == "fr" %}fond de body{% else %}body's background{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#1d7f52"></i>{% if include.lang == "fr" %}ombres extérieures de html{% else %}outer shadows of html{% endif %}</span><span><i style="--c:#b7a9ff"></i>{% if include.lang == "fr" %}ombres extérieures de body{% else %}outer shadows of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="6" data-tone="2">background:#556D7F</span>;<span data-on="1">margin:80 125</span>;<span data-on="3" data-tone="2">color:FADE8B</span>;box-shadow:<span data-on="3">inset 0 9in</span>,<span data-on="4 5">-75vw 0,75vw 0</span>;<span data-on="2">*{margin:45-65</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>125px à gauche et à droite, 80px en haut et en bas. html fait donc 150 × 140px. Il est au milieu du canevas.</p></div>
+<div class="cap" data-t="8" data-step="body dépasse de html"><h3>2. body dépasse de html</h3><p>body a d'autres marges. Les 45px le rendent plus bas que html. Les -65px le rendent plus large : 280 × 50px.</p></div>
+<div class="cap" data-t="18" data-step="Une ombre qui remplit"><h3>3. Une ombre qui remplit</h3><p>Une ombre <code>inset</code> a un trou de la taille de la boîte. Ici, le trou descend de <code>9in</code>, soit 864px. Il sort de la boîte, et l'ombre la remplit.</p></div>
+<div class="cap" data-t="30" data-step="Deux copies de body"><h3>4. Deux copies de body</h3><p><code>75vw</code> fait 300px, et body fait 280px de large. Il reste 20px entre body et chaque copie. Seul un bout de 40px entre dans le canevas.</p></div>
+<div class="cap" data-t="39" data-step="Deux copies de html"><h3>5. Deux copies de html</h3><p>html a les mêmes ombres. Mais il est moins large que body : ses copies s'arrêtent à 25px du canevas. On ne les voit jamais.</p></div>
+<div class="cap" data-t="47" data-step="Le fond bleu ardoise"><h3>6. Le fond bleu ardoise</h3><p>Le fond de html va à tout le canevas. Celui de body reste dans sa boîte. Si je retire son ombre intérieure, on le voit. Avec elle, il est caché.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="107 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 107 caractères</h3><p>html et body font la croix, et les ombres de body font les deux blocs sur les bords.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>125px on the left and right, 80px at the top and bottom. So html is 150 × 140px. It is in the middle of the canvas.</p></div>
+<div class="cap" data-t="8" data-step="body sticks out of html"><h3>2. body sticks out of html</h3><p>body has other margins. The 45px make it less tall than html. The -65px make it wider: 280 × 50px.</p></div>
+<div class="cap" data-t="18" data-step="A shadow that fills"><h3>3. A shadow that fills</h3><p>An <code>inset</code> shadow has a hole the size of the box. Here, the hole goes down by <code>9in</code>, which is 864px. It leaves the box, and the shadow fills it.</p></div>
+<div class="cap" data-t="30" data-step="Two copies of body"><h3>4. Two copies of body</h3><p><code>75vw</code> is 300px, and body is 280px wide. That leaves 20px between body and each copy. Only a 40px end gets into the canvas.</p></div>
+<div class="cap" data-t="39" data-step="Two copies of html"><h3>5. Two copies of html</h3><p>html has the same shadows. But it is narrower than body: its copies stop 25px away from the canvas. They never show.</p></div>
+<div class="cap" data-t="47" data-step="The slate background"><h3>6. The slate background</h3><p>The background of html goes to the whole canvas. The one of body stays in its box. If I remove its inner shadow, it shows. With the shadow, it is hidden.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="107 characters · 100% match"><h3>7. Result: 107 characters</h3><p>html and body make the cross, and the shadows of body make the two blocks on the edges.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0706 = (fig) => {
+  const live = fig.querySelector('.live');
+  const pick = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const B = pick('b'), F = pick('f'), H = pick('h'), S = pick('s'), L = pick('l');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#556d7f', INK = '#fade8b';
+  const COL = { html: '#45c486', body: '#ff7a66', h: '#1d7f52', b: '#b7a9ff' };
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  /* labels: [appears, disappears] */
+  const W = { n1: [3.4, 8], w1: [2.4, 8], x1: [2.4, 8], t1: [2.9, 8], d1: [2.9, 8], n2: [9.4, 18], t2: [12, 18], d2: [12, 18], w2: [14.6, 18], x2: [14.6, 18],
+    h3: [22.4, 25.6], b3: [22.4, 25.6], l4: [33.2, 39], r4: [33.2, 39], g4: [34, 39], k4: [34, 39], v4: [34.6, 39], z4: [34.6, 39],
+    l5: [42.2, 47], r5: [42.2, 47], g5: [42.8, 47], k5: [42.8, 47], h6: [48, 56.6], b6: [50.4, 54.6] };
+  return (t) => {
+    const end = 1 - pr(t, 57.2, 58.4), teach = fig.dataset.teach === '1' ? end : 0;
+    const m = pr(t, 0.6, 2.2), my = pr(t, 10.2, 11.8), mx = pr(t, 12.8, 14.4);
+    /* measured boxes: html 125,80 150 × 140 and body 60,125 280 × 50 */
+    const box = { html: [125 * m, 80 * m, 400 - 250 * m, 300 - 160 * m], body: [125 - 65 * mx, 80 + 45 * my, 150 + 130 * mx, 140 - 90 * my] };
+    const down = 160 * pr(t, 19.2, 22.2) + 704 * pr(t, 25.6, 27.6); /* offset of the inset shadow, 0 to 864px */
+    const lift = Math.min(pr(t, 49, 50.2), 1 - pr(t, 54.8, 56)); /* the inner shadow of body, removed for a while */
+    const seen = { html: pr(t, 0, 0.5), body: pr(t, 8.6, 9.4) };
+    for (const n of ['html', 'body']) {
+      const [x, y, w, h] = box[n], fill = Math.min(h, down), full = down >= h && !(n === 'body' && lift > 0);
+      put(B[n], x, y, w, h); put(F[n], x, y, w, fill); put(H[n], x, y + down, w, h);
+      B[n].style.opacity = seen[n];
+      B[n].style.background = down > 0 ? 'none' : mix(teach * 0.45, COL[n], n === 'html' ? 'transparent' : BG);
+      B[n].style.outlineColor = `color-mix(in srgb, ${n === 'html' || teach ? '#fff' : '#1b2036'} ${(end * 100).toFixed(1)}%, transparent)`;
+      F[n].style.opacity = down > 0 ? 1 : 0;
+      F[n].style.background = mix(teach, COL[n], INK);
+      /* until the shadow covers it, the slate background of the box is under the shadow */
+      if (down > 0 && !full) {
+        const top = n === 'body' && lift > 0 ? mix(1 - lift, mix(teach, COL[n], INK), BG) : mix(teach, COL[n], INK);
+        F[n].style.height = h + 'px';
+        F[n].style.background = `linear-gradient(${top} ${fill}px, ${BG} ${fill}px)`;
+      }
+      H[n].style.opacity = t < 27.8 ? win(t, 18.5, 27.8) : 0;
+      H[n].style.borderColor = n === 'html' ? '#fff' : '#1b2036';
+    }
+    [['b', 'body', 31, 33.2], ['h', 'html', 40, 42.2]].forEach(([k, n, a, z]) => {
+      const [x, y, w, h] = box[n], d = 300 * pr(t, a, z);
+      [-1, 1].forEach((side, i) => {
+        const e = S[k + (i + 1)];
+        put(e, x + side * d, y, w, h);
+        e.style.opacity = d > 0 ? 1 : 0;
+        e.style.background = mix(teach, COL[k], INK);
+      });
+    });
+    Object.keys(L).forEach((n) => { L[n].style.opacity = win(t, ...W[n]); });
+    live.textContent = t < 8 ? '400 − 2 × 125 = 150px · 300 − 2 × 80 = 140px'
+      : t < 18 ? '150 + 2 × 65 = 280px · 140 − 2 × 45 = 50px'
+      : t < 30 ? (fr ? 'trou décalé de' : 'hole moved by') + ' ' + Math.round(down) + 'px · 9 × 96 = 864px'
+      : t < 39 ? '75vw = 300px · 300 − 280 = 20px'
+      : t < 47 ? '125 + 150 − 300 = -25 · 125 + 300 = 425'
+      : t < 57 ? (fr ? 'fond de body' : "body's background") + c + (lift > 0.5 ? 'visible' : (fr ? 'caché' : 'hidden'))
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
