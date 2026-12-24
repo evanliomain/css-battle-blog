@@ -1,0 +1,118 @@
+<figure class="anim t0428" data-duration="66" data-scene="t0428" data-wide="-70 -40 540 380" data-off-label="-66 -36" style="--bg:#66dbb8">
+<style>
+.t0428 .scene [data-c]{position:absolute;left:0;top:0}
+.t0428 .scene [data-c="w"]{left:-80px;top:-50px;width:560px;height:400px;background:#fff}
+.t0428 .scene [data-c="m"]{background:#66dbb8}
+.t0428 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #4c4c6b}
+.t0428 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0428 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0428 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0428 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert menthe, trois bandes horizontales violet gris, une épaisse entre deux fines, et un anneau vertical en forme de pilule au centre{% else %}On a mint green background, three horizontal purple-gray bands, a thick one between two thin ones, and an upright pill-shaped ring in the center{% endif %}"><div class="scene">
+<div data-c="w"></div><div data-c="m"></div>
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d="5" style="left:-17.75px;top:149.5px;width:435.5px;height:1px;border-width:calc(1.5px * var(--k, 1)) 0 0"></div>
+<div data-d="7" style="left:150px;top:100px;width:15px;height:20px"></div><div data-d="7" style="left:235px;top:100px;width:15px;height:20px"></div>
+<div data-d="7" style="left:150px;top:130px;width:15px;height:40px"></div><div data-d="7" style="left:235px;top:130px;width:15px;height:40px"></div>
+<div data-d="7" style="left:150px;top:180px;width:15px;height:20px"></div><div data-d="7" style="left:235px;top:180px;width:15px;height:20px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:32px">html</span>
+<span class="zlab" data-l="b1" style="--x:322px;--y:150px">100 × 200px</span>
+<span class="zlab" data-l="a2" style="--x:122px;--y:58px">50px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:92px">35px</span>
+<span class="zlab" data-l="a3" style="--x:320px;--y:150px">body</span>
+<span class="zlab" data-l="b3" style="--x:320px;--y:228px">390 × 118px</span>
+<span class="zlab" data-l="a4" style="--x:320px;--y:150px">body</span>
+<span class="zlab" data-l="b4" style="--x:328px;--y:232px">15px → 20px</span>
+<span class="zlab" data-l="a5" style="--x:320px;--y:150px">p</span>
+<span class="zlab" data-l="b5" style="--x:328px;--y:232px">20 + 20 = 40px</span>
+<span class="zlab" data-l="a6" style="--x:328px;--y:232px">{% if include.lang == "fr" %}fond{% else %}background{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:320px;--y:40px">{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:32px">html</span>
+<span class="zlab" data-l="b7" style="--x:60px;--y:110px">body</span>
+<span class="zlab" data-l="c7" style="--x:60px;--y:150px">p</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#e4572e"></i>html</span><span><i style="--c:#3b6fe0"></i>body</span><span><i style="--c:#b03fae"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p></span>&lt;style>*{<span data-on="1">margin:50 150;border:16q solid#4C4C6B</span>;<span data-on="2">border-radius:1in</span>;<span data-on="3">+*</span>{<span data-on="4">zoom:1.33</span>;<span data-on="3">margin:26-160</span>;<span data-on="6" data-tone="2">background:#66DBB8</span>;<span data-on="5">*{margin:8q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, une bordure de 15px"><h3>1. html, une bordure de 15px</h3><p><code>*</code> vise tous les éléments. Voici d'abord html, à sa taille finale : ses marges lui laissent 100 × 200px. <code>16q</code> fait 15,12px, dessinés sur 15px.</p></div>
+<div class="cap" data-t="9" data-step="Un anneau en pilule"><h3>2. Un anneau en pilule</h3><p><code>1in</code> fait 96px. C'est trop pour une boîte de 100px de large : le navigateur réduit le rayon à 50px. L'intérieur a un rayon de 35px.</p></div>
+<div class="cap" data-t="18" data-step="body traverse html"><h3>3. body traverse html</h3><p><code>+*</code> vise un élément qui suit un frère : ici, body, qui suit head. Ses marges de -160px le font sortir de html. Sans zoom, il fait 390px de large.</p></div>
+<div class="cap" data-t="28" data-step="Le zoom de body"><h3>4. Le zoom de body</h3><p><code>zoom:1.33</code> agrandit la bordure et les marges de body. Ses bandes font 20px. Ses bouts ronds sortent presque entièrement du canevas.</p></div>
+<div class="cap" data-t="38" data-step="p, la bande épaisse"><h3>5. p, la bande épaisse</h3><p>p est vide, sa hauteur est de 0. Ses bordures du haut et du bas se touchent (pointillés). Il est dans body, le zoom vaut donc aussi pour lui.</p></div>
+<div class="cap" data-t="48" data-step="Le fond quitte body"><h3>6. Le fond quitte body</h3><p>Peint sur body, le fond cacherait l'anneau entre les bandes. Mais html n'a pas de fond : celui de body va donc au canevas, derrière tout le reste.</p></div>
+<div class="cap" data-t="57" data-step="Les croisements"><h3>7. Les croisements</h3><p>Les bandes passent devant l'anneau. Aux six croisements (pointillés), tout a la même couleur : dans l'image finale, rien ne s'y voit.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="125 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 125 caractères</h3><p>html fait l'anneau, body les deux bandes fines, et p la bande épaisse.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a 15px border"><h3>1. html, a 15px border</h3><p><code>*</code> matches every element. Here is html first, at its final size: its margins leave 100 × 200px. <code>16q</code> is 15.12px, drawn as 15px.</p></div>
+<div class="cap" data-t="9" data-step="A pill-shaped ring"><h3>2. A pill-shaped ring</h3><p><code>1in</code> is 96px. That is too much for a box 100px wide: the browser reduces the radius to 50px. The inside has a radius of 35px.</p></div>
+<div class="cap" data-t="18" data-step="body crosses html"><h3>3. body crosses html</h3><p><code>+*</code> matches an element that follows a sibling: here, body, which follows head. Its -160px margins push it out of html. With no zoom, it is 390px wide.</p></div>
+<div class="cap" data-t="28" data-step="The zoom of body"><h3>4. The zoom of body</h3><p><code>zoom:1.33</code> enlarges the border and the margins of body. Its bands are 20px thick. Its round ends are almost entirely off canvas.</p></div>
+<div class="cap" data-t="38" data-step="p, the thick band"><h3>5. p, the thick band</h3><p>p is empty, its height is 0. Its top and bottom borders touch (dashed line). It is inside body, so the zoom applies to it too.</p></div>
+<div class="cap" data-t="48" data-step="The background leaves body"><h3>6. The background leaves body</h3><p>Painted on body, the background would hide the ring between the bands. But html has no background, so the one of body goes to the canvas, behind everything else.</p></div>
+<div class="cap" data-t="57" data-step="The crossings"><h3>7. The crossings</h3><p>The bands pass in front of the ring. At the six crossings (dashed), everything has the same color: in the final picture, nothing shows there.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="125 characters · 100% match"><h3>8. Result: 125 characters</h3><p>html makes the ring, body the two thin bands, and p the thick one.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0428 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const white = fig.querySelector('[data-c="w"]'), mint = fig.querySelector('[data-c="m"]');
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#4c4c6b', C = { html: '#e4572e', body: '#3b6fe0', p: '#b03fae' };
+  /* boxes [left, top, right, bottom], measured in Chrome with and without the zoom; the tops and bottoms are where Chrome paints them */
+  const B0 = [5, 91, 395, 209], B1 = [-47.8, 100, 447.8, 200], WIDE = [-80, -50, 480, 350];
+  const lerp = (a, b, k) => a.map((v, j) => v + (b[j] - v) * k);
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { a1: [2, 9], b1: [3, 9], a2: [12.4, 18], b2: [13, 18], a3: [22, 28], b3: [22.6, 28], a4: [32, 38], b4: [32.6, 38], a5: [40.6, 48], b5: [42.4, 48], a6: [49.6, 52.6], b6: [55, 57], a7: [57.8, 62], b7: [57.8, 62], c7: [57.8, 62] };
+  put(E.html, [150, 50, 250, 250]); E.html.style.borderWidth = '15px';
+  put(E.p, [-17.75, 130, 417.75, 170]); E.p.style.borderWidth = '20px'; E.p.style.borderRadius = '20px';
+  return (t) => {
+    const z = pr(t, 29, 31.6), teach = fig.dataset.teach === '1' ? 1 - pr(t, 62.4, 63.6) : 0;
+    const { html, body, p } = E;
+    html.style.borderRadius = 50 * pr(t, 10, 12.2) + 'px';
+    const b = lerp(B0, B1, z);
+    put(body, b);
+    body.style.borderWidth = 15 + 5 * z + 'px';
+    body.style.borderRadius = (b[3] - b[1]) / 2 + 'px';
+    for (const e of [html, body, p]) e.style.borderColor = mix(teach, C[e.dataset.b], INK);
+    p.style.backgroundColor = mix(teach, C.p, INK); /* no seam between its two borders */
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 19, 20.4); p.style.opacity = pr(t, 39, 40.2);
+    /* the background: first shown on body, over the ring, then sent to the canvas, under it */
+    const on = pr(t, 48.6, 49.4), out = pr(t, 52.8, 54.6);
+    body.style.backgroundColor = `rgb(102 219 184 / ${(on * (1 - pr(t, 52.6, 53.4))).toFixed(3)})`;
+    body.style.backgroundClip = 'padding-box';
+    put(mint, lerp(B1, WIDE, out));
+    mint.style.borderRadius = 50 * (1 - out) + 'px';
+    mint.style.opacity = on;
+    white.style.display = mint.style.display = t >= 54.6 ? 'none' : 'block';
+    dash.forEach((d) => { d.style.opacity = d.dataset.d === '5' ? win(t, 41.4, 48) : win(t, 57.8, 62); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 150 = 100px · 300 − 2 × 50 = 200px'
+      : t < 18 ? '100 / 2 = 50px · 50 − 15 = 35px'
+      : t < 28 ? '70 + 2 × 160 = 390px'
+      : t < 38 ? n('15.12 × 1.33 = 20.11 → 20px')
+      : t < 48 ? n('8q × 1.33 = 10.05px') + ' · 0 + 2 × 20 = 40px'
+      : t < 57 ? 'body → ' + (fr ? 'canevas' : 'canvas')
+      : t < 62 ? '2 × 15 × (20 + 40 + 20) = ' + (fr ? '2\u00a0400' : '2,400') + 'px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
