@@ -1,0 +1,85 @@
+<figure class="anim t0103" data-duration="47" data-scene="t0103" data-wide="-50 -40 500 480" data-off-label="-46 412" style="--bg:#84b9c7">
+<style>
+.t0103 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t0103 .scene svg .t0103-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0103 .scene svg .t0103-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t0103 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0103 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center}
+@media (max-width:700px){.t0103 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-bleu, un grand disque gris clair avec une découpe ronde en haut et une en bas, et un lobe rond à gauche et à droite{% else %}On a blue-gray background, a large light gray disc with a round cut at the top and one at the bottom, and a round lobe on the left and on the right{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><circle data-p="disc" cx="200" cy="150" r="100"/><g data-p="h"><circle cx="50" cy="50" r="50"/><circle cx="200" cy="50" r="50"/><circle cx="350" cy="50" r="50"/><circle cx="50" cy="250" r="50"/><circle cx="200" cy="250" r="50"/><circle cx="350" cy="250" r="50"/></g><g data-p="b"><circle cx="100" cy="150" r="50"/><circle cx="300" cy="150" r="50"/><circle cx="100" cy="350" r="50"/><circle cx="300" cy="350" r="50"/></g><g data-p="hb"><path class="t0103-u" d="M0 0h400v300h-400ZM0 100h400M0 200h400"/><path class="t0103-o" d="M0 0h400v300h-400ZM0 100h400M0 200h400"/></g><g data-p="bb"><path class="t0103-u" d="M50 100h300v300h-300ZM50 200h300M50 300h300"/><path class="t0103-o" d="M50 100h300v300h-300ZM50 200h300M50 300h300"/></g><g data-p="dr"><path class="t0103-u" d="M200 150H300"/><path class="t0103-o" d="M200 150H300"/></g><g data-p="cut"><circle class="t0103-u" cx="200" cy="50" r="50"/><circle class="t0103-o" cx="200" cy="50" r="50"/><circle class="t0103-u" cx="200" cy="250" r="50"/><circle class="t0103-o" cx="200" cy="250" r="50"/></g><g data-p="lobe"><circle class="t0103-u" cx="100" cy="150" r="50"/><circle class="t0103-o" cx="100" cy="150" r="50"/><circle class="t0103-u" cx="300" cy="150" r="50"/><circle class="t0103-o" cx="300" cy="150" r="50"/></g></svg>
+<span class="zlab" data-l="h" style="--x:200px;--y:50px">html · 400 × 300</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:250px">body · 300 × 300</span>
+<span class="zlab" data-l="r" style="--x:250px;--y:130px">100px</span>
+<span class="zlab" data-l="ht" style="--x:200px;--y:50px">html</span>
+<span class="zlab" data-l="hu" style="--x:200px;--y:250px">html</span>
+<span class="zlab" data-l="bl" style="--x:100px;--y:150px">body</span>
+<span class="zlab" data-l="br" style="--x:300px;--y:150px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f0b429"></i>{% if include.lang == "fr" %}disque du dégradé{% else %}disc of the gradient{% endif %}</span><span><i style="--c:#3f6ff5"></i>{% if include.lang == "fr" %}points de html{% else %}dots of html{% endif %}</span><span><i style="--c:#3fa34d"></i>{% if include.lang == "fr" %}points de body{% else %}dots of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1 3 4">border-block:dotted 25vw</span>;<span data-on="3 5" data-tone="2">color:84B9C7</span>;*{background:<span data-on="2">radial-gradient(1q,#7662,25vw,#84B9C7)fixed</span>;<span data-on="4 5" data-tone="2">color:ECEBEB</span>;<span data-on="1">margin:0 50-200</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html remplit le canevas. body commence 100px plus bas, sous la bordure du haut de html, avec 50px de marge de chaque côté. Chaque boîte a deux bordures de 100px, en haut et en bas.</p></div>
+<div class="cap" data-t="9" data-step="Le grand disque"><h3>2. Le grand disque</h3><p>Le dégradé de body passe au canevas. Avec <code>fixed</code>, son centre est celui de la fenêtre. Il change de couleur d'un coup, à 100px du centre.</p></div>
+<div class="cap" data-t="17" data-step="Les points de html"><h3>3. Les points de html</h3><p>Une bordure <code>dotted</code> de 100px donne des disques de 100px de large. Sur 400px, il y en a trois. Leur vraie couleur est celle du fond.</p></div>
+<div class="cap" data-t="25" data-step="Les points de body"><h3>4. Les points de body</h3><p>C'est la même bordure, mais sur 300px&nbsp;: il y a deux points. Ils sont gris clair. Ceux du bas tombent hors du canevas.</p></div>
+<div class="cap" data-t="33" data-step="Mordre ou dépasser"><h3>5. Mordre ou dépasser</h3><p>De la couleur du fond, deux points de html découpent le disque en haut et en bas. De la couleur claire, deux points de body le prolongent à gauche et à droite.</p></div>
+<div class="cap" data-t="41" data-step="Résultat" data-live="132 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 132 caractères</h3><p>Un dégradé et une bordure, écrits une fois chacun. Les quatre points des coins sont toujours là, mais ils ont la couleur du fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html fills the canvas. body starts 100px lower, below the top border of html, with a margin of 50px on each side. Each box has two borders of 100px, at the top and at the bottom.</p></div>
+<div class="cap" data-t="9" data-step="The large disc"><h3>2. The large disc</h3><p>The gradient of body goes to the canvas. With <code>fixed</code>, its center is the center of the window. It changes color all at once, 100px from the center.</p></div>
+<div class="cap" data-t="17" data-step="The dots of html"><h3>3. The dots of html</h3><p>A <code>dotted</code> border of 100px gives discs 100px wide. On 400px, there are three of them. Their real color is the color of the background.</p></div>
+<div class="cap" data-t="25" data-step="The dots of body"><h3>4. The dots of body</h3><p>It is the same border, but on 300px: there are two dots. They are light gray. Those at the bottom fall outside the canvas.</p></div>
+<div class="cap" data-t="33" data-step="Bite or bulge"><h3>5. Bite or bulge</h3><p>In the background color, two dots of html cut the disc at the top and at the bottom. In the light color, two dots of body extend it on the left and on the right.</p></div>
+<div class="cap" data-t="41" data-step="Result" data-live="132 characters · 100% match"><h3>6. Result: 132 characters</h3><p>One gradient and one border, each written once. The four dots in the corners are still there, but they have the color of the background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0103 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const H = [...P.h.children], B = [...P.b.children];
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { h: [0.6, 9], b: [4, 9], r: [12, 17], ht: [20, 25], hu: [20, 25], bl: [28, 33], br: [28, 33] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 : 0;
+    P.disc.setAttribute('r', 100 * pr(t, 9.4, 11.6));
+    P.disc.style.fill = mix(teach * (1 - pr(t, 41.2, 42.8)), '#f0b429', '#edebeb');
+    P.h.style.fill = mix(teach * (1 - pr(t, 33.6, 35)), '#3f6ff5', '#84b9c7');
+    P.b.style.fill = mix(teach * (1 - pr(t, 41.2, 42.8)), '#3fa34d', '#ecebeb');
+    H.forEach((e, i) => e.setAttribute('r', 50 * pr(t, 17.4 + i * 0.3, 18.6 + i * 0.3)));
+    B.forEach((e, i) => e.setAttribute('r', 50 * pr(t, 25.4 + i * 0.4, 26.6 + i * 0.4)));
+    P.hb.style.opacity = Math.max(1 - pr(t, 8.7, 9), win(t, 17, 25));
+    P.bb.style.opacity = Math.max(win(t, 3.4, 9), win(t, 25, 33));
+    P.dr.style.opacity = win(t, 11.8, 17);
+    P.cut.style.opacity = win(t, 33.6, 41);
+    P.lobe.style.opacity = win(t, 36.6, 41);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 3.4 ? 'html' + c + 'x = 0, y = 0'
+      : t < 9 ? 'body' + c + 'x = 50, y = 100'
+      : t < 17 ? '25vw = 100px'
+      : t < 25 ? (fr ? 'html' + c + '3 points par bordure, 50px entre deux points' : 'html: 3 dots per border, 50px between two dots')
+      : t < 33 ? (fr ? 'body' + c + '2 points par bordure, 100px entre les deux' : 'body: 2 dots per border, 100px between them')
+      : t < 36.6 ? (fr ? 'html' + c + 'couleur du fond' : 'html: background color')
+      : t < 41 ? (fr ? 'body' + c + 'gris clair' : 'body: light gray')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
