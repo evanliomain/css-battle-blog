@@ -1,0 +1,104 @@
+<figure class="anim t0811" data-duration="68" data-scene="t0811" data-wide="-320 -20 808 420" data-off-label="-312 -12" style="--bg:#b673a6">
+<style>
+.t0811 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0;outline:0 solid transparent}
+.t0811 .scene [data-b]::after{content:"";position:absolute;inset:0;border-radius:inherit;border:calc(2px * var(--k, 1)) dashed #fff;opacity:var(--t0811-line, 0)}
+.t0811 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0811 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0811 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet-rose, deux blocs bleus en bas à gauche et à droite, chacun avec une bande grise et un disque bleu sur son coin, et un disque gris entre les deux{% else %}On a purple-pink background, two blue blocks at the bottom left and right, each with a gray band and a blue disc on its corner, and a gray disc between them{% endif %}"><div class="scene">
+<div data-b="g5"></div><div data-b="g9"></div><div data-b="b5"></div><div data-b="b9"></div><div data-b="html"></div><div data-b="q9"></div><div data-b="q5"></div><div data-b="p35"></div><div data-b="p25"></div><div data-b="body"></div>
+<span class="zlab" data-l="h1" style="--x:-160px;--y:215px">html · 218 × 218px</span>
+<span class="zlab" data-l="a2" style="--x:68px;--y:212px">9lh = 162px</span>
+<span class="zlab" data-l="b2" style="--x:332px;--y:212px">5in = 480px</span>
+<span class="zlab" data-l="a3" style="--x:60px;--y:212px">{% if include.lang == "fr" %}-30,24px{% else %}-30.24px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:340px;--y:212px">{% if include.lang == "fr" %}-30,24px{% else %}-30.24px{% endif %}</span>
+<span class="zlab" data-l="p4" style="--x:-160px;--y:100px">{% if include.lang == "fr" %}body · 40 × 39,61px{% else %}body · 40 × 39.61px{% endif %}</span>
+<span class="zlab" data-l="f5" style="--x:-118px;--y:106px">9lh</span>
+<span class="zlab" data-l="g5" style="--x:200px;--y:106px">5in</span>
+<span class="zlab" data-l="c6" style="--x:70px;--y:226px">25pc 32q</span>
+<span class="zlab" data-l="d6" style="--x:330px;--y:226px">35pc 32q</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#0f6b4f"></i>html</span><span><i style="--c:#27348b"></i>body</span><span><i style="--c:#ffb03a"></i>{% if include.lang == "fr" %}repli, gris{% else %}fallback, gray{% endif %}</span><span><i style="--c:#c2410c"></i>{% if include.lang == "fr" %}repli, bleu{% else %}fallback, blue{% endif %}</span><span><i style="--c:#22d3ee"></i>--s</span><span><i style="--c:#f5f06a"></i>{% if include.lang == "fr" %}ombre commune{% else %}shared shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{background:#B673A6;<span data-on="1">margin:150 412-68-230</span>;<span data-on="2 4">border-radius:32q</span>;<span data-on="3" data-tone="2">color:619EBF</span>;box-shadow:<span data-on="5 6" data-tone="2">var(--s,</span><span data-on="3 5">9lh 0 0-32q,5in 0 0-32q</span>,<span data-on="2 5">9lh 0#D9D9D9</span><span data-on="5 6" data-tone="2">)</span>,<span data-on="2 5">5in 0#D9D9D9</span>;*{<span data-on="4">margin:-9%248 198-70</span>;<span data-on="6">--s:35pc 32q,25pc 32q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte hors du canevas"><h3>1. Une boîte hors du canevas</h3><p>Les marges de html lui laissent 218px de large et 218px de haut, à gauche du canevas. Seul son fond se voit&nbsp;: il va à tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Deux ombres grises"><h3>2. Deux ombres grises</h3><p>Les deux ombres grises ont la taille et les coins arrondis de html. L'une avance de 162px, l'autre de 480px. Chacune ne montre qu'un seul coin arrondi.</p></div>
+<div class="cap" data-t="20" data-step="Deux ombres bleues, plus petites"><h3>3. Deux ombres bleues, plus petites</h3><p>Mêmes déplacements, mais <code>-32q</code> retire 30,24px de chaque côté. Sans couleur écrite, elles prennent celle du texte. Elles viennent avant les grises dans la liste, donc au-dessus.</p></div>
+<div class="cap" data-t="31" data-step="body est un disque"><h3>4. body est un disque</h3><p>body est lui aussi hors du canevas. Il fait environ 40px de côté. Son rayon dépasse la moitié de la boîte, c'est donc un disque.</p></div>
+<div class="cap" data-t="40" data-step="La même liste sur body"><h3>5. La même liste sur body</h3><p>Sans <code>--s</code>, body aurait les quatre ombres de html. Les bleues, rétrécies, n'ont plus de taille. Une grise reste hors du canevas, l'autre fait le disque gris.</p></div>
+<div class="cap" data-t="51" data-step="--s remplace trois ombres"><h3>6. --s remplace trois ombres</h3><p>body a sa propre <code>--s</code>. Ses deux ombres remplacent les trois du repli. Elles sont bleues, et se posent sur les coins des blocs. La dernière ombre reste.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="195 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 195 caractères</h3><p>Deux boîtes invisibles et sept ombres. La même ombre fait le bloc gris de droite et le disque gris.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box off the canvas"><h3>1. A box off the canvas</h3><p>The margins of html leave it 218px wide and 218px high, on the left of the canvas. Only its background shows: it goes to the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="Two gray shadows"><h3>2. Two gray shadows</h3><p>The two gray shadows have the size and the round corners of html. One moves by 162px, the other by 480px. Each one shows a single round corner.</p></div>
+<div class="cap" data-t="20" data-step="Two blue shadows, smaller"><h3>3. Two blue shadows, smaller</h3><p>Same moves, but <code>-32q</code> takes 30.24px off each side. With no color written, they take the one of the text. They come before the gray ones in the list, so they go on top.</p></div>
+<div class="cap" data-t="31" data-step="body is a disc"><h3>4. body is a disc</h3><p>body is off the canvas too. It is about 40px on each side. Its radius is more than half of the box, so it is a disc.</p></div>
+<div class="cap" data-t="40" data-step="The same list on body"><h3>5. The same list on body</h3><p>Without <code>--s</code>, body would get the four shadows of html. The blue ones, shrunk, have no size left. One gray one stays off the canvas, the other makes the gray disc.</p></div>
+<div class="cap" data-t="51" data-step="--s replaces three shadows"><h3>6. --s replaces three shadows</h3><p>body has its own <code>--s</code>. Its two shadows replace the three of the fallback. They are blue, and land on the corners of the blocks. The last shadow stays.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="195 characters · 100% match"><h3>7. Result: 195 characters</h3><p>Two invisible boxes and seven shadows. The same shadow makes the right gray block and the gray disc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0811 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), labels = $$('.scene [data-l]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#b673a6', GRAY = '#d9d9d9', BLUE = '#619ebf';
+  /* boxes measured in Chrome [left, top, right, bottom], drawn to the nearest px */
+  const HTML = [-230, 150, -12, 368], BODY = [-300, 130, -260, 170];
+  const put = (e, b, dx, dy, s, r) => { e.style.transform = `translate(${b[0] + dx + s}px,${b[1] + dy + s}px)`; e.style.width = b[2] - b[0] - 2 * s + 'px'; e.style.height = b[3] - b[1] - 2 * s + 'px'; e.style.borderRadius = Math.max(0, r - s) + 'px'; };
+  const W = { h1: [3.8, 9], a2: [12.4, 20], b2: [15.8, 20], a3: [26.8, 31], b3: [26.8, 31], p4: [34, 40], f5: [43.4, 51], g5: [46.4, 51], c6: [58.6, 62], d6: [55.6, 62] };
+  return (t) => {
+    const end = 1 - pr(t, 62.4, 63.8), teach = fig.dataset.teach === '1' ? end : 0;
+    const k = pr(t, 1.2, 3.6), kb = pr(t, 32, 33.8);
+    const show = (key, color, real, o, line) => { const e = E[key]; e.style.backgroundColor = mix(teach, color, real); e.style.opacity = o; e.style.setProperty('--t0811-line', line); };
+    put(E.html, [HTML[0] * k, HTML[1] * k, 400 + (HTML[2] - 400) * k, 300 + (HTML[3] - 300) * k], 0, 0, 0, 30.24 * pr(t, 9.2, 10));
+    put(E.body, BODY, 0, 0, 0, 20 * kb);
+    put(E.g9, HTML, 162 * pr(t, 10.2, 12.2), 0, 0, 30.24);
+    put(E.g5, HTML, 480 * pr(t, 13, 15.6), 0, 0, 30.24);
+    const s = 30 * pr(t, 24.8, 26.6);
+    put(E.b9, HTML, 162 * pr(t, 21, 23.8), 0, s, 30);
+    put(E.b5, HTML, 480 * pr(t, 21, 23.8), 0, s, 30);
+    put(E.q9, BODY, 162 * pr(t, 41.4, 43.2), 0, 0, 20);
+    put(E.q5, BODY, 480 * pr(t, 43.8, 46.2), 0, 0, 20);
+    const a = pr(t, 53, 55.4), b = pr(t, 56, 58.4);
+    put(E.p35, BODY, 560 * a, 30 * a, 0, 20);
+    put(E.p25, BODY, 400 * b, 30 * b, 0, 20);
+    const on = (x) => (t >= x ? 1 : 0);
+    show('html', '#0f6b4f', BG, pr(t, 0.3, 1), end);
+    show('body', '#27348b', BG, pr(t, 31.3, 32), end);
+    show('g9', '#ffb03a', GRAY, on(10.2), win(t, 10.2, 20));
+    show('g5', '#f5f06a', GRAY, on(13), win(t, 13, 20));
+    show('b9', '#c2410c', BLUE, on(21), win(t, 21, 31));
+    show('b5', '#c2410c', BLUE, on(21), win(t, 21, 31));
+    show('q9', '#ffb03a', GRAY, on(41.4) * (1 - pr(t, 51.6, 52.6)), end);
+    show('q5', '#f5f06a', GRAY, on(43.8), win(t, 43.8, 51));
+    show('p35', '#22d3ee', BLUE, on(53), win(t, 53, 62));
+    show('p25', '#22d3ee', BLUE, on(56), win(t, 56, 62));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 412 + 230 = 218 · 300 − 150 + 68 = 218'
+      : t < 20 ? '9 × 18 = 162px · 5 × 96 = 480px'
+      : t < 31 ? n('32q = 30.24px · 30.24 − 30.24 = 0')
+      : t < 40 ? n('218 − 248 + 70 = 40 · 218 + 19.61 − 198 = 39.61')
+      : t < 51 ? n('40 − 2 × 30.24 < 0')
+      : t < 62 ? '25pc = 400px · 35pc = 560px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
