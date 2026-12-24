@@ -1,0 +1,110 @@
+<figure class="anim t0906" data-duration="72" data-scene="t0906" data-wide="-80 -290 560 660" data-off-label="-74 -284" style="--bg:#142932">
+<style>
+.t0906 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0906 .scene [data-b=page]{width:400px;height:300px;background:#fff}
+.t0906 .scene [data-o]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-.75px * var(--k, 1))}
+/* only what goes past the bottom of body can be seen: cutting the rest avoids hairlines along its sides */
+.t0906 .scene [data-b^=s]{clip-path:inset(100% -400px -400px -400px)}
+.t0906 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0906 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0906 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-vert très sombre, un T vert vif évidé&nbsp;: une tête horizontale aux bouts ronds et un pied rectangulaire, avec des évidements rectangulaires{% else %}On a very dark blue-green background, a bright green hollow T: a horizontal head with round ends and a rectangular foot, with rectangular hollows{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="out"></div><div data-b="in"></div><div data-b="s3"></div><div data-b="s2"></div><div data-b="s1"></div><div data-b="html" data-o></div><div data-b="body" data-o></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:95px">{% if include.lang == "fr" %}html&nbsp;: 310 × 120px{% else %}html: 310 × 120px{% endif %}</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:95px">html</span>
+<span class="zlab" data-l="o2" style="--x:200px;--y:220px">0 63q 0 9in</span>
+<span class="zlab" data-l="i3" style="--x:200px;--y:200px">inset 8in -5pc</span>
+<span class="zlab" data-l="b4" style="--x:201px;--y:-105px">body{% if include.lang == "fr" %}&nbsp;: 250 × 336,9px{% else %}: 250 × 336.9px{% endif %}</span>
+<span class="zlab" data-l="t4" style="--x:201px;--y:-225px">y = {% if include.lang == "fr" %}-271,9{% else %}-271.9{% endif %}</span>
+<span class="zlab" data-l="y4" style="--x:201px;--y:88px">y = 65</span>
+<span class="zlab" data-l="b5" style="--x:201px;--y:-105px">body</span>
+<span class="zlab" data-l="s5" style="--x:201px;--y:95px">0 63q</span>
+<span class="zlab" data-l="b6" style="--x:201px;--y:-105px">body</span>
+<span class="zlab" data-l="f6" style="--x:201px;--y:230px">0 70vw 0</span>
+<span class="zlab" data-l="g6" style="--x:300px;--y:285px">{% if include.lang == "fr" %}-5pc&nbsp;: 90px{% else %}-5pc: 90px{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:201px;--y:-105px">body</span>
+<span class="zlab" data-l="f7" style="--x:201px;--y:200px">-1q 70vw 0</span>
+<span class="zlab" data-l="g7" style="--x:300px;--y:285px">-116q{% if include.lang == "fr" %}&nbsp;: 30,8px{% else %}: 30.8px{% endif %}</span>
+</div>
+</div>
+<div class="legend">
+{%- if include.lang == "fr" %}<span><i style="--c:#4a6fd0"></i>html, ombre extérieure</span><span><i style="--c:#a6d64a"></i>html, ombre inset</span><span><i style="--c:#ff7a66"></i>body, ombre 1</span><span><i style="--c:#a98bff"></i>body, ombre 2</span><span><i style="--c:#ffc04d"></i>body, ombre 3</span>
+{%- else %}<span><i style="--c:#4a6fd0"></i>html, outer shadow</span><span><i style="--c:#a6d64a"></i>html, inset shadow</span><span><i style="--c:#ff7a66"></i>body, shadow 1</span><span><i style="--c:#a98bff"></i>body, shadow 2</span><span><i style="--c:#ffc04d"></i>body, shadow 3</span>
+{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>&amp;{<span data-on="1">border-radius:1in;margin:35 45 145</span>}*{<span data-on="2 5 7" data-tone="2">color:142932</span>;box-shadow:<span data-on="2 5">0 63q</span> <span data-on="5" data-tone="2">var(--s,</span><span data-on="2">0 9in</span>,<span data-on="3">inset 8in</span><span data-on="5" data-tone="2">)</span><span data-on="3 6">-5pc#00D47E</span>;*{<span data-on="4">margin:-99%29 90 31</span>;<span data-on="5">--s:,</span><span data-on="7">-1q 70vw 0-116q</span>,<span data-on="6">0 70vw 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html est une pilule"><h3>1. html est une pilule</h3><p>Les marges laissent à html 310 × 120px. Un rayon de <code>1in</code>, 96px, est trop grand pour cette hauteur&nbsp;: il est réduit à 60px. Rien n'est encore peint, la page est blanche.</p></div>
+<div class="cap" data-t="9" data-step="Une ombre pour le fond"><h3>2. Une ombre pour le fond</h3><p><code>--s</code> n'existe pas sur html, la valeur de repli sert donc. La première ombre grandit de <code>9in</code>, 864px, et prend la couleur de <code>color</code>. Elle couvre tout, sauf la boîte.</p></div>
+<div class="cap" data-t="18" data-step="Une ombre inset pour le vert"><h3>3. Une ombre inset pour le vert</h3><p>Une ombre inset peint la boîte autour d'un trou. Ce trou part de 768px à droite et de 80px vers le haut&nbsp;: il sort de la boîte, et la pilule est toute verte.</p></div>
+<div class="cap" data-t="28" data-step="body monte hors du canevas"><h3>4. body monte hors du canevas</h3><p><code>-99%</code> se compte sur la largeur de html&nbsp;: -306,9px. body commence bien au-dessus du canevas et s'arrête à y = 65. body n'a pas de fond, on voit donc html à travers.</p></div>
+<div class="cap" data-t="37" data-step="La virgule du début"><h3>5. La virgule du début</h3><p>Sur body, <code>--s</code> existe et commence par une virgule. <code>0 63q</code> devient une ombre entière, de la couleur sombre. Elle descend de 59,5px&nbsp;: seul ce qui dépasse de body se voit.</p></div>
+<div class="cap" data-t="46" data-step="Le pied vert"><h3>6. Le pied vert</h3><p>La dernière ombre descend de 280px. La fin partagée, <code>-5pc</code>, est ici sa taille&nbsp;: 80px de moins de chaque côté. Il reste 90px de large. L'ombre 1 est peinte par-dessus.</p></div>
+<div class="cap" data-t="57" data-step="La fente sombre"><h3>7. La fente sombre</h3><p>L'ombre du milieu descend aussi de 280px, mais perd 109,6px de chaque côté. Elle est sombre et passe sur la verte&nbsp;: elle creuse le pied.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="163 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 163 caractères</h3><p>Deux boîtes sans fond et cinq ombres&nbsp;: deux pour html, trois pour body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html is a pill"><h3>1. html is a pill</h3><p>The margins leave 310 × 120px for html. A radius of <code>1in</code>, 96px, is too big for that height: it is reduced to 60px. Nothing is painted yet, the page is white.</p></div>
+<div class="cap" data-t="9" data-step="A shadow for the background"><h3>2. A shadow for the background</h3><p><code>--s</code> does not exist on html, so the fallback is used. The first shadow grows by <code>9in</code>, 864px, and takes the color of <code>color</code>. It covers everything except the box.</p></div>
+<div class="cap" data-t="18" data-step="An inset shadow for the green"><h3>3. An inset shadow for the green</h3><p>An inset shadow paints the box around a hole. This hole moves 768px to the right and 80px up: it leaves the box, and the pill is all green.</p></div>
+<div class="cap" data-t="28" data-step="body goes up, off canvas"><h3>4. body goes up, off canvas</h3><p><code>-99%</code> is counted on the width of html: -306.9px. body starts far above the canvas and stops at y = 65. body has no background, so html shows through it.</p></div>
+<div class="cap" data-t="37" data-step="The comma at the start"><h3>5. The comma at the start</h3><p>On body, <code>--s</code> exists and starts with a comma. <code>0 63q</code> becomes a whole shadow, in the dark color. It moves down by 59.5px: only what sticks out of body shows.</p></div>
+<div class="cap" data-t="46" data-step="The green foot"><h3>6. The green foot</h3><p>The last shadow moves down by 280px. The shared ending, <code>-5pc</code>, is its size here: 80px less on each side. A width of 90px is left. Shadow 1 is painted over it.</p></div>
+<div class="cap" data-t="57" data-step="The dark slot"><h3>7. The dark slot</h3><p>The middle shadow moves down by 280px too, but loses 109.6px on each side. It is dark and goes over the green one: it hollows out the foot.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="163 characters · 100% match"><h3>8. Result: 163 characters</h3><p>Two boxes with no background and five shadows: two for html, three for body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0906 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#142932', GREEN = '#00d47e', BLUE = '#4a6fd0', LIME = '#a6d64a', CORAL = '#ff7a66', LILAC = '#a98bff', AMBER = '#ffc04d';
+  const Q = 96 / 101.6;
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [1.6, 9], h2: [9.6, 18], o2: [13, 18], i3: [23.6, 28], b4: [33.4, 37], t4: [33.4, 37], y4: [33.4, 37], b5: [37.6, 46], s5: [41, 46], b6: [46.6, 57], f6: [49.4, 51.4], g6: [54, 57], b7: [57.6, 66], f7: [60.2, 62], g7: [64, 66] };
+  /* boxes and shadows measured in Chrome: html 45,35 310×120; body 76,-271.89 250×336.89 (30px high with a top margin of 0) */
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 66.4, 67.6) : 0, line = 1 - pr(t, 66.4, 67.6);
+    const h = Math.round(30 + 306.89 * pr(t, 30, 33)); /* whole px: the bottom edge stays at y = 65 */
+    const r = 60 * pr(t, 3.4, 5.4) + 'px';
+    for (const k of ['html', 'out', 'in']) { put(E[k], 45, 35, 310, 120); E[k].style.borderRadius = r; }
+    for (const k of ['body', 's1', 's2', 's3']) put(E[k], 76, 65 - h, 250, h);
+    const o = pr(t, 10, 13), i = pr(t, 19, 23.4);
+    E.out.style.boxShadow = o ? `0 ${63 * Q}px 0 ${864 * o}px ${mix(teach * 0.55, BLUE, DARK)}` : 'none';
+    E.out.style.opacity = pr(t, 9.8, 10.2);
+    E.in.style.boxShadow = i ? `inset ${768 * i}px ${-80 * i}px ${mix(teach, LIME, GREEN)}` : 'none';
+    E.page.style.opacity = 1 - pr(t, 24, 25);
+    const d1 = pr(t, 38.6, 41), d3 = pr(t, 47, 49.6), z3 = pr(t, 51.2, 53.6), d2 = pr(t, 58, 60.4), z2 = pr(t, 61.6, 63.6);
+    E.s1.style.boxShadow = d1 ? `0 ${63 * Q * d1}px ${mix(teach * 0.8, CORAL, DARK)}` : 'none';
+    E.s3.style.boxShadow = d3 ? `0 ${280 * d3}px 0 ${-80 * z3}px ${mix(teach, AMBER, GREEN)}` : 'none';
+    E.s2.style.boxShadow = d2 ? `${-Q * d2}px ${280 * d2}px 0 ${-116 * Q * z2}px ${mix(teach * 0.8, LILAC, DARK)}` : 'none';
+    const oc = mix(pr(t, 10, 13), '#ffffff', '#1b2036');
+    E.html.style.outlineColor = oc; E.body.style.outlineColor = '#ffffff';
+    E.html.style.opacity = pr(t, 0.4, 1.4) * line; E.body.style.opacity = pr(t, 28.4, 29.4) * line;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 45 = 310px · 300 − 35 − 145 = 120px'
+      : t < 18 ? (fr ? 'pas de --s' : 'no --s') + ' → 0 63q 0 9in, …'
+      : t < 28 ? '8in = 768px · -5pc = -80px'
+      : t < 37 ? (fr ? '-99\u00a0%' : '-99%') + n(' × 310 = -306.9px') + ' · 155 − 90 = 65'
+      : t < 46 ? '0 63q, … · ' + n('65 + 59.5 = 124.5')
+      : t < 57 ? '250 − 2 × 80 = 90px · 65 + 280 − 80 = 265'
+      : t < 66 ? n('250 − 2 × 109.6 = 30.8px · 65 + 280 − 109.6 = 235.4')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
