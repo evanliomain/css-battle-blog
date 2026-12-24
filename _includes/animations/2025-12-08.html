@@ -1,0 +1,110 @@
+<figure class="anim t1208" data-duration="62" data-scene="t1208" data-wide="-70 -40 540 450" style="--bg:#7dddeb">
+<style>
+.t1208 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #2a4cac;outline:0 solid #fff}
+.t1208 .scene [data-m]{position:absolute;background:rgb(255 255 255 / .55);opacity:0}
+.t1208 .scene [data-m="22"]{background:rgb(16 21 40 / .3)}
+.t1208 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1208 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1208 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu clair, une large bande horizontale bleu foncé, avec deux petits carrés au-dessus et deux barres verticales en dessous, au bord gauche et au bord droit de la bande{% else %}On a light blue background, a wide dark blue horizontal band, with two small squares above and two vertical bars below, at the left and right ends of the band{% endif %}"><div class="scene">
+<div data-m="8" data-w="2" style="left:0;top:8px;width:8px;height:226px"></div><div data-m="22" data-w="2" style="left:8px;top:8px;width:22px;height:226px"></div>
+<div data-m="8" data-w="2" style="left:392px;top:8px;width:8px;height:226px"></div><div data-m="22" data-w="2" style="left:370px;top:8px;width:22px;height:226px"></div>
+<div data-m="8" data-w="3" style="left:30px;top:0;width:340px;height:40px"></div><div data-m="8" data-w="3" style="left:30px;top:100px;width:340px;height:20px"></div><div data-m="8" data-w="3" style="left:30px;top:180px;width:340px;height:20px"></div>
+<div data-b="h6"></div><div data-b="h3"></div><div data-b="h1"></div>
+<span class="zlab" data-l="a6" style="--x:200px;--y:38px">h6</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:123px">h3</span>
+<span class="zlab" data-l="a1" style="--x:200px;--y:204px">h1</span>
+<span class="zlab" data-l="s2" style="--x:80px;--y:250px">8 + 22 = 30px</span>
+<span class="zlab" data-l="g0" style="--x:200px;--y:20px">40px</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:110px">40 − 20 = 20px</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:190px">40 − 20 = 20px</span>
+<span class="zlab" data-l="c6" style="--x:200px;--y:85px">{% if include.lang == "fr" %}h6&nbsp;: 30px{% else %}h6: 30px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:275px;--y:282px">{% if include.lang == "fr" %}h1&nbsp;: 89,6px{% else %}h1: 89.6px{% endif %}</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:55px">h6</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:215px">h1</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:105px">30px</span>
+<span class="zlab" data-l="e2" style="--x:200px;--y:135px">30px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f08c00"></i>h6</span><span><i style="--c:#7048e8"></i>h3</span><span><i style="--c:#d6336c"></i>h1</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;h6>&lt;h3>&lt;h1></span>&lt;style>&amp;{background:#7DDDEB;<span data-on="1">* *{</span><span data-on="1 6">border:solid 32q#2A4CAC</span>;<span data-on="2 3">margin:40 22-20</span>}<span data-on="4 5" data-tone="2">h6,h1{</span><span data-on="4">height:2.8em</span>;<span data-on="5">border-block:0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois titres vides"><h3>1. Trois titres vides</h3><p>h6, h3 et h1 se suivent dans body. Ils n'ont pas de texte, ils n'ont donc aucune hauteur. Leur bordure suffit à faire une barre&nbsp;: 30px en haut et 30px en bas.</p></div>
+<div class="cap" data-t="10" data-step="Les côtés"><h3>2. Les côtés</h3><p>body garde sa marge par défaut de 8px (en clair). Les titres ajoutent 22px (en foncé). Les barres commencent à x = 30 et finissent à x = 370.</p></div>
+<div class="cap" data-t="19" data-step="Le haut et les écarts"><h3>3. Le haut et les écarts</h3><p>Le premier titre commence à y = 40. Entre deux titres, la marge de 40px et celle de -20px se combinent&nbsp;: il reste 20px.</p></div>
+<div class="cap" data-t="29" data-step="Un 2.8em, deux hauteurs"><h3>4. Un <code>2.8em</code>, deux hauteurs</h3><p>em dépend de la taille du texte. Elle est de 10,72px pour h6 et de 32px pour h1. Même sans texte, h1 est presque trois fois plus haut que h6. Il dépasse du canevas pour l'instant.</p></div>
+<div class="cap" data-t="39" data-step="Ni haut ni bas"><h3>5. Ni haut ni bas</h3><p><code>border-block:0</code> retire les bordures du haut et du bas de h6 et de h1. Il ne reste que leurs côtés. Tout remonte à sa place.</p></div>
+<div class="cap" data-t="49" data-step="La bande"><h3>6. La bande</h3><p>h3 garde ses quatre bordures. Il est vide, donc celle du haut touche celle du bas. Elles font une bande pleine de 60px.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="117 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 117 caractères</h3><p>h6 fait les deux carrés, h3 la bande et h1 les deux barres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three empty headings"><h3>1. Three empty headings</h3><p>h6, h3 and h1 follow each other in body. They have no text, so they have no height. Their border is enough to make a bar: 30px at the top and 30px at the bottom.</p></div>
+<div class="cap" data-t="10" data-step="The sides"><h3>2. The sides</h3><p>body keeps its default margin of 8px (light). The headings add 22px (dark). The bars start at x = 30 and end at x = 370.</p></div>
+<div class="cap" data-t="19" data-step="The top and the gaps"><h3>3. The top and the gaps</h3><p>The first heading starts at y = 40. Between two headings, the 40px margin and the -20px one are combined: 20px are left.</p></div>
+<div class="cap" data-t="29" data-step="One 2.8em, two heights"><h3>4. One <code>2.8em</code>, two heights</h3><p>em depends on the font size. It is 10.72px for h6 and 32px for h1. Even without text, h1 is almost three times higher than h6. It goes past the canvas for now.</p></div>
+<div class="cap" data-t="39" data-step="No top, no bottom"><h3>5. No top, no bottom</h3><p><code>border-block:0</code> removes the top and bottom borders of h6 and h1. Only their sides are left. Everything moves up into place.</p></div>
+<div class="cap" data-t="49" data-step="The band"><h3>6. The band</h3><p>h3 keeps its four borders. It is empty, so the top one touches the bottom one. They make a solid band, 60px high.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="117 characters · 100% match"><h3>7. Result: 117 characters</h3><p>h6 makes the two squares, h3 the band and h1 the two bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1208 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const strips = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#2a4cac';
+  const C = { h6: '#f08c00', h3: '#7048e8', h1: '#d6336c' };
+  /* top and bottom of each box, measured in Chrome with the declarations added one at a time, rounded to the pixel:
+     border only, + margin, + height, + border-block */
+  const S = {
+    h6: [[8, 68], [40, 100], [40, 130], [40, 70]],
+    h3: [[93, 153], [120, 180], [150, 210], [90, 150]],
+    h1: [[174, 234], [200, 260], [230, 380], [170, 260]],
+  };
+  const W = { a6: [2, 10], a3: [2.8, 10], a1: [3.6, 10], s2: [12.4, 19], g0: [22, 29], g1: [22.8, 29], g2: [22.8, 29], c6: [32.4, 39], c1: [33.2, 39], d6: [42.6, 49], d1: [42.6, 49], e1: [51, 57], e2: [51.6, 57] };
+  return (t) => {
+    const side = pr(t, 10.6, 12.2), k = [pr(t, 19.8, 21.8), pr(t, 29.8, 32.2), pr(t, 39.8, 42.4)];
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const two = win(t, 50, 57);
+    ['h6', 'h3', 'h1'].forEach((n, i) => {
+      const e = E[n], [a, b] = S[n][0].map((v, j) => k.reduce((x, q, m) => x + (S[n][m + 1][j] - S[n][m][j]) * q, v));
+      const l = 8 + 22 * side, col = mix(teach, C[n], INK), v = n === 'h3' ? 30 : 30 * (1 - k[2]);
+      e.style.transform = `translate(${l}px,${a}px)`;
+      e.style.width = 400 - 2 * l + 'px'; e.style.height = b - a + 'px';
+      e.style.borderWidth = `${v}px 30px`;
+      e.style.borderColor = col;
+      e.style.opacity = pr(t, 0.4 + 0.8 * i, 1.4 + 0.8 * i);
+      if (n === 'h3') {
+        /* step 6 shows where the two borders meet; the solid background avoids a seam between them */
+        e.style.backgroundColor = col;
+        e.style.borderTopColor = mix(two * 0.35, '#ffffff', col);
+        e.style.borderBottomColor = mix(two * 0.35, '#000000', col);
+      }
+    });
+    strips.forEach((m) => { m.style.opacity = m.dataset.w === '2' ? win(t, 11.8, 19) : win(t, 21.4, 29); });
+    labels.forEach((x) => { x.style.opacity = win(t, ...W[x.dataset.l]); });
+    live.textContent = t < 10 ? (fr ? '32q = 30,24px → bordure de 30px' : '32q = 30.24px → 30px border')
+      : t < 19 ? '400 − 2 × 30 = 340px'
+      : t < 29 ? '40 − 20 = 20px'
+      : t < 39 ? (fr ? '10,72 × 2,8 ≈ 30px · 32 × 2,8 = 89,6px' : '10.72 × 2.8 ≈ 30px · 32 × 2.8 = 89.6px')
+      : t < 49 ? 'h6' + (fr ? '\u00a0: ' : ': ') + '30 × 30px × 2 · h1' + (fr ? '\u00a0: ' : ': ') + '30 × 90px × 2'
+      : t < 57 ? '30 + 30 = 60px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
