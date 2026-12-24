@@ -1,0 +1,125 @@
+<figure class="anim t0712" data-duration="68" data-scene="t0712" data-wide="-40 -50 550 400" data-off-label="-36 -46" style="--bg:#504b72">
+<style>
+.t0712 .scene [data-e]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0712 .scene [data-e=page]{left:-1px;top:-1px;width:402px;height:302px;background:#fff}
+.t0712 .scene [data-e=in],.t0712 .scene [data-e=out]{width:400px;height:300px}
+.t0712 .scene [data-e=border]{width:400px;height:300px;border:40px solid}
+.t0712 .scene [data-e=one]{left:40px;top:40px;width:220px;height:80px}
+.t0712 .scene [data-c]{position:absolute;width:220px;height:80px;background:var(--t0712-p)}
+.t0712 .scene [data-c]::before,.t0712 .scene [data-c]::after{content:"";position:absolute;background:var(--t0712-y)}
+.t0712 .scene [data-c]::before{left:0;top:0;width:100px;height:60px}
+.t0712 .scene [data-c]::after{left:100px;top:60px;width:120px;height:20px}
+.t0712 .scene [data-d]{position:absolute;box-sizing:border-box;width:220px;height:80px;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0712 .scene [data-e=dot]{left:140px;top:100px;width:calc(10px * var(--k, 1));height:calc(10px * var(--k, 1));border-radius:50%;background:#101528;box-shadow:0 0 0 calc(2px * var(--k, 1)) #fff;transform:translate(-50%,-50%)}
+.t0712 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0712 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0712 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet-gris, six rectangles jaune très pâle en deux colonnes de trois, avec deux barres fines au centre, dans les intervalles entre les rangées{% else %}On a purple-gray background, six very pale yellow rectangles in two columns of three, with two thin bars in the center, at the height of the gaps between the rows{% endif %}"><div class="scene">
+<div data-e="page"></div>
+<div data-e="out"><div data-c="-180 -40"></div><div data-c="40 -40"></div><div data-c="260 -40"></div><div data-c="-180 40"></div><div data-c="-180 120"></div><div data-c="-180 200"></div><div data-c="-180 280"></div><div data-c="40 280"></div><div data-c="260 280"></div></div>
+<div data-e="in"><div data-c="40 40"></div><div data-c="260 40"></div><div data-c="40 120"></div><div data-c="260 120"></div><div data-c="40 200"></div><div data-c="260 200"></div></div>
+<div data-e="one"></div>
+<div data-e="border"></div>
+<div data-d="40 40"></div><div data-d="260 40"></div><div data-d="40 120"></div><div data-d="260 120"></div><div data-d="40 200"></div><div data-d="260 200"></div>
+<div data-e="dot"></div>
+<span class="zlab" data-l="b1" style="--x:20px;--y:150px">40px</span>
+<span class="zlab" data-l="i1" style="--x:200px;--y:150px">320 × 220px</span>
+<span class="zlab" data-l="w2" style="--x:150px;--y:22px">220px</span>
+<span class="zlab" data-l="h2" style="--x:20px;--y:80px">80px</span>
+<span class="zlab" data-l="t2" style="--x:150px;--y:80px">{% if include.lang == "fr" %}une tuile{% else %}one tile{% endif %}</span>
+<span class="zlab" data-l="x3" style="--x:90px;--y:22px">100px</span>
+<span class="zlab" data-l="y3" style="--x:20px;--y:70px">60px</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:68px">{% if include.lang == "fr" %}0 → 25&nbsp;%{% else %}0 → 25%{% endif %}</span>
+<span class="zlab" data-l="q3" style="--x:205px;--y:134px">{% if include.lang == "fr" %}25 → 50&nbsp;%{% else %}25 → 50%{% endif %}</span>
+<span class="zlab" data-l="r4" style="--x:85px;--y:134px">{% if include.lang == "fr" %}50 → 75&nbsp;%{% else %}50 → 75%{% endif %}</span>
+<span class="zlab" data-l="s4" style="--x:88px;--y:68px">{% if include.lang == "fr" %}75 → 100&nbsp;%{% else %}75 → 100%{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:150px;--y:22px">220px</span>
+<span class="zlab" data-l="v5" style="--x:310px;--y:22px">100px</span>
+<span class="zlab" data-l="c5" style="--x:432px;--y:22px">120px</span>
+<span class="zlab" data-l="u6" style="--x:200px;--y:12px">{% if include.lang == "fr" %}sous la bordure{% else %}under the border{% endif %}</span>
+<span class="zlab" data-l="o7" style="--x:90px;--y:70px">#FE0</span>
+<span class="zlab" data-l="f7" style="--x:90px;--y:70px">#FE03</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3fae8c"></i>{% if include.lang == "fr" %}le violet de la bordure{% else %}the border's purple{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}le violet du dégradé{% else %}the gradient's purple{% endif %}</span><span><i style="--c:#ffcf33"></i>#FE03</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="1 6">border:solid+5ch#504B72</span>;background:<span data-on="4">repeating-</span>conic-gradient(<span data-on="3">at 25vw 75%</span>,<span data-on="3" data-tone="2">#504B72,25%,</span><span data-on="3 7">#FE03</span><span data-on="3 4" data-tone="2"> 0 50%</span>)<span data-on="2">0 0</span>/<span data-on="2 5">55vw 5pc</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure sur la page"><h3>1. Une bordure sur la page</h3><p><code>&amp;</code> vise html, qui remplit le canevas. <code>5ch</code> fait 40px dans mon Chrome. Il reste 320 × 220px à l'intérieur.</p></div>
+<div class="cap" data-t="8" data-step="Une tuile"><h3>2. Une tuile</h3><p>Le fond est découpé en tuiles de <code>55vw</code> sur <code>5pc</code>, soit 220 × 80px. <code style="white-space:nowrap">0 0</code> place la première contre la bordure, dans l'angle en haut à gauche.</p></div>
+<div class="cap" data-t="16" data-step="Un quart violet, un quart jaune"><h3>3. Un quart violet, un quart jaune</h3><p>Le dégradé tourne autour d'un point à 100px et 60px. <code>25%</code>, seul entre deux couleurs, repousse le fondu. Le jaune commence au même endroit&nbsp;: il ne reste aucun fondu.</p></div>
+<div class="cap" data-t="27" data-step="Le demi-tour se répète"><h3>4. Le demi-tour se répète</h3><p>La liste s'arrête à 50&nbsp;%. <code>repeating-</code> la reprend pour l'autre moitié du tour. Il y a maintenant deux morceaux jaunes&nbsp;: 100 × 60px et 120 × 20px.</p></div>
+<div class="cap" data-t="36" data-step="Deux colonnes, trois rangées"><h3>5. Deux colonnes, trois rangées</h3><p>La tuile se répète. Dans la deuxième colonne, on ne voit que les 100 premiers pixels&nbsp;: le rectangle, pas la barre.</p></div>
+<div class="cap" data-t="46" data-step="Ce que cache la bordure"><h3>6. Ce que cache la bordure</h3><p>Les tuiles continuent sous la bordure, tout autour. Sans elle, on verrait d'autres barres et d'autres rectangles. Elle est peinte par-dessus.</p></div>
+<div class="cap" data-t="55" data-step="Un jaune à 20&nbsp;%"><h3>7. Un jaune à 20&nbsp;%</h3><p><code>#FE03</code> est un jaune vif, <code>#FE0</code>, opaque à 20&nbsp;% seulement. Derrière, il n'y a que le blanc de la page. Cela donne un jaune très pâle.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="117 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 117 caractères</h3><p>Une tuile, deux morceaux jaunes, et une bordure qui cache le surplus.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A border on the page"><h3>1. A border on the page</h3><p><code>&amp;</code> matches html, which fills the canvas. <code>5ch</code> is 40px in my Chrome. 320 × 220px are left inside.</p></div>
+<div class="cap" data-t="8" data-step="One tile"><h3>2. One tile</h3><p>The background is cut into tiles of <code>55vw</code> by <code>5pc</code>: 220 × 80px. <code style="white-space:nowrap">0 0</code> puts the first one against the border, in the top left corner.</p></div>
+<div class="cap" data-t="16" data-step="A purple quarter, a yellow quarter"><h3>3. A purple quarter, a yellow quarter</h3><p>The gradient turns around a point at 100px and 60px. <code>25%</code>, alone between two colors, pushes the blend back. The yellow starts at the same place: no blend is left.</p></div>
+<div class="cap" data-t="27" data-step="The half turn repeats"><h3>4. The half turn repeats</h3><p>The list stops at 50%. <code>repeating-</code> plays it again for the other half of the turn. There are now two yellow pieces: 100 × 60px and 120 × 20px.</p></div>
+<div class="cap" data-t="36" data-step="Two columns, three rows"><h3>5. Two columns, three rows</h3><p>The tile repeats. In the second column, only the first 100 pixels show: the rectangle, not the bar.</p></div>
+<div class="cap" data-t="46" data-step="What the border hides"><h3>6. What the border hides</h3><p>The tiles go on under the border, all around. Without it, more bars and more rectangles would show. The border is painted on top.</p></div>
+<div class="cap" data-t="55" data-step="A yellow at 20%"><h3>7. A yellow at 20%</h3><p><code>#FE03</code> is a bright yellow, <code>#FE0</code>, with an opacity of only 20%. Behind it, there is just the white of the page. That makes a very pale yellow.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="117 characters · 100% match"><h3>8. Result: 117 characters</h3><p>One tile, two yellow pieces, and a border that hides the extra ones.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0712 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const E = Object.fromEntries($$('.scene [data-e]').map((e) => [e.dataset.e, e]));
+  const cells = $$('.scene [data-e=in] [data-c]'), dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', pc = fr ? '\u00a0%' : '%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PURPLE = '#504b72', PALE = '#fffbcc', FULL = '#ffee00', GREEN = '#3fae8c', LILAC = '#a99bff', GOLD = '#ffcf33';
+  $$('.scene [data-c],.scene [data-d]').forEach((e) => { const [x, y] = (e.dataset.c || e.dataset.d).split(' '); e.style.left = x + 'px'; e.style.top = y + 'px'; });
+  const W = { b1: [2, 8], i1: [2.6, 8], w2: [10, 16], h2: [10, 16], t2: [9.4, 16], x3: [17.2, 27], y3: [17.2, 27], p3: [20.8, 27], q3: [23.8, 27], r4: [30.6, 36], s4: [33, 36], a5: [37.4, 46], v5: [40, 46], c5: [40.6, 46], u6: [48.4, 54.6], o7: [57, 58.6], f7: [60, 63] };
+  return (t) => {
+    const end = 1 - pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? end : 0, done = t >= 64.6;
+    const bc = mix(teach, GREEN, PURPLE), p = mix(teach, LILAC, PURPLE);
+    /* yellow: gold in teaching colors, then the real #FE0 fading to 20% over white */
+    const y = t < 55.6 ? mix(teach, GOLD, PALE) : t < 57 ? mix(pr(t, 55.6, 57), FULL, fig.dataset.teach === '1' ? GOLD : PALE) : mix(1 - pr(t, 58.4, 60.4), FULL, PALE);
+    scene.style.setProperty('--t0712-p', p); scene.style.setProperty('--t0712-y', y);
+    E.page.style.opacity = done ? 0 : 1;
+    const under = pr(t, 47, 48.4) * (1 - pr(t, 53, 54.6));
+    E.border.style.borderColor = bc;
+    E.border.style.opacity = pr(t, 0.6, 1.8) * (1 - 0.65 * under);
+    /* first tile: the gradient sweeps clockwise around its center */
+    const a = t < 27 ? 90 * pr(t, 18.8, 20.8) + 90 * pr(t, 21.8, 23.8) : 180 + 90 * pr(t, 28.4, 30.4) + 90 * pr(t, 31, 33);
+    const s = (c, from, to) => `${c} ${Math.min(from, a)}deg ${Math.min(to, a)}deg`;
+    E.one.style.background = `conic-gradient(at 100px 60px,${s(p, 0, 90)},${s(y, 90, 180)},${s(p, 180, 270)},${s(y, 270, 360)},#0000 ${a}deg)`;
+    E.one.style.opacity = t >= 16 && t < 36 ? 1 : 0;
+    E.in.style.opacity = t >= 36 ? 1 : 0;
+    cells.forEach((c, i) => { c.style.opacity = i ? pr(t, 36.6 + i * 0.6, 37.6 + i * 0.6) : 1; });
+    E.out.style.opacity = t < 46 || t >= 54.6 ? 0 : pr(t, 46.4, 47);
+    /* off canvas, nothing is painted; in the final colors, the tiles are cut at the border: no seam along its edges */
+    E.in.style.clipPath = done ? 'inset(40px)' : t >= 46 ? 'inset(0)' : 'none';
+    E.out.style.clipPath = 'inset(0)';
+    dash.forEach((d, i) => { d.style.opacity = i ? Math.min(pr(t, 36.6 + i * 0.6, 37.6 + i * 0.6), 1 - pr(t, 46, 46.6)) : Math.min(pr(t, 8.6, 9.6), 1 - pr(t, 46, 46.6)); });
+    E.dot.style.opacity = win(t, 16.8, 36);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 40 = 320px · 300 − 2 × 40 = 220px'
+      : t < 16 ? `55${pc} × 400 = 220px · 5 × 16 = 80px`
+      : t < 27 ? `25${pc} × 400 = 100px · 75${pc} × 80 = 60px`
+      : t < 36 ? '220 − 100 = 120px · 80 − 60 = 20px'
+      : t < 46 ? '320 − 220 = 100px · 220 − 2 × 80 = 60px'
+      : t < 55 ? '3 × 80 = 240px > 220px'
+      : t < 63 ? `3/15 = 20${pc} · #FE03 → #FFFBCC`
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
