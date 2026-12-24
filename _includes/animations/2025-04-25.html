@@ -1,0 +1,117 @@
+<figure class="anim t0425" data-duration="69" data-scene="t0425" data-wide="-60 -132 520 497" data-off-label="-55 -127" style="--bg:#f5e3b5">
+<style>
+.t0425 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0425 .scene .t0425-top{z-index:55;fill:none;stroke-width:calc(2px * var(--k, 1))}
+.t0425 .scene [data-e=ghost]{stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0425 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0425 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0425 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, un U bordeaux qui descend du bord du haut, avec un disque bordeaux dans son ouverture et un disque crème dans son fond épais et arrondi{% else %}On a cream background, a burgundy U coming down from the top edge, with a burgundy disc in its opening and a cream disc in its thick round bottom{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300"><defs><clipPath id="t0425-h"><path data-e="hcut" clip-rule="evenodd"/></clipPath><clipPath id="t0425-b"><path data-e="bcut" clip-rule="evenodd"/></clipPath></defs>
+<rect data-e="hfill"/>
+<g clip-path="url(#t0425-h)"><rect data-e="hsh"/></g>
+<g clip-path="url(#t0425-b)"><rect data-e="bsh" x="185" width="30" height="30" rx="15"/></g>
+<rect data-e="bfill"/></svg>
+<svg class="t0425-top" viewBox="0 0 400 300"><rect data-e="html" stroke="#0f8a55"/><path data-e="ghost" d="M170 120V345H230V120" stroke="#0f8a55"/><rect data-e="body" stroke="#6a45d0"/></svg>
+<span class="zlab" data-l="n1" style="--x:200px;--y:62px">html</span>
+<span class="zlab" data-l="h1" style="--x:290px;--y:20px">60 × 210px</span>
+<span class="zlab" data-l="n2" style="--x:145px;--y:150px">body</span>
+<span class="zlab" data-l="b2" style="--x:274px;--y:150px">30 × 30px</span>
+<span class="zlab" data-l="g3" style="--x:296px;--y:236px">{% if include.lang == "fr" %}html&nbsp;: 435px{% else %}html: 435px{% endif %}</span>
+<span class="zlab" data-l="s3" style="--x:296px;--y:100px">{% if include.lang == "fr" %}html&nbsp;: 210px{% else %}html: 210px{% endif %}</span>
+<span class="zlab" data-l="r4" style="--x:300px;--y:104px">{% if include.lang == "fr" %}rayon&nbsp;: 30px{% else %}radius: 30px{% endif %}</span>
+<span class="zlab" data-l="q4" style="--x:287px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 15px{% else %}radius: 15px{% endif %}</span>
+<span class="zlab" data-l="o5" style="--x:300px;--y:196px">{% if include.lang == "fr" %}63q&nbsp;: 59,53px{% else %}63q: 59.53px{% endif %}</span>
+<span class="zlab" data-l="p5" style="--x:92px;--y:60px">{% if include.lang == "fr" %}32q&nbsp;: 30,24px{% else %}32q: 30.24px{% endif %}</span>
+<span class="zlab" data-l="o6" style="--x:316px;--y:90px">{% if include.lang == "fr" %}-63q&nbsp;: -59,53px{% else %}-63q: -59.53px{% endif %}</span>
+<span class="zlab" data-l="c7" style="--x:88px;--y:250px">{% if include.lang == "fr" %}html&nbsp;: canevas{% else %}html: canvas{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:182px">body</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#45c486"></i>html</span><span><i style="--c:#e2873f"></i>ombre de html</span><span><i style="--c:#b9a8ff"></i>body</span><span><i style="--c:#2f7fd6"></i>ombre de body</span>{% else %}<span><i style="--c:#45c486"></i>html</span><span><i style="--c:#e2873f"></i>shadow of html</span><span><i style="--c:#b9a8ff"></i>body</span><span><i style="--c:#2f7fd6"></i>shadow of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&nbsp;</span>&lt;style>*{<span data-on="1">margin:-90 170 180</span>;<span data-on="4">border-radius:1in</span>;<span data-on="5 6">box-shadow:0 </span><span data-on="5">var(--s,63q 0 32q)</span><span data-on="5 6">#8D424D</span>;<span data-on="7">background:#F5E3B5</span>;*{<span data-on="6">--s:-63q</span>;<span data-on="2">margin:225 15-45</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, une bande étroite"><h3>1. html, une bande étroite</h3><p>170px de chaque côté laissent 60px de large. La marge de -90px fait commencer html au-dessus du canevas. Il s'arrête à y = 120.</p></div>
+<div class="cap" data-t="8" data-step="body, un petit carré"><h3>2. body, un petit carré</h3><p>15px de chaque côté laissent 30px de large. 225px en haut placent body sous html. La marge de -45px lui donne 30px de haut.</p></div>
+<div class="cap" data-t="17" data-step="Un espace qui compte"><h3>3. Un espace qui compte</h3><p>Le premier caractère est un espace insécable. Il ouvre une ligne de texte dans body. Sans lui, body est vide et html fait 435px de haut.</p></div>
+<div class="cap" data-t="27" data-step="Le plus rond possible"><h3>4. Le plus rond possible</h3><p><code>1in</code> fait 96px, c'est trop. Le rayon est réduit à 30px sur html et à 15px sur body. body devient un disque.</p></div>
+<div class="cap" data-t="35" data-step="Trois valeurs pour html"><h3>5. Trois valeurs pour html</h3><p>html n'a pas de <code>--s</code>. Il prend la valeur de repli&nbsp;: vers le bas, aucun flou, plus large de chaque côté. Son ombre n'est pas peinte sous sa boîte&nbsp;: c'est un U.</p></div>
+<div class="cap" data-t="47" data-step="Une valeur pour body"><h3>6. Une valeur pour body</h3><p>Sur body, <code>--s</code> vaut <code>-63q</code>, et rien d'autre. L'ombre garde la taille de body et monte. C'est un disque dans l'ouverture du U.</p></div>
+<div class="cap" data-t="55" data-step="Un fond qui cache"><h3>7. Un fond qui cache</h3><p>Le fond de html va à tout le canevas. Celui de body reste dans sa boîte et cache l'ombre de html&nbsp;: c'est le disque crème.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="132 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 132 caractères</h3><p>html donne le U, body donne les deux disques.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a narrow strip"><h3>1. html, a narrow strip</h3><p>170px on each side leave a width of 60px. The margin of -90px makes html start above the canvas. It stops at y = 120.</p></div>
+<div class="cap" data-t="8" data-step="body, a small square"><h3>2. body, a small square</h3><p>15px on each side leave a width of 30px. 225px at the top put body below html. The margin of -45px gives it a height of 30px.</p></div>
+<div class="cap" data-t="17" data-step="A space that counts"><h3>3. A space that counts</h3><p>The first character is a no-break space. It opens a line of text in body. Without it, body is empty and html is 435px high.</p></div>
+<div class="cap" data-t="27" data-step="As round as possible"><h3>4. As round as possible</h3><p><code>1in</code> is 96px, which is too much. The radius is reduced to 30px on html and to 15px on body. body becomes a disc.</p></div>
+<div class="cap" data-t="35" data-step="Three values for html"><h3>5. Three values for html</h3><p>html has no <code>--s</code>. It takes the fallback: down, no blur, wider on every side. Its shadow is not painted under its box: it is a U.</p></div>
+<div class="cap" data-t="47" data-step="One value for body"><h3>6. One value for body</h3><p>On body, <code>--s</code> is <code>-63q</code> and nothing else. The shadow keeps the size of body and goes up. It is a disc in the opening of the U.</p></div>
+<div class="cap" data-t="55" data-step="A background that hides"><h3>7. A background that hides</h3><p>The background of html goes to the whole canvas. The one of body stays in its box and hides the shadow of html: this is the cream disc.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="132 characters · 100% match"><h3>8. Result: 132 characters</h3><p>html gives the U, body gives the two discs.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0425 = (fig) => {
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries([...fig.querySelectorAll('.scene [data-e]')].map((e) => [e.dataset.e, e]));
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#f5e3b5', INK = '#8d424d';
+  const set = (e, o) => { for (const k in o) e.setAttribute(k, o[k]); };
+  /* everything but a rounded box: a shadow is never painted under its own box */
+  const cut = (x, y, w, h, r) => `M-600-600H1000V1000H-600ZM${x + r} ${y}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - 2 * r}a${r} ${r} 0 0 1 ${-r} ${r}h${2 * r - w}a${r} ${r} 0 0 1 ${-r} ${-r}v${2 * r - h}a${r} ${r} 0 0 1 ${r} ${-r}Z`;
+  const W = { n1: [3.2, 8], h1: [3.6, 8], n2: [10.4, 17], b2: [10.8, 17], g3: [19.6, 22.8], s3: [24.4, 27], r4: [29.8, 35], q4: [30.2, 35], o5: [38, 47], p5: [42.2, 47], o6: [50.2, 55], c7: [56, 62], b7: [58.4, 62] };
+  return (t) => {
+    const last = pr(t, 62.4, 63.6), teach = fig.dataset.teach === '1' ? 1 - last : 0, line = 1 - last;
+    /* the boxes, measured in Chrome */
+    const k = pr(t, 28, 29.6), rh = 30 * k, rb = 15 * k;
+    const H = pr(t, 0.8, 3), hx = 170 * H, hy = -90 * H, hw = 400 - 340 * H, hh = 300 - 90 * H;
+    const tall = 225 * Math.min(pr(t, 17.6, 19.4), 1 - pr(t, 22.6, 24.4));
+    set(E.html, { x: hx, y: hy, width: hw, height: hh, rx: rh });
+    set(E.hfill, { x: hx, y: hy, width: hw, height: hh + tall, rx: rh });
+    E.ghost.setAttribute('d', `M170 120V${120 + tall}H230V120`);
+    E.ghost.style.opacity = tall > 0.5 ? 1 : 0;
+    const B = { x: 185, y: 135, width: 30, height: 30, rx: rb };
+    set(E.body, B); set(E.bfill, B);
+    /* in the real colors, a lighter outline over the burgundy */
+    E.body.setAttribute('stroke', teach ? '#6a45d0' : mix(pr(t, 37, 38.6), '#c3b3ff', '#6a45d0'));
+    E.hfill.setAttribute('fill', '#45c486'); E.hfill.style.opacity = 0.35 * teach * pr(t, 0.3, 1);
+    E.html.style.opacity = pr(t, 0.2, 0.8) * line; E.body.style.opacity = pr(t, 9, 10) * line;
+    /* the shadow of html: down, then wider on every side */
+    const d = 59.5276 * pr(t, 36, 38), s = 30.2362 * pr(t, 40, 42.2);
+    set(E.hsh, { x: 170 - s, y: -90 + d - s, width: 60 + 2 * s, height: 210 + 2 * s, rx: 30 + s, fill: mix(teach, '#e2873f', INK) });
+    E.hcut.setAttribute('d', cut(170, -90, 60, 210, 30));
+    E.hsh.style.opacity = d ? 1 : 0;
+    /* the shadow of body: up */
+    const u = 59.5276 * pr(t, 48, 50.2);
+    set(E.bsh, { y: 135 - u, fill: mix(teach, '#2f7fd6', INK) });
+    E.bcut.setAttribute('d', cut(185, 135, 30, 30, 15));
+    E.bsh.style.opacity = u ? 1 : 0;
+    /* the background of body */
+    E.bfill.setAttribute('fill', mix(teach, '#b9a8ff', BG)); E.bfill.style.opacity = pr(t, 57, 58.2);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = n(t < 8 ? '400 − 2 × 170 = 60px · 300 + 90 − 180 = 210px'
+      : t < 17 ? '60 − 2 × 15 = 30px · 210 − 225 + 45 = 30px'
+      : t < 27 ? '210 + 225 = 435px'
+      : t < 35 ? '1in = 96px · 60 ÷ 2 = 30px · 30 ÷ 2 = 15px'
+      : t < 47 ? '60 + 2 × 30.24 = 120.48px'
+      : t < 55 ? '150 − 59.53 = 90.47'
+      : t < 62 ? '#F5E3B5'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
