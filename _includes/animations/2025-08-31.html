@@ -1,0 +1,105 @@
+<figure class="anim t0831" data-duration="60" data-scene="t0831" data-wide="-50 -40 500 380" data-off-label="-46 -37" style="--bg:#e8ad6d">
+<style>
+.t0831 .scene [data-b],.t0831 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0831 .scene [data-g]{border:calc(2px * var(--k, 1)) dashed var(--c);opacity:0}
+.t0831 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0831 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0831 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond sable, un contour carré noir avec deux coins arrondis, et un carré blanc en haut à gauche et en bas à droite{% else %}On a sand background, a black square outline with two round corners, and a white square at the top left and at the bottom right{% endif %}"><div class="scene">
+<div data-b="html"></div>
+<div data-g="s3" style="--c:#0b2a6b"></div><div data-g="s2" style="--c:#4a1590"></div><div data-g="s1" style="--c:#8a0f2e"></div><div data-g="html" style="--c:#0b5c50"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:74px">html · 120 × 120px</span>
+<span class="zlab" data-l="z2" style="--x:122px;--y:78px">0</span>
+<span class="zlab" data-l="r2" style="--x:290px;--y:78px">{% if include.lang == "fr" %}30,24px{% else %}30.24px{% endif %}</span>
+<span class="zlab" data-l="y2" style="--x:110px;--y:222px">{% if include.lang == "fr" %}30,24px{% else %}30.24px{% endif %}</span>
+<span class="zlab" data-l="x2" style="--x:278px;--y:222px">0</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:70px">40px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:264px">200 × 200px</span>
+<span class="zlab" data-l="r3" style="--x:320px;--y:52px">{% if include.lang == "fr" %}69,65px{% else %}69.65px{% endif %}</span>
+<span class="zlab" data-l="z3" style="--x:84px;--y:42px">0</span>
+<span class="zlab" data-l="m4" style="--x:300px;--y:250px">120 × 120px</span>
+<span class="zlab" data-l="m5" style="--x:280px;--y:268px">40 × 40px</span>
+<span class="zlab" data-l="m6" style="--x:120px;--y:32px">40 × 40px</span>
+<span class="zlab" data-l="o7" style="--x:200px;--y:30px">{% if include.lang == "fr" %}ombre 3 en premier{% else %}shadow 3 first{% endif %}</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:30px">{% if include.lang == "fr" %}ombre 3 en dernier{% else %}shadow 3 last{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#12a08c"></i>html</span><span><i style="--c:#d8365f"></i>{% if include.lang == "fr" %}ombre 1{% else %}shadow 1{% endif %}</span><span><i style="--c:#8a4be0"></i>{% if include.lang == "fr" %}ombre 2{% else %}shadow 2{% endif %}</span><span><i style="--c:#2f66d8"></i>{% if include.lang == "fr" %}ombre 3{% else %}shadow 3{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="1" data-tone="2">background:#E8AD6D</span>;<span data-on="2">border-radius:0 32q</span>;<span data-on="1">margin:90 140</span>;box-shadow:<span data-on="4 5 7">5pc 5pc 0</span><span data-on="5 7">-5ch</span><span data-on="4 5 7">#FFF</span>,<span data-on="6 7">-5pc -5pc 0-5ch#FFF</span>,<span data-on="3 7" data-tone="2">0 0 0 5ch</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une seule boîte"><h3>1. Une seule boîte</h3><p>Les marges laissent à html un carré de 120px au centre. Son fond sable va à tout le canevas, la boîte elle-même ne se voit donc pas.</p></div>
+<div class="cap" data-t="8" data-step="Deux coins arrondis"><h3>2. Deux coins arrondis</h3><p><code>0 32q</code> donne 0 en haut à gauche et en bas à droite, et 30,24px aux deux autres coins.</p></div>
+<div class="cap" data-t="16" data-step="Une ombre fait le contour"><h3>3. Une ombre fait le contour</h3><p>La dernière ombre ne bouge pas, elle grandit de 40px de chaque côté. Sans couleur écrite, elle prend celle du texte&nbsp;: noir. Les coins à 0 restent carrés, les autres s'arrondissent plus largement.</p></div>
+<div class="cap" data-t="26" data-step="Une ombre décalée"><h3>4. Une ombre décalée</h3><p><code>5pc 5pc</code> décale la première ombre de 80px vers la droite et de 80px vers le bas. Sans le <code>-5ch</code>, elle garderait la taille de html.</p></div>
+<div class="cap" data-t="34" data-step="Elle rétrécit"><h3>5. Elle rétrécit</h3><p><code>-5ch</code> retire 40px de chaque côté. Il reste un carré de 40px. L'arrondi de 30,24px est plus petit que ces 40px&nbsp;: les quatre coins sont carrés.</p></div>
+<div class="cap" data-t="42" data-step="Le carré opposé"><h3>6. Le carré opposé</h3><p>La deuxième ombre est la même, avec les décalages opposés. Elle va dans le coin en haut à gauche.</p></div>
+<div class="cap" data-t="48" data-step="L'ordre des ombres"><h3>7. L'ordre des ombres</h3><p>La première ombre de la liste passe au-dessus. Avec la noire (ombre 3) en premier, les deux carrés blancs disparaissent. Elle est donc en dernier.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="120 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 120 caractères</h3><p>Une boîte invisible et trois ombres&nbsp;: deux rétrécies, une agrandie.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A single box"><h3>1. A single box</h3><p>The margins leave html a 120px square in the center. Its sand background goes to the whole canvas, so the box itself does not show.</p></div>
+<div class="cap" data-t="8" data-step="Two round corners"><h3>2. Two round corners</h3><p><code>0 32q</code> gives 0 at the top left and bottom right, and 30.24px at the two other corners.</p></div>
+<div class="cap" data-t="16" data-step="A shadow makes the outline"><h3>3. A shadow makes the outline</h3><p>The last shadow does not move, it grows by 40px on each side. With no color written, it takes the one of the text: black. The corners at 0 stay square, the others get a larger curve.</p></div>
+<div class="cap" data-t="26" data-step="A moved shadow"><h3>4. A moved shadow</h3><p><code>5pc 5pc</code> moves the first shadow 80px to the right and 80px down. Without the <code>-5ch</code>, it would keep the size of html.</p></div>
+<div class="cap" data-t="34" data-step="It shrinks"><h3>5. It shrinks</h3><p><code>-5ch</code> takes 40px off each side. A 40px square is left. The 30.24px radius is smaller than these 40px: all four corners are square.</p></div>
+<div class="cap" data-t="42" data-step="The opposite square"><h3>6. The opposite square</h3><p>The second shadow is the same, with the opposite offsets. It goes to the top left corner.</p></div>
+<div class="cap" data-t="48" data-step="The order of the shadows"><h3>7. The order of the shadows</h3><p>The first shadow of the list goes on top. With the black one (shadow 3) first, the two white squares disappear. So it comes last.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="120 characters · 100% match"><h3>8. Result: 120 characters</h3><p>One invisible box and three shadows: two shrunk, one grown.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0831 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), box = fig.querySelector('.scene [data-b]');
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e])), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replace('.', ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b, o = 1) => { const m = k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`; return o >= 1 ? m : `color-mix(in srgb, ${m} ${(o * 100).toFixed(1)}%, transparent)`; };
+  const GREEN = '#12a08c', RED = '#d8365f', VIOLET = '#8a4be0', BLUE = '#2f66d8', R = 32 * 96 / 101.6;
+  const put = (e, x, y, x2, y2, r) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; e.style.borderRadius = r; };
+  /* the dashed line follows a shadow of html (140,90 to 260,210): offset d, spread s */
+  const ghost = (e, d, s, r) => put(e, 140 + d - s, 90 + d - s, 260 + d + s, 210 + d + s, r);
+  /* radius of a grown corner: 69.65px measured for 30.24px and a 40px spread */
+  const grow = (s) => (s <= 0 ? Math.max(0, R + s) : R + s * (1 - Math.pow(1 - Math.min(1, R / s), 3)));
+  const W = { h1: [3.6, 8], z2: [10.8, 16], r2: [10.8, 16], y2: [10.8, 16], x2: [10.8, 16], w3: [20.2, 26], a3: [20.2, 26], r3: [21, 26], z3: [21, 26], m4: [29.8, 34], m5: [38, 42], m6: [45.4, 48], o7: [50, 52], p7: [53, 55] };
+  return (t) => {
+    const end = 1 - pr(t, 55.4, 56.6), teach = fig.dataset.teach === '1' ? end : 0;
+    const k = pr(t, 1, 3.4), r = R * pr(t, 9, 10.8), grown = 40 * pr(t, 17.4, 20);
+    const d1 = 80 * pr(t, 27.4, 29.6), s1 = -40 * pr(t, 35.4, 37.6), d2 = -80 * pr(t, 42.8, 44.8);
+    const first = Math.min(pr(t, 48.8, 49.8), 1 - pr(t, 52, 52.9));
+    const h = [140 * k, 90 * k, 400 - 140 * k, 300 - 90 * k];
+    put(box, ...h, `0 ${r}px`);
+    box.style.backgroundColor = mix(teach * 0.3, GREEN, '#e8ad6d');
+    const list = [];
+    if (first > 0) list.push(`0 0 0 40px ${mix(teach, BLUE, '#000', first)}`);
+    if (t >= 26.4) list.push(`${d1}px ${d1}px 0 ${s1}px ${mix(teach, RED, '#fff')}`);
+    if (t >= 42.4) list.push(`${d2}px ${d2}px 0 -40px ${mix(teach, VIOLET, '#fff')}`);
+    if (grown > 0) list.push(`0 0 0 ${grown}px ${mix(teach, BLUE, '#000')}`);
+    box.style.boxShadow = list.join(',') || 'none';
+    put(G.html, ...h, `0 ${r}px`); G.html.style.opacity = end;
+    ghost(G.s1, d1, s1, `0 ${Math.max(0, R + s1)}px`); G.s1.style.opacity = win(t, 26.4, 42);
+    ghost(G.s2, d2, -40, '0'); G.s2.style.opacity = win(t, 42.2, 48);
+    ghost(G.s3, 0, grown, `0 ${grow(grown)}px`); G.s3.style.opacity = win(t, 17.2, 26);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 140 = 120 · 300 − 2 × 90 = 120'
+      : t < 16 ? n('32q = 30.24px')
+      : t < 26 ? '5ch = 40px · 120 + 2 × 40 = 200px'
+      : t < 34 ? '5pc = 5 × 16 = 80px'
+      : t < 42 ? '120 − 2 × 40 = 40px'
+      : t < 48 ? '-5pc = -80px'
+      : t < 55 ? (fr ? 'au-dessus' : 'on top') + c + (first > 0.5 ? (fr ? 'ombre 3' : 'shadow 3') : (fr ? 'ombres 1 et 2' : 'shadows 1 and 2'))
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
