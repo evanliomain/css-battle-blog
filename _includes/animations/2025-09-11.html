@@ -1,0 +1,107 @@
+<figure class="anim t0911" data-duration="66" data-scene="t0911" data-wide="-50 -40 500 380" style="--bg:#23384b">
+<style>
+.t0911 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:20px solid #f0cd48;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0911 .scene [data-b=dt]{border:0}
+.t0911 .scene [data-b=p]::after{content:'';position:absolute;inset:-3px 0;background:var(--t0911-p)}
+.t0911 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0911 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0911 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, un M jaune fait de deux arches reliées par un demi-disque plein{% else %}On a midnight blue background, a yellow M made of two arches joined by a solid half disc{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="dt"></div><div data-b="p"></div>
+<span class="zlab" data-l="h1" style="--x:130px;--y:62px">html</span>
+<span class="zlab" data-l="s1" style="--x:130px;--y:238px">80 × 140px</span>
+<span class="zlab" data-l="r2" style="--x:130px;--y:62px">192px → 40px</span>
+<span class="zlab" data-l="i2" style="--x:130px;--y:150px">20px</span>
+<span class="zlab" data-l="h3" style="--x:130px;--y:62px">html</span>
+<span class="zlab" data-l="b3" style="--x:270px;--y:62px">body</span>
+<span class="zlab" data-l="g3" style="--x:200px;--y:150px">60px</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:135px">dt</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:238px">180 × 80px</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:82px">{% if include.lang == "fr" %}p&nbsp;: 180 × 40px{% else %}p: 180 × 40px{% endif %}</span>
+<span class="zlab" data-l="q5" style="--x:200px;--y:206px">{% if include.lang == "fr" %}p&nbsp;: 80 × 40px{% else %}p: 80 × 40px{% endif %}</span>
+<span class="zlab" data-l="d5" style="--x:200px;--y:242px">dt</span>
+<span class="zlab" data-l="p6" style="--x:200px;--y:208px">{% if include.lang == "fr" %}p&nbsp;: 100 × 50px{% else %}p: 100 × 50px{% endif %}</span>
+<span class="zlab" data-l="h7" style="--x:130px;--y:62px">html</span>
+<span class="zlab" data-l="b7" style="--x:270px;--y:62px">body</span>
+<span class="zlab" data-l="d7" style="--x:200px;--y:208px">dt</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#a99bff"></i>dt</span><span><i style="--c:#5cc8ff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;dt></span><span data-on="5">&lt;p></span>&lt;style><span data-on="1 3 5">&amp;,*+*,p</span>{<span data-on="1 5">border:22Q solid#f0cd48</span>;<span data-on="2">border-radius:2in 2in 0 0</span>;<span data-on="1">margin:80 230 80 90</span>;*{<span data-on="3">margin:-20-160-20 120</span>;<span data-on="4 7" data-tone="2">background:#23384b</span>}<span data-on="4">dt{height:80;margin:-5 0-30-140</span>;*{<span data-on="5">margin:50</span>;<span data-on="6">scale:-1.25</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre sur html"><h3>1. Un cadre sur html</h3><p>La première règle vise html, body et p. Voici html seul. Ses marges laissent 80px de large et 140px de haut, avec une bordure de 20px. Les coins sont encore droits.</p></div>
+<div class="cap" data-t="8" data-step="Deux coins trop grands"><h3>2. Deux coins trop grands</h3><p><code>2in</code> fait 192px. Deux coins de 192px ne tiennent pas sur 80px&nbsp;: le navigateur les réduit à 40px. Le haut devient un demi-cercle.</p></div>
+<div class="cap" data-t="16" data-step="body, la deuxième arche"><h3>3. body, la deuxième arche</h3><p>body est dans html, mais ses marges le poussent 140px plus à droite. Il a la même taille, la même bordure et les mêmes coins.</p></div>
+<div class="cap" data-t="25" data-step="dt cache des bordures"><h3>4. dt cache des bordures</h3><p>dt n'a pas de bordure, seulement un fond de la couleur du canevas. Il va de x = 110 à x = 290. Tant que p n'a pas de marge, il commence à y = 95.</p></div>
+<div class="cap" data-t="34" data-step="p, une arche sans vide"><h3>5. p, une arche sans vide</h3><p>p est vide&nbsp;: ses bordures du haut et du bas se touchent, tout est bordure. Sa marge de 50px le rétrécit. Elle le fait aussi descendre de 50px, et dt descend avec lui.</p></div>
+<div class="cap" data-t="45" data-step="Retourné et agrandi"><h3>6. Retourné et agrandi</h3><p><code>scale:-1.25</code> retourne p autour de son centre et l'agrandit. Le demi-disque fait maintenant 100px de large, juste ce qu'il faut pour relier les deux arches.</p></div>
+<div class="cap" data-t="53" data-step="Ce que dt cache"><h3>7. Ce que dt cache</h3><p>dt cache la bordure du bas de html et de body, et le bas des deux jambes intérieures. Il ne reste que les deux jambes extérieures.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="190 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 190 caractères</h3><p>html et body font les arches, p fait le bol, et dt, invisible, coupe ce qui dépasse.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A frame on html"><h3>1. A frame on html</h3><p>The first rule matches html, body and p. Here is html alone. Its margins leave a width of 80px and a height of 140px, with a 20px border. The corners are still square.</p></div>
+<div class="cap" data-t="8" data-step="Two corners too big"><h3>2. Two corners too big</h3><p><code>2in</code> is 192px. Two corners of 192px do not fit in 80px: the browser reduces them to 40px. The top becomes a half circle.</p></div>
+<div class="cap" data-t="16" data-step="body, the second arch"><h3>3. body, the second arch</h3><p>body is inside html, but its margins push it 140px further right. It has the same size, the same border and the same corners.</p></div>
+<div class="cap" data-t="25" data-step="dt hides borders"><h3>4. dt hides borders</h3><p>dt has no border, only a background in the color of the canvas. It goes from x = 110 to x = 290. As long as p has no margin, it starts at y = 95.</p></div>
+<div class="cap" data-t="34" data-step="p, an arch with no inside"><h3>5. p, an arch with no inside</h3><p>p is empty: its top and bottom borders touch, so it is all border. Its 50px margin makes it narrower. It also moves it 50px down, and dt goes down with it.</p></div>
+<div class="cap" data-t="45" data-step="Turned over, and bigger"><h3>6. Turned over, and bigger</h3><p><code>scale:-1.25</code> turns p over around its center and makes it bigger. The half disc is now 100px wide, just what it takes to join the two arches.</p></div>
+<div class="cap" data-t="53" data-step="What dt hides"><h3>7. What dt hides</h3><p>dt hides the bottom border of html and body, and the lower part of the two inner legs. Only the two outer legs are left.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="190 characters · 100% match"><h3>8. Result: 190 characters</h3><p>html and body make the arches, p makes the bowl, and dt, invisible, cuts off the rest.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0911 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { html, body, dt, p } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#23384b', INK = '#f0cd48', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff', BLUE = '#5cc8ff';
+  const put = (e, x, y, x2, y2) => { e.style.translate = `${x}px ${y}px`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.4, 8], s1: [2, 8], r2: [11, 16], i2: [11.6, 16], h3: [16.4, 25], b3: [20, 25], g3: [20.6, 25], d4: [27, 34], s4: [27.6, 34], p5: [35.8, 38.4], q5: [41.4, 45], d5: [41.4, 45], p6: [49.4, 53], h7: [55, 61], b7: [55, 61], d7: [55, 61] };
+  return (t) => {
+    const line = 1 - pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? line : 0;
+    const r = 40 * pr(t, 9, 10.8), slide = 140 * pr(t, 17.6, 19.8);
+    /* the margin of p, 0 to 50px: boxes measured in Chrome at both ends */
+    const m = 50 * pr(t, 38.4, 41), s = pr(t, 46.2, 49.2), see = win(t, 53.8, 61);
+    put(html, 90, 80, 170, 220);
+    put(body, 90 + slide, 80, 170 + slide, 220);
+    put(dt, 110, 95 + m, 290, 175 + m);
+    put(p, 110 + m, 95 + m, 290 - m, 135 + m);
+    p.style.scale = `${1 + 0.25 * s} ${1 - 2.25 * s}`;
+    html.style.borderRadius = `${r}px ${r}px 0 0`;
+    body.style.borderRadius = p.style.borderRadius = '40px 40px 0 0';
+    html.style.borderColor = mix(teach, GREEN, INK);
+    body.style.borderColor = mix(teach, RED, INK);
+    const ip = mix(teach, BLUE, INK);
+    p.style.borderColor = ip; p.style.setProperty('--t0911-p', ip); /* a strip over the line where the two borders meet: no seam */
+    dt.style.backgroundColor = `color-mix(in srgb, ${mix(teach * 0.6, LILAC, BG)} ${(100 - 50 * see).toFixed(1)}%, transparent)`;
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 16.6, 17.4);
+    dt.style.opacity = pr(t, 25.6, 26.8); p.style.opacity = pr(t, 34.6, 35.6);
+    const white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    [html, body, dt, p].forEach((e) => { e.style.outlineColor = white; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 90 − 230 = 80px · 300 − 80 − 80 = 140px'
+      : t < 16 ? '192 × 80 / 384 = 40px · 40 − 20 = 20px'
+      : t < 25 ? '90 + 20 + 120 = 230px'
+      : t < 34 ? '230 + 20 − 140 = 110px · 100 − 5 = 95px'
+      : t < 45 ? (fr ? 'marge' : 'margin') + c + '-5 + 50 = 45px · 100 + 45 = 145px'
+      : t < 53 ? (fr ? '80 × 1,25 = 100px · 40 × 1,25 = 50px' : '80 × 1.25 = 100px · 40 × 1.25 = 50px')
+      : t < 61 ? 'dt' + c + 'x = 110 → 290 · y = 145 → 225'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
