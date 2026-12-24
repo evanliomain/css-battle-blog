@@ -1,0 +1,122 @@
+<figure class="anim t0629" data-duration="70" data-scene="t0629" data-wide="-112 -58 624 416" data-off-label="-106 -54" style="--bg:#ffffff">
+<style>
+.t0629 .scene [data-b]{position:absolute;background-repeat:repeat,no-repeat,no-repeat}
+.t0629 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #ff5fb4;opacity:0}
+.t0629 .scene [data-g=join]{left:163px;top:148px;width:74px;height:4px;border:0;background:#fff}
+.t0629 .scene [data-g=disc]{border-radius:50%}
+.t0629 .scene [data-g=tile]{outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .55);border-color:#101528;border-width:calc(1.5px * var(--k, 1))}
+.t0629 .scene [data-g=half]{border-radius:40px 40px 0 0;border-bottom:0;border-color:#101528}
+.t0629 .scene [data-g=box]{border-style:solid;border-color:#fff}
+.t0629 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0629 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0629 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Quatre rectangles de couleur, un disque blanc au centre et deux demi-disques blancs sous la ligne du milieu{% else %}Four colored rectangles, a white disc in the center and two white half discs under the middle line{% endif %}"><div class="scene">
+<div data-b="html" style="left:0;top:0;width:400px;height:300px"></div>
+<div data-g="tile" style="left:-125.67px;top:0;width:130.39px;height:300px"></div><div data-g="tile" style="left:4.72px;top:0;width:130.39px;height:300px"></div><div data-g="tile" style="left:135.12px;top:0;width:130.39px;height:300px"></div><div data-g="tile" style="left:265.51px;top:0;width:130.39px;height:300px"></div><div data-g="tile" style="left:395.91px;top:0;width:130.39px;height:300px"></div>
+<div data-g="disc" style="left:-100.47px;top:110px;width:80px;height:80px"></div><div data-g="disc" style="left:421.1px;top:110px;width:80px;height:80px"></div>
+<div data-b="body" style="left:8px;top:8px;width:384px;height:142px"></div>
+<div data-g="join"></div>
+<div data-g="box" style="left:8px;top:8px;width:384px;height:142px"></div>
+<div data-g="half" style="left:29.92px;top:110px;width:80px;height:40px"></div><div data-g="half" style="left:290.71px;top:110px;width:80px;height:40px"></div>
+<span class="zlab" data-l="c1" style="--x:300px;--y:75px">1</span>
+<span class="zlab" data-l="c2" style="--x:300px;--y:225px">2</span>
+<span class="zlab" data-l="c3" style="--x:100px;--y:225px">3</span>
+<span class="zlab" data-l="c4" style="--x:100px;--y:75px">4</span>
+<span class="zlab" data-l="r2" style="--x:200px;--y:212px">5ch = 40px</span>
+<span class="zlab" data-l="w3" style="--x:200.3px;--y:50px">138q</span>
+<span class="zlab" data-l="a3" style="--x:69.9px;--y:212px">x = {% if include.lang == "fr" %}69,92{% else %}69.92{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200.3px;--y:236px">x = {% if include.lang == "fr" %}200,31{% else %}200.31{% endif %}</span>
+<span class="zlab" data-l="d3" style="--x:330.7px;--y:212px">x = {% if include.lang == "fr" %}330,71{% else %}330.71{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:88px;--y:30px">384 × 142px</span>
+<span class="zlab" data-l="y4" style="--x:290px;--y:79px">y = 79</span>
+<span class="zlab" data-l="y5" style="--x:285px;--y:122px">y = 150</span>
+<span class="zlab" data-l="h6" style="--x:69.9px;--y:90px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="i6" style="--x:330.7px;--y:90px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:92px">body</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:208px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff9fd2"></i>{% if include.lang == "fr" %}disques de html{% else %}html's discs{% endif %}</span><span><i style="--c:#8fe3ff"></i>{% if include.lang == "fr" %}disque de body{% else %}body's disc{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:<span data-on="2">radial-gradient(1q,#FFF 5ch,#0000)</span><span data-on="3">var(--x,5q/138q)</span><span data-on="5">fixed</span>,<span data-on="1">conic-gradient(#48BF7D 25%,#FADE8B 0 50%,#D24444 0 75%,#394257 0)</span><span data-on="5">fixed</span>;*{<span data-on="4 7">--x:;</span><span data-on="4 6" data-tone="2">height:142</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Quatre quarts"><h3>1. Quatre quarts</h3><p>Le dégradé conique tourne autour du centre du canevas. Il change de couleur d'un coup à chaque quart de tour, en partant du haut, dans le sens des aiguilles d'une montre.</p></div>
+<div class="cap" data-t="9" data-step="Un disque net"><h3>2. Un disque net</h3><p>Le dégradé radial est blanc jusqu'à <code>5ch</code>, soit 40px dans mon Chrome. Après, il est transparent. Le bord est net. Pour l'instant, l'image fait la taille du canevas.</p></div>
+<div class="cap" data-t="18" data-step="Une rangée sur html"><h3>3. Une rangée sur html</h3><p><code>--x</code> n'existe pas sur html, la valeur de secours <code>5q/138q</code> sert donc. L'image rétrécit à 138q de large et se répète. Trois disques tombent dans le canevas.</p></div>
+<div class="cap" data-t="29" data-step="Un seul disque sur body"><h3>4. Un seul disque sur body</h3><p>Sur body, <code>--x</code> existe mais ne contient rien. L'image n'est plus rétrécie : il n'y a qu'un disque. Ici, <code>fixed</code> n'agit pas encore sur body : tout se centre sur sa boîte, à y = 79.</p></div>
+<div class="cap" data-t="39" data-step="fixed recentre tout"><h3>5. fixed recentre tout</h3><p>Avec <code>fixed</code>, les deux images de body se calent sur le canevas, pas sur sa boîte. Le centre descend à y = 150. body ne montre que ce qui tombe dans sa boîte.</p></div>
+<div class="cap" data-t="48" data-step="body cache deux moitiés"><h3>6. body cache deux moitiés</h3><p>body s'arrête à y = 150. Ses couleurs sont les mêmes que derrière lui, mais il n'a pas de disque sur les côtés. Le haut des deux disques de html est caché.</p></div>
+<div class="cap" data-t="56" data-step="Le disque du centre"><h3>7. Le disque du centre</h3><p>Le haut du disque est celui de body, le bas est celui de html. Leurs centres sont à 0,31px l'un de l'autre.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="164 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 164 caractères</h3><p>Un seul fond pour les deux boîtes. Une variable vide change la rangée de trois disques en un disque unique.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Four quarters"><h3>1. Four quarters</h3><p>The conic gradient turns around the center of the canvas. It changes color at once at every quarter turn, clockwise from the top.</p></div>
+<div class="cap" data-t="9" data-step="A sharp disc"><h3>2. A sharp disc</h3><p>The radial gradient is white up to <code>5ch</code>, which is 40px in my Chrome. After that, it is transparent. The edge is sharp. For now, the image is as big as the canvas.</p></div>
+<div class="cap" data-t="18" data-step="A row on html"><h3>3. A row on html</h3><p><code>--x</code> doesn't exist on html, so the fallback <code>5q/138q</code> is used. The image shrinks to a width of 138q and repeats. Three discs land on the canvas.</p></div>
+<div class="cap" data-t="29" data-step="A single disc on body"><h3>4. A single disc on body</h3><p>On body, <code>--x</code> exists but holds nothing. The image is no longer shrunk: there is only one disc. Here, <code>fixed</code> doesn't act on body yet: everything is centered on its box, at y = 79.</p></div>
+<div class="cap" data-t="39" data-step="fixed centers it all again"><h3>5. fixed centers it all again</h3><p>With <code>fixed</code>, the two images of body line up with the canvas, not with its box. The center goes down to y = 150. body only shows what falls inside its box.</p></div>
+<div class="cap" data-t="48" data-step="body hides two halves"><h3>6. body hides two halves</h3><p>body stops at y = 150. Its colors are the same as the ones behind it, but it has no disc on the sides. The top of html's two side discs is hidden.</p></div>
+<div class="cap" data-t="56" data-step="The disc in the center"><h3>7. The disc in the center</h3><p>The top of the disc is body's, the bottom is html's. Their centers are 0.31px apart.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="164 characters · 100% match"><h3>8. Result: 164 characters</h3><p>A single background for both boxes. An empty variable turns the row of three discs into one disc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0629 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const g = (n) => $$(`.scene [data-g=${n}]`), tiles = g('tile'), discs = g('disc'), halves = g('half'), box = g('box')[0], join = g('join')[0];
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const Q = 96 / 101.6;
+  /* same picture as the conic gradient, in two strips: its edge has a 1px step when the stage is scaled */
+  const quarters = 'linear-gradient(90deg,#394257 50%,#48bf7d 0),linear-gradient(90deg,#d24444 50%,#fade8b 0)';
+  const disc = (r, col) => (r > 0 ? `radial-gradient(circle,${col} ${r}px,transparent 0)` : 'linear-gradient(transparent,transparent)');
+  const W = { c1: [2, 9], c2: [3, 9], c3: [4, 9], c4: [5, 9], r2: [12, 18], w3: [23, 29], a3: [24, 29], b3: [24, 29], d3: [24, 29], b4: [31, 39], y4: [33, 39], y5: [43, 48], h6: [50.4, 56], i6: [50.4, 56], b7: [57.6, 64], h7: [57.6, 64] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 65.6) : 0;
+    const { html, body } = E;
+    /* html: the quarters are swept in, the disc grows, then the tile shrinks from 400px to 138q */
+    const turn = pr(t, 0.6, 6), row = pr(t, 19.4, 22.6), r = 40 * pr(t, 9.8, 11.6);
+    const m = turn >= 1 ? 'none' : `conic-gradient(#000 ${turn}turn,transparent 0)`;
+    html.style.maskImage = m;
+    html.style.backgroundImage = `${disc(r, mix(teach, '#ff9fd2', '#fff'))},${quarters}`;
+    html.style.backgroundSize = `${lerp(400, 138 * Q, row)}px 300px,400px 150px,400px 300px`;
+    html.style.backgroundPosition = `${5 * Q * row}px 0,0 0,0 0`;
+    /* body: its images go from its own box (384 × 142) to the canvas (400 × 300) */
+    const f = pr(t, 40.4, 43), w = lerp(384, 400, f), h = lerp(142, 300, f), o = -8 * f;
+    const see = win(t, 48.6, 56);
+    body.style.backgroundImage = `${disc(40, mix(teach, '#8fe3ff', '#fff'))},${quarters}`;
+    body.style.backgroundSize = `${w}px ${h}px,${w}px ${h / 2}px,${w}px ${h / 2 + 1}px`;
+    body.style.backgroundPosition = `${o}px ${o}px,${o}px ${o}px,${o}px ${o + h / 2 - 1}px`;
+    body.style.opacity = pr(t, 29.6, 31) * (1 - 0.4 * see);
+    box.style.opacity = pr(t, 29.6, 31) * (1 - pr(t, 64.4, 65.6));
+    join.style.opacity = pr(t, 64.4, 65.6); /* white on white: no seam between the two halves of the disc */
+    tiles.forEach((e) => { e.style.opacity = win(t, 22.4, 29); });
+    discs.forEach((e) => { e.style.opacity = win(t, 22.8, 29); });
+    halves.forEach((e) => { e.style.opacity = win(t, 49, 56); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? (fr ? '25\u00a0% = un quart de tour' : '25% = a quarter turn')
+      : t < 18 ? '5ch = 40px'
+      : t < 29 ? n('5q = 4.72px') + ' · ' + n('138q = 130.39px')
+      : t < 39 ? '8 + 142 = 150 · 8 + 142 / 2 = 79'
+      : t < 48 ? '300 / 2 = 150'
+      : t < 56 ? (fr ? 'caché' : 'hidden') + c + '2 × (80 × 40px)'
+      : t < 64 ? 'html' + c + n('x = 200.31') + ' · body' + c + 'x = 200'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
