@@ -1,0 +1,118 @@
+<figure class="anim t0806" data-duration="60" data-scene="t0806" data-wide="-45 -35 490 530" data-off-label="-41 -31" style="--bg:#23384b">
+<style>
+.t0806 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0806 .scene [data-n]{fill:none;stroke-width:calc(1.5px * var(--k, 1));opacity:0}
+.t0806 .scene [data-n] .t0806-w{stroke:#fff;stroke-width:calc(3.5px * var(--k, 1))}
+.t0806 .scene [data-n] .t0806-d{stroke:#101528}
+.t0806 .scene [data-n].t0806-h .t0806-d{stroke-dasharray:6 4}
+.t0806 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0806 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0806 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu clair, une croix bleu marine qui traverse tout le canevas, avec un anneau à droite du trait vertical en haut et un autre à sa gauche en bas{% else %}On a light blue background, a navy cross that runs across the whole canvas, with one ring on the right of the vertical line at the top and one on its left at the bottom{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><defs><clipPath id="t0806-c"><rect data-g="cut" x="0" y="-300" width="400" height="900"/></clipPath></defs>
+<path data-g="hcol" d="M0 0H400V460H0z"/>
+<g data-g="htiles"></g>
+<g data-g="hmove"><g clip-path="url(#t0806-c)"><path data-g="hring" fill-rule="evenodd" d="M-24 70a35 35 0 1 0 70 0a35 35 0 1 0 -70 0zM-4 70a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z"/></g></g>
+<g data-g="body"><path data-g="bcol" d="M0 160H400V300H0z"/><path data-g="btiles" d="M0 160H190V300H0zM210 160H400V300H210z"/><g transform="translate(210 160)"><g clip-path="url(#t0806-c)"><path data-g="bring" fill-rule="evenodd" d="M-24 70a35 35 0 1 0 70 0a35 35 0 1 0 -70 0zM-4 70a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z"/></g></g></g>
+<g data-n="h" class="t0806-h"><path class="t0806-w" d="M0 0H400V460H0z"/><path class="t0806-d" d="M0 0H400V460H0z"/></g>
+<g data-n="r"><path class="t0806-w" d="M0 70H11M11 64V76"/><path class="t0806-d" d="M0 70H11M11 64V76"/></g>
+<g data-n="m"><path class="t0806-w" d="M0 120H210M210 0V140"/><path class="t0806-d" d="M0 120H210M210 0V140"/></g>
+<g data-n="b" class="t0806-h"><path class="t0806-w" d="M0 160H400V300H0z"/><path class="t0806-d" d="M0 160H400V300H0z"/></g>
+<g data-n="v"><path class="t0806-w" d="M300 0V160M294 0H306M294 160H306"/><path class="t0806-d" d="M300 0V160M294 0H306M294 160H306"/></g>
+<g data-n="c"><path class="t0806-w" d="M192 230H208M200 222V238"/><path class="t0806-d" d="M192 230H208M200 222V238"/></g>
+</svg>
+<span class="zlab" data-l="a" style="--x:200px;--y:230px">html: 400 × 460px</span>
+<span class="zlab" data-l="t" style="--x:95px;--y:70px">190 × 140px</span>
+<span class="zlab" data-l="s" style="--x:200px;--y:70px">20px</span>
+<span class="zlab" data-l="s" style="--x:95px;--y:150px">20px</span>
+<span class="zlab" data-l="s" style="--x:305px;--y:310px">20px</span>
+<span class="zlab" data-l="r" style="--x:84px;--y:70px">{% if include.lang == "fr" %}11,2px{% else %}11.2px{% endif %}</span>
+<span class="zlab" data-l="m" style="--x:105px;--y:120px">210px</span>
+<span class="zlab" data-l="v" style="--x:300px;--y:80px">160px</span>
+<span class="zlab" data-l="b" style="--x:95px;--y:230px">body: 400 × 140px</span>
+</div>
+</div>
+<div class="legend">{%- if include.lang == "fr" %}<span><i style="--c:#8a63d8"></i>couleur de html</span><span><i style="--c:#f6c34a"></i>tuiles de html</span><span><i style="--c:#e0468f"></i>anneau de html</span><span><i style="--c:#2b8a5f"></i>couleur de body</span><span><i style="--c:#a5e0c2"></i>tuiles de body</span><span><i style="--c:#d9542b"></i>anneau de body</span>{%- else %}<span><i style="--c:#8a63d8"></i>html color</span><span><i style="--c:#f6c34a"></i>html tiles</span><span><i style="--c:#e0468f"></i>html ring</span><span><i style="--c:#2b8a5f"></i>body color</span><span><i style="--c:#a5e0c2"></i>body tiles</span><span><i style="--c:#d9542b"></i>body ring</span>{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:<span data-on="4 6">radial-gradient(1Q at 2.8%74Q,#0000 5vh,#23384b 0 37Q,#0000 0)</span><span data-on="5 6">70vh</span>,<span data-on="2 6">linear-GRadient(#88ebf8)0/47.5%35vw</span> <span data-on="3 6">space</span><span data-on="1 6">#23384b</span>;*{<span data-on="7">scale:-1</span>;<span data-on="1 6" data-tone="2">margin:40%0 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une page bleu marine"><h3>1. Une page bleu marine</h3><p>La couleur de fond de html est celle des traits. Dans mon Chrome, html fait 460px de haut&nbsp;: les 300px du canevas, plus la marge de 160px de body.</p></div>
+<div class="cap" data-t="8" data-step="Une tuile bleu clair"><h3>2. Une tuile bleu clair</h3><p>Un dégradé d'une seule couleur donne une image unie. <code>47.5%35vw</code> en fait une tuile de 190 × 140px.</p></div>
+<div class="cap" data-t="15" data-step="Les tuiles s'écartent"><h3>3. Les tuiles s'écartent</h3><p><code>space</code> ne garde que des tuiles entières et partage la place qui reste entre elles. Il reste 20px partout&nbsp;: le bleu marine apparaît, et c'est la croix.</p></div>
+<div class="cap" data-t="24" data-step="Un anneau coupé"><h3>4. Un anneau coupé</h3><p>Le dégradé radial fait un anneau, transparent au milieu et autour. Son centre est à 11,2px du bord gauche de l'image&nbsp;: ce bord coupe l'anneau.</p></div>
+<div class="cap" data-t="32" data-step="L'anneau rejoint le trait"><h3>5. L'anneau rejoint le trait</h3><p><code>70vh</code> pousse l'image de 210px vers la droite. Son bord gauche arrive exactement là où finit le trait vertical.</p></div>
+<div class="cap" data-t="40" data-step="body dessine la même chose"><h3>6. body dessine la même chose</h3><p>body a le même fond. Il commence à 160px et fait 140px de haut&nbsp;: juste la place d'une rangée de tuiles. Son anneau est encore à droite.</p></div>
+<div class="cap" data-t="48" data-step="Un demi-tour"><h3>7. Un demi-tour</h3><p><code>scale:-1</code> retourne body dans les deux sens, comme un demi-tour autour de son centre. Le trait et les tuiles reviennent à la même place. L'anneau passe à gauche.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="160 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 160 caractères</h3><p>La croix est ce qui se voit entre les tuiles. html et body apportent chacun un anneau.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A navy page"><h3>1. A navy page</h3><p>The background color of html is the color of the lines. In my Chrome, html is 460px high: the 300px of the canvas, plus the 160px margin of body.</p></div>
+<div class="cap" data-t="8" data-step="A light blue tile"><h3>2. A light blue tile</h3><p>A gradient with a single color makes a plain image. <code>47.5%35vw</code> turns it into a tile of 190 × 140px.</p></div>
+<div class="cap" data-t="15" data-step="The tiles step aside"><h3>3. The tiles step aside</h3><p><code>space</code> keeps whole tiles only, and shares the room left between them. That makes 20px everywhere: the navy shows, and this is the cross.</p></div>
+<div class="cap" data-t="24" data-step="A ring, cut"><h3>4. A ring, cut</h3><p>The radial gradient makes a ring, transparent in the middle and around it. Its center is 11.2px from the left edge of the image: that edge cuts the ring.</p></div>
+<div class="cap" data-t="32" data-step="The ring joins the line"><h3>5. The ring joins the line</h3><p><code>70vh</code> moves the image 210px to the right. Its left edge lands exactly where the vertical line ends.</p></div>
+<div class="cap" data-t="40" data-step="body draws the same thing"><h3>6. body draws the same thing</h3><p>body has the same background. It starts at 160px and is 140px high: just enough for one row of tiles. Its ring is still on the right.</p></div>
+<div class="cap" data-t="48" data-step="Half a turn"><h3>7. Half a turn</h3><p><code>scale:-1</code> flips body both ways, like half a turn around its center. The line and the tiles land in the same place. The ring goes to the left.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="160 characters · 100% match"><h3>8. Result: 160 characters</h3><p>The cross is what shows between the tiles. html and body bring one ring each.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0806 = (fig) => {
+  const G = Object.fromEntries([...fig.querySelectorAll('.scene [data-g]')].map((e) => [e.dataset.g, e]));
+  const notes = [...fig.querySelectorAll('.scene [data-n]')], labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const live = fig.querySelector('.live'), fr = document.documentElement.lang === 'fr';
+  if (fr) labels.forEach((e) => { e.textContent = e.textContent.replace(': ', '\u00a0: '); });
+  const num = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#23384b', BLUE = '#88ebf8';
+  /* two columns and three rows of 190 × 140px tiles; the third row is below the canvas */
+  const tiles = [0, 1, 2, 3, 4, 5].map((n) => {
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', 'M0 0H190V140H0z'); G.htiles.append(p); return [p, n % 2, n >> 1];
+  });
+  const W = { h: [1.4, 8], a: [1.8, 8], t: [10, 15], s: [19.6, 24], r: [26, 32], m: [35, 40], b: [40.6, 48], v: [41.4, 48], c: [48.2, 55] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.4, 56.6) : 0;
+    G.hcol.style.fill = mix(teach, '#8a63d8', NAVY); G.hcol.style.opacity = pr(t, 0.3, 1.3);
+    const gap = 20 * pr(t, 17.4, 19.4);
+    tiles.forEach(([p, i, j], n) => {
+      p.setAttribute('transform', `translate(${i * (190 + gap)} ${j * (140 + gap)})`);
+      p.style.opacity = n ? pr(t, 15.2 + 0.25 * n, 15.9 + 0.25 * n) : pr(t, 8.6, 9.6);
+    });
+    G.htiles.style.fill = mix(teach, '#f6c34a', BLUE);
+    G.hring.style.fill = mix(teach, '#e0468f', NAVY); G.hring.style.opacity = pr(t, 24.6, 25.6);
+    G.hmove.setAttribute('transform', `translate(${210 * pr(t, 32.8, 34.8)} 0)`);
+    /* in the real colors, the ring goes 1px over the line: no seam along the cut */
+    G.cut.setAttribute('x', teach <= 0 && t > 34.8 ? -1 : 0);
+    /* once turned, body repaints the same line and the same tiles: only its ring stays in the last frame */
+    const done = t >= 56.6;
+    /* the rings of the last frame have hard edges, like the ones of the gradient */
+    G.hring.style.shapeRendering = G.bring.style.shapeRendering = done ? 'crispEdges' : 'auto';
+    G.bcol.style.fill = mix(teach, '#2b8a5f', NAVY); G.bcol.style.opacity = done ? 0 : pr(t, 40.6, 41.6);
+    G.btiles.style.fill = mix(teach, '#a5e0c2', BLUE); G.btiles.style.opacity = done ? 0 : pr(t, 41.6, 42.6);
+    G.bring.style.fill = mix(teach, '#d9542b', NAVY); G.bring.style.opacity = pr(t, 42.6, 43.6);
+    G.body.setAttribute('transform', `rotate(${180 * pr(t, 49, 52)} 200 230)`);
+    notes.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.n]); });
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 8 ? '300 + 160 = 460px'
+      : t < 15 ? num('47.5% × 400 = 190px · 35vw = 140px')
+      : t < 24 ? '400 − 2 × 190 = 20px · (460 − 3 × 140) / 2 = 20px'
+      : t < 32 ? num('2.8% × 400 = 11.2px · 74Q = 69.9px')
+      : t < 40 ? '70vh = 210px · 190 + 20 = 210px'
+      : t < 48 ? num('40% × 400 = 160px · 300 − 160 = 140px')
+      : t < 55 ? num('400 − 221.2 = 178.8px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
