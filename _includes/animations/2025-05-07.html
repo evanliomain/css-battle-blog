@@ -1,0 +1,103 @@
+<figure class="anim t0507" data-duration="62" data-scene="t0507" data-wide="-50 -40 500 660" data-off-label="-46 588" style="--bg:#ffffff">
+<style>
+.t0507 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #000;outline-style:solid;outline-width:calc(2px * var(--k, 1));outline-offset:calc(-1px * var(--k, 1))}
+.t0507 .scene [data-u]{position:absolute;left:97px;top:146px;width:206px;height:7px;background:linear-gradient(90deg,#2d3464 3px,#c0d6e7 0 203px,#2d3464 0);opacity:0}
+.t0507 .scene [data-v]{position:absolute;top:152.5px;width:2px;height:147.5px;background:#5aa4b7;opacity:0}
+.t0507 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;opacity:0}
+.t0507 .scene svg path{fill:none;stroke:#101528;stroke-width:calc(2.5px * var(--k, 1));stroke-dasharray:calc(7px * var(--k, 1)) calc(5px * var(--k, 1))}
+.t0507 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0507 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0507 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un grand triangle bleu pâle pointe en bas, entre deux triangles bleu nuit sur les côtés et deux triangles bleu-vert en bas{% else %}A large pale blue triangle points down, between two navy triangles on the sides and two blue-green triangles at the bottom{% endif %}"><div class="scene">
+<div data-u></div><div data-b="html"></div><div data-b="body"></div>
+<div data-v style="left:98px"></div><div data-v style="left:300px"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path d="M0 0L198 298M400 0L202 298M0 300L99 151M400 300L301 151"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:74px">149px</span>
+<span class="zlab" data-l="b1" style="--x:50px;--y:150px">99px</span>
+<span class="zlab" data-l="c1" style="--x:350px;--y:150px">99px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:226px">149px</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:530px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 400 × 596px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:178px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 202 × 298px</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:40px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 400 × 300px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:178px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 202 × 302px</span>
+<span class="zlab" data-l="t5" style="--x:200px;--y:178px">{% if include.lang == "fr" %}haut{% else %}top{% endif %}</span>
+<span class="zlab" data-l="l5" style="--x:138px;--y:262px">{% if include.lang == "fr" %}côté{% else %}side{% endif %}</span>
+<span class="zlab" data-l="r5" style="--x:262px;--y:262px">{% if include.lang == "fr" %}côté{% else %}side{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:48px;--y:149px">{% if include.lang == "fr" %}(99 ; 149){% else %}(99, 149){% endif %}</span>
+<span class="zlab" data-l="q6" style="--x:352px;--y:149px">{% if include.lang == "fr" %}(301 ; 149){% else %}(301, 149){% endif %}</span>
+<span class="zlab" data-l="h6" style="--x:200px;--y:60px">html</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:190px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2fb573"></i>html</span><span><i style="--c:#ff6a4d"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>*{<span data-on="1 3">border:solid;border-width:149 99</span>;<span data-on="2">border-color:C0D6E7 </span><span data-on="2 5">var(--c,2D3464)</span><span data-on="2">5AA4B7</span>;*{<span data-on="3 4">margin:0 0</span><span data-on="4">-300</span>;<span data-on="5" data-tone="2">--c:</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La bordure de html"><h3>1. La bordure de html</h3><p>html remplit le canevas. Sa bordure fait 149px en haut et en bas, 99px sur les côtés. Il ne reste que 202 × 2px au milieu.</p></div>
+<div class="cap" data-t="9" data-step="Trois couleurs"><h3>2. Trois couleurs</h3><p>La liste donne le haut, les côtés, puis le bas. Deux bordures voisines se partagent le coin en biais. body n'est pas encore montré.</p></div>
+<div class="cap" data-t="18" data-step="La même bordure sur body"><h3>3. La même bordure sur body</h3><p>body commence à l'intérieur de html, avec la même bordure. Ici, ses marges sont à 0. Il fait 298px de haut, et html s'allonge jusqu'à 596px. Le bas bleu-vert de html sort du canevas.</p></div>
+<div class="cap" data-t="28" data-step="La marge de -300px"><h3>4. La marge de -300px</h3><p>Avec cette marge en bas, body n'occupe plus que 2px dans html. html retrouve ses 300px, et son bas bleu-vert revient.</p></div>
+<div class="cap" data-t="37" data-step="La variable vide"><h3>5. La variable vide</h3><p>Sur body, <code>--c:</code> existe mais ne contient rien. La couleur bleu nuit disparaît de la liste. Avec deux couleurs, la seconde va aux côtés.</p></div>
+<div class="cap" data-t="46" data-step="Les lignes se suivent"><h3>6. Les lignes se suivent</h3><p>body reprend au coin de html, avec la même pente. Chaque triangle bleu-vert est en deux morceaux&nbsp;: html peint l'extérieur, body l'intérieur.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="105 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 105 caractères</h3><p>Deux boîtes, une seule bordure, et une couleur de moins pour body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The border of html"><h3>1. The border of html</h3><p>html fills the canvas. Its border is 149px thick at the top and bottom, 99px on the sides. Only 202 × 2px are left in the middle.</p></div>
+<div class="cap" data-t="9" data-step="Three colors"><h3>2. Three colors</h3><p>The list gives the top, the sides, then the bottom. Two borders that meet share the corner along a slanted line. body is not shown yet.</p></div>
+<div class="cap" data-t="18" data-step="The same border on body"><h3>3. The same border on body</h3><p>body starts inside html, with the same border. Here, its margins are 0. It is 298px high, and html stretches to 596px. The blue-green bottom of html leaves the canvas.</p></div>
+<div class="cap" data-t="28" data-step="The -300px margin"><h3>4. The -300px margin</h3><p>With this bottom margin, body only takes 2px of room in html. html is 300px high again, and its blue-green bottom is back.</p></div>
+<div class="cap" data-t="37" data-step="The empty variable"><h3>5. The empty variable</h3><p>On body, <code>--c:</code> exists but holds nothing. The navy color drops out of the list. With two colors, the second one goes to the sides.</p></div>
+<div class="cap" data-t="46" data-step="The lines carry on"><h3>6. The lines carry on</h3><p>body starts at the inner corner of html, with the same slope. Each blue-green triangle has two parts: html paints the outer one, body the inner one.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="105 characters · 100% match"><h3>7. Result: 105 characters</h3><p>Two boxes, a single border, and one color fewer on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0507 = (fig) => {
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live'), html = $('[data-b=html]'), body = $('[data-b=body]'), under = $('[data-u]'), lines = $('.scene svg'), joints = [...fig.querySelectorAll('[data-v]')];
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PALE = '#c0d6e7', NAVY = '#2d3464', TEAL = '#5aa4b7', GREEN = '#2fb573', RED = '#ff6a4d';
+  const W = { a1: [3.4, 9], b1: [3.4, 9], c1: [3.4, 9], d1: [3.4, 9], h3: [23, 28], b3: [21, 28], h4: [31.4, 37], b4: [31.4, 37], t5: [40.6, 46], l5: [40.6, 46], r5: [40.6, 46], p6: [49, 56], q6: [49, 56], h6: [47.4, 56], b6: [47.4, 56] };
+  return (t) => {
+    const end = pr(t, 56.4, 57.6), done = t >= 57.6, teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const grow = pr(t, 1, 3), col = pr(t, 9.6, 11), tall = pr(t, 20.4, 22.8), pull = pr(t, 28.8, 31), empty = pr(t, 38.4, 40.2);
+    /* teaching tint: which box paints what (steps 3, 4 and 6); the real colors in steps 2 and 5, which are about colors */
+    const tint = teach * 0.5 * Math.max(win(t, 18, 37.3), win(t, 46, 62));
+    /* heights measured in Chrome: html 300, 596 with the margins at 0, 300 with -300; body 298, then 302 */
+    html.style.width = '400px'; html.style.height = 300 + 296 * (tall - pull) + 'px';
+    html.style.borderWidth = `${149 * grow}px ${99 * grow}px`;
+    html.style.borderColor = [PALE, NAVY, TEAL].map((c) => mix(tint, GREEN, mix(col, c, teach ? GREEN : '#000000'))).join(' ');
+    body.style.transform = 'translate(99px,149px)'; body.style.width = '202px'; body.style.height = 298 + 4 * pull + 'px';
+    body.style.borderWidth = '149px 99px';
+    const low = mix(empty, PALE, TEAL);
+    body.style.borderColor = [PALE, mix(empty, TEAL, NAVY), low].map((c) => mix(tint, RED, c)).join(' ');
+    body.style.opacity = pr(t, 18.6, 19.8);
+    html.style.outlineColor = `rgb(47 181 115 / ${teach})`; body.style.outlineColor = `rgb(255 106 77 / ${teach})`;
+    /* real colors: under and over the joints of the two boxes, so that no light seam shows when the stage is scaled */
+    const real = done || (!teach && empty >= 1);
+    under.style.opacity = real ? 1 : 0; joints.forEach((j) => { j.style.opacity = real ? 1 : 0; });
+    lines.style.opacity = win(t, 48, 56);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 99 = 202px · 300 − 2 × 149 = 2px'
+      : t < 18 ? (fr ? 'haut C0D6E7 · côtés 2D3464 · bas 5AA4B7' : 'top C0D6E7 · sides 2D3464 · bottom 5AA4B7')
+      : t < 28 ? '149 + 298 + 149 = 596px'
+      : t < 37 ? '302 − 300 = 2px · 149 + 2 + 149 = 300px'
+      : t < 46 ? 'C0D6E7 2D3464 5AA4B7 → C0D6E7 5AA4B7'
+      : t < 56 ? '99 + 99 = 198 · 149 + 149 = 298'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
