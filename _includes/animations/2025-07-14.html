@@ -1,0 +1,129 @@
+<figure class="anim t0714" data-duration="64" data-scene="t0714" data-wide="-40 -345 480 950" data-off-label="-36 -341" style="--bg:#ceedff">
+<style>
+.t0714 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0714 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0714 .scene [data-d="oh"],.t0714 .scene [data-d="ob"]{border-style:solid}
+.t0714 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0714 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0714 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu très clair, une large barre bleu marine, avec une corne bleu vif posée à chaque bout{% else %}On a very light blue background, a wide navy blue bar, with a bright blue horn standing at each end{% endif %}"><div class="scene">
+<div data-b="hs"></div><div data-b="hn"></div><div data-b="html"></div><div data-b="bs"></div><div data-b="bn"></div><div data-b="body"></div>
+<div data-d="oh"></div><div data-d="ob"></div><div data-d="hs"></div><div data-d="hn"></div><div data-d="bs"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:-60px">html{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}300 × 405px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:-250px">y = -232</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:190px">y = 173</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:-60px">html</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:100px">{% if include.lang == "fr" %}rayon&nbsp;: 150px{% else %}radius: 150px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:20px">html</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:235px">{% if include.lang == "fr" %}ombre&nbsp;: 192px plus bas{% else %}shadow: 192px lower{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:416px">{% if include.lang == "fr" %}+ 24,57px de chaque côté{% else %}+ 24.57px on each side{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:20px">html</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:400px">body{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}350 × 403px</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:206px">y = 190</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}80px plus haut{% else %}80px higher{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:200px;--y:400px">body</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:-110px">html</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:-274px">{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span>
+<span class="zlab" data-l="f3" style="--x:200px;--y:470px">body</span>
+<span class="zlab" data-l="f4" style="--x:200px;--y:375px">{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:-110px">405px</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:470px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#a99bff"></i>body</span><span><i style="--c:#ffb03a"></i>{% if include.lang == "fr" %}ombre de 192px{% else %}192px shadow{% endif %}</span><span><i style="--c:#e0567a"></i>{% if include.lang == "fr" %}ombre de -80px{% else %}-80px shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="7">&nbsp;</span>&lt;style>*{<span data-on="4" data-tone="2">background:#ceedff</span>;box-shadow:<span data-on="5 6">0-5pc#05476c</span>,<span data-on="3 6" data-tone="2">0 2in 0 26q#2bbbf3</span>;<span data-on="4">margin:422-25-420</span>}&amp;{<span data-on="2">border-radius:9in</span>;<span data-on="1">margin:-58%50 127</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte haute"><h3>1. Une boîte haute</h3><p>html perd 50px de chaque côté. <code>-58%</code>, c'est 58 % de la largeur du canevas : html commence 232px au-dessus. Il s'arrête à y = 173.</p></div>
+<div class="cap" data-t="8" data-step="Des coins de 150px"><h3>2. Des coins de 150px</h3><p><code>9in</code>, c'est 864px, bien trop pour cette boîte. Chrome réduit le rayon à la moitié de la largeur : 150px. Le bas devient un demi-cercle.</p></div>
+<div class="cap" data-t="15" data-step="Une ombre plus large"><h3>3. Une ombre plus large</h3><p>L'ombre bleu vif descend de 192px et gagne 24,57px de chaque côté. Une ombre n'est jamais peinte sous sa propre boîte (en pointillés) : html y découpe un creux.</p></div>
+<div class="cap" data-t="25" data-step="body cache le bas"><h3>4. body cache le bas</h3><p>body commence à y = 190 et dépasse html de 25px de chaque côté. Son fond a la couleur du canevas : il cache tout le bleu qui se trouve sous lui.</p></div>
+<div class="cap" data-t="33" data-step="La barre"><h3>5. La barre</h3><p>L'ombre bleu marine de body monte de 80px. Elle dépasse de body entre y = 110 et y = 190 : c'est la barre. Elle passe aussi devant le bleu.</p></div>
+<div class="cap" data-t="41" data-step="Les deux ombres en trop"><h3>6. Les deux ombres en trop</h3><p>Les deux boîtes ont les deux ombres. La bleu marine de html ne dépasse qu'au-dessus du canevas. La bleu vif de body commence à y = 357, sous le canevas.</p></div>
+<div class="cap" data-t="50" data-step="L'espace insécable"><h3>7. L'espace insécable</h3><p>Il met une ligne de texte dans body. Sans lui, html passe de 405 à 827px de haut. Son demi-cercle descend, et les cornes sont coupées droit à x = 50.</p></div>
+<div class="cap" data-t="59" data-step="Résultat" data-live="127 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 127 caractères</h3><p>html découpe les cornes dans son ombre, l'ombre de body fait la barre, et le fond de body cache le reste.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A tall box"><h3>1. A tall box</h3><p>html loses 50px on each side. <code>-58%</code> is 58% of the width of the canvas: html starts 232px above it. It stops at y = 173.</p></div>
+<div class="cap" data-t="8" data-step="Corners of 150px"><h3>2. Corners of 150px</h3><p><code>9in</code> is 864px, far too much for this box. Chrome cuts the radius down to half the width: 150px. The bottom becomes a half circle.</p></div>
+<div class="cap" data-t="15" data-step="A wider shadow"><h3>3. A wider shadow</h3><p>The bright blue shadow goes down by 192px and grows by 24.57px on each side. A shadow is never painted under its own box (dashed): html cuts a hollow in it.</p></div>
+<div class="cap" data-t="25" data-step="body hides the bottom"><h3>4. body hides the bottom</h3><p>body starts at y = 190 and is 25px wider than html on each side. Its background has the color of the canvas: it hides all the blue under it.</p></div>
+<div class="cap" data-t="33" data-step="The bar"><h3>5. The bar</h3><p>The navy shadow of body goes up by 80px. It sticks out of body between y = 110 and y = 190: that is the bar. It also goes over the blue.</p></div>
+<div class="cap" data-t="41" data-step="The two spare shadows"><h3>6. The two spare shadows</h3><p>Both boxes have both shadows. The navy one of html only sticks out above the canvas. The bright blue one of body starts at y = 357, below the canvas.</p></div>
+<div class="cap" data-t="50" data-step="The no-break space"><h3>7. The no-break space</h3><p>It puts a line of text in body. Without it, html goes from 405 to 827px high. Its half circle moves down, and the horns are cut straight at x = 50.</p></div>
+<div class="cap" data-t="59" data-step="Result" data-live="127 characters · 100% match"><h3>8. Result: 127 characters</h3><p>html cuts the horns out of its own shadow, the shadow of body makes the bar, and the background of body hides the rest.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0714 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const O = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]'), G = labels.find((l) => l.dataset.l === 'g1');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#ceedff', NAVY = '#05476c', BLUE = '#2bbbf3', GREEN = '#45c486', LILAC = '#a99bff', AMBER = '#ffb03a', PINK = '#e0567a';
+  /* boxes [left, top, right, bottom], measured in Chrome */
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const grow = ([x, y, x2, y2], dy, s) => [x - s, y + dy - s, x2 + s, y2 + dy + s];
+  const put = (e, [x, y, x2, y2], r) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; e.style.borderRadius = r + 'px'; };
+  const W = { a1: [3.4, 8], a2: [3.4, 8], a3: [3.4, 8], b1: [8.4, 15], b2: [11, 15], c1: [15.4, 25], c2: [18.4, 25], c3: [20.6, 25], d1: [25.4, 33], d2: [28.8, 33], d3: [28.8, 33],
+    e1: [36.2, 41], e2: [33.4, 41], f1: [41.4, 50], f2: [43, 50], f3: [41.4, 50], f4: [45.4, 50], g1: [50.4, 59], g2: [50.4, 59] };
+  return (t) => {
+    const end = pr(t, 59.4, 60.8), teach = fig.dataset.teach === '1' ? 1 - end : 0, line = 1 - end;
+    const box = pr(t, 1, 3.2), r = 150 * pr(t, 9, 11), sh = pr(t, 16.4, 18.4), sp = 24.57 * pr(t, 19, 20.6);
+    const bm = pr(t, 26.6, 28.8), up = 80 * pr(t, 34, 36), nb = Math.max(0, pr(t, 52, 54.2) - pr(t, 57, 58.6));
+    const H = lerp([0, 0, 400, 300], [50, -232, 350, 173], box);
+    H[3] += 422 * nb;
+    const B = lerp([50, -232, 350, 173], [25, 190, 375, 593], bm);
+    const hs = grow(H, 192 * sh, sp), hn = grow(H, -80, 0), bs = grow(B, 192, 24.57);
+    put(E.html, H, r); put(O.oh, H, r); put(E.body, B, 0); put(O.ob, B, 0);
+    put(E.hs, [-50, -350, 450, 900], 0); put(O.hs, hs, r + sp);
+    put(E.hn, hn, r); put(O.hn, hn, r);
+    put(E.bs, bs, 0); put(O.bs, bs, 0);
+    /* only the part that sticks out of body, plus 1px under it: no seam along the sides of body */
+    put(E.bn, [B[0], B[1] - up, B[2], B[1] + 1], 0);
+    const done = t >= 60.8;
+    /* drawn by a clip, which keeps the fractions of a pixel; at the end it stops 1px under the bar */
+    E.hs.style.clipPath = `inset(${hs[1] + 350}px ${450 - hs[2]}px ${900 - (done ? 111 : hs[3])}px ${hs[0] + 50}px round ${done ? '174.57px 174.57px 0 0' : r + sp + 'px'})`;
+    E.hn.style.clipPath = 'inset(0 0 ' + (H[3] - H[1] - 230) + 'px 0)';
+    E.html.style.backgroundColor = mix(teach * 0.45, GREEN, BG);
+    E.body.style.backgroundColor = mix(teach * 0.45, LILAC, BG);
+    E.hs.style.backgroundColor = E.bs.style.backgroundColor = mix(teach, AMBER, BLUE);
+    E.hn.style.backgroundColor = E.bn.style.backgroundColor = mix(teach, PINK, NAVY);
+    E.html.style.opacity = pr(t, 0.2, 0.8);
+    E.hs.style.opacity = pr(t, 15.4, 15.8);
+    E.body.style.opacity = pr(t, 27.6, 28.8);
+    E.bn.style.opacity = t >= 34 ? 1 : 0;
+    E.hn.style.opacity = pr(t, 42, 43);
+    E.bs.style.opacity = pr(t, 44.4, 45.4);
+    O.oh.style.opacity = pr(t, 0.2, 0.8) * line;
+    O.ob.style.opacity = pr(t, 25.4, 26.2) * line;
+    O.hs.style.opacity = win(t, 16, 25);
+    O.hn.style.opacity = win(t, 42.4, 50);
+    O.bs.style.opacity = win(t, 44.8, 50);
+    G.textContent = 'html' + c + Math.round(H[3] - H[1]) + 'px';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 50 = 300px · 300 + 232 − 127 = 405px'
+      : t < 15 ? '9in = 864px → 300 / 2 = 150px'
+      : t < 25 ? n('2in = 2 × 96 = 192px · 26q = 24.57px')
+      : t < 33 ? '-232 + 422 = 190 · 300 + 2 × 25 = 350px'
+      : t < 41 ? '5pc = 5 × 16 = 80px · 190 − 80 = 110'
+      : t < 50 ? n('-232 − 80 = -312 · 190 + 192 − 24.57 = 357.43')
+      : t < 59 ? (nb > 0.5 ? (fr ? 'sans l\'espace insécable' : 'without the no-break space') + c + '405 + 422 = 827px' : (fr ? 'avec l\'espace insécable' : 'with the no-break space') + c + '405px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
