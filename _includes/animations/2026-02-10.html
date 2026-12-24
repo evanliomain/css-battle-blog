@@ -1,0 +1,128 @@
+<figure class="anim t0210" data-duration="67" data-scene="t0210" data-wide="-60 -145 520 555" data-off-label="-55 335" style="--bg:#f6e49c">
+<style>
+.t0210 .scene [data-p]{position:absolute;box-sizing:border-box}
+.t0210 .scene .t0210-w{left:-300px;top:-400px;width:1000px;height:1100px;background:#fff;opacity:0}
+.t0210 .scene .t0210-b{left:90px;top:110px;width:220px;height:80px;background:#2f5c24}
+.t0210 .scene .t0210-f{left:310px;top:190px;width:80px;height:80px;border:40px solid #2f5c24;border-radius:0 80px}
+.t0210 .scene .t0210-o{border:calc(2px * var(--k, 1)) dashed #14142a;outline:calc(1px * var(--k, 1)) solid rgb(255 255 255 / .8);opacity:0}
+.t0210 .scene .t0210-l{background:#fff;box-shadow:0 0 0 calc(1px * var(--k, 1)) #14142a;opacity:0}
+.t0210 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0210 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0210 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un rectangle vert et quatre feuilles sur un fond jaune pâle : body dessine le rectangle avec sa bordure, deux p vides dessinent les feuilles de droite, et leurs ombres celles de gauche{% else %}A green rectangle and four leaves on a pale yellow background: body draws the rectangle with its border, two empty p draw the leaves on the right, and their shadows the ones on the left{% endif %}"><div class="scene">
+<div class="t0210-w" data-p="w"></div>
+<div class="t0210-b" data-p="b"></div>
+<div class="t0210-f" data-p="p1"></div>
+<div class="t0210-f" data-p="p2"></div>
+<div class="t0210-o" data-p="oh" style="left:45px;top:55px;width:310px;height:190px"></div>
+<div class="t0210-o" data-p="ob" style="left:90px;top:110px;width:220px;height:80px"></div>
+<div class="t0210-l" data-p="m1" style="left:0px;top:150px;width:45px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0210-l" data-p="m2" style="left:45px;top:150px;width:45px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0210-l" data-p="m3" style="left:200px;top:0px;width:calc(2px * var(--k, 1));height:55px"></div>
+<div class="t0210-l" data-p="m4" style="left:200px;top:55px;width:calc(2px * var(--k, 1));height:55px"></div>
+<div class="t0210-l" data-p="c" style="left:130px;top:149px;width:140px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0210-l" data-p="n1" style="left:130px;top:149px;width:180px;height:calc(2px * var(--k, 1))"></div>
+<div class="t0210-l" data-p="n2" style="left:310px;top:150px;width:calc(2px * var(--k, 1));height:40px"></div>
+<div class="t0210-l" data-p="u" style="left:350px;top:30px;width:calc(2px * var(--k, 1));height:240px"></div>
+<div class="t0210-l" data-p="ax" style="left:0px;top:69px;width:400px;height:calc(2px * var(--k, 1))"></div>
+<span class="zlab" data-l="a1" style="--x:68px;--y:172px">45 + 45 = 90px</span>
+<span class="zlab" data-l="a2" style="--x:256px;--y:55px">55 + 55 = 110px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:150px">body · 220 × 80</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:170px">{% if include.lang == "fr" %}contenu : 140 × 0{% else %}content: 140 × 0{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:210px">{% if include.lang == "fr" %}bordure : 40px{% else %}border: 40px{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:240px">#EC48 → #f6e49c</span>
+<span class="zlab" data-l="n3" style="--x:220px;--y:130px">180px</span>
+<span class="zlab" data-l="n4" style="--x:342px;--y:170px">40px</span>
+<span class="zlab" data-l="e1" style="--x:335px;--y:286px">80 × 80</span>
+<span class="zlab" data-l="e2" style="--x:335px;--y:286px">96px → 80px</span>
+<span class="zlab" data-l="u1" style="--x:350px;--y:150px">-240px</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:70px">-300px · -160px</span>
+<span class="zlab" data-l="s2" style="--x:50px;--y:-34px">y = -130</span>
+<span class="zlab" data-l="x1" style="--x:200px;--y:54px">y = 70</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#c2410c"></i>body</span><span><i style="--c:#2563c9"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#7fb0f5"></i>{% if include.lang == "fr" %}son ombre{% else %}its shadow{% endif %}</span><span><i style="--c:#a21caf"></i>second p</span><span><i style="--c:#e58bec"></i>{% if include.lang == "fr" %}son ombre{% else %}its shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;p>&lt;p></span>&lt;style>*{<span data-on="1">margin:55 45</span>;*{<span data-on="2 4">border:5ch solid</span>;color:2F5C24;<span data-on="3">background:#EC48</span>;*{<span data-on="4">margin:40 180</span><span data-on="5">-280</span>;<span data-on="4">border-radius:0 1in</span>;<span data-on="6">box-shadow:-75vw -40vw</span>;<span data-on="7">+*{scale:1-1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La marge double"><h3>1. Une marge comptée deux fois</h3><p>html et body ont la même marge de 55 et 45px. body est donc à 110px du haut et à 90px de la gauche.</p></div>
+<div class="cap" data-t="9" data-step="Le rectangle"><h3>2. body n'est que bordure</h3><p>La bordure fait 40px. En haut et en bas, elle prend déjà les 80px de body. Le contenu a une hauteur de 0.</p></div>
+<div class="cap" data-t="18" data-step="Le fond"><h3>3. Le jaune part sur le canevas</h3><p>html n'a pas de fond, alors celui de body remplit tout le canevas. <code>#EC48</code> est un jaune translucide : sur le blanc, il devient pâle.</p></div>
+<div class="cap" data-t="25" data-step="La première feuille"><h3>4. Un p vide devient une feuille</h3><p>Les marges posent le p contre l'angle de body. Il est vide : ses bordures font un carré de 80px. Deux angles arrondis en font une feuille.</p></div>
+<div class="cap" data-t="36.5" data-step="La remontée"><h3>5. Le second p remonte</h3><p>Sans marge négative, il serait sous le canevas. La marge de -280px se combine avec les 40px du haut : il commence 240px au-dessus du bas du premier.</p></div>
+<div class="cap" data-t="45" data-step="Les ombres"><h3>6. Une ombre par feuille</h3><p>Chaque ombre part de 300px à gauche et de 160px vers le haut. Celle du premier p est en place. Celle du second sort du canevas.</p></div>
+<div class="cap" data-t="53.5" data-step="Le miroir"><h3>7. Retourné avec son ombre</h3><p><code>scale:1-1</code> retourne le second p de haut en bas, autour de son centre. Son ombre suit, et passe de y = -130 à y = 190.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="152 caractères · 100 % identique"><h3>8. Résultat : 152 caractères</h3><p>Un rectangle et quatre feuilles : trois boîtes vides et deux ombres, toutes du même vert.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The double margin"><h3>1. A margin counted twice</h3><p>html and body have the same margin of 55 and 45px. So body is 110px from the top and 90px from the left.</p></div>
+<div class="cap" data-t="9" data-step="The rectangle"><h3>2. body is all border</h3><p>The border is 40px thick. Top and bottom, it already takes the 80px of body. The content is 0px tall.</p></div>
+<div class="cap" data-t="18" data-step="The background"><h3>3. The yellow goes to the canvas</h3><p>html has no background, so the one on body fills the whole canvas. <code>#EC48</code> is a see-through yellow: over white, it turns pale.</p></div>
+<div class="cap" data-t="25" data-step="The first leaf"><h3>4. An empty p turns into a leaf</h3><p>The margins put the p against the corner of body. It is empty: its borders make an 80px square. Two round corners turn it into a leaf.</p></div>
+<div class="cap" data-t="36.5" data-step="The way up"><h3>5. The second p moves up</h3><p>Without a negative margin, it would sit below the canvas. The -280px margin combines with the 40px on top: it starts 240px above the bottom of the first one.</p></div>
+<div class="cap" data-t="45" data-step="The shadows"><h3>6. One shadow per leaf</h3><p>Each shadow goes 300px left and 160px up. The one of the first p is in place. The one of the second p leaves the canvas.</p></div>
+<div class="cap" data-t="53.5" data-step="The mirror"><h3>7. Flipped with its shadow</h3><p><code>scale:1-1</code> flips the second p upside down, around its own center. Its shadow follows, from y = -130 to y = 190.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="152 characters · 100% match"><h3>8. Result: 152 characters</h3><p>One rectangle and four leaves: three empty boxes and two shadows, all in the same green.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0210 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [1.6, 8.7], a2: [2.4, 8.7], a3: [5.8, 8.9], c1: [9.6, 12.8], c2: [14.4, 17.7], d1: [20.6, 24.7],
+    n3: [25.8, 30], n4: [26.6, 30], e1: [30.2, 32.6], e2: [32.8, 36.2], u1: [41.2, 44.7],
+    s1: [47.6, 53.2], s2: [48.4, 53.6], x1: [54.2, 61.6] };
+  const LINES = { m1: [0.8, 8.7], m2: [4, 8.7], m3: [1.2, 8.7], m4: [4.4, 8.7], c: [9.4, 12.8], n1: W.n3, n2: W.n4, u: W.u1, ax: W.x1 };
+  const G = '#2f5c24';
+  return (t) => {
+    const k = (fig.dataset.teach === '1' ? 1 : 0) * (1 - pr(t, 62.4, 64));
+    // the canvas is white until the background of body reaches it
+    P.w.style.opacity = 1 - pr(t, 18.8, 20.6);
+    P.oh.style.opacity = win(t, 2.6, 8.9);
+    P.ob.style.opacity = win(t, 5.2, 13.8);
+    // body: the border grows from the outside until nothing is left inside
+    const g = 40 * pr(t, 12.4, 14.2);
+    P.b.style.background = 'none';
+    P.b.style.border = `${g.toFixed(2)}px solid ${mix(k, '#c2410c', G)}`;
+    P.b.style.opacity = g > 0 ? 1 : 0;
+    // first p: a square of borders, then the two round corners
+    const r = 80 * pr(t, 32.8, 34.6), sh = pr(t, 45.8, 47.6);
+    const sx = (-300 * sh).toFixed(2), sy = (-160 * sh).toFixed(2);
+    P.p1.style.opacity = pr(t, 29.2, 30.2);
+    P.p1.style.borderColor = mix(k, '#2563c9', G);
+    P.p1.style.borderRadius = `0 ${r.toFixed(2)}px`;
+    P.p1.style.boxShadow = sh > 0 ? `${sx}px ${sy}px ${mix(k, '#7fb0f5', G)}` : 'none';
+    // second p: from below the canvas up to y = 30, then the vertical flip
+    P.p2.style.opacity = pr(t, 37, 37.8);
+    P.p2.style.top = (310 - 280 * pr(t, 39, 41)).toFixed(2) + 'px';
+    P.p2.style.borderColor = mix(k, '#a21caf', G);
+    P.p2.style.boxShadow = sh > 0 ? `${sx}px ${sy}px ${mix(k, '#e58bec', G)}` : 'none';
+    P.p2.style.transform = `scale(1,${(1 - 2 * pr(t, 55.4, 58.4)).toFixed(4)})`;
+    Object.keys(LINES).forEach((n) => { P[n].style.opacity = win(t, ...LINES[n]); });
+    labs.forEach((n) => { n.style.opacity = win(t, ...W[n.dataset.l]); });
+    const L = t < 9 ? '400 - 4 × 45 = 220 · 300 - 4 × 55 = 80'
+      : t < 18 ? '5ch = 5 × 8 = 40px · 40 + 40 = 80px'
+      : t < 25 ? (fr ? 'body → canevas' : 'body → canvas')
+      : t < 36.5 ? '130 + 180 = 310 · 150 + 40 = 190'
+      : t < 45 ? '270 - 280 + 40 = 30'
+      : t < 53.5 ? '-75vw = -300px · -40vw = -160px'
+      : t < 62 ? (fr ? 'ombre : -160px → +160px' : 'shadow: -160px → +160px') : '';
+    live.textContent = L || fig.querySelector('.caps .cap:last-child').dataset.live || '';
+  };
+};
+</script>
+</figure>
