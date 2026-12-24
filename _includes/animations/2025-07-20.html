@@ -1,0 +1,104 @@
+<figure class="anim t0720" data-duration="74" data-scene="t0720" data-wide="-40 -50 480 480" data-off-label="-36 -46" style="--bg:#fade8b">
+<style>
+.t0720 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0720 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0720 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0720 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, une petite créature verte : un dôme avec deux yeux blancs, posé sur deux bourrelets arrondis{% else %}On a pale yellow background, a small green creature: a dome with two white eyes, on two rounded rolls{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div><div data-b="i1"></div><div data-b="i2"></div>
+<span class="zlab" data-l="m1" style="--x:200px;--y:42px">85px</span>
+<span class="zlab" data-l="n1" style="--x:75px;--y:150px">150px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">100 × 130px</span>
+<span class="zlab" data-l="r2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 50px{% else %}radius: 50px{% endif %}</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:195px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="q3" style="--x:200px;--y:234px">140 × 40px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:305px">{% if include.lang == "fr" %}second p{% else %}second p{% endif %}</span>
+<span class="zlab" data-l="q4" style="--x:318px;--y:230px">↑ 150px</span>
+<span class="zlab" data-l="i5" style="--x:340px;--y:52px">img 1</span>
+<span class="zlab" data-l="j5" style="--x:232px;--y:52px">img 2</span>
+<span class="zlab" data-l="k5" style="--x:286px;--y:122px">← 108px</span>
+<span class="zlab" data-l="z6" style="--x:200px;--y:106px">{% if include.lang == "fr" %}14,8px{% else %}14.8px{% endif %}</span>
+<span class="zlab" data-l="h7" style="--x:72px;--y:40px">{% if include.lang == "fr" %}html&nbsp;: #FADE8B{% else %}html: #FADE8B{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:103px">{% if include.lang == "fr" %}body&nbsp;: #48BF7D{% else %}body: #48BF7D{% endif %}</span>
+<span class="zlab" data-l="i7" style="--x:308px;--y:128px">{% if include.lang == "fr" %}img&nbsp;: #FFF{% else %}img: #FFF{% endif %}</span>
+<span class="zlab" data-l="p7" style="--x:200px;--y:175px">{% if include.lang == "fr" %}p&nbsp;: #48BF7D{% else %}p: #48BF7D{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#5b86e5"></i>body</span><span><i style="--c:#d9577e"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#9a6ad6"></i>second p</span><span><i style="--c:#22305e"></i>img</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span><span data-on="4">&lt;p></span><span data-on="5">&lt;img>&lt;img></span>&lt;style>*{<span data-on="7">background:var(--b,#FADE8B)</span>;*{<span data-on="7" data-tone="2">--b:#48BF7D</span>;<span data-on="1">margin:85 150</span>;<span data-on="3 5" data-tone="2">padding:20</span>;<span data-on="2">border-radius:1in</span>;*{<span data-on="3 4">margin:70-40-150</span>;*{<span data-on="7" data-tone="2">--b:#FFF</span>;<span data-on="5">margin:-88-318 0 170</span>;<span data-on="6">zoom:.37</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="body, entre ses marges"><h3>1. body, entre ses marges</h3><p>150px de chaque côté laissent 100px de large. 85px en haut et en bas laissent 130px de haut : sans doctype, body remplit la hauteur.</p></div>
+<div class="cap" data-t="9" data-step="Le dôme"><h3>2. Le dôme</h3><p><code>1in</code> fait 96px, c'est trop pour une boîte de 100px de large. Le navigateur réduit le rayon à 50px, et le haut de body devient un demi-cercle.</p></div>
+<div class="cap" data-t="18" data-step="Le premier p, en bas"><h3>3. Le premier p, en bas</h3><p>Il commence à y = 175. Son padding de 20px lui donne 40px de haut. Ses marges de -40px l'élargissent de 60 à 140px. Il cache le bas de body.</p></div>
+<div class="cap" data-t="29" data-step="Le second p remonte"><h3>4. Le second p remonte</h3><p>Avec une marge du bas de 70px, il serait à y = 285. La marge de -150px du premier p le fait remonter à y = 135, juste au-dessus du premier.</p></div>
+<div class="cap" data-t="40" data-step="Deux images vides"><h3>5. Deux images vides</h3><p>Les deux img sont dans le second p. Leur padding de 20px en fait des disques de 40px, ici sans le zoom. La marge droite de -318px ramène la seconde 108px plus à gauche.</p></div>
+<div class="cap" data-t="51" data-step="Le zoom fait les yeux"><h3>6. Le zoom fait les yeux</h3><p><code>zoom:.37</code> réduit le padding et aussi les marges. Les disques passent à 14,8px, et tout l'ensemble se resserre sur le dôme.</p></div>
+<div class="cap" data-t="60" data-step="Un fond, trois couleurs"><h3>7. Un fond, trois couleurs</h3><p>Le fond n'est écrit qu'une fois, avec la variable <code>--b</code>. html n'en a pas et prend le jaune de secours. body et p ont le vert, les img ont le blanc.</p></div>
+<div class="cap" data-t="69" data-step="Résultat" data-live="169 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 169 caractères</h3><p>body fait le dôme, les deux p font les bourrelets, et les deux images vides font les yeux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="body, between its margins"><h3>1. body, between its margins</h3><p>150px on each side leave a width of 100px. 85px at the top and at the bottom leave a height of 130px: with no doctype, body fills the height.</p></div>
+<div class="cap" data-t="9" data-step="The dome"><h3>2. The dome</h3><p><code>1in</code> is 96px, too much for a box 100px wide. The browser reduces the radius to 50px, and the top of body becomes a half circle.</p></div>
+<div class="cap" data-t="18" data-step="The first p, at the bottom"><h3>3. The first p, at the bottom</h3><p>It starts at y = 175. Its padding of 20px makes it 40px high. Its margins of -40px widen it from 60 to 140px. It hides the bottom of body.</p></div>
+<div class="cap" data-t="29" data-step="The second p climbs"><h3>4. The second p climbs</h3><p>With a bottom margin of 70px, it would be at y = 285. The -150px margin of the first p pulls it up to y = 135, right above the first one.</p></div>
+<div class="cap" data-t="40" data-step="Two empty images"><h3>5. Two empty images</h3><p>Both img are in the second p. Their padding of 20px makes them discs of 40px, here without the zoom. The right margin of -318px brings the second one back 108px to the left.</p></div>
+<div class="cap" data-t="51" data-step="The zoom makes the eyes"><h3>6. The zoom makes the eyes</h3><p><code>zoom:.37</code> reduces the padding, and the margins too. The discs go down to 14.8px, and the whole group closes in on the dome.</p></div>
+<div class="cap" data-t="60" data-step="One background, three colors"><h3>7. One background, three colors</h3><p>The background is written only once, with the variable <code>--b</code>. html has none and takes the yellow fallback. body and p have the green, the img have the white.</p></div>
+<div class="cap" data-t="69" data-step="Result" data-live="169 characters · 100% match"><h3>8. Result: 169 characters</h3><p>body makes the dome, the two p make the rolls, and the two empty images make the eyes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0720 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GREEN = '#48bf7d', WHITE = '#fff';
+  const TEACH = { body: '#5b86e5', p1: '#d9577e', p2: '#9a6ad6', i1: '#22305e', i2: '#22305e' };
+  const put = (e, x, y, x2, y2, r) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; e.style.borderRadius = r + 'px'; };
+  const W = { m1: [2, 9], n1: [2, 9], b1: [2, 9], r2: [12.4, 18], p3: [19.6, 29], q3: [23.6, 29], p4: [32, 40], q4: [36, 40], i5: [41.6, 51], j5: [46, 51], k5: [46, 51], z6: [55, 60], h7: [61.8, 69], b7: [62.6, 69], p7: [63.4, 69], i7: [64.2, 69] };
+  return (t) => {
+    /* boxes measured in Chrome; the group of images is scaled around the top left corner of the content of p (150, 155) */
+    const grow = pr(t, 29.4, 30.8), b = 70 - 220 * pr(t, 33, 35.8), y2 = 215 + Math.min(70, 70 + b);
+    const bottom = 215 + (Math.max(215, y2 + 40 + b + 20) - 215) * grow;
+    put(E.body, 150, 85, 250, bottom, 50 * pr(t, 9.8, 12));
+    const w = 30 + 40 * pr(t, 21.4, 23.4);
+    put(E.p1, 200 - w, 175, 200 + w, 215, 20);
+    put(E.p2, 130, y2, 270, y2 + 40, 20);
+    const z = 1 - 0.63 * pr(t, 52, 54.8), back = 108 * pr(t, 43.8, 45.6);
+    [[E.i1, 170], [E.i2, 170 - back]].forEach(([e, x]) => put(e, 150 + x * z, 155 - 88 * z, 150 + (x + 40) * z, 155 - 48 * z, 20 * z));
+    /* at the end, the eyes sit on whole pixels, as Chrome paints them */
+    if (t >= 70.6) { put(E.i1, 213, 122, 228, 137, 7.4); put(E.i2, 173, 122, 188, 137, 7.4); }
+    E.body.style.opacity = pr(t, 0.4, 1.4); E.p1.style.opacity = pr(t, 18.6, 19.6); E.p2.style.opacity = pr(t, 30.6, 31.6);
+    E.i1.style.opacity = pr(t, 40.6, 41.4); E.i2.style.opacity = pr(t, 43, 43.6);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 60.6, 62.2) : 0;
+    const line = `rgb(20 25 45 / ${(0.6 * (1 - pr(t, 69.4, 70.6))).toFixed(3)})`;
+    for (const k in E) { E[k].style.backgroundColor = mix(teach, TEACH[k], k[0] === 'i' ? WHITE : GREEN); E[k].style.outlineColor = line; }
+    /* at the end, the bottom of body stops under the first p, so that the two edges do not add up */
+    E.body.style.clipPath = t >= 70.6 ? 'inset(0 0 10px 0)' : 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); if (l.dataset.l === 'p4') l.style.setProperty('--y', y2 + 20 + 'px'); });
+    live.textContent = t < 9 ? '400 − 2 × 150 = 100px · 300 − 2 × 85 = 130px'
+      : t < 18 ? '1in = 96px · 100 / 2 = 50px'
+      : t < 29 ? '85 + 20 + 70 = 175 · 60 + 2 × 40 = 140px'
+      : t < 40 ? '215 − 150 + 70 = 135'
+      : t < 51 ? '170 + 2 × 20 − 318 = -108px'
+      : t < 60 ? n('40 × 0.37 = 14.8px')
+      : t < 69 ? 'background:var(--b,#FADE8B)'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
