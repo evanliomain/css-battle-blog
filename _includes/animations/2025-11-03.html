@@ -1,0 +1,99 @@
+<figure class="anim t1103" data-duration="65" data-scene="t1103" data-wide="-70 -50 540 580" data-off-label="-64 -44" style="--bg:#62306d">
+<style>
+.t1103 .scene [data-b],.t1103 .scene [data-o]{position:absolute;box-sizing:border-box;border-radius:192px}
+.t1103 .scene [data-b="0"],.t1103 .scene [data-o="0"]{left:125px;top:226px;width:150px;height:150px}
+.t1103 .scene [data-b="1"],.t1103 .scene [data-o="1"]{left:165px;top:135px;width:26px;height:70px}
+.t1103 .scene [data-b="2"],.t1103 .scene [data-o="2"]{left:187px;top:135px;width:26px;height:70px}
+.t1103 .scene [data-b="3"],.t1103 .scene [data-o="3"]{left:209px;top:135px;width:26px;height:70px}
+.t1103 .scene [data-o]{border:calc(1.5px * var(--k, 1)) dashed #1b2036;opacity:0;z-index:55}
+.t1103 .scene [data-o="0"]{border-color:#fff}
+.t1103 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1103 .legend i.t1103-box{background:transparent;box-shadow:none;border:1.5px dashed currentColor;box-sizing:border-box}
+.t1103 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1103 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, un grand disque orange clair avec trois petites bosses en bas, entre deux colonnes orange qui sortent du canevas en haut et en bas{% else %}On a purple background, a large light orange disc with three small bumps at the bottom, between two orange columns that leave the canvas at the top and at the bottom{% endif %}"><div class="scene">
+<div data-b="0"></div><div data-b="1"></div><div data-b="2"></div><div data-b="3"></div>
+<div data-o="0"></div><div data-o="1"></div><div data-o="2"></div><div data-o="3"></div>
+<span class="zlab" data-l="b1" style="--x:200px;--y:262px">body</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:338px">150 × 150px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:262px">body</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:150px">0 -4cm</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:262px">body</span>
+<span class="zlab" data-l="a3" style="--x:318px;--y:352px">0 32q</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:455px">0 136q</span>
+<span class="zlab" data-l="i4" style="--x:200px;--y:120px">3 × img</span>
+<span class="zlab" data-l="j4" style="--x:328px;--y:170px">26 × 70px</span>
+<span class="zlab" data-l="i5" style="--x:200px;--y:120px">3 × img</span>
+<span class="zlab" data-l="a5" style="--x:278px;--y:26px">0 -4cm</span>
+<span class="zlab" data-l="a6" style="--x:274px;--y:226px">0 32q</span>
+<span class="zlab" data-l="a7" style="--x:278px;--y:283px">0 136q</span>
+</div>
+</div>
+<div class="legend"><span><i class="t1103-box"></i>{% if include.lang == "fr" %}boîtes vides{% else %}empty boxes{% endif %}</span><span><i style="--c:#45c486"></i>0 -4cm</span><span><i style="--c:#ff7a66"></i>0 32q</span><span><i style="--c:#a99bff"></i>0 136q</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;img>&lt;img>&lt;img></span>&lt;style>&amp;{<span data-on="1">background:#62306D</span>;*{<span data-on="2">color:E38F66</span>;<span data-on="1 4" data-tone="2">border-radius:2in</span>;<span data-on="1">margin:226 125</span>;box-shadow:<span data-on="2 5">0-4cm</span>,<span data-on="3 6">0 32q</span>,<span data-on="3 7" data-tone="2">0 136q</span>;*{<span data-on="4">padding:35 13</span>;<span data-on="4">margin:-91-44 171 40</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un body vide"><h3>1. Un body vide</h3><p>Les marges de body lui laissent 150px de large et le placent à 226px du haut. Il fait aussi 150px de haut, grâce aux images de l'étape 4. Son arrondi en fait un cercle. Rien n'est peint.</p></div>
+<div class="cap" data-t="9" data-step="L'ombre qui monte"><h3>2. L'ombre qui monte</h3><p>La première ombre remonte de 4cm, soit 151,18px. C'est le grand disque, au milieu du canevas. Elle prend la couleur du texte.</p></div>
+<div class="cap" data-t="17" data-step="Deux ombres invisibles"><h3>3. Deux ombres invisibles</h3><p>Une ombre n'est jamais peinte sous sa propre boîte. De la deuxième, il ne reste qu'un croissant, sous le canevas. La troisième est encore plus bas.</p></div>
+<div class="cap" data-t="28" data-step="Trois images vides"><h3>4. Trois images vides</h3><p>Le padding donne 26 × 70px à chaque image. Les marges les espacent de 22px et les remontent de 91px, devant le disque. Elles ne peignent rien non plus.</p></div>
+<div class="cap" data-t="39" data-step="La colonne du haut"><h3>5. La colonne du haut</h3><p>Les images ont la même liste d'ombres que body. La première remonte aussi de 151,18px&nbsp;: trois pilules, coupées par le bord du canevas.</p></div>
+<div class="cap" data-t="46" data-step="Les bosses du disque"><h3>6. Les bosses du disque</h3><p>La deuxième descend de 30,24px. Elle dépasse du disque par le bas, avec trois petites bosses.</p></div>
+<div class="cap" data-t="53" data-step="La colonne du bas"><h3>7. La colonne du bas</h3><p>La troisième descend de 128,5px. Les pilules commencent à y = 263,5 et sortent par le bas.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="157 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 157 caractères</h3><p>Quatre boîtes vides, et une seule liste de trois ombres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="An empty body"><h3>1. An empty body</h3><p>The margins of body leave a width of 150px and put it 226px from the top. It is also 150px high, thanks to the images of step 4. Its radius makes it a circle. Nothing is painted.</p></div>
+<div class="cap" data-t="9" data-step="The shadow that goes up"><h3>2. The shadow that goes up</h3><p>The first shadow goes up by 4cm, which is 151.18px. It is the large disc, in the middle of the canvas. It takes the color of the text.</p></div>
+<div class="cap" data-t="17" data-step="Two shadows out of sight"><h3>3. Two shadows out of sight</h3><p>A shadow is never painted under its own box. Only a crescent is left of the second one, below the canvas. The third one is lower still.</p></div>
+<div class="cap" data-t="28" data-step="Three empty images"><h3>4. Three empty images</h3><p>The padding makes each image 26 × 70px. The margins put them 22px apart and lift them by 91px, in front of the disc. They paint nothing either.</p></div>
+<div class="cap" data-t="39" data-step="The top column"><h3>5. The top column</h3><p>The images have the same list of shadows as body. The first one goes up by 151.18px too: three pills, cut by the edge of the canvas.</p></div>
+<div class="cap" data-t="46" data-step="The bumps of the disc"><h3>6. The bumps of the disc</h3><p>The second one goes down by 30.24px. It sticks out of the bottom of the disc, with three small bumps.</p></div>
+<div class="cap" data-t="53" data-step="The bottom column"><h3>7. The bottom column</h3><p>The third one goes down by 128.5px. The pills start at y = 263.5 and leave through the bottom.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="157 characters · 100% match"><h3>8. Result: 157 characters</h3><p>Four empty boxes, and a single list of three shadows.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1103 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const boxes = $$('.scene [data-b]'), lines = $$('.scene [data-o]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#e38f66', TONES = ['#45c486', '#ff7a66', '#a99bff'];
+  const CM = 96 / 2.54, DY = [-4 * CM, 32 * CM / 40, 136 * CM / 40];
+  /* start and end of the move of each shadow, for body then for the images; a shadow that has not moved is hidden by its own box */
+  const M = [[[9.8, 12.4], [18, 20], [20.8, 23.2]], [[40, 42.2], [46.8, 48.6], [53.8, 55.6]]];
+  const W = {b1:[1.4,9],s1:[2.2,9],b2:[9,17],a2:[12.6,17],b3:[17,28],a3:[20.2,28],c3:[23.4,28],i4:[29.6,39],j4:[30.4,39],i5:[39,46],a5:[42.4,46],a6:[48.8,53],a7:[55.8,60]};
+  return (t) => {
+    const line = 1 - pr(t, 60.4, 61.6);
+    const teach = fig.dataset.teach === '1' ? line : 0;
+    boxes.forEach((e, i) => {
+      const m = M[i ? 1 : 0];
+      e.style.boxShadow = DY.map((y, j) => (t > m[j][0] ? `0 ${y * pr(t, ...m[j])}px ${mix(teach, TONES[j], INK)}` : '')).filter(Boolean).join(',') || 'none';
+    });
+    lines.forEach((e, i) => { e.style.opacity = line * (i ? pr(t, 28.4 + i * 0.3, 29.2 + i * 0.3) : pr(t, 0.4, 1.4)); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 125 = 150px'
+      : t < 17 ? n('4cm = 151.18px · 226 − 151.18 = 74.82')
+      : t < 28 ? n('32q = 30.24px · 136q = 128.5px')
+      : t < 39 ? '40 + 26 − 44 = 22px · 70 − 91 + 171 = 150px'
+      : t < 46 ? n('205 − 151.18 = 53.82')
+      : t < 53 ? n('205 + 30.24 = 235.24')
+      : t < 60 ? n('135 + 128.5 = 263.5')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
