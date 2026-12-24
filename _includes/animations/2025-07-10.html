@@ -1,0 +1,116 @@
+<figure class="anim t0710" data-duration="66" data-scene="t0710" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#7aa70a">
+<style>
+.t0710 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #fff;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0710 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0710 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0710 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0710 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un grand chiffre 5 blanc au trait épais et aux angles arrondis, sur un fond vert olive{% else %}A big white number 5 in a thick stroke with rounded corners, on an olive green background{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d style="left:115px;top:160px;width:40px;height:60px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:190px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:106px">170px</span>
+<span class="zlab" data-l="v1" style="--x:318px;--y:190px">140px</span>
+<span class="zlab" data-l="a2" style="--x:98px;--y:112px">40px</span>
+<span class="zlab" data-l="b2" style="--x:306px;--y:118px">{% if include.lang == "fr" %}69,92px{% else %}69.92px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:306px;--y:264px">{% if include.lang == "fr" %}69,92px{% else %}69.92px{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:92px;--y:242px">40px</span>
+<span class="zlab" data-l="n3" style="--x:220px;--y:100px">body</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:26px">170px</span>
+<span class="zlab" data-l="v3" style="--x:318px;--y:100px">120px</span>
+<span class="zlab" data-l="a4" style="--x:98px;--y:32px">40px</span>
+<span class="zlab" data-l="b4" style="--x:304px;--y:32px">40px</span>
+<span class="zlab" data-l="c4" style="--x:310px;--y:146px">40px</span>
+<span class="zlab" data-l="d4" style="--x:86px;--y:160px">{% if include.lang == "fr" %}30,24px{% else %}30.24px{% endif %}</span>
+<span class="zlab" data-l="n5" style="--x:220px;--y:100px">body</span>
+<span class="zlab" data-l="h5" style="--x:206px;--y:140px">html</span>
+<span class="zlab" data-l="s6" style="--x:66px;--y:120px">{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span>
+<span class="zlab" data-l="s7" style="--x:66px;--y:190px">40 × 60px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f86f0"></i>html</span><span><i style="--c:#ff7fb2"></i>body</span><span><i style="--c:#6b3fa8"></i>{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>*{<span data-on="1">margin:30%115 40;border:5ch solid#FFF</span>;*{<span data-on="5">background:#7AA70A</span>;<span data-on="3">margin:-120-40 60;border-width:40 0 0 40</span>;<span data-on="4">--r:5ch 5ch 32q</span>;<span data-on="6 7">box-shadow:-1in 60px#7AA70A</span>}<span data-on="2 4">border-radius:5ch var(--r,</span><span data-on="2" data-tone="2">74q 74q 5ch</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, le bas du 5"><h3>1. html, le bas du 5</h3><p>La marge du haut fait 30&nbsp;% de 400px, soit 120px. html fait 170 × 140px, avec une bordure de 40px sur ses quatre côtés.</p></div>
+<div class="cap" data-t="9" data-step="Les coins de html"><h3>2. Les coins de html</h3><p>html n'a pas de variable <code>--r</code>. Il prend donc les valeurs de repli&nbsp;: <code>74q 74q 5ch</code>, après le premier <code>5ch</code>. Ses deux coins de droite sont très ronds.</p></div>
+<div class="cap" data-t="18" data-step="body, le haut du 5"><h3>3. body, le haut du 5</h3><p>body part de l'intérieur de html. Ses marges négatives le font monter de 120px et l'élargissent de 40px de chaque côté. Il ne garde que deux bordures&nbsp;: en haut et à gauche.</p></div>
+<div class="cap" data-t="28" data-step="Les coins de body"><h3>4. Les coins de body</h3><p>body a sa variable <code>--r</code>. La même déclaration lui donne trois coins de 40px et, en bas à gauche, un coin de <code>32q</code>.</p></div>
+<div class="cap" data-t="37" data-step="Le fond part sur le canevas"><h3>5. Le fond part sur le canevas</h3><p>Peint dans body, le fond cacherait la barre du milieu. Mais html n'a pas de fond&nbsp;: celui de body va donc au canevas, et body reste transparent.</p></div>
+<div class="cap" data-t="47" data-step="L'ombre de body"><h3>6. L'ombre de body</h3><p>L'ombre part de 96px vers la gauche et de 60px vers le bas. Elle n'est pas dessinée à l'intérieur de body, la barre du milieu reste donc visible.</p></div>
+<div class="cap" data-t="55" data-step="Ce que l'ombre cache"><h3>7. Ce que l'ombre cache</h3><p>L'ombre a la couleur du canevas. Elle passe sur la bordure gauche de html, entre la barre du milieu et celle du bas (en pointillés). Le 5 s'ouvre à cet endroit.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="190 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 190 caractères</h3><p>body fait le haut du 5, html fait le bas, et une ombre verte efface le côté en trop.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, the bottom of the 5"><h3>1. html, the bottom of the 5</h3><p>The top margin is 30% of 400px, so 120px. html is 170 × 140px, with a 40px border on its four sides.</p></div>
+<div class="cap" data-t="9" data-step="The corners of html"><h3>2. The corners of html</h3><p>html has no <code>--r</code> variable. So it takes the fallback values: <code>74q 74q 5ch</code>, after the first <code>5ch</code>. Its two right corners are very round.</p></div>
+<div class="cap" data-t="18" data-step="body, the top of the 5"><h3>3. body, the top of the 5</h3><p>body starts from the inside of html. Its negative margins move it up by 120px and make it 40px wider on each side. It keeps only two borders: top and left.</p></div>
+<div class="cap" data-t="28" data-step="The corners of body"><h3>4. The corners of body</h3><p>body has its own <code>--r</code>. The same declaration gives it three 40px corners and, at the bottom left, a corner of <code>32q</code>.</p></div>
+<div class="cap" data-t="37" data-step="The background leaves"><h3>5. The background goes to the canvas</h3><p>Painted inside body, the background would hide the middle bar. But html has no background: the one of body goes to the canvas, and body stays see-through.</p></div>
+<div class="cap" data-t="47" data-step="The shadow of body"><h3>6. The shadow of body</h3><p>The shadow moves 96px to the left and 60px down. It is not drawn inside body, so the middle bar stays visible.</p></div>
+<div class="cap" data-t="55" data-step="What the shadow hides"><h3>7. What the shadow hides</h3><p>The shadow has the color of the canvas. It goes over the left border of html, between the middle bar and the bottom one (dashed). That is where the 5 opens.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="190 characters · 100% match"><h3>8. Result: 190 characters</h3><p>body makes the top of the 5, html makes the bottom, and a green shadow removes the extra side.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0710 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = fig.querySelector('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const fade = (c, k) => (k >= 1 ? c : `color-mix(in srgb, ${c} ${(k * 100).toFixed(1)}%, transparent)`);
+  const BG = '#7aa70a', INK = '#ffffff', BLUE = '#2f86f0', PINK = '#ff7fb2', VIOLET = '#6b3fa8';
+  /* boxes [left, top, right, bottom] and radii, measured in Chrome on the official code */
+  const HTML = [115, 120, 285, 260], INSIDE = [155, 160, 245, 220], BODY = [115, 40, 285, 160];
+  const RH = [40, 69.9213, 69.9213, 40], RB = [40, 40, 40, 30.2362];
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.6, 9], w1: [2, 9], v1: [2.4, 9], a2: [12, 18], b2: [12, 18], c2: [12, 18], d2: [12, 18], n3: [22, 28], w3: [22.4, 28], v3: [22.4, 28], a4: [31, 37], b4: [31, 37], c4: [31, 37], d4: [31, 37], n5: [38.6, 47], h5: [43.4, 47], s6: [50.6, 55], s7: [56.4, 61] };
+  return (t) => {
+    const real = pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? 1 - real : 0;
+    const line = `rgb(255 255 255 / ${(1 - real).toFixed(3)})`;
+    const { html, body } = E;
+    const kh = pr(t, 9.8, 11.8), up = pr(t, 19.4, 21.8), bw = pr(t, 23.4, 25), kb = pr(t, 28.8, 30.8);
+    put(html, HTML);
+    html.style.borderWidth = '40px';
+    html.style.borderColor = mix(teach, BLUE, INK);
+    html.style.borderRadius = RH.map((r) => r * kh + 'px').join(' ');
+    html.style.opacity = pr(t, 0.3, 1.3);
+    put(body, INSIDE.map((v, j) => v + (BODY[j] - v) * up));
+    body.style.borderWidth = `${40 * bw}px 0 0 ${40 * bw}px`;
+    body.style.borderColor = mix(teach, PINK, INK);
+    body.style.borderRadius = RB.map((r) => r * kb + 'px').join(' ');
+    body.style.opacity = pr(t, 18.3, 19.1);
+    /* step 5: the background as if body painted it, then gone to the canvas */
+    const fill = Math.min(pr(t, 37.6, 38.6), 1 - pr(t, 41.8, 43.4));
+    body.style.backgroundColor = fade(mix(teach * 0.45, PINK, BG), fill);
+    /* step 6: the shadow slides out; step 7: it lets the hidden side show through */
+    const mv = pr(t, 47.6, 50.4), see = win(t, 55.6, 61);
+    body.style.boxShadow = t < 47.6 ? 'none' : `${-96 * mv}px ${60 * mv}px ${fade(mix(teach, VIOLET, BG), 1 - 0.5 * see)}`;
+    html.style.outlineColor = body.style.outlineColor = line;
+    dash.style.opacity = see;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 115 = 170px · 300 − 120 − 40 = 140px'
+      : t < 18 ? n('5ch = 40px · 74q = 69.92px')
+      : t < 28 ? '90 + 2 × 40 = 170px · 60 + 120 − 60 = 120px'
+      : t < 37 ? n('5ch = 40px · 32q = 30.24px')
+      : t < 47 ? (t < 41.8 ? (fr ? 'si body peignait son fond' : 'if body painted its background') : (fr ? 'body transparent\u00a0: la barre est là' : 'see-through body: the bar is there'))
+      : t < 55 ? '-1in = -96px · 285 − 96 = 189px'
+      : t < 61 ? (fr ? 'caché\u00a0: x 115 à 155, y 160 à 220' : 'hidden: x 115 to 155, y 160 to 220')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
