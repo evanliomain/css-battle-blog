@@ -1,0 +1,132 @@
+<figure class="anim t1030" data-duration="68" data-scene="t1030" data-wide="-50 -50 500 400" data-off-label="-46 -46" style="--bg:#00b1d4">
+<style>
+.t1030 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1030 .scene [data-b=canvas]{width:400px;height:300px;background:#fff}
+.t1030 .scene [data-b=fill]{background:#00b1d4}
+.t1030 .scene [data-b=yellow]{background:#fade8b}
+.t1030 .scene .t1030-ring{border:0 solid #000}
+.t1030 .scene .t1030-box{border:calc(1.5px * var(--k, 1)) dashed #101528}
+.t1030 .off-lab.in-canvas{left:130px!important}
+.t1030 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1030 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1030 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond cyan, deux pilules au contour noir épais, une couchée et une debout, qui partagent leur bout en haut à gauche, rempli de jaune pâle{% else %}On a cyan background, two pills with a thick black outline, one lying down and one standing, that share their top left end, filled with pale yellow{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="fill"></div><div data-b="yellow"></div>
+<div data-b="rbody" class="t1030-ring"></div><div data-b="rhtml" class="t1030-ring"></div>
+<div data-b="hid" class="t1030-box"></div><div data-b="html" class="t1030-box"></div><div data-b="body" class="t1030-box"></div>
+<span class="zlab" data-l="a" style="--x:200px;--y:50px">html</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:96px">348 × 48px</span>
+<span class="zlab" data-l="c" style="--x:240px;--y:50px">html</span>
+<span class="zlab" data-l="d" style="--x:50px;--y:180px">body</span>
+<span class="zlab" data-l="e" style="--x:152px;--y:180px">48 × 248px</span>
+<span class="zlab" data-l="f" style="--x:334px;--y:50px">24px</span>
+<span class="zlab" data-l="g" style="--x:50px;--y:226px">24px</span>
+<span class="zlab" data-l="h" style="--x:230px;--y:106px">16px</span>
+<span class="zlab" data-l="i" style="--x:116px;--y:190px">16px</span>
+<span class="zlab" data-l="j" style="--x:122px;--y:50px">50px</span>
+<span class="zlab" data-l="k" style="--x:156px;--y:112px">border-top</span>
+<span class="zlab" data-l="l" style="--x:230px;--y:106px">html</span>
+<span class="zlab" data-l="m" style="--x:118px;--y:50px">2px</span>
+<span class="zlab" data-l="n" style="--x:50px;--y:180px">body</span>
+<span class="zlab" data-l="o" style="--x:250px;--y:200px">{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7a66"></i>html</span><span><i style="--c:#45c486"></i>body</span><span><i style="--c:#fade8b"></i>border-top</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:26 26 226</span>;<span data-on="3">border-radius:9lh</span>;<span data-on="4 6">outline:4vw solid</span>;*{<span data-on="5 6" data-tone="2">border-top:53Q solid#fade8b</span>;<span data-on="7">background:#00b1d4</span>;<span data-on="2">margin:0 300-200 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, la pilule couchée"><h3>1. html, la pilule couchée</h3><p><code>*</code> vise html et body. Les marges de html laissent une boîte de 348 × 48px. Sans doctype, html remplit la hauteur de la fenêtre, moins ses marges.</p></div>
+<div class="cap" data-t="9" data-step="body, la pilule debout"><h3>2. body, la pilule debout</h3><p>Le <code>*</code> imbriqué ne vise que body. Sans marges, body aurait la taille de html. 300px à droite le rétrécissent, et -200px en bas le font dépasser de html.</p></div>
+<div class="cap" data-t="19" data-step="Des bouts ronds"><h3>3. Des bouts ronds</h3><p><code>9lh</code> fait 162px dans mon Chrome, bien trop pour des boîtes de 48px d'épaisseur. Le navigateur réduit l'arrondi à 24px : chaque bout est un demi-cercle.</p></div>
+<div class="cap" data-t="27" data-step="Un contour pour les deux"><h3>4. Un contour pour les deux</h3><p><code>4vw</code> fait 16px. Le contour est dessiné hors des boîtes et suit leurs coins ronds. Sans couleur écrite, il prend celle du texte, le noir.</p></div>
+<div class="cap" data-t="36" data-step="Une bordure jaune"><h3>5. Une bordure jaune</h3><p>body a aussi une bordure en haut, de 50px. Ses coins du haut sont ronds, son bas est une ligne droite. Ici, le contour de html est translucide, pour la voir en entier.</p></div>
+<div class="cap" data-t="45" data-step="Le contour passe au-dessus"><h3>6. Le contour passe au-dessus</h3><p>Le contour de html est dessiné par-dessus la bordure de body. Il cache les 2 derniers pixels du jaune et arrondit son coin en bas à gauche (en pointillés).</p></div>
+<div class="cap" data-t="55" data-step="Le fond va au canevas"><h3>7. Le fond va au canevas</h3><p>Le fond cyan est écrit sur body. html n'a pas de fond, c'est donc celui de body qui sert à tout le canevas.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="129 caractères · 100 % identique"><h3>8. Résultat : 129 caractères</h3><p>html fait la pilule couchée, body la pilule debout, et sa bordure du haut fait le jaune.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, the lying pill"><h3>1. html, the lying pill</h3><p><code>*</code> matches html and body. The margins of html leave a box of 348 × 48px. Without a doctype, html fills the height of the window, minus its margins.</p></div>
+<div class="cap" data-t="9" data-step="body, the standing pill"><h3>2. body, the standing pill</h3><p>The nested <code>*</code> matches body only. Without margins, body would be as big as html. 300px on the right make it narrow, and -200px at the bottom make it stick out of html.</p></div>
+<div class="cap" data-t="19" data-step="Round ends"><h3>3. Round ends</h3><p><code>9lh</code> is 162px in my Chrome, far too much for boxes that are 48px thick. The browser scales the radius down to 24px: each end is a half circle.</p></div>
+<div class="cap" data-t="27" data-step="One outline for both"><h3>4. One outline for both</h3><p><code>4vw</code> is 16px. The outline is drawn outside the boxes and follows their round corners. No color is written, so it takes the text color, black.</p></div>
+<div class="cap" data-t="36" data-step="A yellow border"><h3>5. A yellow border</h3><p>body also has a top border, 50px high. Its top corners are round, its bottom is a straight line. Here, the outline of html is see-through, to show all of it.</p></div>
+<div class="cap" data-t="45" data-step="The outline goes on top"><h3>6. The outline goes on top</h3><p>The outline of html is drawn over the border of body. It hides the last 2px of the yellow and rounds its bottom left corner (dashed).</p></div>
+<div class="cap" data-t="55" data-step="The background goes to the canvas"><h3>7. The background goes to the canvas</h3><p>The cyan background is written on body. html has no background, so the one of body is used for the whole canvas.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="129 characters · 100% match"><h3>8. Result: 129 characters</h3><p>html makes the lying pill, body the standing one, and its top border makes the yellow.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1030 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* boxes [left, top, right, bottom], measured in Chrome */
+  const CANVAS = [0, 0, 400, 300], HTML = [26, 26, 374, 74], BODY = [26, 26, 74, 274];
+  const RED = '#ff7a66', GREEN = '#45c486', INK = '#000';
+  const W = { a: [4.2, 9], b: [4.4, 9], c: [10, 19], d: [16.2, 19], e: [16.2, 19], f: [22.2, 27], g: [22.4, 27], h: [30.6, 36], i: [30.8, 36], j: [40.2, 45], k: [40.4, 45], l: [48.8, 55], m: [49, 55], n: [56.8, 58.4], o: [60.6, 63] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 63.4, 64.6) : 0;
+    const done = t >= 64.6, dashes = 1 - pr(t, 45.4, 46.2);
+    const h = lerp(CANVAS, HTML, pr(t, 2, 4));
+    const b = lerp(lerp(HTML, [26, 26, 74, 74], pr(t, 11.6, 13)), BODY, pr(t, 14, 16));
+    const r = 24 * pr(t, 20, 22), w = 16 * pr(t, 28, 30.4);
+    put(E.html, h); put(E.body, b);
+    E.html.style.borderRadius = E.body.style.borderRadius = r + 'px';
+    E.html.style.opacity = pr(t, 0.4, 1.2) * dashes;
+    E.body.style.opacity = pr(t, 9.6, 10.4) * dashes;
+    /* the boxes are tinted until they get their outlines; their dashes leave before the hidden part shows */
+    const tint = teach * 0.35 * (1 - pr(t, 36.2, 37.2));
+    E.html.style.background = `color-mix(in srgb, ${RED} ${(tint * 100).toFixed(1)}%, transparent)`;
+    E.body.style.background = `color-mix(in srgb, ${GREEN} ${(tint * 100).toFixed(1)}%, transparent)`;
+    [[E.rhtml, h, RED], [E.rbody, b, GREEN]].forEach(([e, [x, y, x2, y2], c]) => {
+      put(e, [x - w, y - w, x2 + w, y2 + w]);
+      e.style.borderWidth = w + 'px'; e.style.borderRadius = r + w + 'px'; e.style.borderColor = mix(teach, c, INK);
+      e.style.opacity = w > 0 ? 1 : 0;
+    });
+    /* the outline of html turns see-through to show the whole border */
+    const see = pr(t, 36.4, 37.4) * (1 - pr(t, 46.4, 48.4));
+    if (w > 0) E.rhtml.style.opacity = 1 - 0.75 * see;
+    /* in the final colors, the yellow goes 2px under the outlines: no seam along the edges */
+    const e = done ? 2 : 0;
+    put(E.yellow, [26 - e, 26 - e, 74 + e, 26 + 50 * pr(t, 38, 40)]);
+    E.yellow.style.borderRadius = `${24 + e}px ${24 + e}px 0 0`;
+    E.yellow.style.opacity = t > 38 ? 1 : 0;
+    /* what the outline of html hides of the border */
+    put(E.hid, [26, 26, 74, 76]);
+    E.hid.style.borderRadius = '24px 24px 0 0';
+    E.hid.style.borderColor = mix(teach, '#101528', '#fff');
+    E.hid.style.opacity = win(t, 48.6, 55);
+    /* the background of body, then of the canvas */
+    put(E.fill, lerp(BODY, CANVAS, pr(t, 58, 60.4)));
+    E.fill.style.borderRadius = 24 * (1 - pr(t, 58, 60.4)) + 'px';
+    E.fill.style.opacity = pr(t, 55.8, 56.8);
+    E.canvas.style.opacity = t >= 60.4 ? 0 : 1;
+    E.fill.style.visibility = t >= 60.4 ? 'hidden' : 'visible';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 26 = 348px · 300 − 26 − 226 = 48px'
+      : t < 19 ? '348 − 300 = 48px · 48 + 200 = 248px'
+      : t < 27 ? '9lh = 162px · 48 ÷ 2 = 24px'
+      : t < 36 ? '4vw = ' + (fr ? '4\u00a0%' : '4%') + ' × 400 = 16px · 24 + 16 = 40px'
+      : t < 45 ? '53Q = ' + (fr ? '50,08px' : '50.08px') + ' → 50px'
+      : t < 55 ? '26 + 50 = 76 · 76 − 74 = 2px'
+      : t < 63 ? 'body → ' + (fr ? 'canevas' : 'canvas')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
