@@ -1,0 +1,111 @@
+<figure class="anim t0929" data-duration="69" data-scene="t0929" data-wide="-50 -40 500 380" data-off-label="-46 -37" style="--bg:#fff">
+<style>
+.t0929 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0929 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;z-index:20}
+.t0929 .scene [data-g]{position:absolute;width:calc(2px * var(--k, 1));background:#101528;z-index:20;opacity:0;transform:translateX(-50%)}
+.t0929 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0929 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0929 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond blanc cassé, une icône de profil&nbsp;: un disque bleu clair, avec une tête ronde et des épaules bleues coupées par le bord du disque{% else %}On an off-white background, a profile icon: a light blue disc, with a round head and blue shoulders cut by the edge of the disc{% endif %}"><div class="scene">
+<div data-b="light"></div><div data-b="head"></div><div data-b="shoulders"></div><div data-b="hole"></div><div data-b="veil"></div>
+<div data-o="html"></div><div data-o="body"></div><div data-o="hid"></div>
+<div data-g="head" style="left:200px;top:120px;height:162px"></div><div data-g="shoulders" style="left:200px;top:223.42px;height:58.58px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:246px">html</span>
+<span class="zlab" data-l="s1" style="--x:264px;--y:282px">36 × 36px</span>
+<span class="zlab" data-l="h2" style="--x:246px;--y:282px">html</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:54px">160 × 160px</span>
+<span class="zlab" data-l="h3" style="--x:246px;--y:282px">html</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:40px">9in = 864px</span>
+<span class="zlab" data-l="g4" style="--x:200px;--y:205px">162px</span>
+<span class="zlab" data-l="s4" style="--x:274px;--y:120px">60 × 60px</span>
+<span class="zlab" data-l="g5" style="--x:200px;--y:246px">{% if include.lang == "fr" %}58,58px{% else %}58.58px{% endif %}</span>
+<span class="zlab" data-l="s5" style="--x:326px;--y:215px">{% if include.lang == "fr" %}121,04 × 121,04px{% else %}121.04 × 121.04px{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:80px">body</span>
+<span class="zlab" data-l="s6" style="--x:200px;--y:40px">9in = 864px</span>
+<span class="zlab" data-l="h7" style="--x:246px;--y:284px">html</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ffb648"></i>html, ombre 1</span><span><i style="--c:#ff7a66"></i>html, ombre 2</span><span><i style="--c:#9fe0c4"></i>html, ombre 3</span><span><i style="--c:#c4b8ff"></i>ombre de body</span>{% else %}<span><i style="--c:#ffb648"></i>html, shadow 1</span><span><i style="--c:#ff7a66"></i>html, shadow 2</span><span><i style="--c:#9fe0c4"></i>html, shadow 3</span><span><i style="--c:#c4b8ff"></i>shadow of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1 2">border-radius:2in</span>;<span data-on="1">margin:66%182 0</span>;<span data-on="4 5" data-tone="2">color:4F73D9</span>;box-shadow:<span data-on="6">var(--s,</span><span data-on="5">0-62q 0 45q</span>,<span data-on="4">0-9lh 0 3vw</span>,<span data-on="3">#26E6</span>)<span data-on="3 6 7">0 0 0 9in</span>;*{<span data-on="2">margin:-194-62 70</span>;<span data-on="6 7" data-tone="2">--s:#F9FAFD</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, un petit cercle"><h3>1. html, un petit cercle</h3><p>Les marges laissent à html un carré de 36px, en bas du canevas. <code>border-radius</code> en fait un cercle. Il est vide&nbsp;: ici, je ne montre que son contour.</p></div>
+<div class="cap" data-t="9" data-step="body, un grand cercle"><h3>2. body, un grand cercle</h3><p>body est dans html, mais ses marges négatives le font sortir. Il fait 160px de côté, et il est rond et vide lui aussi. Son centre est celui du canevas.</p></div>
+<div class="cap" data-t="18" data-step="Un voile bleu"><h3>3. Un voile bleu</h3><p>html n'a pas de <code>--s</code>&nbsp;: il reçoit les trois ombres écrites dans le <code>var()</code>. La dernière est un bleu opaque à 40&nbsp;%, qui couvre tout. Sur le blanc, il devient bleu clair.</p></div>
+<div class="cap" data-t="28" data-step="La tête"><h3>4. La tête</h3><p>La deuxième ombre de html monte de 162px et grandit de 12px de chaque côté. Elle n'a pas de couleur écrite&nbsp;: elle prend celle du texte.</p></div>
+<div class="cap" data-t="37" data-step="Les épaules"><h3>5. Les épaules</h3><p>La première ombre monte moins et grandit plus. Elle n'est pas peinte sous html&nbsp;: le petit cercle reste vide. Je dessine ses coins comme sur la cible.</p></div>
+<div class="cap" data-t="47" data-step="body couvre le reste"><h3>6. body couvre le reste</h3><p>Sur body, <code>--s</code> n'est qu'une couleur. Il a donc une seule ombre, blanc cassé, qui couvre tout sauf body. Le disque est le trou de cette ombre.</p></div>
+<div class="cap" data-t="57" data-step="Ce qui est caché"><h3>7. Ce qui est caché</h3><p>L'ombre de body devient transparente un instant. Elle cachait le bas des épaules, le petit cercle vide de html et tout le bleu autour du disque.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="146 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 146 caractères</h3><p>html dessine la personne et le bleu clair, body découpe le tout en rond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a small circle"><h3>1. html, a small circle</h3><p>The margins leave html a 36px square, at the bottom of the canvas. <code>border-radius</code> makes it a circle. It is empty: I only show its outline here.</p></div>
+<div class="cap" data-t="9" data-step="body, a big circle"><h3>2. body, a big circle</h3><p>body is inside html, but its negative margins make it stick out. It is 160px wide and high, round and empty too. Its center is the one of the canvas.</p></div>
+<div class="cap" data-t="18" data-step="A blue veil"><h3>3. A blue veil</h3><p>html has no <code>--s</code>, so it gets the three shadows written inside the <code>var()</code>. The last one is a blue, 40% opaque, that covers everything. Over white, it becomes light blue.</p></div>
+<div class="cap" data-t="28" data-step="The head"><h3>4. The head</h3><p>The second shadow of html goes up by 162px and grows by 12px on each side. It has no color of its own, so it takes the text color.</p></div>
+<div class="cap" data-t="37" data-step="The shoulders"><h3>5. The shoulders</h3><p>The first shadow goes up less and grows more. It is not painted under html: the small circle stays empty. I draw its corners as they are in the target.</p></div>
+<div class="cap" data-t="47" data-step="body covers the rest"><h3>6. body covers the rest</h3><p>On body, <code>--s</code> is only a color. So body has a single shadow, off-white, that covers everything except body. The disc is the hole in this shadow.</p></div>
+<div class="cap" data-t="57" data-step="What is hidden"><h3>7. What is hidden</h3><p>The shadow of body becomes see-through for a moment. It was hiding the bottom of the shoulders, the small empty circle of html and all the blue around the disc.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="146 characters · 100% match"><h3>8. Result: 146 characters</h3><p>html draws the person and the light blue, body cuts it all into a disc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0929 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const O = Object.fromEntries($$('.scene [data-o]').map((e) => [e.dataset.o, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (k, a, b) => a.map((v, i) => v + (b[i] - v) * k);
+  /* [left, top, width, height, radius] */
+  const put = (e, [x, y, w, h, r]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.borderRadius = r + 'px'; };
+  const PAGE = [0, 0, 400, 300, 0], SQ = [182, 264, 36, 36, 0], HTML = [182, 264, 36, 36, 18], BODY = [120, 70, 160, 160, 80];
+  const HEAD0 = [182, 102, 36, 36, 18], HEAD = [170, 90, 60, 60, 30];
+  const SH0 = [182, 205.42, 36, 36, 18], SH = [139.48, 162.9, 121.04, 121.04, 51];
+  const INK = '#4f73d9';
+  const W = { h1: [3.6, 9], s1: [5.6, 9], h2: [9.2, 18], b2: [12.6, 18], s2: [13.4, 18], h3: [18.4, 28], s3: [23, 28], g4: [30.4, 37], s4: [33, 37], g5: [39.4, 47], s5: [42, 47], b6: [47.4, 57], s6: [51.6, 57], h7: [59, 64] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 65.6) : 0;
+    const box = t < 3.4 ? lerp(pr(t, 1, 3.2), PAGE, SQ) : lerp(pr(t, 4, 5.4), SQ, HTML);
+    put(O.html, box); O.html.style.opacity = Math.max(1 - pr(t, 47.6, 48.6), win(t, 58.6, 64));
+    put(O.body, lerp(pr(t, 10.2, 12.4), HTML, BODY)); O.body.style.opacity = Math.max(win(t, 9.4, 28), win(t, 47.2, 57));
+    put(O.hid, SH); O.hid.style.opacity = win(t, 58.6, 64);
+    put(E.light, HTML);
+    E.light.style.boxShadow = `0 0 0 ${864 * pr(t, 19, 23.5)}px ${mix(teach, 'rgb(15 178 117 / .4)', 'rgb(34 102 238 / .4)')}`;
+    put(E.head, t < 31 ? lerp(pr(t, 28.8, 30.8), HTML, HEAD0) : lerp(pr(t, 31.2, 32.8), HEAD0, HEAD));
+    E.head.style.background = mix(teach, '#ff7a66', INK); E.head.style.opacity = t < 28.6 ? 0 : 1;
+    put(E.shoulders, t < 40 ? lerp(pr(t, 37.8, 39.6), HTML, SH0) : lerp(pr(t, 40, 41.8), SH0, SH));
+    E.shoulders.style.background = mix(teach, '#ffb648', INK); E.shoulders.style.opacity = t < 37.6 ? 0 : 1;
+    /* a shadow is not painted under its own box: the white canvas shows inside html */
+    put(E.hole, HTML); E.hole.style.background = '#fff'; E.hole.style.opacity = t < 18 ? 0 : 1;
+    put(E.veil, BODY);
+    E.veil.style.boxShadow = `0 0 0 ${864 * pr(t, 48.4, 52.8)}px ${mix(teach, '#c4b8ff', '#f9fafd')}`;
+    E.veil.style.opacity = 1 - 0.55 * win(t, 57.6, 64);
+    G.head.style.opacity = win(t, 29, 37); G.shoulders.style.opacity = win(t, 38, 47);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 182 = 36px · 300 − 264 = 36px'
+      : t < 18 ? '36 + 2 × 62 = 160px · 36 + 194 − 70 = 160px'
+      : t < 28 ? (fr ? '#26E6 sur du blanc = #a7c2f8' : '#26E6 over white = #a7c2f8')
+      : t < 37 ? '9lh = 162px · 36 + 2 × 12 = 60px'
+      : t < 47 ? (fr ? '62q ≈ 58,58px · 36 + 2 × 42,52 = 121,04px' : '62q ≈ 58.58px · 36 + 2 × 42.52 = 121.04px')
+      : t < 57 ? 'box-shadow: #F9FAFD 0 0 0 9in'
+      : t < 64 ? (fr ? 'le trou de l\'ombre = body, 160 × 160px' : 'the hole in the shadow = body, 160 × 160px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
