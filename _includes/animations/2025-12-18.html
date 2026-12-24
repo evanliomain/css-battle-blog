@@ -1,0 +1,105 @@
+<figure class="anim t1218" data-duration="66" data-scene="t1218" data-wide="-30 -50 550 400" data-off-label="-26 -46" style="--bg:#f0cd48">
+<style>
+.t1218 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1218 .scene svg .t1218-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1))}
+.t1218 .scene svg .t1218-d{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1218 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1218 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1218 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune, un rectangle vert avec trois carrés vert foncé : deux à gauche, en haut et en bas, et un à droite, au milieu{% else %}On a yellow background, a green rectangle with three dark green squares: two on the left, at the top and bottom, and one on the right, in the middle{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><g data-b="0"><rect data-r="l" x="105" y="45" height="210"/><rect data-r="d" x="105" y="45" height="210"/><rect data-r="o" class="t1218-o" x="105" y="45" width="190" height="210"/></g><g data-b="1"><rect data-r="l" x="105" y="115" height="70"/><rect data-r="d" x="105" y="115" height="70"/><rect data-r="o" class="t1218-o" x="105" y="115" width="190" height="70"/></g><rect data-p="hole" class="t1218-d" y="45" width="190" height="210"/></svg>
+<span class="zlab" data-l="s1" style="--x:200px;--y:150px">190 × 210px</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:22px">45px</span>
+<span class="zlab" data-l="l1" style="--x:52px;--y:150px">105px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:150px">190 × 70px</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:80px">70px</span>
+<span class="zlab" data-l="u2" style="--x:200px;--y:220px">70px</span>
+<span class="zlab" data-l="d3" style="--x:140px;--y:80px">74q</span>
+<span class="zlab" data-l="d4" style="--x:235px;--y:80px">2in</span>
+<span class="zlab" data-l="h5" style="--x:235px;--y:80px">html</span>
+<span class="zlab" data-l="b5" style="--x:235px;--y:150px">body</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:150px">scale:-1</span>
+</div>
+</div>
+<div class="legend">
+{%- if include.lang == "fr" %}<span><i style="--c:#1f5fa8"></i>html, 1re ombre</span><span><i style="--c:#a6d1f5"></i>html, 2e ombre</span><span><i style="--c:#b02a3c"></i>body, 1re ombre</span><span><i style="--c:#f7b0c0"></i>body, 2e ombre</span>
+{%- else %}<span><i style="--c:#1f5fa8"></i>html, 1st shadow</span><span><i style="--c:#a6d1f5"></i>html, 2nd shadow</span><span><i style="--c:#b02a3c"></i>body, 1st shadow</span><span><i style="--c:#f7b0c0"></i>body, 2nd shadow</span>
+{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 5">*</span>{<span data-on="1">margin:45 105</span>;box-shadow:<span data-on="3 5">inset 74q 0#08331B</span>,<span data-on="4 5">inset 2in 0#1D7B47</span>;<span data-on="2 6">*</span>{<span data-on="2">margin:70 0</span>;<span data-on="7" data-tone="2">background:#F0CD48</span>;<span data-on="6">scale:-1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p>La marge laisse 45px en haut et en bas, et 105px à gauche et à droite. html fait 190px de large et 210px de haut.</p></div>
+<div class="cap" data-t="8" data-step="body, au milieu"><h3>2. body, au milieu</h3><p>Le <code>*</code> imbriqué change la marge de body&nbsp;: 70px en haut et en bas, rien sur les côtés. body est aussi large que html, et il occupe le tiers du milieu.</p></div>
+<div class="cap" data-t="17" data-step="Une ombre intérieure"><h3>3. Une ombre intérieure</h3><p>Imaginez un trou de la taille de html (en pointillés). L'ombre le décale de <code>74q</code> vers la droite. La partie que le trou quitte, à gauche, prend la couleur de l'ombre.</p></div>
+<div class="cap" data-t="28" data-step="Une ombre plus large que la boîte"><h3>4. Une ombre plus large que la boîte</h3><p>Pour la deuxième ombre, le trou se décale de <code>2in</code>, soit 192px. Il sort tout entier de html&nbsp;: l'ombre remplit la boîte. La première ombre reste au-dessus.</p></div>
+<div class="cap" data-t="38" data-step="Les mêmes ombres sur body"><h3>5. Les mêmes ombres sur body</h3><p>La règle <code>*</code> vaut aussi pour body. Il a donc la même bande à gauche, et le même remplissage. En vraies couleurs, il se confond avec html.</p></div>
+<div class="cap" data-t="47" data-step="body fait un demi-tour"><h3>6. body fait un demi-tour</h3><p><code>scale:-1</code> retourne body dans les deux sens, comme un demi-tour. Sa boîte ne bouge pas, mais sa bande passe à droite.</p></div>
+<div class="cap" data-t="56" data-step="Le fond du canevas"><h3>7. Le fond du canevas</h3><p>html n'a pas de fond&nbsp;: celui de body va à tout le canevas. Les ombres, elles, restent dans leurs boîtes.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 113 caractères</h3><p>html donne les deux carrés de gauche, et body celui de droite.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p>The margin leaves 45px at the top and bottom, and 105px on the left and right. html is 190px wide and 210px high.</p></div>
+<div class="cap" data-t="8" data-step="body, in the middle"><h3>2. body, in the middle</h3><p>The nested <code>*</code> changes the margin of body: 70px at the top and bottom, nothing on the sides. body is as wide as html, and takes the middle third.</p></div>
+<div class="cap" data-t="17" data-step="An inset shadow"><h3>3. An inset shadow</h3><p>Picture a hole the size of html (dashed). The shadow moves it by <code>74q</code> to the right. What the hole leaves behind on the left gets the color of the shadow.</p></div>
+<div class="cap" data-t="28" data-step="A shadow wider than the box"><h3>4. A shadow wider than the box</h3><p>For the second shadow, the hole moves by <code>2in</code>, or 192px. It leaves html completely: the shadow fills the box. The first shadow stays on top.</p></div>
+<div class="cap" data-t="38" data-step="The same shadows on body"><h3>5. The same shadows on body</h3><p>The <code>*</code> rule matches body too. So it has the same strip on the left, and the same fill. In real colors, it blends into html.</p></div>
+<div class="cap" data-t="47" data-step="body makes a half turn"><h3>6. body makes a half turn</h3><p><code>scale:-1</code> flips body both ways, like a half turn. Its box stays in place, but its strip goes to the right.</p></div>
+<div class="cap" data-t="56" data-step="The canvas background"><h3>7. The canvas background</h3><p>html has no background: the one of body goes to the whole canvas. The shadows stay inside their boxes.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="113 characters · 100% match"><h3>8. Result: 113 characters</h3><p>html gives the two squares on the left, and body the one on the right.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1218 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const G = $$('.scene [data-b]').map((g) => ({ g, ...Object.fromEntries([...g.children].map((e) => [e.dataset.r, e])) }));
+  const hole = fig.querySelector('.scene [data-p="hole"]');
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#08331b', LIGHT = '#1d7b47', TD = ['#1f5fa8', '#b02a3c'], TL = ['#a6d1f5', '#f7b0c0'];
+  /* 74q = 69.92px: the target edge is at 70px, used here */
+  const W = { s1: [2, 8], t1: [2.6, 8], l1: [2.6, 8], s2: [10.4, 17], t2: [11, 17], u2: [11, 17], d3: [22, 38], d4: [33, 38], h5: [42, 56], b5: [42, 47.3], r6: [51, 56] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57, 59) : 0;
+    const m1 = pr(t, 19, 22) * 70, m2 = pr(t, 29.6, 33) * 192;
+    const n1 = pr(t, 38.6, 40.4) * 70, n2 = pr(t, 40, 42) * 190;
+    const w = [[m1, Math.min(190, m2)], [n1, n2]];
+    G.forEach((b, i) => {
+      b.d.setAttribute('width', w[i][0]);
+      b.l.setAttribute('width', w[i][1]);
+      b.d.style.fill = mix(teach, TD[i], DARK);
+      b.l.style.fill = mix(teach, TL[i], LIGHT);
+      b.o.style.opacity = pr(t, [0.4, 8.6][i], [1.8, 10.2][i]) * (1 - pr(t, 59.2, 60.4));
+    });
+    const a = 180 * pr(t, 47.8, 51);
+    G[1].g.setAttribute('transform', `rotate(${a} 200 150)`);
+    /* whole-pixel edges when nothing turns: no seam between the two boxes */
+    const crisp = a > 0 && a < 180 ? 'geometricPrecision' : 'crispEdges';
+    G.forEach((b) => { b.d.style.shapeRendering = b.l.style.shapeRendering = crisp; });
+    hole.setAttribute('x', 105 + (t < 28.4 ? m1 : m2));
+    hole.style.opacity = t < 28.4 ? win(t, 18, 28.3) : win(t, 28.5, 38);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 105 = 190px · 300 − 2 × 45 = 210px'
+      : t < 17 ? '210 − 2 × 70 = 70px'
+      : t < 28 ? num('74q = 69.92px')
+      : t < 38 ? '2in = 192px > 190px'
+      : t < 47 ? (fr ? 'html et body' : 'html and body') + c + '74q, 2in'
+      : t < 56 ? (fr ? 'bande de body' : 'strip of body') + c + 'x = 105 → x = 225'
+      : t < 61 ? (fr ? 'canevas' : 'canvas') + c + '#F0CD48'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
