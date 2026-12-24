@@ -1,0 +1,111 @@
+<figure class="anim t0918" data-duration="62" data-scene="t0918" data-wide="-80 -45 560 390" data-off-label="-76 -41" style="--bg:#00d47e">
+<style>
+.t0918 .scene [data-s],.t0918 .scene [data-g],.t0918 .scene [data-t0],.t0918 .scene [data-paper],.t0918 .scene [data-tile],.t0918 .scene [data-body]{position:absolute;box-sizing:border-box}
+.t0918 .scene [data-s]{width:40px;height:40px}
+.t0918 .scene [data-paper]{left:-90px;top:-60px;width:580px;height:420px;background:#f3f6f5}
+.t0918 .scene [data-t0]{left:20px;top:20px;width:80px;height:220px}
+.t0918 .scene [data-tile]{border:calc(1.5px * var(--k, 1)) dashed #101528}
+.t0918 .scene [data-body]{left:40px;top:40px;width:320px;height:220px;outline:calc(2px * var(--k, 1)) solid #fff}
+.t0918 .scene [data-g]{width:40px;height:40px;border:calc(2px * var(--k, 1)) dashed #fff;background:rgb(16 21 40 / .18)}
+.t0918 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0918 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0918 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert vif, deux bandes de carrés bleu nuit en quinconce, l'une en haut et l'autre en bas{% else %}On a bright green background, two staggered bands of dark navy squares, one at the top and one at the bottom{% endif %}"><div class="scene">
+<div data-paper></div><div data-t0></div>
+<span class="zlab" data-l="a1" style="--x:92px;--y:150px">{% if include.lang == "fr" %}75 % transparent{% else %}75% transparent{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:98px;--y:8px">40 × 40px</span>
+<span class="zlab" data-l="a2" style="--x:165px;--y:130px">55vw = 220px</span>
+<span class="zlab" data-l="a3" style="--x:180px;--y:150px">+80px</span>
+<span class="zlab" data-l="b3" style="--x:60px;--y:150px">+220px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:150px">body{% if include.lang == "fr" %} :{% else %}:{% endif %} 320 × 220px</span>
+<span class="zlab" data-l="a5" style="--x:205px;--y:150px">35vw = 140px</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="l6" style="--x:34px;--y:150px">x = 40</span>
+<span class="zlab" data-l="r6" style="--x:366px;--y:150px">x = 360</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#8f6bff"></i>{% if include.lang == "fr" %}carrés de html{% else %}squares of html{% endif %}</span><span><i style="--c:#ff6b4a"></i>{% if include.lang == "fr" %}body et ses carrés{% else %}body and its squares{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{<span data-on="4 6">margin:40</span>;<span data-on="5">--a:35vw</span>}background:<span data-on="1">conic-gradient(at 50%5ch,#0000 75%,#23384B 0)</span><span data-on="3 6" data-tone="2">5vw 5vw/5pc</span> <span data-on="2">var(--a,55vw#00D47E</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un quart de tour"><h3>1. Un quart de tour</h3><p>Voici un carreau du fond de html. Le dégradé tourne autour d'un point, à 40px du bord gauche et à 40px du haut. Il est transparent sur trois quarts de tour. Le dernier quart est un carré bleu nuit.</p></div>
+<div class="cap" data-t="11" data-step="La variable qui manque"><h3>2. La variable qui manque</h3><p>html n'a pas de <code>--a</code>. <code>var()</code> donne alors sa valeur de repli, <code>55vw#00D47E</code> : la hauteur du carreau, puis la couleur du fond.</p></div>
+<div class="cap" data-t="20" data-step="Le carreau se répète"><h3>3. Le carreau se répète</h3><p>Le premier carreau part de (20 ; 20). Les copies viennent tous les 80px en largeur et tous les 220px en hauteur. Cela fait deux rangées de cinq carrés.</p></div>
+<div class="cap" data-t="29" data-step="body, 40px plus loin"><h3>4. body, 40px plus loin</h3><p>body a le même dégradé que html, mais il a une marge de 40px. Sa boîte part de (40 ; 40). Son fond n'est pas encore dessiné.</p></div>
+<div class="cap" data-t="37" data-step="Un carreau plus court"><h3>5. Un carreau plus court</h3><p>Sur body, <code>--a</code> vaut <code>35vw</code>. Le carreau ne fait plus que 140px de haut. Et sans la valeur de repli, il n'y a plus de vert : body reste transparent.</p></div>
+<div class="cap" data-t="46" data-step="Coupé par la boîte"><h3>6. Coupé par la boîte</h3><p>Le carreau de body se répète aussi. Le motif aurait un carré de plus aux deux bouts de chaque rangée (en pointillés), mais le fond s'arrête au bord de body. Il reste deux rangées de quatre carrés.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="117 caractères · 100 % identique"><h3>7. Résultat : 117 caractères</h3><p>html dessine dix carrés, body en dessine huit, avec un seul dégradé.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A quarter turn"><h3>1. A quarter turn</h3><p>Here is one tile of the background of html. The gradient turns around a point, 40px from the left and 40px from the top. It is transparent for three quarters of the turn. The last quarter is a navy square.</p></div>
+<div class="cap" data-t="11" data-step="The missing variable"><h3>2. The missing variable</h3><p>html has no <code>--a</code>. So <code>var()</code> gives its fallback, <code>55vw#00D47E</code>: the height of the tile, then the background color.</p></div>
+<div class="cap" data-t="20" data-step="The tile repeats"><h3>3. The tile repeats</h3><p>The first tile starts at (20, 20). The copies come every 80px across and every 220px down. That makes two rows of five squares.</p></div>
+<div class="cap" data-t="29" data-step="body, 40px further in"><h3>4. body, 40px further in</h3><p>body has the same gradient as html, but it has a 40px margin. Its box starts at (40, 40). Its background is not drawn yet.</p></div>
+<div class="cap" data-t="37" data-step="A shorter tile"><h3>5. A shorter tile</h3><p>On body, <code>--a</code> is <code>35vw</code>. The tile is only 140px high. And without the fallback, there is no green: body stays see-through.</p></div>
+<div class="cap" data-t="46" data-step="Cut by the box"><h3>6. Cut by the box</h3><p>The tile of body repeats too. The pattern would have one more square at both ends of each row (dashed), but the background stops at the edge of body. Two rows of four squares are left.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="117 characters · 100% match"><h3>7. Result: 117 characters</h3><p>html draws ten squares, body draws eight, with a single gradient.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0918 = (fig) => {
+  const scene = fig.querySelector('.scene'), live = fig.querySelector('.live');
+  const paper = scene.querySelector('[data-paper]'), t0 = scene.querySelector('[data-t0]');
+  const labels = [...scene.querySelectorAll('[data-l]')], first = labels[0];
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#23384b', VIOLET = '#8f6bff', CORAL = '#ff6b4a';
+  const add = (attr, x, y, w, h) => { const e = document.createElement('div'); e.setAttribute(attr, ''); e.style.left = x + 'px'; e.style.top = y + 'px'; if (w) { e.style.width = w + 'px'; e.style.height = h + 'px'; } scene.insertBefore(e, first); return e; };
+  /* the tiles and squares, measured on the render of the official code; html also has copies off canvas */
+  const H = [], B = [], HT = [], BT = [], G = [];
+  for (const y of [20, 240]) for (let i = -1; i < 6; i++) {
+    const d = 21 + (i < 0 ? 0.3 : i * 0.45) + (y > 20 ? 2.6 : 0);
+    H.push([add('data-s', 20 + 80 * i, y), i === 0 && y === 20 ? 9 : d]);
+    HT.push([add('data-tile', 20 + 80 * i, y, 80, 220), i === 0 && y === 20 ? 0 : d]);
+  }
+  const body = add('data-body', 40, 40);
+  for (const y of [60, 200]) {
+    for (let i = 0; i < 4; i++) {
+      const d = 46.8 + i * 0.4 + (y > 60 ? 1.4 : 0);
+      B.push([add('data-s', 60 + 80 * i, y), i === 0 && y === 60 ? 38 : d]);
+    }
+    G.push(add('data-g', -20, y), add('data-g', 380, y));
+  }
+  BT.push(add('data-tile', 60, 60, 80, 140));
+  const W = { a1: [6, 11], b1: [8.6, 11], a2: [12.6, 20], a3: [23, 29], b3: [24.6, 29], a4: [31, 37], a5: [39, 46], a6: [50.4, 55], l6: [50.4, 55], r6: [50.4, 55] };
+  return (t) => {
+    const end = 1 - pr(t, 55.3, 56.5), teach = fig.dataset.teach === '1' ? end : 0;
+    const vh = mix(teach, VIOLET, NAVY), vb = mix(teach, CORAL, NAVY);
+    paper.style.opacity = 1 - pr(t, 14.6, 16);
+    /* the turn: 0 to 270 degrees see-through (light tint), 270 to 360 navy */
+    const a = 360 * Math.min(1, Math.max(0, (t - 1.2) / 7.2)), n = Math.min(a, 270);
+    t0.style.background = `conic-gradient(at 40px 40px, rgb(35 56 75 / .16) ${n}deg, #0000 0 270deg, ${vh} 0 ${Math.max(a, 270)}deg, #0000 0)`;
+    t0.style.opacity = 1 - pr(t, 10.4, 11.4);
+    H.forEach(([e, d]) => { e.style.backgroundColor = vh; e.style.opacity = d === 9 ? (t >= 9 ? 1 : 0) : pr(t, d, d + 0.6); });
+    HT.forEach(([e, d]) => { e.style.opacity = d === 0 ? pr(t, 0.2, 1) * (1 - pr(t, 28.6, 29.4)) : 0.6 * pr(t, d, d + 0.6) * (1 - pr(t, 28.6, 29.4)); });
+    body.style.opacity = pr(t, 29.6, 30.8) * end;
+    body.style.outlineColor = mix(teach, CORAL, '#ffffff');
+    B.forEach(([e, d]) => { e.style.backgroundColor = vb; e.style.opacity = pr(t, d, d + 0.6); });
+    BT.forEach((e) => { e.style.opacity = win(t, 37.4, 47); });
+    G.forEach((e) => { e.style.opacity = win(t, 49.4, 55.6); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 11 ? '5pc = 80px · 5ch = 40px'
+      : t < 20 ? 'var(--a,55vw#00D47E) → 55vw#00D47E'
+      : t < 29 ? '5vw = 20px · x' + c + '20, 100, 180, 260, 340'
+      : t < 37 ? '400 − 2 × 40 = 320px · 300 − 2 × 40 = 220px'
+      : t < 46 ? 'var(--a,55vw#00D47E) → 35vw'
+      : t < 55 ? '40 + 20 = 60 · x' + c + '60, 140, 220, 300'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
