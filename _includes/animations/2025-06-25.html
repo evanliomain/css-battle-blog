@@ -1,0 +1,104 @@
+<figure class="anim t0625" data-duration="62" data-scene="t0625" data-wide="-60 -45 520 390" data-off-label="-56 -41" style="--bg:#b6ebe7">
+<style>
+.t0625 .scene [data-b],.t0625 .scene [data-d]{position:absolute;box-sizing:border-box}
+.t0625 .scene [data-b=canvas]{left:0;top:0;width:400px;height:300px}
+.t0625 .scene [data-b=html],.t0625 .scene [data-d=html]{left:120px;top:70px;width:160px;height:160px}
+.t0625 .scene [data-b=under]{left:-456px;top:-506px;width:1312px;height:1312px}
+.t0625 .scene [data-b=quarter]{left:120px;top:140px;width:90px;height:90px;border-radius:0 0 0 80px;clip-path:polygon(0 10px,2px 10px,2px 0,100% 0,100% 88px,80px 88px,80px 100%,0 100%)}
+.t0625 .scene [data-b=ell]{left:120px;top:70px;width:160px;height:160px}
+.t0625 .scene [data-d=hole]{width:160px;height:160px;border-radius:0 0 0 80px}
+.t0625 .scene [data-d]{outline:calc(1.5px * var(--k, 1)) dashed #14142a;outline-offset:calc(-0.75px * var(--k, 1));filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #fff);opacity:0}
+.t0625 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0625 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0625 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond turquoise pâle, un carré violet clair au coin bas gauche arrondi, avec un quart de disque violet foncé dans ce coin et un petit carré violet foncé en haut à droite{% else %}On a pale turquoise background, a light purple square with a rounded bottom left corner, a dark purple quarter disc in that corner and a small dark purple square at the top right{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="html"></div><div data-b="under"></div><div data-b="quarter"></div><div data-b="ell"></div><div data-b="body"></div><div data-d="hole"></div><div data-d="html"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html : 160 × 160px{% else %}html: 160 × 160px{% endif %}</span>
+<span class="zlab" data-l="m1" style="--x:60px;--y:150px">120px</span>
+<span class="zlab" data-l="n1" style="--x:340px;--y:150px">120px</span>
+<span class="zlab" data-l="o1" style="--x:200px;--y:35px">70px</span>
+<span class="zlab" data-l="p1" style="--x:200px;--y:265px">70px</span>
+<span class="zlab" data-l="r2" style="--x:112px;--y:222px">80px</span>
+<span class="zlab" data-l="t3" style="--x:78px;--y:215px">{% if include.lang == "fr" %}trou{% else %}hole{% endif %}</span>
+<span class="zlab" data-l="o3" style="--x:290px;--y:262px">80px ← · 80px ↓</span>
+<span class="zlab" data-l="q4" style="--x:164px;--y:250px">80 × 80px</span>
+<span class="zlab" data-l="s5" style="--x:200px;--y:36px">6in = 576px</span>
+<span class="zlab" data-l="b6" style="--x:260px;--y:52px">{% if include.lang == "fr" %}body : 40 × 40px{% else %}body: 40 × 40px{% endif %}</span>
+<span class="zlab" data-l="l6" style="--x:180px;--y:90px">120px</span>
+<span class="zlab" data-l="c6" style="--x:250px;--y:170px">{% if include.lang == "fr" %}75 % = 120px{% else %}75% = 120px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}fond de html{% else %}background of html{% endif %}</span><span><i style="--c:#ffd166"></i>{% if include.lang == "fr" %}ombre intérieure{% else %}inset shadow{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}ombre extérieure{% else %}outer shadow{% endif %}</span><span><i style="--c:#ff7a66"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1 4" data-tone="2">background:#5E2BB7</span>;<span data-on="6">margin:0 0 75%120</span>}&amp;{<span data-on="1">margin:70 120</span>;<span data-on="2">border-radius:0 0 0 5pc</span>;box-shadow:<span data-on="3 4">inset -5pc 5pc#9382E4</span>,<span data-on="5">0 0 0 6in#B6EBE7</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un carré pour html"><h3>1. Un carré pour html</h3><p>Avec <code>margin:70 120</code>, html fait 160 × 160px, au centre. Son fond violet foncé ne reste pas dans la boîte : il remplit tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Un coin rond"><h3>2. Un coin rond</h3><p><code>5pc</code>, c'est 80px, la moitié du côté. Seul le coin en bas à gauche est arrondi. Rien ne se voit encore : les ombres à venir suivront cette forme.</p></div>
+<div class="cap" data-t="17" data-step="Une ombre intérieure"><h3>3. Une ombre intérieure</h3><p>Cette ombre peint l'intérieur de html, sauf un trou de la même forme que la boîte. Le trou glisse de 80px vers la gauche et de 80px vers le bas. L'ombre apparaît en haut et à droite.</p></div>
+<div class="cap" data-t="28" data-step="Le quart de disque"><h3>4. Le quart de disque</h3><p>Il reste un trou de 80 × 80px dans html, et le coin rond de la boîte le coupe. On y voit le fond du canevas : c'est le quart de disque.</p></div>
+<div class="cap" data-t="36" data-step="Le turquoise recouvre"><h3>5. Le turquoise recouvre</h3><p>La seconde ombre s'étale de 576px autour de html. Elle recouvre tout le canevas, mais jamais l'intérieur de la boîte. Le violet foncé ne reste que dans le trou.</p></div>
+<div class="cap" data-t="45" data-step="body fait le petit carré"><h3>6. body fait le petit carré</h3><p>Sans marge, body remplirait html. 120px à gauche et 75 % de 160px en bas le réduisent à 40 × 40px, dans le coin en haut à droite.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="135 caractères · 100 % identique"><h3>7. Résultat : 135 caractères</h3><p>Deux boîtes et deux ombres. Le quart de disque est ce que les ombres ne peignent pas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A square for html"><h3>1. A square for html</h3><p>With <code>margin:70 120</code>, html is 160 × 160px, in the center. Its dark purple background does not stay in the box: it fills the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="One round corner"><h3>2. One round corner</h3><p><code>5pc</code> is 80px, half of the side. Only the bottom left corner is rounded. Nothing shows yet: the shadows to come will follow this shape.</p></div>
+<div class="cap" data-t="17" data-step="An inset shadow"><h3>3. An inset shadow</h3><p>This shadow paints the inside of html, except for a hole with the same shape as the box. The hole slides 80px to the left and 80px down. The shadow appears at the top and on the right.</p></div>
+<div class="cap" data-t="28" data-step="The quarter disc"><h3>4. The quarter disc</h3><p>A hole of 80 × 80px is left inside html, and the round corner of the box cuts it. The background of the canvas shows through: that is the quarter disc.</p></div>
+<div class="cap" data-t="36" data-step="Turquoise on top"><h3>5. Turquoise on top</h3><p>The second shadow spreads 576px around html. It covers the whole canvas, but never the inside of the box. Dark purple is left in the hole only.</p></div>
+<div class="cap" data-t="45" data-step="body is the small square"><h3>6. body is the small square</h3><p>Without margins, body would fill html. 120px on the left and 75% of 160px at the bottom shrink it to 40 × 40px, in the top right corner.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="135 characters · 100% match"><h3>7. Result: 135 characters</h3><p>Two boxes and two shadows. The quarter disc is what the shadows leave unpainted.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0625 = (fig) => {
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const [canvas, html, under, quarter, ell, body] = ['canvas', 'html', 'under', 'quarter', 'ell', 'body'].map((b) => $(`[data-b=${b}]`));
+  const dh = $('[data-d=html]'), hole = $('[data-d=hole]');
+  const fr = document.documentElement.lang === 'fr', pc = fr ? '75\u00a0%' : '75%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#5e2bb7', LIGHT = '#9382e4', AQUA = '#b6ebe7';
+  const W = { h1: [2, 9], m1: [2.6, 9], n1: [2.6, 9], o1: [3.2, 9], p1: [3.2, 9], r2: [11.6, 17], t3: [22, 28], o3: [22.4, 28], q4: [29.4, 36], s5: [40.4, 45], l6: [49, 57], c6: [52, 57], b6: [52.8, 57] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.8) : 0;
+    const dark = mix(teach, '#45c486', DARK), light = mix(teach, '#ffd166', LIGHT), aqua = mix(teach, '#a99bff', AQUA), red = mix(teach, '#ff7a66', DARK);
+    const r = 80 * pr(t, 9.8, 11.6), h = 80 * pr(t, 19.6, 22.4), s = 576 * pr(t, 37, 40.4);
+    /* real shadows on html while they move; once the outer one has covered the canvas, flat shapes with overlaps: no seam */
+    const flat = t >= 40.4;
+    canvas.style.background = dark;
+    canvas.style.opacity = flat ? 0 : 1;
+    html.style.borderRadius = dh.style.borderRadius = `0 0 0 ${r}px`;
+    html.style.boxShadow = `inset ${-h}px ${h}px ${h ? light : 'transparent'},0 0 0 ${s}px ${s ? aqua : 'transparent'}`;
+    html.style.opacity = flat ? 0 : 1;
+    under.style.opacity = quarter.style.opacity = ell.style.opacity = flat ? 1 : 0;
+    under.style.background = aqua; quarter.style.background = dark; ell.style.background = light;
+    const l = 120 * pr(t, 47.4, 49), m = 120 * pr(t, 50.2, 52);
+    /* once body is in place, the light shape stops just under its edges */
+    ell.style.clipPath = t >= 52 ? 'polygon(0 0,122px 0,122px 38px,160px 38px,160px 160px,80px 160px,80px 80px,0 80px)' : 'polygon(0 0,160px 0,160px 160px,80px 160px,80px 80px,0 80px)';
+    body.style.cssText = `left:${120 + l}px;top:70px;width:${160 - l}px;height:${160 - m}px;background:${red};opacity:${pr(t, 45.6, 46.6)}`;
+    hole.style.left = 120 - h + 'px'; hole.style.top = 70 + h + 'px';
+    hole.style.opacity = win(t, 18, 36);
+    dh.style.opacity = pr(t, 0.6, 1.6) * (1 - pr(t, 56.4, 57));
+    labels.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 120 = 160 · 300 − 2 × 70 = 160'
+      : t < 17 ? '5pc = 5 × 16 = 80px'
+      : t < 28 ? '-5pc = -80px · 5pc = 80px'
+      : t < 36 ? '160 − 80 = 80px'
+      : t < 45 ? '6in = 6 × 96 = 576px'
+      : t < 57 ? pc + ' × 160 = 120px · 160 − 120 = 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
