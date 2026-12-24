@@ -1,0 +1,107 @@
+<figure class="anim t0922" data-duration="56" data-scene="t0922" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fff6e2">
+<style>
+.t0922 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline:calc(1.5px * var(--k, 1)) solid transparent;outline-offset:calc(-1.5px * var(--k, 1))}
+.t0922 .scene [data-d]{position:absolute;box-sizing:border-box;width:8px;border:solid #b3261e;border-width:calc(1.5px * var(--k, 1)) 0;opacity:0}
+.t0922 .scene [data-d]::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:calc(1.5px * var(--k, 1)) solid #b3261e}
+.t0922 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0922 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0922 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, une barre verticale fine bleu marine traverse deux barres horizontales épaisses, la plus large en haut{% else %}On a cream background, a thin vertical navy bar goes through two thick horizontal bars, the wider one on top{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="line"></div><div data-b="h3"></div><div data-b="h5"></div>
+<div data-d="g2" style="left:173px;top:90px;height:40px"></div><div data-d="m3" style="left:219px;top:40px;height:18px"></div><div data-d="o3" style="left:219px;top:58px;height:31.5px"></div><div data-d="g3" style="left:173px;top:140px;height:40px"></div>
+<span class="zlab" data-l="h1" style="--x:60px;--y:60px">html</span>
+<span class="zlab" data-l="b1" style="--x:150px;--y:150px">body</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:25px">30px</span>
+<span class="zlab" data-l="t1" style="--x:250px;--y:150px">220px</span>
+<span class="zlab" data-l="a2" style="--x:240px;--y:65px">h3</span>
+<span class="zlab" data-l="c2" style="--x:240px;--y:155px">h5</span>
+<span class="zlab" data-l="g2" style="--x:142px;--y:110px">40px</span>
+<span class="zlab" data-l="n3" style="--x:142px;--y:49px">U+00A0</span>
+<span class="zlab" data-l="m3" style="--x:256px;--y:45px">18px</span>
+<span class="zlab" data-l="o3" style="--x:264px;--y:75px">{% if include.lang == "fr" %}31,5px{% else %}31.5px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:240px;--y:115px">h3</span>
+<span class="zlab" data-l="c3" style="--x:240px;--y:205px">h5</span>
+<span class="zlab" data-l="g3" style="--x:142px;--y:160px">40px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:115px">h3</span>
+<span class="zlab" data-l="l4" style="--x:118px;--y:115px">{% if include.lang == "fr" %}119,8px{% else %}119.8px{% endif %}</span>
+<span class="zlab" data-l="r4" style="--x:282px;--y:115px">{% if include.lang == "fr" %}119,8px{% else %}119.8px{% endif %}</span>
+<span class="zlab" data-l="c4" style="--x:240px;--y:205px">h5</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:115px">h3</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:205px">h5</span>
+<span class="zlab" data-l="l5" style="--x:142px;--y:205px">85px</span>
+<span class="zlab" data-l="r5" style="--x:258px;--y:205px">85px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2a9d83"></i>body</span><span><i style="--c:#f2b705"></i>{% if include.lang == "fr" %}ligne de l'espace insécable{% else %}line of the no-break space{% endif %}</span><span><i style="--c:#e4572e"></i>h3</span><span><i style="--c:#6a78e8"></i>h5</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3" data-tone="2"> </span><span data-on="2 4 5" data-tone="2">&lt;h3>&lt;h5></span>&lt;style>&amp;{<span data-on="1" data-tone="2">background:#FB22</span>;*{<span data-on="1">background:#161e44;margin:40 185</span>;*{margin:<span data-on="3">31.5</span><span data-on="4 5">-6.4em</span> <span data-on="2">40</span>;<span data-on="2">height:50</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bande bleu marine"><h3>1. Une bande bleu marine</h3><p>html donne son fond à tout le canevas. body est bleu marine. Ses marges de 40px et 185px le resserrent en une bande de 30 × 220px.</p></div>
+<div class="cap" data-t="9" data-step="Deux titres"><h3>2. Deux titres</h3><p>h3 et h5 se suivent de haut en bas dans body. Les deux sont vides, hauts de 50px et bleu marine aussi. 40px les séparent. Ici, leurs marges de côté sont encore à 0.</p></div>
+<div class="cap" data-t="19" data-step="Une ligne où rien ne se voit"><h3>3. Une ligne où rien ne se voit</h3><p>Le code commence par un espace insécable (U+00A0). Il crée une ligne, de 18px de haut dans mon Chrome. La marge haute de h3 s'ajoute dessous, et les deux titres descendent.</p></div>
+<div class="cap" data-t="30" data-step="-6.4em sur h3"><h3>4. -6.4em sur h3</h3><p>Une marge négative élargit la boîte. La police de h3 fait 18,72px ici, <code>-6.4em</code> ajoute donc 119,8px de chaque côté. Chrome peint une barre de 270px de large.</p></div>
+<div class="cap" data-t="40" data-step="-6.4em sur h5"><h3>5. -6.4em sur h5</h3><p>La police de h5 est plus petite&nbsp;: 13,28px. Le même <code>-6.4em</code> n'ajoute que 85px de chaque côté. La barre fait 200px de large.</p></div>
+<div class="cap" data-t="50" data-step="Résultat" data-live="102 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 102 caractères</h3><p>body, h3 et h5 ont le même bleu marine. Les trois boîtes se recouvrent et ne font plus qu'une forme.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A navy strip"><h3>1. A navy strip</h3><p>html gives its background to the whole canvas. body is navy. Its margins of 40px and 185px squeeze it into a strip of 30 × 220px.</p></div>
+<div class="cap" data-t="9" data-step="Two headings"><h3>2. Two headings</h3><p>h3 and h5 sit one below the other in body. Both are empty, 50px high and navy too. 40px separate them. Here, their side margins are still 0.</p></div>
+<div class="cap" data-t="19" data-step="A line with nothing on it"><h3>3. A line with nothing on it</h3><p>The code starts with a no-break space (U+00A0). It makes a line, 18px high in my Chrome. The top margin of h3 is added below it, and the two headings go down.</p></div>
+<div class="cap" data-t="30" data-step="-6.4em on h3"><h3>4. -6.4em on h3</h3><p>A negative margin makes a box wider. The font of h3 is 18.72px here, so <code>-6.4em</code> adds 119.8px on each side. Chrome paints a bar 270px wide.</p></div>
+<div class="cap" data-t="40" data-step="-6.4em on h5"><h3>5. -6.4em on h5</h3><p>The font of h5 is smaller: 13.28px. The same <code>-6.4em</code> only adds 85px on each side. The bar is 200px wide.</p></div>
+<div class="cap" data-t="50" data-step="Result" data-live="102 characters · 100% match"><h3>6. Result: 102 characters</h3><p>body, h3 and h5 have the same navy. The three boxes overlap and make a single shape.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0922 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dims = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#161e44', TEAL = '#2a9d83', GOLD = '#f2b705', RED = '#e4572e', BLUE = '#6a78e8';
+  /* boxes as Chrome paints them, on whole pixels */
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [4.6, 9], b1: [4.6, 9], w1: [4.6, 9], t1: [4.6, 9], a2: [11, 19], c2: [11.6, 19], g2: [13, 19],
+    n3: [21, 30], m3: [21.6, 30], o3: [25, 30], a3: [25, 30], c3: [25, 30], g3: [25.6, 30],
+    a4: [30, 40], l4: [33.6, 40], r4: [33.6, 40], c4: [30, 40], a5: [40, 50], c5: [42.6, 50], l5: [43.6, 50], r5: [43.6, 50] };
+  return (t) => {
+    const line = 1 - pr(t, 50.4, 51.8), teach = fig.dataset.teach === '1' ? line : 0;
+    const m = pr(t, 1.8, 4.2), down = 50 * pr(t, 22.6, 24.6), a = pr(t, 31, 33.2), b = pr(t, 41, 43.2);
+    const { body, h3, h5 } = E;
+    put(body, 185 * m, 40 * m, 400 - 185 * m, 300 - 40 * m);
+    put(E.line, 185, 40, 215, 58);
+    put(h3, 185 - 120 * a, 40 + down, 215 + 120 * a, 90 + down);
+    put(h5, 185 - 85 * b, 130 + down, 215 + 85 * b, 180 + down);
+    body.style.backgroundColor = mix(teach, TEAL, NAVY);
+    h3.style.backgroundColor = mix(teach, RED, NAVY);
+    h5.style.backgroundColor = mix(teach, BLUE, NAVY);
+    E.line.style.backgroundColor = mix(teach, GOLD, NAVY);
+    for (const e of Object.values(E)) e.style.outlineColor = `rgb(255 246 226 / ${line.toFixed(3)})`;
+    body.style.opacity = pr(t, 0.3, 1.2);
+    h3.style.opacity = pr(t, 9.8, 10.8); h5.style.opacity = pr(t, 10.4, 11.4);
+    E.line.style.opacity = pr(t, 20, 21) * line;
+    dims.forEach((d) => { d.style.opacity = win(t, ...W[d.dataset.d]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 185 = 30px · 300 − 2 × 40 = 220px'
+      : t < 19 ? '40 + 50 = 90 · 90 + 40 = 130'
+      : t < 30 ? num('40 + 18 + 31.5 = 89.5px')
+      : t < 40 ? 'h3' + c + num('6.4 × 18.72px = 119.8px')
+      : t < 50 ? 'h5' + c + num('6.4 × 13.28px = 85px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
