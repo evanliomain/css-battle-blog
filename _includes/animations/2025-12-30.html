@@ -1,0 +1,138 @@
+<figure class="anim t1230" data-duration="50" data-scene="t1230" data-wide="-70 -100 540 405" data-off-label="-66 -96" style="--bg:#f8d2d1">
+<style>
+.t1230 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1230 .scene svg.t1230-top{z-index:52}
+.t1230 .scene svg .t1230-o{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(5px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1230 .scene svg .t1230-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t1230 .scene svg .t1230-l{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1))}
+.t1230 .scene svg .t1230-h{fill:#101528;stroke:#fff;stroke-width:1px;paint-order:stroke}
+.t1230 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1230 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1230 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose pâle, quatre cadres bleu-vert : deux verticaux à gauche et à droite, deux horizontaux en haut et en bas{% else %}On a pale pink background, four teal frames: two upright ones on the left and on the right, two flat ones at the top and at the bottom{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-f="h" fill-rule="evenodd"/><path data-f="b" fill-rule="evenodd"/><path data-f="p" fill-rule="evenodd"/><path data-f="q" fill-rule="evenodd"/></svg>
+<svg class="t1230-top" viewBox="0 0 400 300" aria-hidden="true"><g data-g="ch"><path class="t1230-u" d="M60 110h20v80h-20Z"/><path class="t1230-o" d="M60 110h20v80h-20Z"/></g><g data-g="cb"><path class="t1230-u" d="M320 110h20v80h-20Z"/><path class="t1230-o" d="M320 110h20v80h-20Z"/></g><g data-g="up"><path class="t1230-u" d="M120 -50h160"/><path class="t1230-o" d="M120 -50h160"/></g><g data-g="arrows"></g></svg>
+<span class="zlab" data-l="html" style="--x:124px;--y:112px">html</span>
+<span class="zlab" data-l="body" style="--x:330px;--y:228px">body</span>
+<span class="zlab" data-l="p1" style="--x:312px;--y:262px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="p2" style="--x:200px;--y:118px">second p</span>
+<span class="zlab" data-l="yy" style="--x:320px;--y:-50px">y = −50</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3f6ff5"></i>html</span><span><i style="--c:#2f9e44"></i>body</span><span><i style="--c:#d9660b"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#a3298f"></i>second p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 4">&lt;p></span><span data-on="5">&lt;p></span>&lt;style>*{<span data-on="6">background:#F8D2D1</span>;<span data-on="1 6" data-tone="2">border:5vw solid#5AA4B7</span>;<span data-on="1">margin:90 75%90 40</span>;*{<span data-on="2">margin:-20-280-20 240</span>;p{<span data-on="3" data-tone="2">height:20</span>;<span data-on="3 5">margin:90 80</span><span data-on="4">-310</span><span data-on="3 5">-180</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, à gauche"><h3>1. html, à gauche</h3><p>Les marges de html repoussent ses bords depuis ceux de la fenêtre&nbsp;: 90px en haut et en bas, 40px à gauche, et 75&nbsp;% à droite, soit 300px. Il reste 60 × 120px, avec une bordure de 20px.</p></div>
+<div class="cap" data-t="9" data-step="body, à droite"><h3>2. body, à droite</h3><p>body part de l'intérieur de html, qui fait 20 × 80px (en pointillés). Sa marge de gauche l'envoie 240px plus loin. Les marges négatives le font dépasser de 280px à droite, et de 20px en haut et en bas.</p></div>
+<div class="cap" data-t="19" data-step="Le premier p, en bas"><h3>3. Le premier p, en bas</h3><p>Il part de l'intérieur de body. La marge de −180 tire son bord gauche, celle de 80 ramène son bord droit&nbsp;: il fait 120px de large. La marge du haut le descend de 90px.</p></div>
+<div class="cap" data-t="29" data-step="Remonter de 310px"><h3>4. Remonter de 310px</h3><p>La marge du bas du premier p est négative. La suite de la page ne part donc plus de y = 260, mais 310px plus haut, au-dessus du canevas.</p></div>
+<div class="cap" data-t="36" data-step="Le second p, en haut"><h3>5. Le second p, en haut</h3><p>Il a la même règle, donc la même largeur et la même marge de 90px en haut. Il descend de y = −50 à y = 40.</p></div>
+<div class="cap" data-t="43" data-step="Résultat" data-live="133 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 133 caractères</h3><p>Quatre éléments, quatre cadres. Le fond de html couvre tout le canevas, et l'intérieur des cadres a la même couleur.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, on the left"><h3>1. html, on the left</h3><p>The margins of html push its edges away from those of the window: 90px at the top and at the bottom, 40px on the left, and 75% on the right, which is 300px. 60 × 120px are left, with a border of 20px.</p></div>
+<div class="cap" data-t="9" data-step="body, on the right"><h3>2. body, on the right</h3><p>body starts from the inside of html, which is 20 × 80px (dashed). Its left margin sends it 240px further. The negative margins make it stick out by 280px on the right, and by 20px at the top and at the bottom.</p></div>
+<div class="cap" data-t="19" data-step="The first p, at the bottom"><h3>3. The first p, at the bottom</h3><p>It starts from the inside of body. The margin of −180 pulls its left edge, and the one of 80 brings its right edge back: it is 120px wide. The top margin moves it down by 90px.</p></div>
+<div class="cap" data-t="29" data-step="Back up by 310px"><h3>4. Back up by 310px</h3><p>The bottom margin of the first p is negative. So what comes next no longer starts from y = 260, but 310px higher, above the canvas.</p></div>
+<div class="cap" data-t="36" data-step="The second p, at the top"><h3>5. The second p, at the top</h3><p>It has the same rule, so the same width and the same top margin of 90px. It goes down from y = −50 to y = 40.</p></div>
+<div class="cap" data-t="43" data-step="Result" data-live="133 characters · 100% match"><h3>6. Result: 133 characters</h3><p>Four elements, four frames. The background of html covers the whole canvas, and the inside of the frames has the same color.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1230 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const F = Object.fromEntries($$('.scene [data-f]').map((e) => [e.dataset.f, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const labels = $$('.scene span[data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', to = fr ? ' à ' : ' to ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  /* x1, y1, x2, y2, start, end of the move, hidden at, label, label x, label y */
+  const A = [
+    [0, 150, 40, 150, 0.8, 2, 9, '40', 20, 132],
+    [400, 150, 100, 150, 2.2, 3.8, 9, '75% = 300px', 250, 150],
+    [70, 0, 70, 90, 4, 5, 9, '90', 70, 45],
+    [70, 300, 70, 210, 4, 5, 9, '90', 70, 255],
+    [60, 130, 300, 130, 10.2, 11.8, 19, '240', 200, 130],
+    [80, 170, 360, 170, 12, 13.6, 19, '−280', 200, 170],
+    [330, 110, 330, 90, 14, 15, 19, '−20', 380, 100],
+    [330, 190, 330, 210, 14, 15, 19, '−20', 380, 200],
+    [320, 130, 140, 130, 20.2, 21.6, 29, '−180', 230, 130],
+    [340, 165, 260, 165, 22, 23.2, 29, '80', 280, 187],
+    [180, 110, 180, 200, 23.8, 25, 29, '90', 180, 165],
+    [200, 260, 200, -50, 30, 32.4, 36, '−310', 200, 105],
+    [200, -50, 200, 40, 37.2, 38.8, 43, '90', 200, 12]
+  ].map((a) => {
+    const g = document.createElementNS(NS, 'g');
+    const el = (cls) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('class', cls); g.append(p); return p; };
+    const u = el('t1230-u'), l = el('t1230-l'), h = el('t1230-h');
+    h.setAttribute('d', 'M1 0L-9 -5V5Z');
+    G.arrows.append(g);
+    const s = document.createElement('span');
+    s.className = 'zlab'; s.textContent = fr ? a[7].replace('%', '\u00a0%') : a[7];
+    s.style.setProperty('--x', a[8] + 'px'); s.style.setProperty('--y', a[9] + 'px');
+    scene.append(s);
+    return { a, g, u, l, h, s, r: Math.atan2(a[3] - a[1], a[2] - a[0]) * 180 / Math.PI };
+  });
+  const frame = (e, l, t, r, b) => {
+    const w = r - l, h = b - t, k = Math.max(0, Math.min(20, w / 2, h / 2));
+    e.setAttribute('d', `M${l} ${t}H${r}V${b}H${l}ZM${l + k} ${t + k}H${r - k}V${b - k}H${l + k}Z`);
+  };
+  const W = { html: [5.4, 43], body: [15.4, 43], p1: [25.4, 43], p2: [39.2, 43], yy: [32.2, 38.4] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 43.4, 45) : 0;
+    const real = '#5aa4b7';
+    F.h.style.fill = mix(teach, '#3f6ff5', real);
+    F.b.style.fill = mix(teach, '#2f9e44', real);
+    F.p.style.fill = mix(teach, '#d9660b', real);
+    F.q.style.fill = mix(teach, '#a3298f', real);
+    const hy = 90 * pr(t, 4, 5);
+    frame(F.h, 40 * pr(t, 0.8, 2), hy, 400 - 300 * pr(t, 2.2, 3.8), 300 - hy);
+    F.b.style.opacity = pr(t, 9.6, 10);
+    const by = 20 * pr(t, 14, 15), bl = lerp(60, 300, pr(t, 10.2, 11.8));
+    frame(F.b, bl, 110 - by, Math.max(bl + 20, lerp(80, 360, pr(t, 12, 13.6))), 190 + by);
+    F.p.style.opacity = pr(t, 19.6, 20);
+    const py = lerp(110, 200, pr(t, 23.8, 25));
+    frame(F.p, lerp(320, 140, pr(t, 20.2, 21.6)), py, lerp(340, 260, pr(t, 22, 23.2)), py + 60);
+    F.q.style.opacity = pr(t, 36.4, 37);
+    const qy = lerp(-50, 40, pr(t, 37.2, 38.8));
+    frame(F.q, 140, qy, 260, qy + 60);
+    G.ch.style.opacity = win(t, 9.2, 19);
+    G.cb.style.opacity = win(t, 19.2, 29);
+    G.up.style.opacity = win(t, 31.8, 43);
+    A.forEach((o) => {
+      const [x1, y1, x2, y2, s, e, z] = o.a, k = pr(t, s, e), x = lerp(x1, x2, k), y = lerp(y1, y2, k), v = win(t, s, z);
+      o.g.style.opacity = v; o.s.style.opacity = Math.min(v, pr(t, e - 0.4, e));
+      const d = `M${x1} ${y1}L${x} ${y}`;
+      o.u.setAttribute('d', d); o.l.setAttribute('d', d);
+      o.h.style.transform = `translate(${x}px,${y}px) rotate(${o.r}deg) scale(var(--k, 1))`;
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const box = (n, a, b, d, e) => n + c + 'x = ' + a + to + b + ', y = ' + d + to + e;
+    live.textContent = t < 5 ? '400 − 40 − 300 = 60px'
+      : t < 9 ? box('html', 40, 100, 90, 210)
+      : t < 15 ? '20 − 240 + 280 = 60px'
+      : t < 19 ? box('body', 300, 360, 90, 210)
+      : t < 25 ? '20 + 180 − 80 = 120px'
+      : t < 29 ? box(fr ? 'premier p' : 'first p', 140, 260, 200, 260)
+      : t < 36 ? '260 − 310 = −50'
+      : t < 39 ? '−50 + 90 = 40'
+      : t < 43 ? box('second p', 140, 260, 40, 100)
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
