@@ -4,4 +4,4 @@ permalink: "{{ i18n[lang].search_url }}"
 eleventyExcludeFromCollections: true
 ---
 {%- assign key = "posts_" | append: lang -%}
-{{ collections[key] | searchIndex: lang | json }}
+{{ collections[key] | searchIndex: lang, top10 | json }}

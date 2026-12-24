@@ -6,6 +6,7 @@ en:
   home: /
   feed: /feed.xml
   site_title: CSS Battle Top Solutions
+  brand: [CSS Battle, Top Solutions]
   play_daily: Play the daily
   footer: Not affiliated with CSS Battle. Solutions belong to their authors, targets to <a href="https://cssbattle.dev" rel="noopener">cssbattle.dev</a>.
   home_title: The shortest CSS, explained.
@@ -27,6 +28,35 @@ en:
   players_url: /players/
   lengths_url: /lengths/
   search_url: /search.json
+  explore_url: /search/
+  explore_title: Search the posts
+  explore_intro: Combine the filters to find a target. The address keeps your search, so you can share it.
+  explore_link: More filters
+  explore_text: Words
+  explore_text_hint: Title, date…
+  explore_any: All players
+  explore_player: Player
+  explore_props: CSS properties
+  explore_props_hint: The solution uses all the ones you pick.
+  explore_unicode: Unicode character
+  explore_unicode_hint: The code has a character outside ASCII, most often a no-break space (U+00A0).
+  explore_player_pick: Choose a player
+  explore_close: Close
+  explore_player_find: Player name…
+  explore_player_none: No player has this name.
+  explore_gap: Top 1 to top 10 gap
+  explore_gap_hint: Characters between the first and the last solution of the top 10.
+  explore_from: from
+  explore_to: to
+  explore_sort: Sort by
+  explore_sorts: { new: Newest first, old: Oldest first, short: Shortest first, long: Longest first, wide: Widest gap, tight: Tightest gap }
+  explore_reset: Clear the filters
+  explore_one: post
+  explore_many: posts
+  explore_gap_short: gap
+  explore_more: Show more
+  explore_variables: CSS variables
+  explore_error: The posts could not be loaded. Reload the page to try again.
   calendar: Calendar
   players: Players
   lengths: Lengths
@@ -48,7 +78,25 @@ en:
   calendar_intro: One square per day. Click a target to read how its shortest solution works.
   no_post: No post
   players_title: The top 1 players
-  players_intro: Everyone who held the shortest solution of a daily target, by number of wins.
+  players_intro: Each daily target has one winner, the player with the shortest solution. Here are the podiums, overall, by year and by month.
+  podium_overall: Overall
+  podium_years: By year
+  podium_months: By month
+  podium_months_of: "Months of {y}"
+  podium_full: Full ranking
+  podium_ties: Players with the same number of wins share a step, in alphabetical order. The next step goes to the next number of wins.
+  podium_rank: Rank
+  podium_tied: Tied
+  podium_win: win
+  podium_wins: wins
+  podium_players: players
+  podium_days: "{n} days"
+  podium_day: "{n} day"
+  podium_partial: Partial
+  podium_days_of: "{n} of {total} days"
+  podium_span: "from {from} to {to}"
+  podium_month_one: month
+  podium_month_many: months
   wins: top 1
   wins_many: top 1s
   best: Shortest
@@ -96,6 +144,7 @@ fr:
   home: /fr/
   feed: /fr/feed.xml
   site_title: Top solutions CSS Battle
+  brand: [Top solutions, CSS Battle]
   play_daily: Jouer le défi du jour
   footer: Sans lien avec CSS Battle. Les solutions appartiennent à leurs auteurs, les cibles à <a href="https://cssbattle.dev" rel="noopener">cssbattle.dev</a>.
   home_title: Le CSS le plus court, expliqué.
@@ -117,6 +166,35 @@ fr:
   players_url: /fr/joueurs/
   lengths_url: /fr/longueurs/
   search_url: /fr/search.json
+  explore_url: /fr/recherche/
+  explore_title: Chercher un article
+  explore_intro: Combinez les filtres pour trouver une cible. L'adresse garde votre recherche, vous pouvez donc la partager.
+  explore_link: Plus de filtres
+  explore_text: Mots
+  explore_text_hint: Titre, date…
+  explore_any: Tous les joueurs
+  explore_player: Joueur
+  explore_props: Propriétés CSS
+  explore_props_hint: La solution utilise toutes celles que vous choisissez.
+  explore_unicode: Caractère Unicode
+  explore_unicode_hint: Le code contient un caractère hors ASCII, le plus souvent un espace insécable (U+00A0).
+  explore_player_pick: Choisir un joueur
+  explore_close: Fermer
+  explore_player_find: Nom du joueur…
+  explore_player_none: Aucun joueur n'a ce nom.
+  explore_gap: Écart entre top 1 et top 10
+  explore_gap_hint: Nombre de caractères entre la première et la dernière solution du top 10.
+  explore_from: de
+  explore_to: à
+  explore_sort: Trier par
+  explore_sorts: { new: Plus récents, old: Plus anciens, short: Plus courtes solutions, long: Plus longues solutions, wide: Plus grand écart, tight: Plus petit écart }
+  explore_reset: Effacer les filtres
+  explore_one: article
+  explore_many: articles
+  explore_gap_short: écart
+  explore_more: Afficher la suite
+  explore_variables: Variables CSS
+  explore_error: Les articles n'ont pas pu être chargés. Rechargez la page pour réessayer.
   calendar: Calendrier
   players: Joueurs
   lengths: Longueurs
@@ -138,7 +216,25 @@ fr:
   calendar_intro: Une case par jour. Cliquez sur une cible pour lire comment marche sa solution la plus courte.
   no_post: Pas d'article
   players_title: Les joueurs du top 1
-  players_intro: Tous ceux qui ont tenu la solution la plus courte d'une cible du jour, par nombre de victoires.
+  players_intro: Chaque cible du jour a un gagnant, le joueur qui a la solution la plus courte. Voici les podiums, au général, par année et par mois.
+  podium_overall: Général
+  podium_years: Par année
+  podium_months: Par mois
+  podium_months_of: "Mois de {y}"
+  podium_full: Classement complet
+  podium_ties: Les joueurs qui ont autant de victoires partagent la même marche, par ordre alphabétique. La marche suivante revient au nombre de victoires suivant.
+  podium_rank: Rang
+  podium_tied: Ex æquo
+  podium_win: victoire
+  podium_wins: victoires
+  podium_players: joueurs
+  podium_days: "{n} jours"
+  podium_day: "{n} jour"
+  podium_partial: Partiel
+  podium_days_of: "{n} jours sur {total}"
+  podium_span: "du {from} au {to}"
+  podium_month_one: mois
+  podium_month_many: mois
   wins: top 1
   wins_many: top 1
   best: La plus courte

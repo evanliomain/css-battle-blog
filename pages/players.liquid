@@ -11,15 +11,63 @@ eleventyComputed:
 {%- assign key = "posts_" | append: lang -%}
 {%- assign board = collections[key] | leaderboard -%}
 {%- assign top = board | first -%}
+{%- assign pod = collections[key] | podiums -%}
 <header class="page-head">
   <h1>{{ t.players_title }}</h1>
   <p>{{ t.players_intro }}</p>
 </header>
+<nav class="month-jump" aria-label="{{ t.players_title }}">
+  <a href="#overall">{{ t.podium_overall }}</a><a href="#years">{{ t.podium_years }}</a>
+  {%- for y in pod.years %}<a href="#months-{{ y.key }}">{{ t.podium_months_of | replace: "{y}", y.key }}</a>{% endfor -%}
+  <a href="#ranking">{{ t.podium_full }}</a>
+</nav>
+
+<section class="pod-section" id="overall" aria-labelledby="h-overall">
+  <div class="pod-card pod-lg" data-period="all">
+    <div class="pod-head"><h2 id="h-overall">{{ t.podium_overall }}</h2>
+      {%- assign from = pod.overall.from | fdate: lang -%}{%- assign to = pod.overall.to | fdate: lang %}
+      <p>{% include podium-days.html p=pod.overall lang=lang %}<span class="days">{{ t.podium_span | replace: "{from}", from | replace: "{to}", to }}</span></p></div>
+    {% include podium.html p=pod.overall lang=lang %}
+  </div>
+  <p class="pod-note">{{ t.podium_ties }}</p>
+</section>
+
+<section class="pod-section" id="years" aria-labelledby="h-years">
+  <div class="section-head"><h2 id="h-years">{{ t.podium_years }}</h2></div>
+  <div class="pod-years">
+  {%- for y in pod.years %}
+    <article class="pod-card pod-md" data-period="{{ y.key }}" aria-labelledby="p-{{ y.key }}">
+      <div class="pod-head"><h3 id="p-{{ y.key }}">{{ y.key }}</h3><p>{% include podium-days.html p=y lang=lang %}</p></div>
+      {% include podium.html p=y lang=lang %}
+    </article>
+  {%- endfor %}
+  </div>
+</section>
+
+<section class="pod-section" aria-labelledby="h-months">
+  <div class="section-head"><h2 id="h-months">{{ t.podium_months }}</h2></div>
+  {%- for y in pod.years %}
+  <details class="pod-year" id="months-{{ y.key }}"{% if forloop.first %} open{% endif %}>
+    <summary><h3>{{ y.key }}</h3><span class="days">{{ y.months.size }} {% if y.months.size > 1 %}{{ t.podium_month_many }}{% else %}{{ t.podium_month_one }}{% endif %}</span></summary>
+    <div class="pod-months">
+    {%- for m in y.months %}
+      <article class="pod-card" data-period="{{ m.key }}" aria-labelledby="p-{{ m.key }}">
+        <div class="pod-head"><h4 id="p-{{ m.key }}">{{ m.date | fmonth: lang }}</h4><p>{% include podium-days.html p=m lang=lang %}</p></div>
+        {% include podium.html p=m lang=lang %}
+      </article>
+    {%- endfor %}
+    </div>
+  </details>
+  {%- endfor %}
+</section>
+
+<section class="pod-section" id="ranking" aria-labelledby="h-ranking">
+<div class="section-head"><h2 id="h-ranking">{{ t.podium_full }}</h2></div>
 <ol class="board">
 {%- for x in board %}
-  <li class="row{% if forloop.index <= 3 %} medal m{{ forloop.index }}{% endif %}">
-    <span class="pos">{{ forloop.index }}</span>
-    <a class="player" href="{{ t.players_url | append: x.id | append: '/' | relative_url }}">
+  <li class="row{% if x.rank <= 3 %} medal m{{ x.rank }}{% endif %}">
+    <span class="pos">{{ x.rank }}</span>
+    <a class="player" href="{{ t.players_url | append: x.id | append: '/' | relative_url }}" data-player="{{ x.id }}">
       <img class="avatar" src="{{ x.avatar | relative_url }}" alt="" width="48" height="48" loading="lazy">
       <span class="who"><span class="name">{{ x.name }}</span><span class="id">@{{ x.id }}</span></span>
     </a>
@@ -29,3 +77,5 @@ eleventyComputed:
   </li>
 {%- endfor %}
 </ol>
+</section>
+<script type="application/json" id="player-cards" data-rank="{{ t.podium_rank }}" data-win="{{ t.wins }}" data-wins="{{ t.wins_many }}" data-best="{{ t.best }}">{{ board | playerCards }}</script>

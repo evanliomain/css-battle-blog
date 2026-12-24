@@ -14,8 +14,19 @@ eleventyComputed:
   <h1>{{ t.calendar_title }}</h1>
   <p>{{ t.calendar_intro }}</p>
 </header>
-<nav class="month-jump" aria-label="{{ t.calendar }}">
-  {%- for m in months %}<a href="#{{ m.key }}"><span>{{ m.date | fmonth: lang }}</span><b>{{ m.count }}</b></a>{% endfor %}
+<nav class="month-jump cal-jump" aria-label="{{ t.calendar }}">
+  {%- assign years = months | calendarYears %}
+  <div class="cal-years">
+    {%- for y in years %}<a href="#{{ y.latest }}" data-year="{{ y.year }}">{{ y.year }}</a>{% endfor %}
+  </div>
+  {%- for y in years %}
+  <div class="cal-months" data-year="{{ y.year }}">
+    {%- for m in y.months %}{% assign name = t.months_short[forloop.index0] %}
+    {%- if m %}<a class="m" href="#{{ m.key }}" aria-label="{{ m.date | fmonth: lang }}" title="{{ m.date | fmonth: lang }} · {{ m.count }} {{ t.posts_count }}"><span>{{ name }}</span><i>{{ name | slice: 0 }}</i></a>
+    {%- else %}<span class="m" aria-hidden="true"><span>{{ name }}</span><i>{{ name | slice: 0 }}</i></span>{% endif %}
+    {%- endfor %}
+  </div>
+  {%- endfor %}
 </nav>
 {%- for m in months %}
 <section class="month" id="{{ m.key }}" aria-labelledby="h-{{ m.key }}">

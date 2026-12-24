@@ -1,0 +1,6 @@
+{%- assign t = i18n[include.lang] -%}
+{%- if include.p.partial -%}
+<span class="days"><span class="tag">{{ t.podium_partial }}</span> {{ t.podium_days_of | replace: "{n}", include.p.days | replace: "{total}", include.p.total }}</span>
+{%- else -%}
+<span class="days">{% if include.p.days > 1 %}{{ t.podium_days | replace: "{n}", include.p.days }}{% else %}{{ t.podium_day | replace: "{n}", include.p.days }}{% endif %}</span>
+{%- endif -%}

@@ -1,0 +1,49 @@
+---
+pagination: { data: site.languages, size: 1, alias: lang }
+permalink: "{{ i18n[lang].explore_url }}"
+layout: default
+alt_key: explore_url
+eleventyComputed:
+  title: "{{ i18n[lang].explore_title }}"
+  description: "{{ i18n[lang].explore_intro }}"
+---
+{%- assign t = i18n[lang] -%}
+<header class="page-head">
+  <h1>{{ t.explore_title }}</h1>
+  <p>{{ t.explore_intro }}</p>
+</header>
+<form class="explore" id="explore" role="search" aria-label="{{ t.explore_title }}" data-index="{{ t.search_url | relative_url }}" data-players="{{ t.players_url | relative_url }}" data-one="{{ t.explore_one }}" data-many="{{ t.explore_many }}" data-gap="{{ t.explore_gap_short }}" data-empty="{{ t.search_empty | escape }}" data-variables="{{ t.explore_variables }}" data-unicode="{{ t.explore_unicode }}" data-unicode-hint="{{ t.explore_unicode_hint | escape }}" data-any="{{ t.explore_any }}" data-error="{{ t.explore_error | escape }}" data-title="{{ t.characters }}">
+  <label class="f-text"><span class="f-name">{{ t.explore_text }}</span><input type="search" name="q" placeholder="{{ t.explore_text_hint }}" autocomplete="off" spellcheck="false"></label>
+  <div class="f-player"><span class="f-name" id="player-label">{{ t.explore_player }}</span><input type="hidden" name="player"><button class="player-open" type="button" id="player-open" aria-haspopup="dialog" aria-controls="player-picker" aria-labelledby="player-label player-open"><span class="who">{{ t.explore_any }}</span></button></div>
+  <fieldset class="f-range"><legend class="f-name">{{ t.characters }}</legend>
+    <label>{{ t.explore_from }} <input type="number" name="min" min="0" inputmode="numeric" autocomplete="off"></label>
+    <label>{{ t.explore_to }} <input type="number" name="max" min="0" inputmode="numeric" autocomplete="off"></label>
+  </fieldset>
+  <fieldset class="f-range"><legend class="f-name">{{ t.explore_gap }}</legend>
+    <label>{{ t.explore_from }} <input type="number" name="gmin" min="0" inputmode="numeric" autocomplete="off" aria-describedby="gap-hint"></label>
+    <label>{{ t.explore_to }} <input type="number" name="gmax" min="0" inputmode="numeric" autocomplete="off" aria-describedby="gap-hint"></label>
+    <p class="f-hint" id="gap-hint">{{ t.explore_gap_hint }}</p>
+  </fieldset>
+  <fieldset class="f-props"><legend class="f-name">{{ t.explore_props }}</legend>
+    <p class="f-hint">{{ t.explore_props_hint }}</p>
+    <div class="prop-list"></div>
+  </fieldset>
+  <div class="f-bar">
+    <p class="f-count" role="status"></p>
+    <button class="f-reset" type="reset" hidden>{{ t.explore_reset }}</button>
+    <label class="f-sort">{{ t.explore_sort }} <select name="sort" autocomplete="off">{% for s in t.explore_sorts %}<option value="{{ s[0] }}">{{ s[1] }}</option>{% endfor %}</select></label>
+  </div>
+</form>
+<dialog class="search picker" id="player-picker" aria-label="{{ t.explore_player_pick }}">
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <input type="search" placeholder="{{ t.explore_player_find }}" autocomplete="off" spellcheck="false" aria-label="{{ t.explore_player_find }}">
+    <button class="picker-close" type="button" aria-label="{{ t.explore_close }}">×</button>
+  </div>
+  <div class="picker-grid"></div>
+  <p class="picker-none" role="status" hidden>{{ t.explore_player_none }}</p>
+</dialog>
+<div class="cards" id="explore-results"></div>
+<p class="explore-more"><button class="btn" type="button" id="explore-more" hidden>{{ t.explore_more }}</button></p>
+<script src="{{ '/assets/js/prop-art.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/explore.js' | relative_url }}" defer></script>

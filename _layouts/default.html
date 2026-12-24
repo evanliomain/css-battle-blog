@@ -44,7 +44,7 @@
 <a class="skip" href="#main">{% if lang == "fr" %}Aller au contenu{% else %}Skip to content{% endif %}</a>
 <header class="site">
   <div class="bar">
-    <a class="brand" href="{{ t.home | relative_url }}"><img class="logo" src="{{ '/assets/icon.svg' | relative_url }}" alt="" width="32" height="32"><span>{{ t.site_title }}</span></a>
+    <a class="brand" href="{{ t.home | relative_url }}"><img class="logo" src="{{ '/assets/icon.svg' | relative_url }}" alt="" width="32" height="32"><span>{{ t.brand[0] }}<br>{{ t.brand[1] }}</span></a>
     <nav class="main-nav" aria-label="{{ t.browse }}">
       <a href="{{ t.calendar_url | relative_url }}"{% if alt_key == "calendar_url" %} aria-current="page"{% endif %}>{{ t.calendar }}</a>
       <a href="{{ t.players_url | relative_url }}"{% if alt_key == "players_url" %} aria-current="page"{% endif %}>{{ t.players }}</a>
@@ -83,6 +83,7 @@
       <a href="{{ t.lengths_url | relative_url }}">{{ t.lengths }}</a>
       <a href="{{ t.popular_url | relative_url }}">{{ t.popular }}</a>
       <a href="{{ t.toolbox_url | relative_url }}">{{ t.toolbox }}</a>
+      <a href="{{ t.explore_url | relative_url }}">{{ t.search }}</a>
       <a href="{{ t.feed | relative_url }}">RSS</a>
     </nav>
   </div>
@@ -93,6 +94,7 @@
     <input type="search" placeholder="{{ t.search_placeholder }}" autocomplete="off" spellcheck="false" aria-label="{{ t.search }}" aria-controls="search-results">
     <kbd>Esc</kbd>
   </div>
+  <a class="search-more" href="{{ t.explore_url | relative_url }}">{{ t.explore_link }} →</a>
   <ul class="search-results" id="search-results" role="listbox"></ul>
 </dialog>
 <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>

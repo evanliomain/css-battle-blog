@@ -1,5 +1,5 @@
 // Site behaviours: theme switch, quick search (/ or Ctrl+K), ←/→ between days, copy the solution,
-// and the current month in the calendar's month bar. Every page works without it.
+// and the current section in the jump bar (calendar, players), and the player cards. Every page works without it.
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const typing = (e) => /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
@@ -36,18 +36,92 @@
     if (a) location.href = a.href;
   });
 
-  // Calendar: highlight the month on screen in the month bar.
+  // Players: a link to a folded year opens it.
+  const unfold = () => { const d = document.getElementById(location.hash.slice(1)); if (d?.matches("details")) d.open = true; };
+  addEventListener("hashchange", unfold);
+  $(".month-jump")?.addEventListener("click", (e) => { if (e.target.closest("a")?.hash === location.hash) unfold(); });
+  unfold();
+
+  // Players: a card with the player's numbers, on mouse hover and keyboard focus. It is a visual extra (aria-hidden):
+  // the same numbers are in the full ranking. Touch goes straight to the player page. Escape closes it.
+  const cards = $("#player-cards");
+  if (cards) {
+    const data = JSON.parse(cards.textContent), d = cards.dataset;
+    const still = matchMedia("(prefers-reduced-motion: reduce)");
+    const el = document.createElement("div");
+    el.className = "pcard"; el.setAttribute("aria-hidden", "true"); el.hidden = true;
+    el.innerHTML = '<div class="pcard-in"><img alt="" width="80" height="80"><div class="pcard-txt"><b></b><i></i><dl></dl></div></div>';
+    document.body.append(el);
+    const box = el.firstChild;
+    let on = null, timer = 0;
+    const place = () => {
+      if (!on) return;
+      const r = (on.querySelector("img") || on).getBoundingClientRect(), w = el.offsetWidth, h = el.offsetHeight;
+      const top = header.getBoundingClientRect().bottom, under = on.getBoundingClientRect().bottom + 14, vw = document.documentElement.clientWidth;
+      if (r.bottom < 0 || r.top > innerHeight) return hide();
+      const above = r.top - h - 14, y = above >= top + 4 || under + h > innerHeight ? above : under;
+      el.style.left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, vw - w - 8)) + "px";
+      el.style.top = Math.max(8, Math.min(y, innerHeight - h - 8)) + "px";
+    };
+    const hide = () => { clearTimeout(timer); on = null; el.hidden = true; };
+    const later = () => { clearTimeout(timer); timer = setTimeout(hide, 140); };
+    const tilt = (x = 0, y = 0) => { box.style.setProperty("--x", x.toFixed(3)); box.style.setProperty("--y", y.toFixed(3)); };
+    const show = (a) => {
+      clearTimeout(timer);
+      if (a === on) return;
+      const p = data[a.dataset.player];
+      if (!p) return;
+      on = a;
+      $("img", el).src = p.a; $("b", el).textContent = p.n; $("i", el).textContent = "@" + a.dataset.player;
+      $("dl", el).replaceChildren(...[["#" + p.r, d.rank], [p.c, p.c > 1 ? d.wins : d.win], [p.b, d.best]].map(([v, k]) => {
+        const row = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
+        dt.textContent = k; dd.textContent = v; row.append(dt, dd);
+        return row;
+      }));
+      tilt(); el.hidden = false; place();
+    };
+    const link = (e) => e.target.closest?.("a[data-player]");
+    document.addEventListener("pointerover", (e) => {
+      if (e.pointerType !== "mouse") return;
+      const a = link(e);
+      if (a) show(a); else if (el.contains(e.target)) clearTimeout(timer); else if (on && !on.matches(":focus-visible")) later();
+    });
+    document.documentElement.addEventListener("pointerleave", () => { if (on && !on.matches(":focus-visible")) later(); });
+    document.addEventListener("pointermove", (e) => {
+      if (!on || still.matches || e.pointerType !== "mouse") return;
+      const r = el.getBoundingClientRect(), c = (v) => Math.max(-1, Math.min(1, v));
+      tilt(c((e.clientX - r.left - r.width / 2) / (r.width / 2)), c((e.clientY - r.top - r.height / 2) / (r.height / 2)));
+    }, { passive: true });
+    document.addEventListener("focusin", (e) => { const a = link(e); if (a?.matches(":focus-visible")) show(a); });
+    document.addEventListener("focusout", (e) => { if (link(e) === on) hide(); });
+    addEventListener("keydown", (e) => { if (e.key === "Escape" && on) hide(); });
+    addEventListener("scroll", place, { passive: true });
+    addEventListener("resize", place);
+  }
+
+  // Calendar and players: highlight the section on screen in the jump bar.
   const jump = $(".month-jump");
   if (jump && "IntersectionObserver" in window) {
-    const links = new Map([...jump.querySelectorAll("a")].map((a) => [a.hash.slice(1), a]));
+    // Calendar: only the year on screen shows its months (all of them without JavaScript).
+    const years = [...jump.querySelectorAll("[data-year]")];
+    const setYear = (y) => years.forEach((el) => {
+      if (el.matches("a")) { el.classList.toggle("on", el.dataset.year === y); el.setAttribute("aria-current", el.dataset.year === y); }
+      else el.hidden = el.dataset.year !== y;
+    });
+    if (years.length) {
+      const y = location.hash.slice(1, 5);
+      setYear(years.some((el) => el.dataset.year === y) ? y : years[0].dataset.year);
+    }
+    const links = new Map([...jump.querySelectorAll("a:not([data-year])")].map((a) => [a.hash.slice(1), a]));
     const io = new IntersectionObserver((entries) => {
       for (const en of entries) if (en.isIntersecting) {
         links.forEach((a) => a.classList.remove("cur"));
         const a = links.get(en.target.id);
-        if (a) { a.classList.add("cur"); a.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+        if (a && years.length) { a.classList.add("cur"); setYear(en.target.id.slice(0, 4)); }
+        else if (a) { a.classList.add("cur"); a.scrollIntoView({ block: "nearest", inline: "nearest" }); }
       }
-    }, { rootMargin: "-30% 0px -60% 0px" });
-    document.querySelectorAll(".month").forEach((m) => io.observe(m));
+    }, { rootMargin: "-40% 0px -50% 0px" });
+    links.forEach((_, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
   }
 
   // Quick search.
@@ -97,6 +171,12 @@
     list.children[sel]?.scrollIntoView({ block: "nearest" });
     input.setAttribute("aria-activedescendant", `sr-${sel}`);
   }
+
+  // "More filters" keeps the words already typed.
+  $(".search-more", dlg)?.addEventListener("click", (e) => {
+    const q = input.value.trim();
+    if (q) { e.preventDefault(); location.href = `${e.currentTarget.href}?q=${encodeURIComponent(q)}`; }
+  });
 
   async function open() {
     if (dlg.open) return;

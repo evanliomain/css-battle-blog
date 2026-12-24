@@ -1,0 +1,27 @@
+{%- comment -%} One podium (lib/blog.js, podium). Read in the order 1, 2, 3; the CSS shows 2-1-3 (.block is the step, .num its number). In 3D for the overall podium, flat for the others. More than 4 tied players fold into a <details>. {%- endcomment -%}
+{%- assign t = i18n[include.lang] -%}
+<ol class="podium" role="list">
+{%- for s in include.p.steps %}
+{%- if s.players.size == 0 %}
+  <li class="step s{{ s.rank }} empty" aria-hidden="true"><div class="block"><span class="num">{{ s.rank }}</span></div></li>
+{%- else %}
+  <li class="step s{{ s.rank }}{% if s.tied %} tied{% endif %}" data-rank="{{ s.rank }}">
+    <span class="sr-only">{{ t.podium_rank }} {{ s.rank }}{% if s.tied %}, {{ t.podium_tied | downcase }}{% endif %}</span>
+    {%- if s.players.size > 4 %}
+    <details class="crowd">
+      <summary><span class="faces" aria-hidden="true">{% for x in s.players limit: 4 %}<img src="{{ x.avatar | default: '/assets/icon.svg' | relative_url }}" alt="" width="28" height="28" loading="lazy">{% endfor %}</span><span class="more">{{ s.players.size }} {{ t.podium_players }}</span></summary>
+    {%- endif %}
+    <ul class="holders" role="list">
+    {%- for x in s.players %}
+      <li><a class="holder" href="{{ t.players_url | append: x.id | append: '/' | relative_url }}" data-player="{{ x.id }}"><img src="{{ x.avatar | default: '/assets/icon.svg' | relative_url }}" alt="" width="96" height="96" loading="lazy"><span>{{ x.name }}</span></a></li>
+    {%- endfor %}
+    </ul>
+    {%- if s.players.size > 4 %}
+    </details>
+    {%- endif %}
+    <p class="wins-line"><span class="won"><b>{{ s.count }}</b> {% if s.count > 1 %}{{ t.podium_wins }}{% else %}{{ t.podium_win }}{% endif %}</span>{% if s.tied %} <span class="tie" aria-hidden="true">{{ t.podium_tied }}</span>{% endif %}</p>
+    <div class="block" aria-hidden="true"><span class="num">{{ s.rank }}</span></div>
+  </li>
+{%- endif %}
+{%- endfor %}
+</ol>
