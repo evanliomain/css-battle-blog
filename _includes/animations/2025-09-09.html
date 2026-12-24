@@ -1,0 +1,128 @@
+<figure class="anim t0909" data-duration="65" data-scene="t0909" data-wide="-30 -30 460 690" data-off-label="-26 630" style="--bg:#142032">
+<style>
+.t0909 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline:calc(1.5px * var(--k, 1)) solid transparent}
+.t0909 .scene [data-i]{position:absolute;box-sizing:border-box;left:0;top:0;width:60px;height:60px;border:10px solid #00b1d4}
+.t0909 .scene [data-i]>*{position:absolute;box-sizing:border-box}
+.t0909 .scene [data-i] i{left:50%;top:50%;transform:translate(-50%,-50%);background:var(--t0909-c)}
+.t0909 .scene [data-i] b{left:-60px;top:-60px;width:160px;height:160px;border:calc(1.5px * var(--k, 1)) dashed #fff}
+.t0909 .scene [data-d]{position:absolute;box-sizing:border-box;left:200px;top:150px;width:80px;height:80px;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t0909 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0909 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0909 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, trois cadres cyan avec un carré au milieu, en haut à gauche, en haut à droite et en bas à gauche, et un L épais en bas à droite{% else %}On a midnight blue background, three cyan frames with a square in the middle, at the top left, top right and bottom left, and a thick L at the bottom right{% endif %}"><div class="scene">
+<div data-b="sh"></div><div data-b="html"></div><div data-b="body"></div>
+<div data-i><b></b><i></i></div><div data-i><b></b><i></i></div><div data-i><b></b><i></i></div>
+<div data-d></div>
+<span class="zlab" data-l="h1" style="--x:356px;--y:282px">html</span>
+<span class="zlab" data-l="b1" style="--x:300px;--y:150px">body</span>
+<span class="zlab" data-l="i1" style="--x:98px;--y:86px">60 × 60px</span>
+<span class="zlab" data-l="d2" style="--x:98px;--y:86px">10 + 10 + 10px</span>
+<span class="zlab" data-l="c3" style="--x:138px;--y:24px">160px</span>
+<span class="zlab" data-l="b3" style="--x:330px;--y:240px">body</span>
+<span class="zlab" data-l="h4" style="--x:130px;--y:150px">html</span>
+<span class="zlab" data-l="w4" style="--x:225px;--y:112px">110px</span>
+<span class="zlab" data-l="b4" style="--x:130px;--y:420px">body</span>
+<span class="zlab" data-l="h5" style="--x:225px;--y:198px">html<br>110px</span>
+<span class="zlab" data-l="b5" style="--x:345px;--y:150px">body<br>370px</span>
+<span class="zlab" data-l="c5" style="--x:120px;--y:24px">160px</span>
+<span class="zlab" data-l="h6" style="--x:142px;--y:160px">html</span>
+<span class="zlab" data-l="s6" style="--x:356px;--y:190px">{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span>
+<span class="zlab" data-l="m7" style="--x:240px;--y:190px">80px</span>
+<span class="zlab" data-l="t7" style="--x:336px;--y:245px">30px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#a99bff"></i>images</span><span><i style="--c:#ffd166"></i>{% if include.lang == "fr" %}ombre{% else %}shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;img>&lt;img>&lt;img></span>&lt;style>&amp;{background:#142032;<span data-on="8" data-tone="2">color:0B1D4</span>;<span data-on="4">margin:30%30%70 170</span>;<span data-on="6 7">box-shadow:32q 32q</span>;*{<span data-on="5">margin:-130</span>;*{<span data-on="1 2">border:32q </span><span data-on="2">double</span>;<span data-on="3">margin:50</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois images vides"><h3>1. Trois images vides</h3><p>Les images n'ont pas de source&nbsp;: leur contenu fait 0 × 0px. La bordure de 30px fait de chacune un carré de 60px. Ici, la bordure est encore <code>solid</code>, et les marges sont celles du navigateur.</p></div>
+<div class="cap" data-t="8" data-step="Une bordure, deux carrés"><h3>2. Une bordure, deux carrés</h3><p><code>double</code> coupe la bordure en trois&nbsp;: 10px de trait, 10px de vide, 10px de trait. Les traits intérieurs se touchent et remplissent un carré de 20px.</p></div>
+<div class="cap" data-t="17" data-step="De la place autour"><h3>3. De la place autour</h3><p>50px de chaque côté&nbsp;: une image prend maintenant 160 × 160px (en pointillés). body fait 384px de large, deux images tiennent donc sur une ligne, et la troisième passe à la suivante.</p></div>
+<div class="cap" data-t="25" data-step="html devient petit"><h3>4. html devient petit</h3><p>Les marges de html laissent 110 × 110px. body, à l'intérieur, ne fait que 94px de large&nbsp;: les images passent l'une sous l'autre, et html s'étire.</p></div>
+<div class="cap" data-t="34" data-step="body devient grand"><h3>5. body devient grand</h3><p>Avec -130px de chaque côté, body fait 370 × 370px. Deux images tiennent de nouveau sur une ligne, et html revient à 110px de haut. Les trois images sont en place.</p></div>
+<div class="cap" data-t="44" data-step="L'ombre de html"><h3>6. L'ombre de html</h3><p>Une copie de html, 30,24px plus à droite et 30,24px plus bas. Ici, je dessine la copie entière, ce que Chrome ne fait jamais.</p></div>
+<div class="cap" data-t="52" data-step="Le coin qui manque"><h3>7. Le coin qui manque</h3><p>Une ombre n'est pas dessinée sous sa propre boîte. La partie derrière html (en pointillés) manque&nbsp;: il reste une bande à droite et une bande en bas.</p></div>
+<div class="cap" data-t="59" data-step="Résultat" data-live="137 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 137 caractères</h3><p>Une bordure double pour les trois cadres et leurs carrés, une ombre pour le L, et une seule couleur pour tout.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three empty images"><h3>1. Three empty images</h3><p>The images have no source: their content is 0 × 0px. The 30px border makes each one a square of 60px. Here, the border is still <code>solid</code>, and the margins are the ones of the browser.</p></div>
+<div class="cap" data-t="8" data-step="One border, two squares"><h3>2. One border, two squares</h3><p><code>double</code> cuts the border in three: 10px of line, 10px of gap, 10px of line. The inner lines touch each other and fill a square of 20px.</p></div>
+<div class="cap" data-t="17" data-step="Room around the images"><h3>3. Room around the images</h3><p>50px on each side: an image now takes 160 × 160px (dashed). body is 384px wide, so two images fit on a line, and the third one wraps.</p></div>
+<div class="cap" data-t="25" data-step="html becomes small"><h3>4. html becomes small</h3><p>The margins of html leave 110 × 110px. body, inside, is only 94px wide: the images go one under the other, and html stretches.</p></div>
+<div class="cap" data-t="34" data-step="body becomes big"><h3>5. body becomes big</h3><p>With -130px on every side, body is 370 × 370px. Two images fit on a line again, and html goes back to 110px high. The three images are in place.</p></div>
+<div class="cap" data-t="44" data-step="The shadow of html"><h3>6. The shadow of html</h3><p>A copy of html, 30.24px to the right and 30.24px down. Here, I draw the whole copy, which Chrome never does.</p></div>
+<div class="cap" data-t="52" data-step="The missing corner"><h3>7. The missing corner</h3><p>A shadow is not drawn under its own box. The part behind html (dashed) is missing: a strip on the right and a strip at the bottom are left.</p></div>
+<div class="cap" data-t="59" data-step="Result" data-live="137 characters · 100% match"><h3>8. Result: 137 characters</h3><p>One double border for the three frames and their squares, one shadow for the L, and one color for everything.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0909 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { sh, html, body } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const imgs = $$('.scene [data-i]').map((e) => ({ e, cell: e.children[0], dot: e.children[1] }));
+  const dash = fig.querySelector('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const alpha = (col, a) => `color-mix(in srgb, ${col} ${(a * 100).toFixed(1)}%, transparent)`;
+  const INK = '#00b1d4', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff', YELLOW = '#ffd166';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [0, 0, 400, 336], [170, 120, 280, 616], [170, 120, 280, 230]],
+    body: [[8, 8, 392, 292], [8, 8, 392, 328], [178, 128, 272, 608], [40, -10, 410, 360]],
+    img: [[[8, 8], [58, 58], [228, 178], [90, 40]], [[68, 8], [218, 58], [228, 338], [250, 40]], [[128, 8], [58, 218], [228, 498], [90, 200]]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.6, 8], b1: [2.4, 8], i1: [4.4, 8], d2: [11, 17], c3: [20.6, 25], b3: [20.6, 25], h4: [28.6, 34], w4: [28.6, 34], b4: [28.6, 34], h5: [38, 44], b5: [38, 44], c5: [38, 44], h6: [45, 59], s6: [47.6, 59], m7: [54.6, 59], t7: [55.2, 59] };
+  return (t) => {
+    const k = [pr(t, 17.8, 20), pr(t, 25.8, 28.2), pr(t, 34.8, 37.6)];
+    const end = 1 - pr(t, 59.4, 60.6), teach = fig.dataset.teach === '1' ? end : 0;
+    const ink = mix(teach, LILAC, INK), gap = pr(t, 8.8, 10.6), cut = pr(t, 52.8, 54.2);
+    const cells = Math.min(pr(t, 18.8, 20), 1 - pr(t, 43.4, 44));
+    put(html, at(S.html, k)); put(body, at(S.body, k));
+    html.style.outlineColor = alpha(mix(teach, GREEN, '#fff'), end);
+    body.style.outlineColor = alpha(mix(teach, RED, '#fff'), end * (1 - 0.65 * pr(t, 44, 45)));
+    html.style.backgroundColor = alpha(GREEN, 0.28 * teach);
+    body.style.backgroundColor = alpha(RED, 0.14 * teach * (1 - pr(t, 44, 45)));
+    html.style.opacity = pr(t, 0.3, 1.2); body.style.opacity = pr(t, 1.2, 2.1);
+    imgs.forEach(({ e, cell, dot }, n) => {
+      const [x, y] = at(S.img[n], k), w = 20 - 10 * gap, d = 20 + 2 * (1 - gap);
+      e.style.transform = `translate(${x}px,${y}px)`;
+      e.style.opacity = pr(t, 2.4 + n * 0.5, 3.2 + n * 0.5);
+      e.style.borderWidth = w + 'px'; e.style.borderColor = ink;
+      e.style.setProperty('--t0909-c', ink);
+      dot.style.width = dot.style.height = d + 'px';
+      cell.style.left = cell.style.top = -50 - w + 'px'; cell.style.opacity = 0.75 * cells;
+    });
+    /* the copy of html; from step 7 on, the 80 x 80px part behind html is cut out */
+    const m = 30 * pr(t, 45.4, 47.4), c = 80;
+    put(sh, [170 + m, 120 + m, 280 + m, 230 + m]);
+    sh.style.opacity = t < 45 ? 0 : 1;
+    sh.style.backgroundColor = mix(teach, YELLOW, INK);
+    sh.style.clipPath = cut >= 1 ? `polygon(${c}px 0,110px 0,110px 110px,0 110px,0 ${c}px,${c}px ${c}px)` : cut <= 0 ? 'none'
+      : `polygon(${c * cut}px 0,110px 0,110px 110px,0 110px,0 ${c * cut}px,${c * cut}px ${c * cut}px)`;
+    dash.style.opacity = win(t, 53.6, 59.4);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '30 + 0 + 30 = 60px'
+      : t < 17 ? '30px = 10 + 10 + 10'
+      : t < 25 ? '50 + 60 + 50 = 160px · 2 × 160 = 320px'
+      : t < 34 ? '400 − 170 − 120 = 110px'
+      : t < 44 ? '110 + 2 × 130 = 370px'
+      : t < 52 ? (fr ? '32q = 30,24px' : '32q = 30.24px')
+      : t < 59 ? 'L' + (fr ? '\u00a0: ' : ': ') + '30 × 110px · 110 × 30px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
