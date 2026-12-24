@@ -1,0 +1,117 @@
+<figure class="anim t1024" data-duration="76" data-scene="t1024" data-wide="-30 -40 540 405" data-off-label="-26 -36" style="--bg:#5076ff">
+<style>
+.t1024 .scene [data-b]{position:absolute;left:0;top:0;width:50px;height:50px}
+.t1024 .scene [data-b] b{position:absolute;box-sizing:border-box;inset:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1024 .scene [data-b] i{position:absolute}
+.t1024 .scene [data-b] u{position:absolute;left:0;top:0;width:50px;height:18px;background:rgb(16 21 40 / .5);opacity:0}
+.t1024 .scene [data-c]{position:absolute;left:0;top:0;width:400px;height:300px;visibility:hidden}
+.t1024 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1024 .legend i.t1024-box{box-shadow:none;outline:2px dashed currentColor;outline-offset:-1px}
+.t1024 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1024 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu vif, cinq blocs rose très pâle en diagonale : deux en haut à gauche, un carré au centre et deux en bas à droite{% else %}On a bright blue background, five very pale pink blocks along a diagonal: two at the top left, a square in the center and two at the bottom right{% endif %}"><div class="scene">
+<div data-c></div><div data-b="html"><i></i><i></i><b></b></div><div data-b="body"><i></i><i></i><u></u><b></b></div>
+<span class="zlab" data-l="h1" style="--x:75px;--y:75px">html</span>
+<span class="zlab" data-l="s1" style="--x:75px;--y:118px">50 × 50px</span>
+<span class="zlab" data-l="a2" style="--x:30px;--y:114px">-5ch 0</span>
+<span class="zlab" data-l="b2" style="--x:140px;--y:30px">0 -5ch</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:192px">132q 79q</span>
+<span class="zlab" data-l="b3" style="--x:325px;--y:225px">body</span>
+<span class="zlab" data-l="s3" style="--x:325px;--y:268px">50 × 50px</span>
+<span class="zlab" data-l="a4" style="--x:280px;--y:266px">-5ch 0</span>
+<span class="zlab" data-l="b4" style="--x:325px;--y:144px">0 -5ch</span>
+<span class="zlab" data-l="c4" style="--x:450px;--y:342px">132q 79q</span>
+<span class="zlab" data-l="a5" style="--x:370px;--y:184px">-5ch 0</span>
+<span class="zlab" data-l="b5" style="--x:258px;--y:271px">0 -5ch</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:192px">132q 79q × 2</span>
+<span class="zlab" data-l="w6" style="--x:200px;--y:50px">{% if include.lang == "fr" %}blanc{% else %}white{% endif %}</span>
+<span class="zlab" data-l="v6" style="--x:200px;--y:50px">#14fb</span>
+<span class="zlab" data-l="t7" style="--x:75px;--y:150px">200px</span>
+<span class="zlab" data-l="u7" style="--x:75px;--y:75px">50px</span>
+<span class="zlab" data-l="n7" style="--x:262px;--y:241px">U+00A0</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ffc24b"></i>ombres de html</span><span><i style="--c:#3fd6a0"></i>ombres de body</span><span><i class="t1024-box" style="--c:transparent"></i>les deux boîtes</span>{% else %}<span><i style="--c:#ffc24b"></i>shadows of html</span><span><i style="--c:#3fd6a0"></i>shadows of body</span><span><i class="t1024-box" style="--c:transparent"></i>the two boxes</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="7" data-tone="2"> </span>&lt;style>*{<span data-on="2 4">color:FFEFF2</span>;<span data-on="1">margin:50 75%50%50</span>;<span data-on="2 4">box-shadow:-5ch 0,0-5ch,132q 79q</span>;*{<span data-on="6">background:#14fb</span>;<span data-on="5">scale:-1</span>;<span data-on="3">margin:150-250-150 250</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte de 50px"><h3>1. Une boîte de 50px</h3><p>Les marges de html lui laissent un carré de 50px. Les pourcentages se calculent sur la largeur du canevas&nbsp;: <code>75%</code> fait 300px et <code>50%</code> fait 200px. html n'a pas de fond, on ne voit donc rien.</p></div>
+<div class="cap" data-t="8" data-step="Trois ombres"><h3>2. Trois ombres</h3><p>Trois copies nettes de la boîte&nbsp;: 40px à gauche, 40px en haut, et une vers le centre. Une ombre n'est jamais peinte sous sa propre boîte, les deux premières perdent donc une bande de 10px.</p></div>
+<div class="cap" data-t="20" data-step="La même boîte pour body"><h3>3. La même boîte pour body</h3><p>Les marges de body le sortent de html, 250px à droite et 150px plus bas. Les valeurs négatives compensent les positives&nbsp;: body fait aussi 50 × 50px.</p></div>
+<div class="cap" data-t="28" data-step="Les mêmes ombres"><h3>4. Les mêmes ombres</h3><p><code>*</code> vise aussi body, qui reçoit donc les trois mêmes ombres. Sans <code>scale</code>, elles vont à gauche, en haut, et hors du canevas.</p></div>
+<div class="cap" data-t="37" data-step="Deux retournements"><h3>5. Deux retournements</h3><p><code>scale:-1</code> retourne body de gauche à droite et de haut en bas. La boîte reste en place, mais ses ombres changent de côté. La troisième arrive sur celle de html.</p></div>
+<div class="cap" data-t="48" data-step="Un bleu transparent"><h3>6. Un bleu transparent</h3><p><code>#14fb</code> est un bleu à 73&nbsp;%. html n'a pas de fond, celui de body va donc sur tout le canevas, par-dessus du blanc. Le mélange donne un bleu plus clair.</p></div>
+<div class="cap" data-t="57" data-step="Le caractère invisible"><h3>7. Le caractère invisible</h3><p>Le code commence par un espace insécable. Sans lui, body est vide, et html passe à 200px de haut&nbsp;: ses ombres s'étirent. Avec lui, body a une ligne de texte, et html fait 50px.</p></div>
+<div class="cap" data-t="70" data-step="Résultat" data-live="125 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 125 caractères</h3><p>Deux boîtes vides, trois ombres chacune. Deux des six ombres se partagent le centre&nbsp;: il reste cinq blocs.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A 50px box"><h3>1. A 50px box</h3><p>The margins of html leave it a square of 50px. The percentages are taken from the width of the canvas: <code>75%</code> is 300px and <code>50%</code> is 200px. html has no background, so nothing shows.</p></div>
+<div class="cap" data-t="8" data-step="Three shadows"><h3>2. Three shadows</h3><p>Three sharp copies of the box: 40px to the left, 40px up, and one near the center. A shadow is never painted under its own box, so the first two lose a strip of 10px.</p></div>
+<div class="cap" data-t="20" data-step="The same box for body"><h3>3. The same box for body</h3><p>The margins of body push it out of html, 250px to the right and 150px down. The negative values make up for the positive ones: body is 50 × 50px too.</p></div>
+<div class="cap" data-t="28" data-step="The same shadows"><h3>4. The same shadows</h3><p><code>*</code> matches body too, so it gets the same three shadows. Without <code>scale</code>, they go left, up, and out of the canvas.</p></div>
+<div class="cap" data-t="37" data-step="Two flips"><h3>5. Two flips</h3><p><code>scale:-1</code> flips body from left to right and from top to bottom. The box stays in place, but its shadows change sides. The third one lands on the one of html.</p></div>
+<div class="cap" data-t="48" data-step="A see-through blue"><h3>6. A see-through blue</h3><p><code>#14fb</code> is a blue at 73%. html has no background, so the one of body goes to the whole canvas, over white. The mix is a lighter blue.</p></div>
+<div class="cap" data-t="57" data-step="The invisible character"><h3>7. The invisible character</h3><p>The code starts with a no-break space. Without it, body is empty, and html becomes 200px high: its shadows stretch. With it, body has a line of text, and html is 50px high.</p></div>
+<div class="cap" data-t="70" data-step="Result" data-live="125 characters · 100% match"><h3>8. Result: 125 characters</h3><p>Two empty boxes, three shadows each. Two of the six shadows share the center: five blocks are left.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1024 = (fig) => {
+  const $ = (s) => fig.querySelector(s), live = $('.live');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const [html, body] = ['html', 'body'].map((n) => { const e = $(`[data-b="${n}"]`); return { e, s: [...e.querySelectorAll('i')], b: e.querySelector('b') }; });
+  const line = $('[data-b] u'), sheet = $('[data-c]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#ffeff2', GOLD = '#ffc24b', MINT = '#3fd6a0';
+  /* the shadows, in px as computed by Chrome. Of the first two, only the part outside the box is drawn: a clipped shadow would leave faint lines along the box */
+  const paint = ({ e, s }, col, ks, last) => {
+    const x = 40 * ks[0], y = 40 * ks[1];
+    s[0].style.cssText = `left:${-x}px;top:0;width:${x}px;height:100%;background:${col}`;
+    s[1].style.cssText = `left:0;top:${-y}px;width:100%;height:${y}px;background:${col}`;
+    e.style.boxShadow = ks[2] > 0 ? `${124.724 * ks[2]}px ${74.6457 * ks[2]}px ${last}` : 'none';
+  };
+  const W = { h1: [1.4, 57], s1: [2.6, 8], a2: [11, 20], b2: [13.6, 20], c2: [17, 20], b3: [23.4, 57], s3: [24, 28], a4: [31, 37], b4: [31.4, 37], c4: [31.8, 37], a5: [43.4, 48], b5: [43.8, 48], c5: [44.2, 48], w6: [50.2, 52.4], v6: [52.6, 57], t7: [60.6, 64.4], u7: [66.6, 70], n7: [66.4, 70] };
+  return (t) => {
+    const end = pr(t, 70.6, 72), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const text = 1 - Math.min(pr(t, 58, 58.8), 1 - pr(t, 64.6, 65.4)); /* the no-break space is there */
+    const tall = Math.min(pr(t, 58.8, 60.6), 1 - pr(t, 64.8, 66.4));
+    const go = pr(t, 21.2, 23.4), fx = 1 - 2 * pr(t, 38, 40.2), fy = 1 - 2 * pr(t, 40.8, 43);
+    html.e.style.height = 50 + 150 * tall + 'px';
+    html.e.style.transform = 'translate(50px,50px)';
+    body.e.style.transform = `translate(${50 + 250 * go}px,${50 + 150 * go}px) scale(${fx},${fy})`;
+    const g = mix(teach, GOLD, INK), m = mix(teach, MINT, INK);
+    paint(html, g, [pr(t, 8.8, 10.8), pr(t, 11.4, 13.4), pr(t, 14.2, 16.8)], g);
+    /* with teaching colors, the third shadow of body lets the one of html show through */
+    paint(body, m, [28.8, 29.1, 29.4].map((a) => pr(t, a, a + 2)), teach > 0 ? `color-mix(in srgb, ${m} ${(100 - 45 * teach).toFixed(1)}%, transparent)` : m);
+    html.b.style.opacity = pr(t, 0.4, 1.4) * (1 - end);
+    body.b.style.opacity = pr(t, 20.4, 21.2) * (1 - end);
+    /* step 6: the canvas is white, then the blue comes over it, up to 73.3% */
+    const on = Math.min(pr(t, 48.8, 50), 1 - pr(t, 56.2, 57)), veil = pr(t, 52.4, 54.6);
+    sheet.style.visibility = on > 0 ? 'visible' : 'hidden';
+    sheet.style.opacity = on;
+    sheet.style.backgroundColor = mix(veil, '#5076ff', '#fff');
+    line.style.opacity = win(t, 57.2, 70) * text;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 50 − 300 = 50px · 300 − 50 − 200 = 50px'
+      : t < 20 ? (fr ? '5ch = 40px · 132q = 124,72px · 79q = 74,65px' : '5ch = 40px · 132q = 124.72px · 79q = 74.65px')
+      : t < 28 ? '50 − 250 + 250 = 50px · 50 − 150 + 150 = 50px'
+      : t < 37 ? 'x' + c + (fr ? '300 + 124,72 = 424,72 > 400' : '300 + 124.72 = 424.72 > 400')
+      : t < 48 ? 'x' + c + (fr ? '50 + 124,72 = 174,72 · 300 − 124,72 = 175,28' : '50 + 124.72 = 174.72 · 300 − 124.72 = 175.28')
+      : t < 57 ? 'bb = 187 · 187 / 255 = ' + (fr ? '73,3\u00a0%' : '73.3%')
+      : t < 70 ? (text > 0.5 ? (fr ? 'avec' : 'with') + ' U+00A0 → html' + c + '50px' : (fr ? 'sans' : 'without') + ' U+00A0 → html' + c + '50 + 150 = 200px')
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
