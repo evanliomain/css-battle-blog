@@ -1,0 +1,114 @@
+<figure class="anim t0925" data-duration="70" data-scene="t0925" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#b0c0ef">
+<style>
+.t0925 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t0925 .scene [data-d]{position:absolute;box-sizing:border-box;left:120px;top:70px;width:160px;height:160px;border-radius:50%;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0925 .scene [data-n]{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#101528;box-shadow:0 0 0 1.5px #fff;opacity:0;left:var(--x);top:var(--y);transform:scale(var(--k, 1))}
+.t0925 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0925 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0925 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu lavande, un carré jaune pâle avec un disque bleu foncé entaillé en haut à gauche et en bas à droite{% else %}On a lavender blue background, a pale yellow square with a dark blue disc, notched at the top left and at the bottom right{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div>
+<div data-d></div>
+<i data-n style="--x:100px;--y:85.9px"></i><i data-n style="--x:160px;--y:146px"></i><i data-n style="--x:160px;--y:109.5px"></i><i data-n style="--x:224.7px;--y:110.5px"></i><i data-n style="--x:226px;--y:50px"></i>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="m1" style="--x:200px;--y:21px">42px</span>
+<span class="zlab" data-l="n1" style="--x:46px;--y:150px">92px</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:240px">216 × 216px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:232px">200 × 200px</span>
+<span class="zlab" data-l="m2" style="--x:338px;--y:150px">8px</span>
+<span class="zlab" data-l="r3" style="--x:240px;--y:150px">80px</span>
+<span class="zlab" data-l="e4" style="--x:200px;--y:100px">p</span>
+<span class="zlab" data-l="f4" style="--x:200px;--y:216px">p</span>
+<span class="zlab" data-l="g4" style="--x:338px;--y:158px">16px</span>
+<span class="zlab" data-l="e5" style="--x:200px;--y:100px">p</span>
+<span class="zlab" data-l="f5" style="--x:200px;--y:200px">p</span>
+<span class="zlab" data-l="c1" style="--x:80px;--y:86px">1</span>
+<span class="zlab" data-l="c2" style="--x:174px;--y:160px">2</span>
+<span class="zlab" data-l="c3" style="--x:146px;--y:99px">3</span>
+<span class="zlab" data-l="c4" style="--x:242px;--y:120px">4</span>
+<span class="zlab" data-l="c5" style="--x:226px;--y:33px">5</span>
+<span class="zlab" data-l="e7" style="--x:170px;--y:78px">p</span>
+<span class="zlab" data-l="f7" style="--x:230px;--y:271px">scale:-1</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff9a8a"></i>body</span><span><i style="--c:#3e5aa9"></i>{% if include.lang == "fr" %}bleu du dégradé{% else %}blue of the gradient{% endif %}</span><span><i style="--c:#c9a6ff"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#5fd6cf"></i>{% if include.lang == "fr" %}second p{% else %}second p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;p>&lt;p></span>&lt;style>&amp;{<span data-on="1">background:#abee</span>;<span data-on="1 2">margin:42 92</span>;*{<span data-on="3 4">background:radial-gradient(#3E5AA9 <span data-on="5" data-tone="2">5em</span>,#FAE29E 0)</span>}p{<span data-on="7">+p{scale:-1}</span><span data-on="4">height:100</span>;<span data-on="5">font:0''</span>;<span data-on="6">clip-path:polygon(0 38q,30%1in,30%63q,132q 64q,63%0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p><code>&amp;</code> vise html. Ses marges de 42px et 92px laissent un carré de 216px de côté. Son fond, un peu transparent, va à tout le canevas.</p></div>
+<div class="cap" data-t="8" data-step="La marge de body"><h3>2. La marge de body</h3><p>body garde les 8px de marge que le navigateur lui donne. Il fait 200px de côté&nbsp;: c'est le carré de la cible.</p></div>
+<div class="cap" data-t="15" data-step="Un disque et un carré"><h3>3. Un disque et un carré</h3><p>Un seul dégradé peint les deux&nbsp;: bleu jusqu'à <code>5em</code>, jaune ensuite. body écrit en 16px, <code>5em</code> fait donc 80px.</p></div>
+<div class="cap" data-t="24" data-step="Deux p, même dégradé"><h3>4. Deux p, même dégradé</h3><p>Les deux p reçoivent aussi ce dégradé. Avec un texte de 16px, chacun aurait 16px de marge et sa propre ellipse bleue, et body s'allongerait.</p></div>
+<div class="cap" data-t="34" data-step="La police à zéro"><h3>5. La police à zéro</h3><p><code>font:0''</code> met le texte des p à 0px. Leur <code>5em</code> tombe à 0, et leurs marges aussi. Les p deviennent tout jaunes et cachent le disque (en pointillés).</p></div>
+<div class="cap" data-t="44" data-step="Cinq points"><h3>6. Cinq points</h3><p><code>clip-path</code> ne garde de chaque p qu'un polygone à cinq points, numérotés ici dans l'ordre du code. Le disque réapparaît partout ailleurs.</p></div>
+<div class="cap" data-t="55" data-step="Un demi-tour"><h3>7. Un demi-tour</h3><p><code>scale:-1</code> retourne le second p dans les deux sens. Cela revient à un demi-tour&nbsp;: son entaille passe en bas à droite.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="182 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 182 caractères</h3><p>body peint le carré et le disque, et les deux p, jaunes sur jaune, y font les entailles.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p><code>&amp;</code> matches html. Its margins of 42px and 92px leave a square with 216px sides. Its background, slightly see-through, goes to the whole canvas.</p></div>
+<div class="cap" data-t="8" data-step="The margin of body"><h3>2. The margin of body</h3><p>body keeps the 8px margin that the browser gives it. Its sides are 200px long: this is the square of the target.</p></div>
+<div class="cap" data-t="15" data-step="A disc and a square"><h3>3. A disc and a square</h3><p>One gradient paints both: blue up to <code>5em</code>, then yellow. The font of body is 16px, so <code>5em</code> is 80px.</p></div>
+<div class="cap" data-t="24" data-step="Two p, same gradient"><h3>4. Two p, same gradient</h3><p>Both p get this gradient too. With a 16px font, each one would have a 16px margin and its own blue ellipse, and body would get longer.</p></div>
+<div class="cap" data-t="34" data-step="A font of zero"><h3>5. A font of zero</h3><p><code>font:0''</code> sets the font of the p to 0px. Their <code>5em</code> drops to 0, and so do their margins. The p turn all yellow and hide the disc (dashed).</p></div>
+<div class="cap" data-t="44" data-step="Five points"><h3>6. Five points</h3><p><code>clip-path</code> only keeps a polygon of five points from each p, numbered here in the order of the code. The disc is back everywhere else.</p></div>
+<div class="cap" data-t="55" data-step="A half turn"><h3>7. A half turn</h3><p><code>scale:-1</code> flips the second p both ways. That is the same as a half turn: its notch goes to the bottom right.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="182 characters · 100% match"><h3>8. Result: 182 characters</h3><p>body paints the square and the disc, and the two p, yellow on yellow, make the notches.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0925 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = fig.querySelector('.scene [data-d]'), dots = $$('.scene [data-n]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#3e5aa9', YEL = '#fae29e', GREEN = '#45c486', RED = '#ff9a8a', LILAC = '#c9a6ff', TEAL = '#5fd6cf';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const grad = (r, col) => `radial-gradient(${BLUE} ${r}px,${col} 0)`;
+  /* the polygon in px, as Chrome computes it; the 6th point is only there to start from a full rectangle */
+  const FULL = [[0, 100], [200, 100], [200, 100], [200, 0], [200, 0], [0, 0]];
+  const CUT = [[0, 35.9055], [60, 96], [60, 59.5276], [124.724, 60.4724], [126, 0], [0, 35.9055]];
+  const poly = (k) => (k <= 0 ? 'none' : 'polygon(' + FULL.map((p, i) => p.map((v, j) => (v + (CUT[i][j] - v) * k).toFixed(4) + 'px').join(' ')).join(',') + ')');
+  const W = { h1: [2, 8], m1: [2.6, 8], n1: [2.6, 8], w1: [3.2, 8], b2: [10.4, 15], w2: [10.4, 15], m2: [11, 15], r3: [18.4, 24], e4: [28, 34], f4: [28, 34], g4: [28.8, 34], e5: [38.6, 44], f5: [38.6, 44], c1: [49, 55], c2: [49.3, 55], c3: [49.6, 55], c4: [49.9, 55], c5: [50.2, 55], e7: [59.4, 64], f7: [59.4, 64] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 65.6) : 0;
+    const line = 1 - pr(t, 64.4, 65.6);
+    const f = 16 * (pr(t, 24.6, 26) - pr(t, 35, 38)); /* font size of the p, in px */
+    const { html, body, p1, p2 } = E;
+    put(html, 92, 42, 216, 208 + f + Math.max(8, f)); put(body, 100, 50, 200, 200 + f);
+    put(p1, 100, 50, 200, 100); put(p2, 100, 150 + f, 200, 100);
+    p2.style.transform += ` rotate(${180 * pr(t, 56, 59)}deg)`;
+    html.style.background = `color-mix(in srgb, ${GREEN} ${(45 * teach).toFixed(1)}%, transparent)`;
+    body.style.background = grad(80 * pr(t, 16, 18), mix(teach, RED, YEL));
+    p1.style.background = grad(5 * f, mix(teach, LILAC, YEL)); p2.style.background = grad(5 * f, mix(teach, TEAL, YEL));
+    p1.style.clipPath = poly(pr(t, 45, 47)); p2.style.clipPath = poly(pr(t, 46.4, 48.4));
+    html.style.outlineColor = `rgb(23 98 62 / ${line.toFixed(3)})`;
+    body.style.outlineColor = p1.style.outlineColor = p2.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    html.style.opacity = pr(t, 0.4, 1.4) * line; body.style.opacity = pr(t, 8.8, 10); p1.style.opacity = p2.style.opacity = pr(t, 26.4, 27.6);
+    dash.style.opacity = win(t, 38, 45.6);
+    dots.forEach((d, i) => { d.style.opacity = win(t, 49 + 0.3 * i, 55); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 92 = 216px · 300 − 2 × 42 = 216px'
+      : t < 15 ? '216 − 2 × 8 = 200px'
+      : t < 24 ? 'body' + c + '5em = 5 × 16 = 80px'
+      : t < 34 ? 'p' + c + '5 × 16 = 80px · 200 × 100px'
+      : t < 44 ? 'p' + c + '5em = 5 × 0 = 0px'
+      : t < 55 ? '30% × 200 = 60px · 1in = 96px'.replace('30%', fr ? '30\u00a0%' : '30%')
+      : t < 64 ? (fr ? 'autour de ' : 'around ') + (fr ? '(200 ; 200)' : '(200, 200)')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
