@@ -1,0 +1,110 @@
+<figure class="anim t0628" data-duration="62" data-scene="t0628" data-wide="-60 -56 520 396" data-off-label="-56 -52" style="--bg:#ffffff">
+<style>
+.t0628 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #5a8d9a99;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0628 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0628 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0628 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0628 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond blanc, un cadre bleu-vert clair traversé par deux bandes verticales, l'une claire, l'autre foncée, coupées au milieu par un rectangle blanc{% else %}On a white background, a light teal frame crossed by two vertical bands, one light and one dark, cut in the middle by a white rectangle{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d style="left:75px;top:125px;width:250px;height:50px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:102px">html</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:150px">340 × 140px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:22px">body</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:150px">160 × 300px</span>
+<span class="zlab" data-l="t3" style="--x:200px;--y:40px">125px</span>
+<span class="zlab" data-l="m3" style="--x:200px;--y:150px">50px</span>
+<span class="zlab" data-l="u3" style="--x:200px;--y:260px">125px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:40px">p</span>
+<span class="zlab" data-l="m4" style="--x:200px;--y:150px">50px</span>
+<span class="zlab" data-l="l5" style="--x:160px;--y:150px">80px</span>
+<span class="zlab" data-l="r5" style="--x:240px;--y:150px">80px</span>
+<span class="zlab" data-l="p5" style="--x:240px;--y:40px">p</span>
+<span class="zlab" data-l="b6" style="--x:160px;--y:40px">{% if include.lang == "fr" %}60&nbsp;%{% else %}60%{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:240px;--y:40px">{% if include.lang == "fr" %}100&nbsp;%{% else %}100%{% endif %}</span>
+<span class="zlab" data-l="c7" style="--x:160px;--y:40px">#9cbbc2</span>
+<span class="zlab" data-l="d7" style="--x:160px;--y:102px">#749faa</span>
+<span class="zlab" data-l="e7" style="--x:240px;--y:66px">#5a8d9a</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9d62"></i>html</span><span><i style="--c:#f0643c"></i>body</span><span><i style="--c:#7c5cff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;p></span>&lt;style>*{<span data-on="1">margin:80 30;border:48q solid</span>;<span data-on="6 7" data-tone="2">color:#5A8D9A99</span>;*{<span data-on="2">margin:-125 45</span>;<span data-on="3">border-width:125 0</span>;p{<span data-on="4">height:50</span>;<span data-on="6 7">color:5A8D9A</span>;<span data-on="5">margin-inline:50%0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait un cadre"><h3>1. html fait un cadre</h3><p><code>*</code> donne la même bordure à html, body et p. <code>48q</code> donne 45px dans mon Chrome. Je ne montre d'abord que html. Ses marges de 80px et 30px le réduisent à 340 × 140px.</p></div>
+<div class="cap" data-t="9" data-step="body dépasse de html"><h3>2. body dépasse de html</h3><p>L'intérieur de html fait 250 × 50px (en pointillés). 45px de marge de chaque côté laissent 160px de large. Les -125px font monter body jusqu'à y = 0 et descendre jusqu'à y = 300.</p></div>
+<div class="cap" data-t="18" data-step="Deux blocs épais"><h3>3. Deux blocs épais</h3><p><code>border-width:125 0</code> retire les côtés et épaissit le haut et le bas. La boîte de body ne change pas de taille. Il reste un vide de 50px, juste à l'intérieur de html.</p></div>
+<div class="cap" data-t="26" data-step="p suit les mêmes règles"><h3>4. p suit les mêmes règles</h3><p>p a les marges et les bordures de body. Sans hauteur, ses deux bordures se touchent. <code>height:50</code> les sépare, et leur vide tombe sur celui de body.</p></div>
+<div class="cap" data-t="35" data-step="La moitié de body"><h3>5. La moitié de body</h3><p><code>50%</code> se calcule sur la largeur de body&nbsp;: 80px à gauche. Avec 0 à droite, p prend exactement la moitié droite.</p></div>
+<div class="cap" data-t="43" data-step="p devient opaque"><h3>6. p devient opaque</h3><p>Les bordures prennent la couleur du texte. Celle de html et de body est translucide, à 60&nbsp;%. Celle de p n'a pas de <code>99</code> à la fin&nbsp;: elle cache tout ce qui est dessous.</p></div>
+<div class="cap" data-t="51" data-step="Trois teintes"><h3>7. Trois teintes</h3><p>Une bordure translucide sur le blanc donne la teinte claire. Deux l'une sur l'autre donnent la teinte moyenne. p donne la teinte foncée.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="137 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 137 caractères</h3><p>Trois bordures, deux couleurs dans le code, trois teintes à l'écran.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes a frame"><h3>1. html makes a frame</h3><p><code>*</code> gives the same border to html, body and p. <code>48q</code> gives 45px in my Chrome. I only show html at first. Its margins of 80px and 30px shrink it to 340 × 140px.</p></div>
+<div class="cap" data-t="9" data-step="body sticks out of html"><h3>2. body sticks out of html</h3><p>The inside of html is 250 × 50px (dashed). A margin of 45px on each side leaves a width of 160px. The -125px stretch body up to y = 0 and down to y = 300.</p></div>
+<div class="cap" data-t="18" data-step="Two thick blocks"><h3>3. Two thick blocks</h3><p><code>border-width:125 0</code> removes the sides and makes the top and the bottom thicker. The box of body keeps its size. A gap of 50px is left, right inside html.</p></div>
+<div class="cap" data-t="26" data-step="p follows the same rules"><h3>4. p follows the same rules</h3><p>p has the margins and the borders of body. Without a height, its two borders touch. <code>height:50</code> moves them apart, and their gap falls on the one of body.</p></div>
+<div class="cap" data-t="35" data-step="Half of body"><h3>5. Half of body</h3><p><code>50%</code> is computed from the width of body: 80px on the left. With 0 on the right, p takes exactly the right half.</p></div>
+<div class="cap" data-t="43" data-step="p turns opaque"><h3>6. p turns opaque</h3><p>The borders take the text color. The one of html and body is translucent, at 60%. The one of p has no <code>99</code> at the end: it hides everything below.</p></div>
+<div class="cap" data-t="51" data-step="Three shades"><h3>7. Three shades</h3><p>One translucent border on white gives the light shade. Two on top of each other give the medium shade. p gives the dark one.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="137 characters · 100% match"><h3>8. Result: 137 characters</h3><p>Three borders, two colors in the code, three shades on screen.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0628 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = fig.querySelector('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', pc = fr ? '\u00a0%' : '%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  /* a: opacity of the color, k: share of the teaching color */
+  const col = (k, c, a) => `color-mix(in srgb, color-mix(in srgb, ${c} ${(k * 100).toFixed(1)}%, #5a8d9a) ${(a * 100).toFixed(1)}%, transparent)`;
+  const GREEN = '#1f9d62', RED = '#f0643c', LILAC = '#7c5cff';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [30, 80, 370, 220]],
+    p: [[165, 0, 235, 250], [165, 0, 235, 300], [200, 0, 280, 300]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1, 9], s1: [5.4, 9], b2: [12.4, 18], s2: [12.8, 18], t3: [21.4, 26], m3: [21.4, 26], u3: [21.4, 26], p4: [28, 35], m4: [31.4, 35], l5: [38.4, 43], r5: [38.4, 43], p5: [38.4, 43], b6: [46, 51], p6: [46, 51], c7: [53, 58], d7: [53, 58], e7: [53, 58] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 51.3, 52.6) : 0;
+    const line = 1 - pr(t, 51.3, 52.6), ink = `rgb(16 21 40 / ${(0.75 * line).toFixed(3)})`;
+    const { html, body, p } = E, thick = pr(t, 19, 21);
+    put(html, at(S.html, [pr(t, 3, 5)]));
+    put(body, [120, 0, 280, 300]);
+    put(p, at(S.p, [pr(t, 29.4, 31), pr(t, 36.2, 38)]));
+    html.style.borderWidth = '45px';
+    body.style.borderWidth = `${45 + 80 * thick}px ${45 * (1 - thick)}px`;
+    p.style.borderWidth = '125px 0';
+    html.style.borderColor = col(teach, GREEN, 0.6);
+    body.style.borderColor = col(teach, RED, 0.6);
+    p.style.borderColor = col(teach, LILAC, 0.6 + 0.4 * pr(t, 44.2, 45.8));
+    html.style.outlineColor = body.style.outlineColor = p.style.outlineColor = ink;
+    html.style.opacity = 1; body.style.opacity = pr(t, 11.2, 12.2); p.style.opacity = pr(t, 26.6, 27.6);
+    dash.style.opacity = win(t, 9.4, 18);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 30 = 340px · 300 − 2 × 80 = 140px'
+      : t < 18 ? '250 − 2 × 45 = 160px · 50 + 2 × 125 = 300px'
+      : t < 26 ? '125 + 50 + 125 = 300px'
+      : t < 35 ? '125 + 125 = 250px → 125 + 50 + 125 = 300px'
+      : t < 43 ? '50' + pc + ' × 160 = 80px'
+      : t < 51 ? '99 (hex) = 153 · 153 / 255 = 60' + pc
+      : t < 58 ? (fr ? 'rouge\u00a0: ' : 'red: ') + '9c = 156 · 74 = 116 · 5a = 90'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
