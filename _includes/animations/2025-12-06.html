@@ -1,0 +1,107 @@
+<figure class="anim t1206" data-duration="62" data-scene="t1206" data-wide="-70 -115 540 685" data-off-label="-64 526" style="--bg:#f0cd48">
+<style>
+.t1206 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #243d83}
+.t1206 .scene [data-b=canvas]{width:400px;height:300px;background:#fff}
+.t1206 .scene [data-b=body],.t1206 .scene [data-b=ghost]{left:7px;top:110px;width:386px;height:405px;border-radius:199.37px}
+.t1206 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t1206 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1206 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1206 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu marine, un carré jaune aux coins arrondis, traversé par une bande bleu marine bombée vers le haut{% else %}On a navy background, a yellow square with rounded corners, with a navy band across it that curves upwards{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="html"></div><div data-b="ghost"></div><div data-b="body"></div>
+<div data-d="html"></div><div data-d="body"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:-60px">html</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:345px">470 × 470px</span>
+<span class="zlab" data-l="b2" style="--x:45px;--y:150px">160px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">150 × 150px</span>
+<span class="zlab" data-l="o3" style="--x:80px;--y:20px">{% if include.lang == "fr" %}199,4px{% else %}199.4px{% endif %}</span>
+<span class="zlab" data-l="i3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}39,4px{% else %}39.4px{% endif %}</span>
+<span class="zlab" data-l="k4" style="--x:200px;--y:150px">{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:190px">body</span>
+<span class="zlab" data-l="s5" style="--x:200px;--y:480px">386 × 405px</span>
+<span class="zlab" data-l="w6" style="--x:200px;--y:135px">50px</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:350px">{% if include.lang == "fr" %}rayons 193 et 143px{% else %}radii 193 and 143px{% endif %}</span>
+<span class="zlab" data-l="l7" style="--x:71px;--y:330px">128px</span>
+<span class="zlab" data-l="m7" style="--x:200px;--y:330px">130px</span>
+<span class="zlab" data-l="n7" style="--x:329px;--y:330px">128px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2fa36f"></i>html</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#f0cd48"></i>{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">border:solid 10em#243D83</span>;<span data-on="3">border-radius:211q</span>;<span data-on="1">margin:-85-35</span>;*{<span data-on="4">background:#F0CD48</span>;<span data-on="5">margin:35-118-290</span>;<span data-on="6">font:5px a</span>;<span data-on="7">clip-path:inset(0%8pc</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html dépasse du canevas"><h3>1. html dépasse du canevas</h3><p>Les marges négatives agrandissent html : 85px de plus en haut et en bas, 35px de plus de chaque côté. La boîte devient un carré de 470px.</p></div>
+<div class="cap" data-t="8" data-step="Une bordure de 160px"><h3>2. Une bordure de 160px</h3><p>La police de html fait 16px, donc <code>10em</code> fait 160px. La bordure bleu marine couvre tout le canevas, sauf un carré de 150px au milieu.</p></div>
+<div class="cap" data-t="16" data-step="Un rayon, deux arrondis"><h3>3. Un rayon, deux arrondis</h3><p><code>211q</code> fait 199,4px à l'extérieur. À l'intérieur, on retire les 160px de bordure : il reste 39,4px. Ce sont les coins du carré.</p></div>
+<div class="cap" data-t="24" data-step="Du jaune par le trou"><h3>4. Du jaune par le trou</h3><p>html n'a pas de fond. Celui de body part donc sur tout le canevas, et on le voit par le trou de la bordure.</p></div>
+<div class="cap" data-t="32" data-step="La boîte de body"><h3>5. La boîte de body</h3><p>Ses marges le placent 35px sous le haut du trou, et le font dépasser du trou de 118px de chaque côté et de 290px en bas. Avec la bordure de 160px, il cache presque tout le jaune.</p></div>
+<div class="cap" data-t="40" data-step="Une police de 5px"><h3>6. Une police de 5px</h3><p>Dans body, <code>10em</code> ne fait plus que 50px. Le haut de la bordure devient un demi-anneau de 50px d'épaisseur.</p></div>
+<div class="cap" data-t="49" data-step="On coupe les côtés"><h3>7. On coupe les côtés</h3><p><code>8pc</code> fait 128px. <code>clip-path</code> coupe body d'autant à gauche et à droite : il reste 130px de large, et 10px de jaune de chaque côté.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="138 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 138 caractères</h3><p>html fait le fond bleu, body fait la bande, et le jaune est celui du canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html outgrows the canvas"><h3>1. html outgrows the canvas</h3><p>The negative margins make html bigger: 85px more at the top and at the bottom, 35px more on each side. The box becomes a 470px square.</p></div>
+<div class="cap" data-t="8" data-step="A 160px border"><h3>2. A 160px border</h3><p>The font of html is 16px, so <code>10em</code> is 160px. The navy border covers the whole canvas, except a 150px square in the middle.</p></div>
+<div class="cap" data-t="16" data-step="One radius, two curves"><h3>3. One radius, two curves</h3><p><code>211q</code> is 199.4px on the outside. On the inside, the 160px of the border are taken off: 39.4px are left. These are the corners of the square.</p></div>
+<div class="cap" data-t="24" data-step="Yellow through the hole"><h3>4. Yellow through the hole</h3><p>html has no background. So the one of body goes to the whole canvas, and it shows through the hole of the border.</p></div>
+<div class="cap" data-t="32" data-step="The box of body"><h3>5. The box of body</h3><p>Its margins put it 35px below the top of the hole, and make it go past the hole by 118px on each side and 290px at the bottom. With the 160px border, it hides most of the yellow.</p></div>
+<div class="cap" data-t="40" data-step="A 5px font"><h3>6. A 5px font</h3><p>In body, <code>10em</code> is now only 50px. The top of the border becomes half a ring, 50px thick.</p></div>
+<div class="cap" data-t="49" data-step="The sides are cut"><h3>7. The sides are cut</h3><p><code>8pc</code> is 128px. <code>clip-path</code> cuts that much from the left and the right of body: 130px are left, with 10px of yellow on each side.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="138 characters · 100% match"><h3>8. Result: 138 characters</h3><p>html makes the navy background, body makes the band, and the yellow is the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1206 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#243d83', GREEN = '#2fa36f', RED = '#ff7a66', R = 211 * 96 / 101.6;
+  const put = (e, x, y, w, h) => { e.style.left = x + "px"; e.style.top = y + "px"; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [4, 16], s1: [4, 16], b2: [11, 16], c2: [11, 16], o3: [19.4, 24], i3: [19.4, 24], k4: [27, 32], b5: [34.4, 40], s5: [34.4, 40], w6: [43.4, 49], r6: [43.4, 49], l7: [52.4, 57], m7: [52.4, 57], n7: [52.4, 57] };
+  put(D.body, 7, 110, 386, 405);
+  return (t) => {
+    const m = pr(t, 1.2, 3.6), teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const x = -35 * m, y = -85 * m, w = 400 + 70 * m, h = 300 + 170 * m;
+    put(E.html, x, y, w, h); put(D.html, x, y, w, h);
+    E.html.style.borderWidth = 160 * pr(t, 8.6, 10.8) + 'px';
+    E.html.style.borderRadius = R * pr(t, 16.8, 19) + 'px';
+    E.html.style.borderColor = mix(teach, GREEN, NAVY);
+    /* at the end, the yellow stays under the hole only: like on the target, none of it shows in the corners of the canvas */
+    E.canvas.style.background = t < 58.6 ? mix(pr(t, 24.8, 26.6), '#f0cd48', '#fff') : 'linear-gradient(#f0cd48,#f0cd48) 100px 50px/200px 200px no-repeat ' + NAVY;
+    const bw = 160 - 110 * pr(t, 40.8, 43), see = pr(t, 32.8, 34), cut = pr(t, 49.8, 52);
+    for (const e of [E.body, E.ghost]) { e.style.borderWidth = bw + 'px'; e.style.borderColor = mix(teach, RED, NAVY); }
+    E.body.style.opacity = see;
+    E.body.style.clipPath = cut > 0 ? `inset(0 ${128 * cut}px)` : 'none';
+    E.ghost.style.opacity = t < 49 ? 0 : 0.3 * win(t, 49, 57) * (fig.dataset.teach === '1' ? 1 : 0);
+    const end = 1 - pr(t, 57, 58);
+    D.html.style.borderColor = t < 9.6 ? '#1b2036' : '#fff';
+    D.html.style.opacity = pr(t, 0.2, 0.8) * end * (1 - 0.6 * pr(t, 32, 33));
+    D.body.style.opacity = see * end;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 + 2 × 35 = 470 · 300 + 2 × 85 = 470'
+      : t < 16 ? '10 × 16 = 160px · 470 − 2 × 160 = 150px'
+      : t < 24 ? n('199.4 − 160 = 39.4px')
+      : t < 32 ? (fr ? 'fond de body → canevas' : 'background of body → canvas')
+      : t < 40 ? '150 + 2 × 118 = 386 · 150 − 35 + 290 = 405'
+      : t < 49 ? '10 × 5 = 50px · 193 − 50 = 143px'
+      : t < 57 ? '386 − 2 × 128 = 130px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
