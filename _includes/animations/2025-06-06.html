@@ -1,0 +1,131 @@
+<figure class="anim t0606" data-duration="72" data-scene="t0606" data-wide="-55 -87 510 474" data-off-label="-50 363" style="--bg:#d95362">
+<style>
+.t0606 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0606 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0;z-index:20}
+.t0606 .scene [data-g="b"],.t0606 .scene [data-g="p"]{border-color:#101528}
+.t0606 .scene [data-r]{position:absolute;opacity:0}
+.t0606 .scene [data-r="html"]{left:0;top:0;width:400px;height:300px;border-image:radial-gradient(#c0d6e7 40q,#2d3464 0)5/59q 0}
+.t0606 .scene [data-r="body"]{left:150px;top:150px;width:100px;height:0;border-image:radial-gradient(#c0d6e7 40q,#2d3464 0)66.7%/44%/217q 164q}
+.t0606 .scene [data-r="p"]{left:150px;top:150px;width:100px;height:0;border-image:radial-gradient(#c0d6e7 40q,#2d3464 0)50%/50%/72q 19q;scale:.66}
+.t0606 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0606 .scene .zlab{left:6px;top:281px;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60}
+.t0606[data-view="wide"] .scene .zlab{left:-50px;top:-81px}
+@media (max-width:700px){.t0606 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, une bande rouge corail coupée au milieu, cinq disques bleu clair et deux carrés rouge corail{% else %}On a midnight blue background, a coral red band cut in the middle, five pale blue discs and two coral red squares{% endif %}"><div class="scene">
+<div data-b="h1"></div><div data-b="h2"></div>
+<div data-b="u"></div>
+<div data-b="s3"></div><div data-b="s2"></div><div data-b="s1"></div><div data-b="s0"></div>
+<div data-r="html"></div><div data-r="body"></div><div data-b="p"></div><div data-r="p"></div>
+<div data-g="s0"></div><div data-g="s1"></div><div data-g="s2"></div><div data-g="s3"></div>
+<div data-g="b"></div><div data-g="p"></div>
+<span class="zlab" data-l="0">{% if include.lang == "fr" %}body&nbsp;: 100 × 0px, au centre{% else %}body: 100 × 0px, in the center{% endif %}</span>
+<span class="zlab" data-l="1">{% if include.lang == "fr" %}html&nbsp;: 59q = 55,75px{% else %}html: 59q = 55.75px{% endif %}</span>
+<span class="zlab" data-l="2">{% if include.lang == "fr" %}zone de body&nbsp;: 409,92 × 410,08px{% else %}area of body: 409.92 × 410.08px{% endif %}</span>
+<span class="zlab" data-l="3">{% if include.lang == "fr" %}66,7&nbsp;% = 273,4px{% else %}66.7% = 273.4px{% endif %}</span>
+<span class="zlab" data-l="4">{% if include.lang == "fr" %}44&nbsp;% = 180,4px{% else %}44% = 180.4px{% endif %}</span>
+<span class="zlab" data-l="5">{% if include.lang == "fr" %}zone de p&nbsp;: 135,91 × 136,06px{% else %}area of p: 135.91 × 136.06px{% endif %}</span>
+<span class="zlab" data-l="6">{% if include.lang == "fr" %}p&nbsp;: × 0,66{% else %}p: × 0.66{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#12806f"></i>html</span><span><i style="--c:#3a6fd8"></i>body</span><span><i style="--c:#8a4fc9"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="6">&lt;p></span>&lt;style>&amp;{<span data-on="1">padding:142</span>}*{*{--s:<span data-on="4">66.7%</span>/<span data-on="5">44%</span>/<span data-on="3">217q 164q</span>;*{--s:<span data-on="6">50%/50%/72q 19q</span>;<span data-on="7">scale:.66</span>}<span data-on="1">background:#D95362</span>}<span data-on="2 3 6" data-tone="2">border-image:radial-gradient(#C0D6E7 40q,#2D3464 0)</span>var(--s,<span data-on="2">5/59q 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un canevas rouge corail"><h3>1. Un canevas rouge corail</h3><p>html n'a pas de fond. Celui de body va donc à tout le canevas. Avec les 142px de padding de html et la marge de 8px du navigateur, body ne garde que 100px de large et 0px de haut.</p></div>
+<div class="cap" data-t="9" data-step="html peint deux bandes"><h3>2. html peint deux bandes</h3><p>Sur html, <code>--s</code> n'existe pas&nbsp;: <code>var()</code> prend la valeur de repli. L'image est coupée à 5px du bord, là où tout est bleu nuit. Elle est étirée en deux bandes, en haut et en bas. Les côtés font 0.</p></div>
+<div class="cap" data-t="18" data-step="Une zone autour de body"><h3>3. Une zone autour de body</h3><p>Sur body, la zone de l'image déborde de 217q en haut et en bas, et de 164q sur les côtés. Elle fait environ 410px de côté. À cette taille, le dégradé a un seul disque de 75,6px, au centre.</p></div>
+<div class="cap" data-t="28" data-step="Quatre coins, un seul disque"><h3>4. Quatre coins, un seul disque</h3><p>Chaque coin prend 66,7&nbsp;% de l'image dans les deux sens. C'est plus de la moitié&nbsp;: les quatre coins se chevauchent, et chacun contient le disque entier.</p></div>
+<div class="cap" data-t="38" data-step="Les coins laissent une croix"><h3>5. Les coins laissent une croix</h3><p>Chaque coin est réduit à 44&nbsp;% de la zone. Il y a maintenant quatre disques de 49,9px. Entre les coins, le corail se voit&nbsp;: une croix. Les deux bandes de html coupent sa branche verticale.</p></div>
+<div class="cap" data-t="49" data-step="p montre l'image entière"><h3>6. p montre l'image entière</h3><p>p a la même taille que body, avec une zone plus petite. <code>50%/50%</code> remet chaque quart de l'image à sa place, sans le réduire. Le disque fait encore 75,6px, et le carré est trop grand.</p></div>
+<div class="cap" data-t="58" data-step="p rétrécit"><h3>7. p rétrécit</h3><p><code>scale:.66</code> réduit le carré à environ 90px, et le disque à 49,9px, comme les quatre autres. Le carré cache le milieu de la croix&nbsp;: il reste deux carrés et une bande coupée.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="169 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 169 caractères</h3><p>Un seul dégradé, découpé de trois façons. Le rouge corail est ce qu'il ne couvre pas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A coral red canvas"><h3>1. A coral red canvas</h3><p>html has no background, so the one of body goes to the whole canvas. With the 142px padding of html and the browser's 8px margin, body is left with a width of 100px and a height of 0px.</p></div>
+<div class="cap" data-t="9" data-step="html paints two strips"><h3>2. html paints two strips</h3><p>On html, <code>--s</code> does not exist, so <code>var()</code> takes its fallback. The image is cut 5px from the edge, where everything is midnight blue. It is stretched into two strips, at the top and at the bottom. The sides are 0 wide.</p></div>
+<div class="cap" data-t="18" data-step="An area around body"><h3>3. An area around body</h3><p>On body, the image area sticks out by 217q at the top and bottom, and by 164q on the sides. It is about 410px wide and high. At this size, the gradient has a single 75.6px disc, in the center.</p></div>
+<div class="cap" data-t="28" data-step="Four corners, one disc"><h3>4. Four corners, one disc</h3><p>Each corner takes 66.7% of the image both ways. That is more than half: the four corners overlap, and each one holds the whole disc.</p></div>
+<div class="cap" data-t="38" data-step="The corners leave a cross"><h3>5. The corners leave a cross</h3><p>Each corner is squeezed into 44% of the area. There are now four discs of 49.9px. Between the corners, the coral shows: a cross. The two strips of html cut its vertical arm.</p></div>
+<div class="cap" data-t="49" data-step="p shows the whole image"><h3>6. p shows the whole image</h3><p>p has the same size as body, with a smaller area. <code>50%/50%</code> puts each quarter of the image back in its place, at full size. The disc is still 75.6px wide, and the square is too big.</p></div>
+<div class="cap" data-t="58" data-step="p shrinks"><h3>7. p shrinks</h3><p><code>scale:.66</code> brings the square down to about 90px, and the disc to 49.9px, like the four others. The square hides the middle of the cross: two squares and a cut band are left.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="169 characters · 100% match"><h3>8. Result: 169 characters</h3><p>One gradient, cut in three ways. The coral red is what it does not cover.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0606 = (fig) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const B = by('b'), G = by('g'), R = by('r'), L = by('l'), live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const DISC = '#c0d6e7', INK = '#2d3464', TEAL = '#12806f', BLUE = '#3a6fd8', LILAC = '#8a4fc9';
+  /* image areas [left, top, width, height], from the computed outsets */
+  const Q = 96 / 101.6, BODY = [150, 150, 100, 0];
+  const AB = [150 - 164 * Q, 150 - 217 * Q, 100 + 328 * Q, 434 * Q];
+  const AP = [150 - 19 * Q, 150 - 72 * Q, 100 + 38 * Q, 144 * Q];
+  const put = (e, [x, y, w, h]) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const disc = (e, cx, cy, r, col) => { e.style.background = `radial-gradient(circle at ${cx}px ${cy}px,${DISC} ${r}px,${col} calc(${r}px + .6px * var(--k, 1)))`; };
+  /* one corner: a share f of the area, at corner i; the image is drawn at scale f / 0.667 */
+  const corner = (i, f) => {
+    const w = AB[2] * f, h = AB[3] * f, r = i % 2, b = i > 1;
+    return [AB[0] + (r ? AB[2] - w : 0), AB[1] + (b ? AB[3] - h : 0), w, h];
+  };
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 67.2, 68.4) : 0;
+    const col = (a) => (teach <= 0 ? INK : teach >= 1 ? a : `color-mix(in srgb, ${a} ${(teach * 100).toFixed(1)}%, ${INK})`);
+    const done = t >= 68.4; /* the end shows the three real border images */
+    const show = (e, o) => { e.style.opacity = done ? 0 : o; };
+    /* html: two strips, stretched from the edges of the canvas */
+    const kh = pr(t, 10.2, 12.4), hh = 5 + 50 * kh;
+    put(B.h1, [0, -1, 400, hh + 1]); put(B.h2, [0, 300 - hh, 400, hh + 1]); /* 1px past the canvas: no line on the edge of the stage */
+    for (const e of [B.h1, B.h2]) { e.style.background = col(TEAL); e.style.opacity = pr(t, 9.4, 10); }
+    /* body: the area, the whole image, then its four corners */
+    const ka = pr(t, 18.8, 21);
+    put(G.b, t < 9 ? BODY : lerp(BODY, AB, ka));
+    show(G.b, t < 18 ? win(t, 1, 9) : win(t, 18.2, 28.4));
+    put(B.u, AB); disc(B.u, AB[2] / 2, AB[3] / 2, 40 * Q, col(BLUE));
+    show(B.u, t < 38.8 ? pr(t, 21.4, 22.6) : 0);
+    for (let i = 0; i < 4; i++) {
+      const a = 39 + 1.1 * i, k = pr(t, a, a + 1.6), f = 0.667 + (0.44 - 0.667) * k, z = f / 0.667;
+      const box = corner(i, f), s = B['s' + i], g = G['s' + i];
+      put(s, box); put(g, box);
+      const cx = (AB[2] / 2) * z, cy = (AB[3] / 2) * z;
+      disc(s, i % 2 ? box[2] - cx : cx, i > 1 ? box[3] - cy : cy, 40 * Q * z, col(BLUE));
+      show(s, t >= 38.7 ? 1 : 0);
+      /* step 4 shows the corners one at a time, then all of them */
+      const o = 28.6 + 1.7 * i;
+      show(g, t < 38 ? Math.max(win(t, o, o + 1.7), win(t, 35.4, 38.1)) : win(t, 38, 48.6));
+      g.style.background = t < 38 ? `rgb(255 255 255 / ${(0.22 * win(t, o, o + 1.7)).toFixed(3)})` : 'none';
+    }
+    /* p: its own area, then the scale */
+    const kp = pr(t, 49.6, 51.2), z = 1 - 0.34 * pr(t, 59.2, 61.2);
+    const ap = [200 - (AP[2] / 2) * z, 150 - (AP[3] / 2) * z, AP[2] * z, AP[3] * z];
+    put(B.p, ap); disc(B.p, ap[2] / 2, ap[3] / 2, 40 * Q * z, col(LILAC));
+    /* at the end, it stays 1px inside the real image of p: no line shows between the four pieces */
+    B.p.style.opacity = pr(t, 51.4, 52.6); B.p.style.clipPath = done ? 'inset(1px)' : 'none';
+    put(G.p, t < 51.2 ? lerp(BODY, AP, kp) : ap);
+    show(G.p, win(t, 49.1, 66.8));
+    for (const k in R) R[k].style.opacity = done ? 1 : 0;
+    for (const k in L) L[k].style.opacity = +k === step ? 1 : 0;
+    live.textContent = step === 0 ? '400 − 2 × (142 + 8) = 100px · 300 − 2 × (142 + 8) = 0px'
+      : step === 1 ? n('59q = 55.75px')
+      : step === 2 ? n('100 + 2 × 154.96 = 409.92px · 2 × 205.04 = 410.08px')
+      : step === 3 ? n('66.7% × 409.92 = 273.4px')
+      : step === 4 ? n('44 ÷ 66.7 = 0.66 · 0.66 × 75.6 = 49.9px')
+      : step === 5 ? n('100 + 2 × 17.95 = 135.91px · 2 × 68.03 = 136.06px')
+      : step === 6 ? n('0.66 × 136 = 89.8px · 0.66 × 75.6 = 49.9px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
