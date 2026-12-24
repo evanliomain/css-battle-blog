@@ -1,0 +1,116 @@
+<figure class="anim t1222" data-duration="48" data-scene="t1222" data-wide="-490 -185 1380 670" data-off-label="-482 400" style="--bg:#fef6e2">
+<style>
+.t1222 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:2}
+.t1222 .scene svg.t1222-top{z-index:52}
+.t1222 .scene svg .t1222-u{fill:none;stroke:#fff;stroke-width:calc(4px * var(--k, 1))}
+.t1222 .scene svg .t1222-l{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1))}
+.t1222 .scene svg .t1222-o{fill:none;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t1222 .scene svg .t1222-h{fill:#101528;stroke:#fff;stroke-width:1px;paint-order:stroke}
+.t1222 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1222 .legend .t1222-dash{background:none;border:1.5px dashed currentColor;box-shadow:none;box-sizing:border-box}
+.t1222 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1222 .scene .zlab{font-size:9.5px;padding:0 3px}}
+@media (min-width:701px){.t1222{container-type:inline-size}.t1222 .anim-col{grid-template-columns:minmax(0,1fr)}.t1222[data-view="wide"] .stage{width:100cqw}.t1222[data-view="wide"] .anim-side{margin-top:calc(100cqw * 670 / 1380 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, deux carrés corail contre les bords gauche et droit, chacun mordu par un disque central de la couleur du fond{% else %}On a cream background, two coral squares against the left and right edges, each bitten by a central disc in the color of the background{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect data-f="a"/><rect data-f="b"/><rect data-f="body"/></svg>
+<svg class="t1222-top" viewBox="0 0 400 300" aria-hidden="true"><rect class="t1222-o" data-f="html" stroke="#101528"/><rect class="t1222-o" data-f="edge" stroke="#0b6b5e"/><g data-g="a"><path class="t1222-u"/><path class="t1222-l"/><path class="t1222-h" d="M1 0L-9 -5V5Z"/></g><g data-g="b"><path class="t1222-u"/><path class="t1222-l"/><path class="t1222-h" d="M1 0L-9 -5V5Z"/></g></svg>
+<span class="zlab" data-l="html">html 400 × 300</span>
+<span class="zlab" data-l="body0">body 384 × 284</span>
+<span class="zlab" data-l="offa">26lh 9lh</span>
+<span class="zlab" data-l="offb">−26lh −9lh</span>
+<span class="zlab" data-l="body1">{% if include.lang == "fr" %}668,16 × 494,16{% else %}668.16 × 494.16{% endif %}</span>
+<span class="zlab" data-l="sqa">120 × 120</span>
+<span class="zlab" data-l="sqb">120 × 120</span>
+<span class="zlab" data-l="body2">{% if include.lang == "fr" %}200,45 × 197,66{% else %}200.45 × 197.66{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i class="t1222-dash"></i>html</span><span><i style="--c:#f59a23"></i>{% if include.lang == "fr" %}ombre 26lh 9lh{% else %}shadow 26lh 9lh{% endif %}</span><span><i style="--c:#8f6fe0"></i>{% if include.lang == "fr" %}ombre −26lh −9lh{% else %}shadow −26lh −9lh{% endif %}</span><span><i style="--c:#2fb5a0"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stYle><span data-on="1 5">*{background:#fef6e2}</span>&amp;{<span data-on="2 6">color:ED736E</span>;<span data-on="4">scale:.3.4</span>;<span data-on="2">box-shadow:26lh 9lh,-26lh -9lh</span>;<span data-on="3 5" data-tone="2">*{border-radius:50%;scale:1.74</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>Seuls html et body sont affichés. html remplit la fenêtre, et body laisse une marge de 8px de chaque côté. Voici d'abord la page sans l'échelle de html.</p></div>
+<div class="cap" data-t="7" data-step="Deux ombres"><h3>2. Deux ombres</h3><p>Chaque ombre est une copie de html, à 468px sur le côté et 162px plus haut ou plus bas. Sans l'échelle de html, les deux seraient hors du canevas.</p></div>
+<div class="cap" data-t="16" data-step="body grandit"><h3>3. body grandit</h3><p>Le rayon de 50 % fait de body une ellipse. Son échelle de 1,74 l'agrandit autour du centre. Elle recouvre un coin de chaque ombre.</p></div>
+<div class="cap" data-t="25" data-step="html se tasse"><h3>4. html se tasse</h3><p>L'échelle de html tasse tout en même temps&nbsp;: la boîte, ses ombres, leurs décalages et body. Un rectangle de 400 × 300 devient un carré de 120 × 120.</p></div>
+<div class="cap" data-t="34" data-step="Les morsures"><h3>5. Les morsures</h3><p>body est peint par-dessus les ombres, dans la couleur du fond. Là où il les recouvre, il semble les découper.</p></div>
+<div class="cap" data-t="41" data-step="Résultat" data-live="115 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 115 caractères</h3><p>Les deux ombres prennent la couleur du texte. Le disque se confond avec le fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>Only html and body are displayed. html fills the window, and body leaves a margin of 8px on every side. Here is the page without the scale of html first.</p></div>
+<div class="cap" data-t="7" data-step="Two shadows"><h3>2. Two shadows</h3><p>Each shadow is a copy of html, 468px to the side and 162px higher or lower. Without the scale of html, both would be outside the canvas.</p></div>
+<div class="cap" data-t="16" data-step="body grows"><h3>3. body grows</h3><p>The radius of 50% turns body into an ellipse. Its scale of 1.74 makes it grow around the center. It covers a corner of each shadow.</p></div>
+<div class="cap" data-t="25" data-step="html squashes it all"><h3>4. html squashes it all</h3><p>The scale of html squashes everything at once: the box, its shadows, their offsets and body. A rectangle of 400 × 300 becomes a square of 120 × 120.</p></div>
+<div class="cap" data-t="34" data-step="The bites"><h3>5. The bites</h3><p>body is painted over the shadows, in the color of the background. Where it covers them, it seems to cut them.</p></div>
+<div class="cap" data-t="41" data-step="Result" data-live="115 characters · 100% match"><h3>6. Result: 115 characters</h3><p>Both shadows take the color of the text. The disc blends into the background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1222 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const F = Object.fromEntries($$('.scene [data-f]').map((e) => [e.dataset.f, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const Z = Object.fromEntries($$('.scene [data-l]').map((e) => [e.dataset.l, e]));
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const DX = 468, DY = 162;
+  return (t) => {
+    const wide = fig.dataset.view === 'wide';
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 41.4, 43) : 0;
+    const ka = pr(t, 7.8, 10), kb = pr(t, 11, 13.2), rd = pr(t, 16.8, 18.6), gr = pr(t, 19.6, 22), sq = pr(t, 26, 30);
+    const sx = lerp(1, 0.3, sq), sy = lerp(1, 0.4, sq), s = lerp(1, 1.74, gr);
+    /* a box w × h centered on (cx, cy) of html, once html is scaled */
+    const box = (e, cx, cy, w, h) => {
+      e.setAttribute('x', 200 + (cx - w / 2) * sx); e.setAttribute('y', 150 + (cy - h / 2) * sy);
+      e.setAttribute('width', w * sx); e.setAttribute('height', h * sy);
+    };
+    const ell = (e) => { e.setAttribute('rx', 192 * s * sx * rd); e.setAttribute('ry', 142 * s * sy * rd); };
+    box(F.html, 0, 0, 400, 300);
+    box(F.a, DX * ka, DY * ka, 400, 300);
+    box(F.b, -DX * kb, -DY * kb, 400, 300);
+    /* canvas only: the squares run on past the edge, so that no pale column shows once the stage is scaled */
+    if (!wide && sq === 1) { F.a.setAttribute('width', 126); F.b.setAttribute('x', -6.4); F.b.setAttribute('width', 126); }
+    [F.body, F.edge].forEach((e) => { box(e, 0, 0, 384 * s, 284 * s); ell(e); });
+    F.a.style.fill = mix(teach, '#f59a23', '#ed736e'); F.b.style.fill = mix(teach, '#8f6fe0', '#ed736e');
+    F.a.style.opacity = pr(t, 7.8, 8.2); F.b.style.opacity = pr(t, 11, 11.4);
+    F.body.style.fill = mix(teach, '#2fb5a0', '#fef6e2');
+    /* before the bites, body lets the covered corners show through */
+    F.body.style.fillOpacity = teach ? lerp(0.72, 1, pr(t, 35, 37)) : 1;
+    const guide = 1 - pr(t, 41.4, 42.4);
+    F.html.style.opacity = guide * (1 - pr(t, 35, 36)); F.edge.style.opacity = guide;
+    [['a', DX * ka, DY * ka, win(t, 8, 25)], ['b', -DX * kb, -DY * kb, win(t, 11.2, 25)]].forEach(([g, x, y, v]) => {
+      const [u, l, h] = G[g].children, d = `M200 150L${200 + x} ${150 + y}`;
+      u.setAttribute('d', d); l.setAttribute('d', d);
+      h.style.transform = `translate(${200 + x}px,${150 + y}px) rotate(${Math.atan2(y, x) * 180 / Math.PI}deg) scale(var(--k, 1))`;
+      G[g].style.opacity = v * (1 - pr(t, 16.2, 16.8));
+    });
+    const put = (l, x, y, v) => { Z[l].style.setProperty('--x', x + 'px'); Z[l].style.setProperty('--y', y + 'px'); Z[l].style.opacity = v; };
+    put('html', 200, wide ? -36 : 24, win(t, 0.4, 7.6));
+    put('body0', 200, 150, win(t, 1.4, 7.6));
+    put('offa', 668, 390, wide ? win(t, 10, 25.6) : 0);
+    put('offb', -268, -84, wide ? win(t, 13.2, 25.6) : 0);
+    put('body1', 200, 150, win(t, 22, 26));
+    put('sqa', wide ? 530 : 340, wide ? 215 : 234, win(t, 30, 41.2));
+    put('sqb', wide ? -130 : 60, wide ? 85 : 66, win(t, 30, 41.2));
+    put('body2', 200, wide ? 350 : 227, win(t, 30, 41.2));
+    live.textContent = t < 7 ? '400 − 8 − 8 = 384px'
+      : t < 16 ? '26 × 18 = 468px, 9 × 18 = 162px'
+      : t < 25 ? n('384 × 1.74 = 668.16px')
+      : t < 34 ? (t < 26 ? n('scale' + c + '0.3 / 0.4') : n('html' + c + (400 * sx).toFixed(0) + ' × ' + (300 * sy).toFixed(0) + 'px'))
+      : t < 41 ? n('668.16 × 0.3 = 200.45px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
