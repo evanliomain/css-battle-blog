@@ -1,0 +1,114 @@
+<figure class="anim t0517" data-duration="76" data-scene="t0517" data-wide="-80 -60 560 420" data-off-label="-76 -56" style="--bg:#282828">
+<style>
+.t0517 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0517 .scene [data-b] i{position:absolute;display:block}
+.t0517 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t0517 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0517 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0517 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond turquoise foncé, une fine croix sombre avec des blocs jaunes en escalier dans ses quatre angles{% else %}On a dark turquoise background, a thin dark cross with yellow stepped blocks in its four corners{% endif %}"><div class="scene">
+<div data-b="teal" style="left:-600px;top:-600px;width:1600px;height:1500px;background:#51a499"></div>
+<div data-b="strip" style="left:178px;top:50px;width:44px;height:200px;background:#282828"></div>
+<div data-b="html"><i></i><i></i><i></i><i></i></div>
+<div data-b="body"><i data-g></i><i></i><i></i><i></i><i></i></div>
+<div data-d style="left:100px;top:130px;width:40px;height:40px"></div><div data-d style="left:260px;top:130px;width:40px;height:40px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">200 × 120px</span>
+<span class="zlab" data-l="b1" style="--x:50px;--y:150px">100px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:45px">90px</span>
+<span class="zlab" data-l="a2" style="--x:140px;--y:72px">80px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:72px">40px</span>
+<span class="zlab" data-l="c2" style="--x:260px;--y:72px">80px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:28px">{% if include.lang == "fr" %}html&nbsp;: 90deg{% else %}html: 90deg{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:28px">{% if include.lang == "fr" %}html&nbsp;: 90deg{% else %}html: 90deg{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 180deg{% else %}body: 180deg{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:20px">3in = 288px</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:28px">{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:76px;--y:150px">body</span>
+<span class="zlab" data-l="c7" style="--x:324px;--y:150px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7a66"></i>{% if include.lang == "fr" %}tirets de html{% else %}dashes of html{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}tirets de body{% else %}dashes of body{% endif %}</span><span><i style="--c:#4c4778"></i>{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">border-block:5ch dashed#EAC049</span>;<span data-on="3">margin:-40 0</span>;<span data-on="1 7" data-tone="2">background:#282828</span>;<span data-on="4 5">rotate:90deg</span>}<span data-on="1">&amp;{margin:90 100</span>;<span data-on="6">outline:solid 3in#51A499</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p><code>&amp;</code> vise html. Ses marges laissent une boîte de 200 × 120px au centre. Son fond sombre va à tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Deux bordures en tirets"><h3>2. Deux bordures en tirets</h3><p><code>border-block</code> ne dessine que le haut et le bas, sur 40px d'épaisseur. Dans mon Chrome, chaque bordure a deux tirets de 80px, séparés par un trou de 40px.</p></div>
+<div class="cap" data-t="19" data-step="body, posé sur html"><h3>3. body, posé sur html</h3><p>body a les mêmes bordures et le même fond sombre. Sa marge de -40px le fait passer sur les bordures de html&nbsp;: les deux boîtes se recouvrent exactement.</p></div>
+<div class="cap" data-t="29" data-step="html tourne"><h3>4. html tourne</h3><p><code>rotate:90deg</code> fait tourner html autour de son centre, et body tourne avec. Les bordures sont maintenant à gauche et à droite.</p></div>
+<div class="cap" data-t="39" data-step="body tourne encore"><h3>5. body tourne encore</h3><p>La règle est sur <code>*</code>, body a donc aussi son propre 90deg. Le total fait 180deg&nbsp;: body est de nouveau couché, et html reste debout.</p></div>
+<div class="cap" data-t="50" data-step="Un outline de 288px"><h3>6. Un outline de 288px</h3><p><code>3in</code> fait 288px. L'outline de html couvre le canevas sombre tout autour de sa boîte, mais pas body, qui dépasse des deux côtés.</p></div>
+<div class="cap" data-t="60" data-step="Le rôle du fond sombre"><h3>7. Le rôle du fond sombre</h3><p>Le haut et le bas de la croix, c'est le canevas, vu à travers html. Les bouts gauche et droit sont le fond de body&nbsp;: sans lui, ils deviennent turquoise.</p></div>
+<div class="cap" data-t="71" data-step="Résultat" data-live="125 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 125 caractères</h3><p>html fait la moitié debout, body la moitié couchée, et l'outline fait le fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p><code>&amp;</code> matches html. Its margins leave a box of 200 × 120px in the center. Its dark background goes to the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="Two dashed borders"><h3>2. Two dashed borders</h3><p><code>border-block</code> draws the top and the bottom only, 40px thick. In my Chrome, each border gets two dashes of 80px, with a gap of 40px between them.</p></div>
+<div class="cap" data-t="19" data-step="body, on top of html"><h3>3. body, on top of html</h3><p>body has the same borders and the same dark background. Its margin of -40px puts it over the borders of html: the two boxes cover each other exactly.</p></div>
+<div class="cap" data-t="29" data-step="html turns"><h3>4. html turns</h3><p><code>rotate:90deg</code> turns html around its center, and body turns with it. The borders are now on the left and on the right.</p></div>
+<div class="cap" data-t="39" data-step="body turns again"><h3>5. body turns again</h3><p>The rule is on <code>*</code>, so body also has its own 90deg. They add up to 180deg: body lies flat again, while html stands upright.</p></div>
+<div class="cap" data-t="50" data-step="A 288px outline"><h3>6. A 288px outline</h3><p><code>3in</code> is 288px. The outline of html covers the dark canvas all around its box, but not body, which sticks out on both sides.</p></div>
+<div class="cap" data-t="60" data-step="What the dark does"><h3>7. What the dark does</h3><p>The top and the bottom of the cross are the canvas, seen through html. The left and right ends are the background of body: without it, they turn turquoise.</p></div>
+<div class="cap" data-t="71" data-step="Result" data-live="125 characters · 100% match"><h3>8. Result: 125 characters</h3><p>html makes the upright half, body makes the flat half, and the outline makes the background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0517 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const hd = [...E.html.children], [bg, ...bd] = E.body.children;
+  const guides = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#282828', INK = '#eac049', RED = '#ff7a66', LILAC = '#a99bff', VIOLET = '#4c4778';
+  /* four dashes, 80 x 40px, on the top and bottom borders of a 200 x 120px box */
+  const place = (list) => list.forEach((d, n) => { d.style.cssText = `left:${n % 2 ? 120 : 0}px;top:${n > 1 ? 80 : 0}px;width:80px;height:40px;`; });
+  place(hd); place(bd);
+  for (const e of [E.html, E.body]) { e.style.left = '100px'; e.style.top = '90px'; e.style.width = '200px'; e.style.height = '120px'; }
+  bg.style.cssText = 'left:0;top:0;width:200px;height:120px;';
+  const W = { a1: [2, 9], b1: [3, 9], c1: [3, 9], a2: [12.4, 19], b2: [13, 19], c2: [12.4, 19], a3: [23, 29], a4: [32.4, 39], a5: [39.4, 50], b5: [43.4, 50], a6: [53.4, 60], a7: [61, 71], b7: [62.4, 71], c7: [62.4, 71] };
+  return (t) => {
+    const done = t >= 73.4;
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 72, 73.4) : 0;
+    const line = 1 - pr(t, 72, 73.4);
+    const th = 90 * pr(t, 30, 32.4), tb = 90 * pr(t, 40.6, 43.2), out = 288 * pr(t, 50.8, 53.4);
+    const see = win(t, 64, 69.6);
+    E.html.style.transform = `rotate(${th}deg)`;
+    E.body.style.transform = `rotate(${th + tb}deg)`;
+    E.html.style.opacity = pr(t, 0.4, 1.6);
+    E.html.style.boxShadow = done || !out ? 'none' : `0 0 0 ${out}px #51a499`;
+    const edge = `calc(1.5px * var(--k, 1)) solid rgb(255 255 255 / ${line.toFixed(3)})`;
+    E.html.style.outline = E.body.style.outline = done ? 'none' : edge;
+    hd.forEach((d) => { d.style.background = mix(teach, RED, INK); d.style.opacity = pr(t, 9.8, 11.6); });
+    E.body.style.opacity = pr(t, 20.4, 22.4);
+    bd.forEach((d) => { d.style.background = mix(teach, LILAC, INK); });
+    bg.style.background = mix(teach, VIOLET, DARK);
+    bg.style.opacity = 1 - see;
+    /* final colors: turquoise under everything, and the dark parts cut under the dashes, so no seam shows */
+    E.teal.style.visibility = E.strip.style.visibility = done ? 'visible' : 'hidden';
+    bg.style.clipPath = done ? 'polygon(78px 0,122px 0,122px 38px,200px 40px,200px 80px,122px 82px,122px 120px,78px 120px,78px 82px,0 80px,0 40px,78px 38px)' : 'none';
+    guides.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 100 = 200px · 300 − 2 × 90 = 120px'
+      : t < 19 ? '5ch = 40px · 80 + 40 + 80 = 200px'
+      : t < 29 ? '40 + 2 × 40 = 120px'
+      : t < 39 ? 'html' + c + '200 × 120px → 120 × 200px'
+      : t < 50 ? '90 + 90 = 180deg'
+      : t < 60 ? '3 × 96 = 288px'
+      : t < 71 ? (fr ? 'bouts' : 'ends') + c + '2 × 40 × 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
