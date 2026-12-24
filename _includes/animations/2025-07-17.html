@@ -1,0 +1,98 @@
+<figure class="anim t0717" data-duration="68" data-scene="t0717" data-wide="-60 -60 520 420" data-off-label="-56 -56" style="--bg:#fff">
+<style>
+.t0717 .scene [data-b],.t0717 .scene [data-d]{position:absolute;box-sizing:border-box}
+.t0717 .scene [data-b=html],.t0717 .scene [data-d=html]{left:65px;top:60px;width:250px;height:210px}
+.t0717 .scene [data-b=body],.t0717 .scene [data-d=body]{left:130px;top:120px;width:100px;height:120px}
+.t0717 .scene [data-b=under]{left:-900px;top:-900px;width:2200px;height:2100px}
+.t0717 .scene [data-d]{outline:calc(1.5px * var(--k, 1)) dashed #14142a;outline-offset:calc(-0.75px * var(--k, 1));filter:drop-shadow(0 0 calc(1px * var(--k, 1)) #fff);opacity:0}
+.t0717 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0717 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0717 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu marine, deux rectangles bleu clair qui se chevauchent en diagonale, avec un L blanc en bas à gauche et un autre en haut à droite de celui de devant{% else %}On a navy blue background, two light blue rectangles overlapping diagonally, with a white L at the bottom left and another at the top right of the front one{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="under"></div><div data-b="body"></div><div data-d="html"></div><div data-d="body"></div>
+<span class="zlab" data-l="h1" style="--x:190px;--y:165px">{% if include.lang == "fr" %}html : 250 × 210px{% else %}html: 250 × 210px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:180px;--y:180px">body</span>
+<span class="zlab" data-l="m2" style="--x:66px;--y:205px">65 + 65</span>
+<span class="zlab" data-l="n2" style="--x:180px;--y:46px">60 + 60</span>
+<span class="zlab" data-l="i3" style="--x:180px;--y:262px">2in = 192px</span>
+<span class="zlab" data-l="f4" style="--x:274px;--y:180px">12px</span>
+<span class="zlab" data-l="c5" style="--x:84px;--y:84px">{% if include.lang == "fr" %}-60,47px{% else %}-60.47px{% endif %}</span>
+<span class="zlab" data-l="d5" style="--x:262px;--y:276px">{% if include.lang == "fr" %}60,47px{% else %}60.47px{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:220px;--y:42px">{% if include.lang == "fr" %}40px → · 60,47px ↑{% else %}40px → · 60.47px ↑{% endif %}</span>
+<span class="zlab" data-l="h7" style="--x:300px;--y:287px">{% if include.lang == "fr" %}html : plus grand{% else %}html: bigger{% endif %}</span>
+<span class="zlab" data-l="s7" style="--x:200px;--y:36px">9in = 864px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}rectangle de devant{% else %}front rectangle{% endif %}</span><span><i style="--c:#ffd166"></i>{% if include.lang == "fr" %}cadre blanc{% else %}white frame{% endif %}</span><span><i style="--c:#ff7a66"></i>{% if include.lang == "fr" %}copies bleu marine{% else %}navy copies{% endif %}</span><span><i style="--c:#38bdf8"></i>{% if include.lang == "fr" %}rectangle de derrière{% else %}back rectangle{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}fond{% else %}background{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE><span data-on="1 2" data-tone="2">*</span>{<span data-on="1 2">margin:60 85 30 65;</span><span data-on="5 7" data-tone="2">color:243D83;</span>box-shadow:<span data-on="3">inset 2in 0#6592CF</span>,<span data-on="5">-64q -64q,64q 64q</span>,<span data-on="4">0 0 0 3vw#fff</span>,<span data-on="6">5ch -64q#6592CF</span>,<span data-on="7">0 0 0 9in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes, une règle"><h3>1. Deux boîtes, une règle</h3><p><code>*</code> vise html et body. html est le premier : ses marges lui laissent 400 − 65 − 85 = 250px de large et 300 − 60 − 30 = 210px de haut. Les marges sans unité sont lues en pixels, car la page n'a pas de doctype.</p></div>
+<div class="cap" data-t="8" data-step="Les marges s'additionnent"><h3>2. Les marges s'additionnent</h3><p>body est dans html et reçoit les mêmes marges. Sa boîte commence donc à 130px du bord gauche et à 120px du haut. Elle fait 100 × 120px : c'est le rectangle de devant.</p></div>
+<div class="cap" data-t="16" data-step="body se remplit"><h3>3. body se remplit</h3><p>La première ombre est intérieure. Elle avance depuis la gauche, sur 192px au plus. body n'en fait que 100 : il est rempli. html a les mêmes ombres, je les montre à l'étape 7.</p></div>
+<div class="cap" data-t="25" data-step="Un cadre blanc"><h3>4. Un cadre blanc</h3><p><code>0 0 0 3vw#fff</code> ne se décale pas, elle s'étale seulement : 3 % de 400px, soit 12px tout autour de body.</p></div>
+<div class="cap" data-t="32" data-step="Deux copies coupent le cadre"><h3>5. Deux copies coupent le cadre</h3><p>Ces deux copies de body n'ont pas de couleur à elles : elles prennent le bleu marine de <code>color</code>. Elles sont avant le cadre dans la liste, donc au-dessus. Il reste deux L blancs.</p></div>
+<div class="cap" data-t="42" data-step="Le rectangle de derrière"><h3>6. Le rectangle de derrière</h3><p>Une copie bleu clair part vers la droite et vers le haut. Elle est après le cadre dans la liste, donc dessous : le L en haut à droite reste visible.</p></div>
+<div class="cap" data-t="50" data-step="Le fond cache html"><h3>7. Le fond cache html</h3><p>html a peint les mêmes ombres autour de sa boîte, en plus grand. La dernière ombre de body s'étale de 864px, sous les cinq autres mais au-dessus de html : la version de html disparaît.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="128 caractères · 100 % identique"><h3>8. Résultat : 128 caractères</h3><p>Tout ce qui se voit vient de body : une boîte de 100 × 120px et six ombres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes, one rule"><h3>1. Two boxes, one rule</h3><p><code>*</code> matches html and body. html comes first: its margins leave 400 − 65 − 85 = 250px in width and 300 − 60 − 30 = 210px in height. The unitless margins are read as pixels, because the page has no doctype.</p></div>
+<div class="cap" data-t="8" data-step="The margins add up"><h3>2. The margins add up</h3><p>body is inside html and gets the same margins. So its box starts 130px from the left edge and 120px from the top. It is 100 × 120px: the front rectangle.</p></div>
+<div class="cap" data-t="16" data-step="body fills up"><h3>3. body fills up</h3><p>The first shadow is an inner one. It comes in from the left, up to 192px. body is only 100px wide, so it is filled. html has the same shadows: I show them in step 7.</p></div>
+<div class="cap" data-t="25" data-step="A white frame"><h3>4. A white frame</h3><p><code>0 0 0 3vw#fff</code> does not move, it only spreads: 3% of 400px, so 12px all around body.</p></div>
+<div class="cap" data-t="32" data-step="Two copies cut the frame"><h3>5. Two copies cut the frame</h3><p>These two copies of body have no color of their own: they take the navy blue of <code>color</code>. They come before the frame in the list, so they are above it. Two white L shapes are left.</p></div>
+<div class="cap" data-t="42" data-step="The back rectangle"><h3>6. The back rectangle</h3><p>A light blue copy goes right and up. It comes after the frame in the list, so it is below: the top right L stays visible.</p></div>
+<div class="cap" data-t="50" data-step="The background hides html"><h3>7. The background hides html</h3><p>html has painted the same shadows around its own box, only bigger. The last shadow of body spreads 864px, below the other five but above html: the version of html disappears.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="128 characters · 100% match"><h3>8. Result: 128 characters</h3><p>Everything you see comes from body: one box of 100 × 120px and six shadows.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0717 = (fig) => {
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const html = $('[data-b=html]'), under = $('[data-b=under]'), body = $('[data-b=body]');
+  const dh = $('[data-d=html]'), db = $('[data-d=body]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', pc = fr ? '3\u00a0%' : '3%';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const LIGHT = '#6592cf', NAVY = '#243d83', WHITE = '#fff';
+  const W = { h1: [2, 8], b2: [10.5, 16], m2: [11, 16], n2: [11.4, 16], i3: [19.4, 25], f4: [27.4, 32], c5: [35.6, 42], d5: [36, 42], r6: [45, 50], h7: [52.4, 57], s7: [58, 63] };
+  /* real box shadows, in the order of the code; the 64q copies are drawn 60px away, where the target has its edges */
+  const list = (C, fill, cut, ring, back, spread) => [`inset ${fill}px 0 ${C[0]}`, `${-60 * cut}px ${-60 * cut}px ${C[2]}`, `${60 * cut}px ${60 * cut}px ${C[2]}`, `0 0 0 ${ring}px ${C[1]}`, `${40 * back}px ${-60 * back}px ${C[3]}`, `0 0 0 ${spread}px ${C[4]}`].join(',');
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 63.4, 64.8) : 0;
+    const C = [mix(teach, '#45c486', LIGHT), mix(teach, '#ffd166', WHITE), mix(teach, '#ff7a66', NAVY), mix(teach, '#38bdf8', LIGHT), mix(teach, '#a99bff', NAVY)];
+    const s = pr(t, 56.6, 60);
+    body.style.boxShadow = list(C, 192 * pr(t, 16.8, 19.4), pr(t, 33, 35.6), 12 * pr(t, 25.8, 27.4), pr(t, 43, 45), t >= 60 ? 864 : 360 * s);
+    /* html paints the same list around its own box, below body (darker in teaching colors) */
+    html.style.boxShadow = list(C.map((x) => mix(1 - 0.5 * teach, x, '#3a4058')), 192, 1, 12, 1, 864);
+    html.style.opacity = t >= 60 ? 0 : pr(t, 50.8, 52.4);
+    /* once body's last shadow covers everything, the same color goes under it: no seam around the box */
+    under.style.background = C[4];
+    under.style.opacity = t >= 60 ? 1 : 0;
+    dh.style.opacity = Math.max(pr(t, 0.4, 1.4) * (1 - pr(t, 16, 17)), win(t, 51, 57.4));
+    db.style.opacity = pr(t, 8.6, 9.8) * (1 - pr(t, 63, 63.6));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 65 − 85 = 250 · 300 − 60 − 30 = 210'
+      : t < 16 ? '65 + 65 = 130px · 60 + 60 = 120px'
+      : t < 25 ? '2in = 2 × 96 = 192px · 192 > 100'
+      : t < 32 ? '3vw = ' + pc + ' × 400 = 12px'
+      : t < 42 ? n('64q = 16mm = 60.47px') + ' · ' + (fr ? 'écart sur la cible' : 'gap on the target') + c + '60px'
+      : t < 50 ? n('5ch = 40px · 64q = 60.47px')
+      : t < 63 ? '9in = 9 × 96 = 864px · 400 − 230 = 170px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
