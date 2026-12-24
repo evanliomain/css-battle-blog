@@ -1,0 +1,105 @@
+<figure class="anim t0501" data-duration="63" data-scene="t0501" data-wide="-50 -250 500 655" data-off-label="-46 378" style="--bg:#3f4869">
+<style>
+.t0501 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0501 .scene [data-b="page"]{width:400px;height:300px;background:#fff}
+.t0501 .scene [data-b="tile"],.t0501 .scene [data-b="above"]{width:400px;height:300px}
+.t0501 .scene [data-b="round"]{width:260px;height:260px;border-radius:50%;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0501 .scene [data-b="end"]{width:400px;height:300px;background:radial-gradient(1q at top,#3F4869,5pc,#F4DA64 0 130px,#3F4869)0 74q;opacity:0}
+.t0501 .scene [data-b="s1"],.t0501 .scene [data-b="s2"],.t0501 .scene [data-b="s3"]{width:50px;height:50px;left:175px;top:20px;opacity:0}
+.t0501 .scene [data-b="body"]{width:50px;height:50px;left:175px;top:20px;border:calc(2px * var(--k, 1)) dashed #ff7a66;opacity:0}
+.t0501 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0501 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0501 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-gris foncé, un demi-anneau jaune ouvert vers le haut, avec un carré jaune au coin extérieur de chaque bout et un troisième sous l'anneau, au centre{% else %}On a dark blue gray background, a yellow half ring open at the top, with a yellow square at the outer corner of each end and a third one below the ring, in the center{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="above"></div><div data-b="tile"></div><div data-b="round"></div><div data-b="end"></div>
+<div data-b="s1"></div><div data-b="s2"></div><div data-b="s3"></div><div data-b="body"></div>
+<span class="zlab" data-l="t1" style="--x:200px;--y:220px">{% if include.lang == "fr" %}la tuile de html{% else %}the tile of html{% endif %}</span>
+<span class="zlab" data-l="r1" style="--x:200px;--y:146px">130px</span>
+<span class="zlab" data-l="r2" style="--x:200px;--y:62px">80px</span>
+<span class="zlab" data-l="q2" style="--x:200px;--y:146px">130px</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:36px">{% if include.lang == "fr" %}69,92px{% else %}69.92px{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:36px">{% if include.lang == "fr" %}la tuile du dessus{% else %}the tile above{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:140px;--y:45px">body</span>
+<span class="zlab" data-l="z5" style="--x:200px;--y:92px">50 × 50px</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:110px">200px</span>
+<span class="zlab" data-l="l6" style="--x:122px;--y:45px">{% if include.lang == "fr" %}-154,96px{% else %}-154.96px{% endif %}</span>
+<span class="zlab" data-l="e6" style="--x:278px;--y:45px">{% if include.lang == "fr" %}154,96px{% else %}154.96px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2b7a78"></i>{% if include.lang == "fr" %}tuile de html{% else %}tile of html{% endif %}</span><span><i style="--c:#5b3f96"></i>{% if include.lang == "fr" %}tuile du dessus{% else %}tile above{% endif %}</span><span><i style="--c:#ff7a66"></i>body</span><span><i style="--c:#ff9ecb"></i>{% if include.lang == "fr" %}ombres{% else %}shadows{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>&amp;{background:radial-gradient(<span data-on="1">1q at top</span>,#3F4869,<span data-on="2">5pc</span>,#F4DA64 <span data-on="2">0</span> <span data-on="1">130px,#3F4869</span>)<span data-on="3 4">0 74q</span>;*{<span data-on="5">margin:5%175 230</span>;<span data-on="6" data-tone="2">color:F4DA64</span>;<span data-on="6">box-shadow:0 50vw,-41mm 0,41mm 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cercle sur le bord"><h3>1. Un cercle sur le bord</h3><p>Le fond de html est une tuile de la taille du canevas. Le dégradé est centré sur son bord du haut : seule la moitié basse du cercle est dans la tuile. Ici, le <code>5pc</code> n'est pas encore là.</p></div>
+<div class="cap" data-t="10" data-step="Une longueur seule"><h3>2. Une longueur seule</h3><p><code>5pc</code>, sans couleur, repousse le jaune à 80px du centre. Le bord est net. Le demi-disque devient un demi-anneau.</p></div>
+<div class="cap" data-t="19" data-step="La tuile descend"><h3>3. La tuile descend</h3><p><code>0 74q</code> descend la tuile de 69,92px. Avec cette seule tuile, le haut du canevas ne serait pas peint.</p></div>
+<div class="cap" data-t="27" data-step="La tuile du dessus"><h3>4. La tuile du dessus</h3><p>Le fond se répète. La tuile du dessus remplit le haut du canevas avec sa partie basse, qui est unie. Son demi-anneau est bien plus haut, hors du canevas.</p></div>
+<div class="cap" data-t="36" data-step="Une boîte invisible"><h3>5. Une boîte invisible</h3><p>Les marges laissent à body un carré de 50px. Il est vide et n'a pas de fond : on ne le voit pas.</p></div>
+<div class="cap" data-t="44" data-step="Trois ombres"><h3>6. Trois ombres</h3><p>Chaque ombre est une copie de body : une plus bas, une à gauche, une à droite. Elles prennent la couleur de <code>color</code>.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="152 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 152 caractères</h3><p>html peint le demi-anneau, et les ombres de body font les trois carrés.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A circle on the edge"><h3>1. A circle on the edge</h3><p>The background of html is a tile as big as the canvas. The gradient is centered on its top edge: only the lower half of the circle is in the tile. Here, the <code>5pc</code> is not there yet.</p></div>
+<div class="cap" data-t="10" data-step="A lone length"><h3>2. A lone length</h3><p><code>5pc</code>, with no color, pushes the yellow 80px away from the center. The edge is sharp. The half disc becomes a half ring.</p></div>
+<div class="cap" data-t="19" data-step="The tile moves down"><h3>3. The tile moves down</h3><p><code>0 74q</code> moves the tile down by 69.92px. With this tile alone, the top of the canvas would not be painted.</p></div>
+<div class="cap" data-t="27" data-step="The tile above"><h3>4. The tile above</h3><p>The background repeats. The tile above fills the top of the canvas with its lower part, which is plain. Its half ring is much higher, off the canvas.</p></div>
+<div class="cap" data-t="36" data-step="An invisible box"><h3>5. An invisible box</h3><p>The margins leave body a square of 50px. It is empty and has no background: it does not show.</p></div>
+<div class="cap" data-t="44" data-step="Three shadows"><h3>6. Three shadows</h3><p>Each shadow is a copy of body: one lower, one on the left, one on the right. They take the color of <code>color</code>.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="152 characters · 100% match"><h3>7. Result: 152 characters</h3><p>html paints the half ring, and the shadows of body make the three squares.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0501 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#3f4869', INK = '#f4da64', TEAL = '#2b7a78', VIOLET = '#5b3f96', PINK = '#ff9ecb';
+  /* 74q, 41mm and 50vw in px, as computed by Chrome */
+  const DY = 74 * 96 / 101.6, DX = 41 * 96 / 25.4, DZ = 200;
+  const W = { t1: [2, 9.7], r1: [3, 9.7], r2: [13, 19], q2: [13, 19], d3: [22, 27], a4: [30, 36], b5: [37.5, 44], z5: [38.2, 44], d6: [47.4, 57], l6: [50.4, 57], e6: [53.4, 57] };
+  const ring = (dark, r) => `radial-gradient(circle at top, ${dark} 0 ${r}px, ${INK} 0 130px, ${dark} 0)`;
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const y = DY * pr(t, 19.8, 21.8), done = t >= 58.6;
+    E.tile.style.backgroundImage = ring(mix(teach, TEAL, BG), 80 * pr(t, 10.8, 12.8));
+    E.above.style.backgroundImage = ring(mix(teach, VIOLET, BG), 80);
+    E.tile.style.transform = `translate(0,${y}px)`;
+    E.above.style.transform = `translate(0,${DY - 300}px)`;
+    E.above.style.opacity = pr(t, 27.8, 29.4);
+    E.round.style.transform = `translate(70px,${y - 130}px)`;
+    E.round.style.opacity = 0.8 * Math.min(pr(t, 0.8, 1.6), 1 - pr(t, 26.4, 27));
+    E.page.style.opacity = t < 29.4 ? 1 : 0;
+    E.end.style.opacity = done ? 1 : 0;
+    E.body.style.opacity = Math.min(pr(t, 36.6, 37.4), 1 - pr(t, 57.4, 58.6));
+    [[E.s1, 44.8, 0, DZ], [E.s2, 47.8, -DX, 0], [E.s3, 50.8, DX, 0]].forEach(([e, a, x, z]) => {
+      const k = pr(t, a + 0.3, a + 2.3);
+      e.style.opacity = t < a ? 0 : 1;
+      e.style.backgroundColor = mix(teach, PINK, INK);
+      e.style.transform = `translate(${x * k}px,${z * k}px)`;
+    });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '1q = ' + n('0.945px')
+      : t < 19 ? '5pc = 5 × 16 = 80px'
+      : t < 27 ? '74q = ' + n('69.92px')
+      : t < 36 ? n('69.92 − 300 = -230.08px')
+      : t < 44 ? '400 − 2 × 175 = 50px · 300 − 20 − 230 = 50px'
+      : t < 57 ? '50vw = 200px · 41mm = ' + n('154.96px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
