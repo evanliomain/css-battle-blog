@@ -1,0 +1,125 @@
+<figure class="anim t1007" data-duration="68" data-scene="t1007" data-wide="-60 -30 520 410" data-off-label="-56 -26" style="--bg:#050044">
+<style>
+.t1007 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1007 .scene [data-line]{fill:none;stroke:#fff;stroke-width:calc(1.5px * var(--k, 1))}
+.t1007 .scene [data-dash]{fill:none;stroke:#fff;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(4px * var(--k, 1));opacity:0}
+.t1007 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1007 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1007 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, une porte sombre dans un cadre rose framboise, un quart de disque de chaque côté, et une base qui va jusqu'aux deux bords{% else %}On a dark navy background, a dark door in a raspberry pink frame, a quarter disc on each side, and a base that reaches both edges{% endif %}"><div class="scene">
+<svg aria-hidden="true"><path data-p="html"/><path data-p="hline" data-line/><path data-p="body"/><path data-p="inner"/><path data-p="bline" data-line/><path data-p="iline" data-line/><ellipse data-dash data-e="1"/><ellipse data-dash data-e="2"/><path data-dash data-p="hid"/></svg>
+<span class="zlab" data-l="h1" style="--x:200px;--y:196px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:120px">288 × 160px</span>
+<span class="zlab" data-l="r2" style="--x:182px;--y:100px">126 × 128px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:216px">{% if include.lang == "fr" %}78,75 × 80px{% else %}78.75 × 80px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:128px">body</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:70px">464 × 256px</span>
+<span class="zlab" data-l="t4" style="--x:200px;--y:103px">30px</span>
+<span class="zlab" data-l="r4" style="--x:52px;--y:70px">168 × 128px</span>
+<span class="zlab" data-l="c5" style="--x:52px;--y:112px">168 × 128px</span>
+<span class="zlab" data-l="d5" style="--x:348px;--y:112px">168 × 128px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:320px">body ↓ y = 1080</span>
+<span class="zlab" data-l="h7" style="--x:200px;--y:272px">html</span>
+<span class="zlab" data-l="d7" style="--x:200px;--y:178px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ffb84d"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="7" data-tone="2">background:#050044</span>;<span data-on="1 4">border:solid+5ic#D62E65</span>;<span data-on="2 4">border-radius:7lh/8pc</span>;<span data-on="1">margin:34%56</span>;*{<span data-on="5">corner-shape:notch</span>;<span data-on="3">margin:-128-168</span><span data-on="6">-9in</span>;<span data-on="4" data-tone="2">font:6px/4'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, tout en bordure"><h3>1. html, tout en bordure</h3><p>Les marges laissent 288px de large à html. Sa bordure <code>5ic</code> fait 80px&nbsp;: à elles deux, celles du haut et du bas font 160px. Au milieu, il reste 0px de haut.</p></div>
+<div class="cap" data-t="8" data-step="Un rayon trop grand"><h3>2. Un rayon trop grand</h3><p><code>7lh/8pc</code> demande des coins de 126 × 128px. Deux fois 128px ne tiennent pas dans 160px. Le navigateur réduit tout de la même façon&nbsp;: 78,75 × 80px.</p></div>
+<div class="cap" data-t="18" data-step="body sort de html"><h3>3. body sort de html</h3><p>body part de l'intérieur de html, 128 × 0px. Ses marges négatives l'agrandissent. Ici, celle du bas vaut encore -128px, et body a la même police que html.</p></div>
+<div class="cap" data-t="27" data-step="Une police plus petite"><h3>4. Une police plus petite</h3><p>Avec <code>font:6px/4'</code>, <code>5ic</code> passe à 30px et <code>7lh</code> à 168px. <code>8pc</code> ne lit pas la police&nbsp;: il reste à 128px.</p></div>
+<div class="cap" data-t="36" data-step="Des coins découpés"><h3>5. Des coins découpés</h3><p><code>corner-shape:notch</code> remplace chaque arrondi de body par une encoche de 168 × 128px. La bordure la suit. Les coins ronds de html se voient dans les encoches. Sur les côtés, il reste 0px entre deux encoches.</p></div>
+<div class="cap" data-t="45" data-step="Le bas s'en va"><h3>6. Le bas s'en va</h3><p>La marge du bas est en fait de -9in, soit -864px. body descend jusqu'à y = 1080. Ses encoches du bas sortent du canevas. Sur les côtés, sa bordure devient la base.</p></div>
+<div class="cap" data-t="54" data-step="Ce qui est caché"><h3>7. Ce qui est caché</h3><p>body est peint par-dessus html (en pointillés). Son fond, de la couleur du canevas, ouvre la porte et cache le bas de html.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="139 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 139 caractères</h3><p>html donne les deux dômes, body donne le cadre, la porte et la base.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, all border"><h3>1. html, all border</h3><p>The margins leave html a width of 288px. Its <code>5ic</code> border is 80px thick: together, the top one and the bottom one take 160px. In the middle, 0px of height is left.</p></div>
+<div class="cap" data-t="8" data-step="A radius too big"><h3>2. A radius too big</h3><p><code>7lh/8pc</code> asks for corners of 126 × 128px. Twice 128px does not fit in 160px. The browser shrinks everything by the same factor: 78.75 × 80px.</p></div>
+<div class="cap" data-t="18" data-step="body leaves html"><h3>3. body leaves html</h3><p>body starts from the inside of html, 128 × 0px. Its negative margins make it bigger. Here, the bottom one is still -128px, and body has the same font as html.</p></div>
+<div class="cap" data-t="27" data-step="A smaller font"><h3>4. A smaller font</h3><p>With <code>font:6px/4'</code>, <code>5ic</code> goes to 30px and <code>7lh</code> to 168px. <code>8pc</code> does not read the font: it stays at 128px.</p></div>
+<div class="cap" data-t="36" data-step="Corners cut out"><h3>5. Corners cut out</h3><p><code>corner-shape:notch</code> replaces each round corner of body with a cut of 168 × 128px. The border follows it. The round corners of html show in the cuts. On the sides, 0px is left between two cuts.</p></div>
+<div class="cap" data-t="45" data-step="The bottom goes away"><h3>6. The bottom goes away</h3><p>The bottom margin is in fact -9in, which is -864px. body goes down to y = 1080. Its bottom cuts leave the canvas. On the sides, its border becomes the base.</p></div>
+<div class="cap" data-t="54" data-step="What is hidden"><h3>7. What is hidden</h3><p>body is painted over html (dashed). Its background, in the color of the canvas, opens the door and hides the bottom of html.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="139 characters · 100% match"><h3>8. Result: 139 characters</h3><p>html gives the two domes, body gives the frame, the door and the base.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1007 = (fig) => {
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries([...fig.querySelectorAll('.scene [data-p]')].map((e) => [e.dataset.p, e]));
+  const ell = [...fig.querySelectorAll('.scene [data-e]')], labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#050044', INK = '#d62e65', GREEN = '#45c486', AMBER = '#ffb84d';
+  /* a box [x, y, x2, y2] with four corners of rx × ry; n = 0: round, n = 1: square cut */
+  const shape = ([x, y, x2, y2], rx, ry, n) => {
+    const q = [], N = 40, e = 2 * Math.pow(1 - n, 2) + 0.02;
+    for (let i = 0; i <= N; i++) {
+      const a = (i / N) * Math.PI / 2;
+      q.push(n >= 1 ? (i < N / 2 ? [0, 1] : i > N / 2 ? [1, 0] : [0, 0]) : n <= 0 ? [Math.sin(a), Math.cos(a)] : [Math.pow(Math.sin(a), 2 / e), Math.pow(Math.cos(a), 2 / e)]);
+    }
+    const r = [...q].reverse();
+    const pts = [
+      ...q.map(([u, v]) => [x2 - rx + rx * u, y + ry - ry * v]),
+      ...r.map(([u, v]) => [x2 - rx + rx * u, y2 - ry + ry * v]),
+      ...q.map(([u, v]) => [x + rx - rx * u, y2 - ry + ry * v]),
+      ...r.map(([u, v]) => [x + rx - rx * u, y + ry - ry * v]),
+    ];
+    return 'M' + pts.map((p) => p.map((v) => +v.toFixed(3)).join(' ')).join('L') + 'Z';
+  };
+  const W = { h1: [1.6, 8], w1: [2.4, 8], r2: [9.6, 12.6], s2: [14.6, 18], b3: [21.4, 27], w3: [21.4, 27], t4: [30, 36], r4: [30, 36], c5: [39.4, 45], d5: [39.4, 45], b6: [48.6, 54], h7: [55, 62], d7: [55, 62] };
+  return (t) => {
+    const cut = pr(t, 12.6, 14.4), grow = pr(t, 18.8, 21), font = pr(t, 28, 29.8), notch = pr(t, 37, 39.2), down = pr(t, 45.8, 48.4);
+    const line = 1 - pr(t, 62.4, 63.6), teach = fig.dataset.teach === '1' ? line : 0;
+    const see = win(t, 54.6, 62.6);
+    const hb = [56, 136, 344, 296], h = shape(hb, 78.75 * cut, 80 * cut, 0);
+    P.html.setAttribute('d', h); P.hline.setAttribute('d', h); P.hid.setAttribute('d', h);
+    P.html.style.fill = mix(teach, GREEN, INK);
+    P.html.style.opacity = pr(t, 0.4, 1.4); P.hline.style.opacity = pr(t, 0.4, 1.4) * line;
+    /* the corners html asks for, then the reduced ones */
+    ell.forEach((e, i) => {
+      const s = lerp(1, 0.625, cut), rx = 126 * s, ry = 128 * s;
+      e.setAttribute('rx', rx); e.setAttribute('ry', ry); e.setAttribute('cx', 56 + rx); e.setAttribute('cy', i ? 296 - ry : 136 + ry);
+      e.style.opacity = win(t, 9, 18);
+    });
+    /* body grows from the content box of html, 128 × 0px at (136, 216) */
+    const box = [lerp(136, -32, grow), lerp(216, 88, grow), lerp(264, 432, grow), lerp(216, 344, grow) + 736 * down];
+    const hh = (box[3] - box[1]) / 2, w = Math.min(lerp(80, 30, font), hh);
+    const f = Math.min(1, hh / 128), rx = lerp(126, 168, font) * f, ry = 128 * f;
+    const o = shape(box, rx, ry, notch);
+    const ib = [box[0] + w, box[1] + w, box[2] - w, box[3] - w];
+    const n = shape(ib, Math.max(0, rx - w * (1 - notch)), Math.min(Math.max(0, ry - w * (1 - notch)), (ib[3] - ib[1]) / 2), notch);
+    const on = pr(t, 18.4, 19);
+    P.body.setAttribute('d', o); P.bline.setAttribute('d', o); P.inner.setAttribute('d', n); P.iline.setAttribute('d', n);
+    P.body.style.fill = mix(teach, AMBER, INK); P.inner.style.fill = mix(teach * 0.3, AMBER, BG);
+    P.body.style.opacity = on; P.inner.style.opacity = on;
+    P.bline.style.opacity = P.iline.style.opacity = on * line;
+    P.hid.style.opacity = see;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 56 = 288px · 2 × 80 = 160px'
+      : t < 18 ? '160 ÷ (2 × 128) = ' + (fr ? '0,625' : '0.625')
+      : t < 27 ? '128 + 2 × 168 = 464px · 0 + 2 × 128 = 256px'
+      : t < 36 ? '5 × 6 = 30px · 7 × 4 × 6 = 168px'
+      : t < 45 ? '-32 + 168 = 136 · 88 + 128 = 216'
+      : t < 54 ? '216 + 9 × 96 = 1080'
+      : t < 62 ? (fr ? 'porte' : 'door') + c + '68px · x = 166 → 234'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>

@@ -108,3 +108,6 @@ glo_www:
 deleted:
   name: "@deleted"
   avatar: /assets/icon.svg
+pinpal:
+  name: "PINPAL"
+  avatar: /assets/avatars/pinpal.webp
