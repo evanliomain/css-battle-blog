@@ -1,0 +1,106 @@
+<figure class="anim t0727" data-duration="66" data-scene="t0727" data-wide="-70 -65 540 430" data-off-label="-66 -61" style="--bg:#dc9da6">
+<style>
+.t0727 .scene [data-b]{position:absolute;box-sizing:border-box;left:100px;top:140px;width:200px;height:20px;--h:20px;--r:133.44px;--c:#6e3c3c;background:radial-gradient(1px,#dc9da6 var(--h),var(--c) 0 var(--r),#dc9da6 0);outline-style:solid;outline-width:calc(1.5px * var(--k, 1));opacity:0}
+.t0727 .scene [data-b=html]{left:0;top:0;width:400px;height:300px;background:radial-gradient(1px,#dc9da6 var(--h),var(--c) 0 var(--r),transparent 0)}
+.t0727 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;border-radius:50%;opacity:0}
+.t0727 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0727 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0727 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose poudré, un anneau brun traversé par une barre en diagonale, avec quatre traits qui dépassent en haut, en bas, à gauche et à droite{% else %}On a powder pink background, a brown ring crossed by a diagonal bar, with four strokes sticking out at the top, bottom, left and right{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="dl"></div><div data-b="p"></div>
+<div data-d="far" style="left:66.56px;top:16.56px;width:266.88px;height:266.88px"></div><div data-d="hole" style="left:180px;top:130px;width:40px;height:40px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:82px">html</span>
+<span class="zlab" data-l="i1" style="--x:200px;--y:150px">2.5ch</span>
+<span class="zlab" data-l="o1" style="--x:290px;--y:150px">2.78lh</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:178px">body</span>
+<span class="zlab" data-l="r2" style="--x:200px;--y:17px">{% if include.lang == "fr" %}133,44px{% else %}133.44px{% endif %}</span>
+<span class="zlab" data-l="d3" style="--x:78px;--y:66px">dl</span>
+<span class="zlab" data-l="p3" style="--x:78px;--y:234px">p</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:178px">2.5ch = 0</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:28px">body, dl, p</span>
+<span class="zlab" data-l="b6" style="--x:330px;--y:150px">body</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:28px">dl, p</span>
+<span class="zlab" data-l="b7" style="--x:330px;--y:150px">body</span>
+<span class="zlab" data-l="d7" style="--x:200px;--y:36px">dl</span>
+<span class="zlab" data-l="p7" style="--x:290px;--y:62px">p</span>
+<span class="zlab" data-l="h7" style="--x:146px;--y:98px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#12705a"></i>html</span><span><i style="--c:#2b62d9"></i>body</span><span><i style="--c:#7a35c9"></i>dl</span><span><i style="--c:#ffd23f"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;dl>&lt;p></span>&lt;stylE>&amp;>*{<span data-on="2" data-tone="2">margin:35%100</span>}*{<span data-on="5 6 7">rotate:90deg</span>;background:<span data-on="1 2">radial-gradient(1q,#DC9DA6,2.5ch,#6E3C3C 0 2.78lh,#DC9DA6)</span>;*{<span data-on="2">font:1em/3''</span>;<span data-on="2 3" data-tone="2">height:20</span>;p{<span data-on="7" data-tone="2">rotate:45deg</span>;<span data-on="4">font:0/3pc'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html dessine l'anneau"><h3>1. html dessine l'anneau</h3><p>Le dégradé est rose jusqu'à <code>2.5ch</code>, brun jusqu'à <code>2.78lh</code>, puis rose à nouveau. Sur html, une ligne fait 18px dans mon Chrome. Le brun s'arrête à 50,04px du centre.</p></div>
+<div class="cap" data-t="9" data-step="body en fait une barre"><h3>2. body en fait une barre</h3><p>body mesure 200 × 20px. Avec <code>/3</code>, sa ligne fait 48px. Le brun va alors jusqu'à 133,44px, plus loin que les bords de la boîte. Seul le trou se voit encore.</p></div>
+<div class="cap" data-t="19" data-step="dl et p, au même endroit"><h3>3. dl et p, au même endroit</h3><p>dl est dans body, et p est dans dl. Ils ont la même taille et la même place que body. Les trois barres sont empilées.</p></div>
+<div class="cap" data-t="27" data-step="p perd son trou"><h3>4. p perd son trou</h3><p>p a une police de taille 0. <code>2.5ch</code> y fait 0, et le trou se ferme. La ligne reste à <code>3pc</code>, soit 48px : la barre garde toute sa longueur.</p></div>
+<div class="cap" data-t="35" data-step="html tourne, tout tourne"><h3>5. html tourne, tout tourne</h3><p>html tourne de 90°, et ses descendants tournent avec lui. L'anneau reste pareil. Les trois barres passent à la verticale.</p></div>
+<div class="cap" data-t="42" data-step="body tourne aussi"><h3>6. body tourne aussi</h3><p>body ajoute ses 90° : 180° en tout. Il se retrouve à l'horizontale, avec dl et p.</p></div>
+<div class="cap" data-t="49" data-step="dl, puis p"><h3>7. dl, puis p</h3><p>dl ajoute 90° et se retrouve à la verticale. p n'ajoute que 45° : 315° en tout, c'est la diagonale. Elle passe par-dessus le trou.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="168 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 168 caractères</h3><p>Un seul dégradé, un anneau et trois barres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html draws the ring"><h3>1. html draws the ring</h3><p>The gradient is pink up to <code>2.5ch</code>, brown up to <code>2.78lh</code>, then pink again. On html, a line is 18px in my Chrome. The brown stops 50.04px from the center.</p></div>
+<div class="cap" data-t="9" data-step="body makes it a bar"><h3>2. body makes it a bar</h3><p>body is 200 × 20px. With <code>/3</code>, its line is 48px. The brown now goes up to 133.44px, past the edges of the box. Only the hole still shows.</p></div>
+<div class="cap" data-t="19" data-step="dl and p, same place"><h3>3. dl and p, same place</h3><p>dl is inside body, and p is inside dl. They have the same size and the same place as body. The three bars are stacked.</p></div>
+<div class="cap" data-t="27" data-step="p loses its hole"><h3>4. p loses its hole</h3><p>p has a font size of 0. There, <code>2.5ch</code> is 0, and the hole closes. The line stays at <code>3pc</code>, 48px: the bar keeps its full length.</p></div>
+<div class="cap" data-t="35" data-step="html turns, all turn"><h3>5. html turns, all turn</h3><p>html turns by 90°, and its descendants turn with it. The ring looks the same. The three bars become vertical.</p></div>
+<div class="cap" data-t="42" data-step="body turns too"><h3>6. body turns too</h3><p>body adds its own 90°: 180° in all. It is horizontal again, with dl and p.</p></div>
+<div class="cap" data-t="49" data-step="dl, then p"><h3>7. dl, then p</h3><p>dl adds 90° and is vertical. p only adds 45°: 315° in all, which is the diagonal. It goes over the hole.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="168 characters · 100% match"><h3>8. Result: 168 characters</h3><p>One gradient, a ring and three bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0727 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const INK = '#6e3c3c', T = { html: '#12705a', body: '#2b62d9', dl: '#7a35c9', p: '#ffd23f' };
+  const W = { h1: [4, 9], i1: [2.6, 9], o1: [4, 9], b2: [11, 19], r2: [13.5, 19], d3: [19.8, 23.4], p3: [21, 24.6], p4: [30, 35], a5: [38, 42], b6: [45, 49], a6: [49.4, 51], b7: [51.8, 60], d7: [52, 60], p7: [55.4, 60], h7: [55.8, 60] };
+  return (t) => {
+    const out = pr(t, 60.4, 61.6), teach = fig.dataset.teach === '1' ? 1 - out : 0;
+    const line = `rgb(255 255 255 / ${(1 - out).toFixed(3)})`;
+    /* the turns add up from parent to child: 90, 180, 270 and 315 degrees at the end */
+    const h = 90 * pr(t, 35.8, 38), b = h + 90 * pr(t, 42.8, 45), d = b + 90 * pr(t, 49.8, 51.8), p = b + 90 * pr(t, 49.8, 51.8) + 45 * pr(t, 53, 55);
+    E.html.style.rotate = h + 'deg'; E.body.style.rotate = b + 'deg'; E.dl.style.rotate = d + 'deg'; E.p.style.rotate = p + 'deg';
+    E.html.style.setProperty('--h', 20 * pr(t, 1.6, 2.6) + 'px');
+    E.html.style.setProperty('--r', 50.04 * pr(t, 0.4, 1.8) + 'px');
+    E.body.style.setProperty('--r', 50.04 + 83.4 * pr(t, 11.2, 13.4) + 'px');
+    E.p.style.setProperty('--h', 20 * (1 - pr(t, 28, 29.8)) + 'px');
+    E.html.style.opacity = 1;
+    E.body.style.opacity = pr(t, 9.6, 10.6); E.dl.style.opacity = pr(t, 19.4, 20); E.p.style.opacity = pr(t, 20.6, 21.2);
+    E.dl.style.translate = `0 ${-74 * (1 - pr(t, 22, 23.4))}px`;
+    E.p.style.translate = `0 ${94 * (1 - pr(t, 23.4, 24.8))}px`;
+    for (const n in E) {
+      E[n].style.setProperty('--c', teach <= 0 ? INK : teach >= 1 ? T[n] : `color-mix(in srgb, ${T[n]} ${(teach * 100).toFixed(1)}%, ${INK})`);
+      E[n].style.outlineColor = line;
+    }
+    D.far.style.opacity = win(t, 11.2, 19);
+    D.far.style.scale = (50.04 + 83.4 * pr(t, 11.2, 13.4)) / 133.44;
+    D.hole.style.opacity = win(t, 28, 35);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '2.5ch = 20px · 2.78lh = 2' + (fr ? ',' : '.') + '78 × 18 = 50' + (fr ? ',' : '.') + '04px'
+      : t < 19 ? '2.78lh = 2' + (fr ? ',' : '.') + '78 × 48 = 133' + (fr ? ',' : '.') + '44px'
+      : t < 27 ? 'body, dl, p' + c + '200 × 20px'
+      : t < 35 ? '2.5ch = 0 · 3pc = 48px'
+      : t < 42 ? 'html' + c + '90°'
+      : t < 49 ? 'body' + c + '90 + 90 = 180°'
+      : t < 60 ? 'dl' + c + '180 + 90 = 270° · p' + c + '270 + 45 = 315°'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
