@@ -1,0 +1,119 @@
+<figure class="anim t0926" data-duration="71" data-scene="t0926" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#4763b1">
+<style>
+.t0926 .scene [data-b]{position:absolute;left:200px;top:150px;width:0;height:0}
+.t0926 .scene [data-b] i{position:absolute;display:block}
+.t0926 .scene [data-h]{position:absolute;box-sizing:border-box;outline:calc(1.5px * var(--k, 1)) dashed #fff}
+.t0926 .scene [data-m]{position:absolute;background:#ffd84d;opacity:0}
+.t0926 .scene [data-c]{position:absolute;left:200px;top:150px;width:0;height:0;box-shadow:0 0 0 calc(3px * var(--k, 1)) #ffd84d,0 0 0 calc(4.5px * var(--k, 1)) #1b2036;border-radius:50%;opacity:0}
+.t0926 .scene [data-z]{position:absolute;opacity:0}
+.t0926 .scene [data-z] i{position:absolute;display:block;width:40px}
+.t0926 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0926 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0926 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, quatre carrés blancs, deux par deux, chacun avec une bande noire sur un côté, en haut, à droite, en bas et à gauche{% else %}On a blue background, four white squares, two by two, each with a black band on one side: top, right, bottom and left{% endif %}"><div class="scene">
+<div data-h></div>
+<div data-b="0"><i></i><i></i></div><div data-b="1"><i></i><i></i></div><div data-b="2"><i></i><i></i></div><div data-b="3"><i></i><i></i></div>
+<div data-m="x"></div><div data-m="y"></div><div data-c></div>
+<div data-z style="left:290px;top:245px;width:10px;height:10px;outline:calc(1.5px * var(--k, 1)) solid #ffd84d"></div>
+<div data-z style="left:312px;top:165px;width:80px;height:100px;outline:calc(1.5px * var(--k, 1)) solid #ffd84d"><i style="left:0;top:0;width:80px;height:100px;background:#000"></i><i style="left:40px;top:39px;height:21px;background:#797979"></i><i style="left:0;top:0;width:80px;height:40px;background:#fff"></i></div>
+<span class="zlab" data-l="m1" style="--x:100px;--y:150px">200px</span>
+<span class="zlab" data-l="n1" style="--x:200px;--y:75px">150px</span>
+<span class="zlab" data-l="o1" style="--x:200px;--y:182px">html, body, dl, p</span>
+<span class="zlab" data-l="z1" style="--x:200px;--y:206px">0 × 0px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:204px">80 × 80px</span>
+<span class="zlab" data-l="x3" style="--x:230px;--y:138px">60px</span>
+<span class="zlab" data-l="y3" style="--x:186px;--y:190px">80px</span>
+<span class="zlab" data-l="w4" style="--x:170px;--y:182px">{% if include.lang == "fr" %}60,47px{% else %}60.47px{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:260px;--y:284px">{% if include.lang == "fr" %}19,53px{% else %}19.53px{% endif %}</span>
+<span class="zlab" data-l="h5" style="--x:140px;--y:210px">html 90°</span>
+<span class="zlab" data-l="b6" style="--x:140px;--y:90px">body 180°</span>
+<span class="zlab" data-l="d6" style="--x:260px;--y:90px">dl 270°</span>
+<span class="zlab" data-l="p6" style="--x:260px;--y:210px">p 360°</span>
+<span class="zlab" data-l="c7" style="--x:332px;--y:277px">{% if include.lang == "fr" %}cible{% else %}target{% endif %}</span>
+<span class="zlab" data-l="k7" style="--x:350px;--y:153px">{% if include.lang == "fr" %}mon Chrome{% else %}my Chrome{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffa530"></i>html</span><span><i style="--c:#3ecf8e"></i>body</span><span><i style="--c:#ff6f91"></i>dl</span><span><i style="--c:#7fe3ff"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;dl>&lt;p></span>&lt;style>*{background:#4763B1;<span data-on="1">margin:37.5%50%</span>;<span data-on="5 6">rotate:90deg</span>;box-shadow:<span data-on="4">15vw </span><span data-on="4 7">64q</span><span data-on="4"> 0 5ch#FFF</span>,<span data-on="3">15vw 5pc</span> 0 <span data-on="2">5ch</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Quatre boîtes sans taille"><h3>1. Quatre boîtes sans taille</h3><p>Les marges de html prennent tout le canevas&nbsp;: 150px en haut et en bas, 200px à gauche et à droite. Il reste un point. body, dl et p sont dessus.</p></div>
+<div class="cap" data-t="10" data-step="L'ombre fait un carré"><h3>2. L'ombre fait un carré</h3><p><code>5ch</code> fait 40px dans mon Chrome. L'ombre noire dépasse d'autant de chaque côté d'une boîte vide&nbsp;: c'est un carré de 80px. Il y en a quatre, les uns sur les autres.</p></div>
+<div class="cap" data-t="18" data-step="L'ombre noire se décale"><h3>3. L'ombre noire se décale</h3><p>60px vers la droite, 80px vers le bas. Les quatre boîtes ont la même ombre, au même endroit pour l'instant.</p></div>
+<div class="cap" data-t="26" data-step="Une ombre blanche par-dessus"><h3>4. Une ombre blanche par-dessus</h3><p>Même taille, même décalage à droite, mais 60,47px vers le bas. Elle cache l'ombre noire, sauf une bande de 19,53px en bas.</p></div>
+<div class="cap" data-t="35" data-step="html tourne"><h3>5. html tourne</h3><p>Un quart de tour autour du centre. html emporte tout ce qu'il contient&nbsp;: les quatre paires d'ombres passent en bas à gauche.</p></div>
+<div class="cap" data-t="43" data-step="Un quart de tour par boîte"><h3>6. Un quart de tour par boîte</h3><p>body ajoute 90°, puis dl, puis p. Chaque boîte emporte celles qu'elle contient. Les carrés se répartissent, et leur bande tourne avec eux.</p></div>
+<div class="cap" data-t="55" data-step="Un demi-pixel de trop"><h3>7. Un demi-pixel de trop</h3><p>Voici le bord entre le carré blanc et la bande du bas, très agrandi. La cible change de couleur à y = 250. Avec <code>64q</code>, mon Chrome fait une ligne grise.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="108 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 108 caractères</h3><p>Quatre boîtes de 0 × 0px, deux ombres, et 90° de plus à chaque niveau.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Four boxes with no size"><h3>1. Four boxes with no size</h3><p>The margins of html take the whole canvas: 150px at the top and bottom, 200px on the left and right. A single point is left. body, dl and p are on it.</p></div>
+<div class="cap" data-t="10" data-step="The shadow makes a square"><h3>2. The shadow makes a square</h3><p><code>5ch</code> is 40px in my Chrome. The black shadow sticks out by that much on every side of an empty box: an 80px square. There are four, on top of each other.</p></div>
+<div class="cap" data-t="18" data-step="The black shadow moves"><h3>3. The black shadow moves</h3><p>60px to the right, 80px down. The four boxes have the same shadow, in the same place for now.</p></div>
+<div class="cap" data-t="26" data-step="A white shadow on top"><h3>4. A white shadow on top</h3><p>Same size, same move to the right, but 60.47px down. It hides the black shadow, except for a band of 19.53px at the bottom.</p></div>
+<div class="cap" data-t="35" data-step="html turns"><h3>5. html turns</h3><p>A quarter turn around the center. html takes everything inside it along: the four pairs of shadows go to the bottom left.</p></div>
+<div class="cap" data-t="43" data-step="A quarter turn per box"><h3>6. A quarter turn per box</h3><p>body adds 90°, then dl, then p. Each box takes along the ones it contains. The squares spread out, and their bands turn with them.</p></div>
+<div class="cap" data-t="55" data-step="Half a pixel too far"><h3>7. Half a pixel too far</h3><p>This is the edge between the white square and the bottom band, highly magnified. The target changes color at y = 250. With <code>64q</code>, my Chrome makes a gray line.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="108 characters · 100% match"><h3>8. Result: 108 characters</h3><p>Four boxes of 0 × 0px, two shadows, and 90° more at each level.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0926 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), html = fig.querySelector('.scene [data-h]'), dot = fig.querySelector('.scene [data-c]');
+  const [mx, my] = $$('.scene [data-m]'), zoom = $$('.scene [data-z]');
+  const boxes = $$('.scene [data-b]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const TEACH = ['#ffa530', '#3ecf8e', '#ff6f91', '#7fe3ff'];
+  const W = { m1: [3.6, 10], n1: [3.6, 10], o1: [5.4, 10], z1: [6.2, 10], s2: [13, 18], x3: [20.2, 26], y3: [22.4, 26], w4: [30, 35], b4: [31, 35], h5: [38.4, 55], b6: [46.4, 55], d6: [49, 55], p6: [51.6, 55], c7: [58.2, 65], k7: [59, 65] };
+  const box = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w; e.style.height = h; };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? pr(t, 43.2, 43.9) * (1 - pr(t, 55.2, 56.4)) : 0;
+    const m = pr(t, 1.2, 3.4), size = pr(t, 10.8, 12.8), right = pr(t, 18.8, 20.4), down = pr(t, 20.8, 22.4), white = pr(t, 26.8, 29.2);
+    const turn = [pr(t, 36.4, 38.4), pr(t, 44, 46), pr(t, 46.8, 48.8), pr(t, 49.4, 51.4)];
+    /* html shrinks to a point while its margins grow */
+    box(html, 200 * m, 150 * m, 400 * (1 - m) + 'px', 300 * (1 - m) + 'px');
+    html.style.opacity = Math.min(pr(t, 0.2, 0.8), 1 - pr(t, 3.4, 3.8));
+    dot.style.opacity = Math.min(pr(t, 3.2, 3.8), 1 - pr(t, 55, 55.8));
+    /* the two lengths: margins (step 1), then the offsets of the black shadow (step 3) */
+    const one = t < 14, len = 'calc(1.5px * var(--k, 1))';
+    if (one) { box(mx, 0, 150, 200 * m + 'px', len); box(my, 200, 0, len, 150 * m + 'px'); }
+    else { box(mx, 200, 150, 60 * right + 'px', len); box(my, 200, 150, len, (t < 26.2 ? 80 * down : 60.4724 * white) + 'px'); }
+    mx.style.opacity = one ? win(t, 1.2, 10) : win(t, 18.8, 26);
+    my.style.opacity = one ? win(t, 1.2, 10) : Math.max(win(t, 20.8, 26), win(t, 27, 35));
+    let angle = 0;
+    boxes.forEach((b, i) => {
+      angle += 90 * turn[i];
+      b.style.rotate = angle + 'deg';
+      const black = mix(teach, TEACH[i], '#000'), pale = mix(teach * 0.3, TEACH[i], '#fff');
+const [dark, light] = b.children, r = 40 * size, q = 40 * white, x = 60 * right, y = 80 * down;
+      /* once the white square is in place, only the visible part of the black one is drawn: no dark fringe on the white edges */
+      const top = white >= 1 ? 99.9724 : y - r;
+      box(dark, x - r, top, 2 * r + 'px', y + r - top + 'px'); box(light, x - q, 60.4724 - q, 2 * q + 'px', 2 * q + 'px');
+      dark.style.background = black; light.style.background = pale;
+    });
+    zoom.forEach((z, i) => { z.style.opacity = win(t, 56.6 + i * 0.8, 65); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 200 = 0 · 300 − 2 × 150 = 0'
+      : t < 18 ? '0 + 2 × 40 = 80px'
+      : t < 26 ? '15vw = 60px · 5pc = 80px'
+      : t < 35 ? n('64q = 60.47px · 80 − 60.47 = 19.53px')
+      : t < 43 ? 'html' + c + '90°'
+      : t < 55 ? '90° · 180° · 270° · 360°'
+      : t < 65 ? n('150 + 60.47 + 40 = 250.47')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
