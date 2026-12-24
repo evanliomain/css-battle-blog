@@ -1,0 +1,135 @@
+<figure class="anim t0223" data-duration="52" data-scene="t0223" data-wide="-210 -190 820 950" data-off-label="-200 -180" style="--bg:#b6ebe7">
+<style>
+.t0223 .scene .t0223-h,.t0223 .scene .t0223-b{position:absolute;left:-210px;top:-190px;width:820px;height:950px;opacity:0}
+.t0223 .scene .t0223-h{background-size:380px 1060px;background-position:20px 203px}
+.t0223 .scene .t0223-b{background-size:360px 848px}
+.t0223 .scene .t0223-g{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #14142a;opacity:0}
+.t0223 .scene .t0223-d{position:absolute;width:0;height:0;opacity:0}
+.t0223 .scene .t0223-d::before{content:"";position:absolute;left:0;top:0;width:calc(8px * var(--k, 1));height:calc(8px * var(--k, 1));box-sizing:border-box;border:calc(1.5px * var(--k, 1)) solid #fff;border-radius:50%;background:#14142a;transform:translate(-50%,-50%)}
+.t0223 .scene .t0223-w{position:absolute;left:20px;top:50px;width:360px;height:200px;overflow:hidden;opacity:0}
+.t0223 .scene .t0223-w i{position:absolute;box-sizing:border-box;top:100px;width:200px;height:200px;border:calc(2px * var(--k, 1)) dashed #14142a;border-radius:50%}
+.t0223 .scene .t0223-r{position:absolute;height:0;border-top:calc(2px * var(--k, 1)) solid #14142a;transform-origin:0 0;opacity:0}
+.t0223 .scene .t0223-r::after{content:"";position:absolute;right:0;top:calc(-1px * var(--k, 1));transform:translateY(-50%);border:calc(4px * var(--k, 1)) solid transparent;border-right-width:0;border-left:calc(6px * var(--k, 1)) solid #14142a}
+.t0223 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0223 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#14142a;background:rgb(255 255 255 / .94);box-shadow:0 0 0 1px rgb(20 20 42 / .25);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;z-index:60}
+@media (max-width:700px){.t0223 .scene .zlab{font-size:8.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Le même motif de cercles est posé sur body, où il dessine un M bleu, et sur html, où ses cercles tombent plus bas que le canevas{% else %}The same pattern of circles is set on body, where it draws a blue M, and on html, where its circles land below the canvas{% endif %}"><div class="scene">
+<div class="t0223-h" data-p="H"></div>
+<div class="t0223-b" data-p="B"></div>
+<div class="t0223-g" data-p="gh" style="left:10px;top:25px;width:380px;height:250px"></div>
+<div class="t0223-g" data-p="gb" style="left:20px;top:50px;width:360px;height:200px"></div>
+<div class="t0223-g" data-p="gt" style="left:20px;top:50px;width:360px;height:848px"></div>
+<div class="t0223-g" data-p="gs" style="left:200px;top:-190px;width:0;height:950px;border-width:0 0 0 calc(2px * var(--k, 1))"></div>
+<div class="t0223-w" data-p="w"><i style="left:-100px"></i><i style="left:260px"></i></div>
+<div class="t0223-r" data-p="r" style="left:380px;top:300px;transform:rotate(90deg)"></div>
+<div class="t0223-d" data-p="d1"></div>
+<div class="t0223-d" data-p="d2" style="left:20px;top:250px"></div>
+<div class="t0223-d" data-p="d3" style="left:0;top:543px"></div>
+<div class="t0223-d" data-p="d4" style="left:380px;top:543px"></div>
+<span class="zlab" data-l="h" style="--x:200px;--y:25px">html 380 × 250</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:150px">body 360 × 200</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:198px">{% if include.lang == "fr" %}30,2px{% else %}30.2px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:241px">100px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:335px">200px</span>
+<span class="zlab" data-l="t" style="--x:200px;--y:150px">360 × 848</span>
+<span class="zlab" data-l="o" style="--x:200px;--y:540px">{% if include.lang == "fr" %}centre{% else %}center{% endif %} y = 474</span>
+<span class="zlab" data-l="q1" style="--x:62px;--y:205px">{% if include.lang == "fr" %}(20 ; 250){% else %}(20, 250){% endif %}</span>
+<span class="zlab" data-l="q2" style="--x:338px;--y:205px">{% if include.lang == "fr" %}(380 ; 250){% else %}(380, 250){% endif %}</span>
+<span class="zlab" data-l="s" style="--x:200px;--y:95px">x = 200</span>
+<span class="zlab" data-l="k" style="--x:200px;--y:50px">body 360 × 200</span>
+<span class="zlab" data-l="ht" style="--x:190px;--y:660px">{% if include.lang == "fr" %}tuiles de{% else %}tiles of{% endif %} 380 × 1060</span>
+<span class="zlab" data-l="e1" style="--x:0px;--y:590px">{% if include.lang == "fr" %}(0 ; 543){% else %}(0, 543){% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:380px;--y:590px">{% if include.lang == "fr" %}(380 ; 543){% else %}(380, 543){% endif %}</span>
+<span class="zlab" data-l="g" style="--x:450px;--y:320px">43px</span>
+<span class="zlab" data-l="z1" style="--x:70px;--y:205px">html</span>
+<span class="zlab" data-l="z2" style="--x:330px;--y:205px">html</span>
+<span class="zlab" data-l="z3" style="--x:200px;--y:78px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#dc2626"></i>{% if include.lang == "fr" %}disque de body{% else %}body's disc{% endif %}</span><span><i style="--c:#f59e0b"></i>{% if include.lang == "fr" %}anneau de body{% else %}body's ring{% endif %}</span><span><i style="--c:#fde68a"></i>{% if include.lang == "fr" %}reste de body{% else %}rest of body{% endif %}</span><span><i style="--c:#7c3aed"></i>{% if include.lang == "fr" %}cercles de html{% else %}html's circles{% endif %}</span><span><i style="--c:#d8b4fe"></i>{% if include.lang == "fr" %}reste de html{% else %}rest of html{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;*{<span data-on="1 5">margin:25 10</span>;background:<span data-on="4 6">45vw 33in</span>/<span data-on="3 6" data-tone="2">100%424%</span><span data-on="2">radial-gradient(1q,#5370D9 32q,</span><span data-on="2 7">#0000 0 25vw</span><span data-on="2">,#5370D9 0 50vw,#B6EBE7</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>La règle <code>*</code> donne les mêmes marges à html et à body : 25px en haut et en bas, 10px sur les côtés. body est donc décalé deux fois.</p></div>
+<div class="cap" data-t="6.5" data-step="Le motif"><h3>2. Le motif</h3><p>Un disque bleu, un anneau transparent, un anneau bleu, puis du turquoise partout. Je le montre d'abord au milieu du canevas.</p></div>
+<div class="cap" data-t="14.5" data-step="Une tuile très haute"><h3>3. Une tuile très haute</h3><p>Le motif est au centre d'une tuile large comme body et haute de 4,24 fois sa hauteur. Elle rogne un peu les côtés du grand cercle. Sans décalage, elle part du haut de body.</p></div>
+<div class="cap" data-t="20.5" data-step="Le décalage"><h3>4. Le décalage</h3><p>180px vers la droite, 3168px vers le bas. La tuile se répète, et deux centres tombent sur les coins du bas de body.</p></div>
+<div class="cap" data-t="28.5" data-step="body coupe"><h3>5. body coupe</h3><p>Un fond s'arrête au bord de sa boîte. Il reste un quart de chaque cercle. Les deux anneaux se rejoignent en x = 200.</p></div>
+<div class="cap" data-t="34" data-step="Le même fond sur html"><h3>6. Le même fond sur html</h3><p>html est plus haut, donc ses tuiles aussi. Ses cercles commencent 43px plus bas que le canevas, qui reste tout turquoise.</p></div>
+<div class="cap" data-t="41" data-step="À travers body"><h3>7. À travers body</h3><p>L'anneau transparent de body laisse voir html, comme les marges autour. Entre les deux arcs, c'est le turquoise de body.</p></div>
+<div class="cap" data-t="47" data-step="Résultat" data-live="117 caractères · 100 % identique"><h3>8. Résultat : 117 caractères</h3><p>Une règle, un fond, deux boîtes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>The <code>*</code> rule gives html and body the same margins: 25px at the top and the bottom, 10px on the sides. So body is pushed in twice.</p></div>
+<div class="cap" data-t="6.5" data-step="The pattern"><h3>2. The pattern</h3><p>A blue disc, a transparent ring, a blue ring, then turquoise everywhere. I show it in the middle of the canvas first.</p></div>
+<div class="cap" data-t="14.5" data-step="A very tall tile"><h3>3. A very tall tile</h3><p>The pattern is at the center of a tile as wide as body and 4.24 times as tall. It trims the sides of the big circle a little. With no shift, it starts at the top of body.</p></div>
+<div class="cap" data-t="20.5" data-step="The shift"><h3>4. The shift</h3><p>180px to the right, 3168px down. The tile repeats, and two centers land on the bottom corners of body.</p></div>
+<div class="cap" data-t="28.5" data-step="body cuts"><h3>5. body cuts</h3><p>A background stops at the edge of its box. A quarter of each circle is left. The two rings meet at x = 200.</p></div>
+<div class="cap" data-t="34" data-step="The same background on html"><h3>6. The same background on html</h3><p>html is taller, so its tiles are too. Its circles start 43px below the canvas, which stays plain turquoise.</p></div>
+<div class="cap" data-t="41" data-step="Through body"><h3>7. Through body</h3><p>The transparent ring of body lets html show, like the margins around it. Between the two arcs, it is body's own turquoise.</p></div>
+<div class="cap" data-t="47" data-step="Result" data-live="117 characters · 100% match"><h3>8. Result: 117 characters</h3><p>One rule, one background, two boxes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0223 = (fig) => {
+  const fr = {% if include.lang == "fr" %}true{% else %}false{% endif %};
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const P = Object.fromEntries($$('.scene [data-p]').map((e) => [e.dataset.p, e]));
+  const labs = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#5370d9', PALE = '#b6ebe7', R1 = 32 * 96 / 101.6;
+  const rings = (R, disc, ring, rest) => `radial-gradient(circle,${disc} ${Math.min(R1, R)}px,#0000 0 ${Math.min(100, R)}px,${ring} 0 ${Math.min(200, R)}px,${rest} 0)`;
+  const L = { h: [1.4, 6.4], b: [3.6, 6.4], c1: [8.4, 14.4], c2: [9.4, 14.4], c3: [10.8, 14.4], t: [17, 20.4], o: [17.6, 20.4],
+    q1: [25.8, 28.4], q2: [25.8, 28.4], s: [26.6, 28.4], k: [30.6, 33.9], ht: [35.8, 40.9], e1: [36.4, 40.9], e2: [36.4, 40.9], g: [37.8, 40.9],
+    z1: [42, 46.9], z2: [42, 46.9], z3: [43.4, 46.9] };
+  return (t) => {
+    const on = fig.dataset.teach === '1' ? 1 : 0;
+    const k = on * (1 - pr(t, 47.3, 48.8));
+    const off = 1 - pr(t, 46.6, 47.1);
+    // body: the pattern alone, then its tile at 0 0, then the real shift (180px, 3168px), then the cut
+    const R = 200 * pr(t, 7, 11), fill = pr(t, 12, 13.2);
+    const down = pr(t, 14.7, 16.5), ox = 180 * pr(t, 21.8, 22.8), sy = 3168 * pr(t, 22.8, 25.6);
+    const oy = t < 20.5 ? -324 * (1 - down) : sy;
+    P.B.style.opacity = t >= 7 ? 1 : 0;
+    P.B.style.backgroundImage = rings(R, mix(k, '#dc2626', BLUE), mix(k, '#f59e0b', BLUE), fill <= 0 ? '#0000' : mix(fill, mix(k, '#fde68a', PALE), 'transparent'));
+    const y0 = oy > 848 ? oy % 848 - 848 : oy;
+    P.B.style.backgroundPosition = `${230 + ox}px ${240 + y0}px`;
+    // Visible rectangle of body's background: one tile, everything, then the box of body
+    const T = [20, 50 + (t < 20.5 ? oy : 0), 380, 898 + (t < 20.5 ? oy : 0)], W = [-210, -190, 610, 760], C = [20, 50, 380, 250];
+    const a = pr(t, 20.8, 21.7), c = pr(t, 28.9, 30.6);
+    const [x1, y1, x2, y2] = T.map((v, i) => { const u = v + (W[i] - v) * a; return u + (C[i] - u) * c; });
+    P.B.style.clipPath = `inset(${Math.max(0, y1 + 190)}px ${Math.max(0, 610 - x2)}px ${Math.max(0, 760 - y2)}px ${Math.max(0, x1 + 210)}px)`;
+    P.H.style.opacity = pr(t, 34.5, 35.5);
+    P.H.style.backgroundImage = rings(200, mix(k, '#7c3aed', BLUE), mix(k, '#7c3aed', BLUE), mix(k, '#d8b4fe', PALE));
+    P.gh.style.opacity = win(t, 0.6, 6.5);
+    P.gb.style.opacity = Math.max(win(t, 2.6, 6.5), pr(t, 14.7, 15.4) * (1 - pr(t, 33.6, 34)));
+    P.gt.style.opacity = win(t, 16.4, 20.8);
+    P.gs.style.opacity = win(t, 26.4, 28.7);
+    P.w.style.opacity = win(t, 41.5, 47) * off;
+    P.d1.style.left = `${t < 20.5 ? 200 : 380}px`;
+    P.d1.style.top = `${t < 20.5 ? 474 : 250}px`;
+    P.d1.style.opacity = t < 20.5 ? win(t, 16.6, 20.5) : win(t, 25.5, 34);
+    P.d2.style.opacity = win(t, 25.5, 34);
+    P.d3.style.opacity = P.d4.style.opacity = win(t, 36, 41);
+    P.r.style.width = `${43 * pr(t, 37, 37.8)}px`;
+    P.r.style.opacity = t > 37.2 ? 1 - pr(t, 40.6, 40.9) : 0;
+    labs.forEach((e) => { e.style.opacity = win(t, ...L[e.dataset.l]); });
+    live.textContent = t < 6.5 ? '400 - 4 × 10 = 360 · 300 - 4 × 25 = 200' : t < 14.5 ? (fr ? '32q = 30,2px · 25vw = 100px · 50vw = 200px' : '32q = 30.2px · 25vw = 100px · 50vw = 200px')
+      : t < 20.5 ? (fr ? '4,24 × 200 = 848px' : '4.24 × 200 = 848px') : t < 28.5 ? '3168 + 424 - 4 × 848 = 200px' : t < 34 ? 'x 20 → 380 · y 50 → 250'
+      : t < 41 ? (fr ? '4,24 × 250 = 1060px · 543 - 200 = 343 > 300' : '4.24 × 250 = 1060px · 543 - 200 = 343 > 300')
+      : t < 47 ? (fr ? '30,2px → 100px : transparent' : '30.2px → 100px: transparent') : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
