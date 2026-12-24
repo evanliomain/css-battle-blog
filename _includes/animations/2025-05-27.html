@@ -1,0 +1,108 @@
+<figure class="anim t0527" data-duration="74" data-scene="t0527" data-wide="-10 -10 520 520" data-off-label="-4 482" style="--bg:#5aa4b7">
+<style>
+.t0527 .scene [data-b],.t0527 .scene [data-u]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0527 .scene [data-b]{border:0 solid #ebf6f0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-color:transparent}
+.t0527 .scene [data-u]{left:88px;top:105.3px;width:12px;height:153px;background:#5aa4b7;opacity:0}
+.t0527 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0527 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0527 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0527 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-vert, un grand 7 blanc verdâtre, puis deux anneaux de la même couleur, l'un au-dessus de l'autre{% else %}On a teal background, a large greenish white 7, then two rings of the same color, one above the other{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-u></div><div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div>
+<div data-d="l5" style="left:90px;top:75px;width:400px;height:18px"></div><div data-d="m5" style="left:270px;top:185px;width:40px;height:40px"></div>
+<span class="zlab" data-l="h1" style="--x:150px;--y:150px">html</span>
+<span class="zlab" data-l="s1" style="--x:150px;--y:75px">60px</span>
+<span class="zlab" data-l="b2" style="--x:350px;--y:95px">body</span>
+<span class="zlab" data-l="s2" style="--x:330px;--y:150px">400 × 120px</span>
+<span class="zlab" data-l="r3" style="--x:112px;--y:60px">{% if include.lang == "fr" %}30,6px{% else %}30.6px{% endif %}</span>
+<span class="zlab" data-l="i3" style="--x:135px;--y:140px">90px</span>
+<span class="zlab" data-l="o4" style="--x:250px;--y:210px">{% if include.lang == "fr" %}-59,5px ; +30,2px{% else %}-59.5px, +30.2px{% endif %}</span>
+<span class="zlab" data-l="l5" style="--x:370px;--y:84px">18px</span>
+<span class="zlab" data-l="g5" style="--x:290px;--y:124px">62px</span>
+<span class="zlab" data-l="m5" style="--x:290px;--y:205px">40px</span>
+<span class="zlab" data-l="s5" style="--x:290px;--y:276px">100 × 100px</span>
+<span class="zlab" data-l="a6" style="--x:290px;--y:205px">p</span>
+<span class="zlab" data-l="b6" style="--x:290px;--y:95px">p</span>
+<span class="zlab" data-l="t6" style="--x:290px;--y:276px">-210px</span>
+<span class="zlab" data-l="b7" style="--x:345px;--y:274px">392px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ffd166"></i>html</span><span><i style="--c:#7a5cc8"></i>body, ombre intérieure</span><span><i style="--c:#d8504d"></i>body, ombre extérieure</span><span><i style="--c:#ffb8d2"></i>p</span>{% else %}<span><i style="--c:#ffd166"></i>html</span><span><i style="--c:#7a5cc8"></i>body, inner shadow</span><span><i style="--c:#d8504d"></i>body, outer shadow</span><span><i style="--c:#ffb8d2"></i>p</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&nbsp;&lt;p>&nbsp;</span><span data-on="6">&lt;p>&nbsp;</span>&lt;style>&amp;,p{<span data-on="1">margin:45 40%45 60</span>;background:#5AA4B7;<span data-on="1 5 6">border:solid 7.5ch#EBF6F0</span>;*{<span data-on="2">margin:-30-310-0-30</span>;<span data-on="3 5 6">border-radius:1.7lh</span>}>*{<span data-on="3 4" data-tone="2">color:5AA4B7</span>;box-shadow:<span data-on="3 7">inset 5lh 0</span>,<span data-on="4 7">-63q 32q</span>;*{<span data-on="5 6">margin:62 150</span><span data-on="6 7">-272</span>;<span data-on="5">font:50%/5'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre épais"><h3>1. Un cadre épais</h3><p>html a une bordure de <code>7.5ch</code>, soit 60px dans mon Chrome. Ses marges lui laissent 180 × 210px. C'est un cadre, avec un trou de 60 × 90px.</p></div>
+<div class="cap" data-t="8" data-step="body sort du cadre"><h3>2. body sort du cadre</h3><p>Les marges négatives poussent body hors du trou : de 30px en haut et à gauche, de 310px à droite. body n'a ni bordure ni fond.</p></div>
+<div class="cap" data-t="17" data-step="L'ombre intérieure"><h3>3. L'ombre intérieure</h3><p>Les coins de body sont arrondis. Son ombre <code>inset</code>, décalée de 90px, a la couleur du fond. Elle creuse le cadre, avec deux arrondis en haut.</p></div>
+<div class="cap" data-t="27" data-step="L'ombre extérieure"><h3>4. L'ombre extérieure</h3><p>Une copie de body part à gauche et vers le bas. Elle n'est peinte qu'en dehors de body. Elle cache le côté gauche du cadre, sous y = 105.</p></div>
+<div class="cap" data-t="36" data-step="Un anneau"><h3>5. Un anneau</h3><p>L'espace insécable du début ouvre une ligne de 18px. Celui de p ouvre une ligne de 40px. En 8px, <code>7.5ch</code> ne fait plus que 30px : p est un anneau de 100px.</p></div>
+<div class="cap" data-t="48" data-step="Le second anneau remonte"><h3>6. Le second anneau remonte</h3><p>Entre les deux p, les marges de -272px et de 62px se fondent en une seule, de -210px. Le second p remonte au-dessus du premier.</p></div>
+<div class="cap" data-t="58" data-step="body s'allonge"><h3>7. body s'allonge</h3><p>La marge de -272px du dernier p sort aussi de body, qui gagne 272px de haut. Ses deux ombres s'allongent avec lui et cachent le bas du cadre.</p></div>
+<div class="cap" data-t="68" data-step="Résultat" data-live="205 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 205 caractères</h3><p>html fait le 7, taillé par les deux ombres de body. Les deux p font les anneaux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A thick frame"><h3>1. A thick frame</h3><p>html has a border of <code>7.5ch</code>, 60px in my Chrome. Its margins leave it 180 × 210px. It is a frame, with a hole of 60 × 90px.</p></div>
+<div class="cap" data-t="8" data-step="body leaves the frame"><h3>2. body leaves the frame</h3><p>The negative margins push body out of the hole: by 30px at the top and on the left, by 310px on the right. body has no border and no background.</p></div>
+<div class="cap" data-t="17" data-step="The inner shadow"><h3>3. The inner shadow</h3><p>The corners of body are round. Its <code>inset</code> shadow, shifted by 90px, has the color of the background. It carves the frame, with two round corners at the top.</p></div>
+<div class="cap" data-t="27" data-step="The outer shadow"><h3>4. The outer shadow</h3><p>A copy of body goes to the left and down. It is only painted outside body. It hides the left side of the frame, below y = 105.</p></div>
+<div class="cap" data-t="36" data-step="A ring"><h3>5. A ring</h3><p>The no-break space at the start opens a line of 18px. The one in p opens a line of 40px. At 8px, <code>7.5ch</code> is only 30px: p is a ring of 100px.</p></div>
+<div class="cap" data-t="48" data-step="The second ring goes up"><h3>6. The second ring goes up</h3><p>Between the two p, the margins of -272px and 62px merge into a single one, of -210px. The second p goes up above the first one.</p></div>
+<div class="cap" data-t="58" data-step="body gets taller"><h3>7. body gets taller</h3><p>The -272px margin of the last p also goes out of body, which becomes 272px taller. Its two shadows grow with it and hide the bottom of the frame.</p></div>
+<div class="cap" data-t="68" data-step="Result" data-live="205 characters · 100% match"><h3>8. Result: 205 characters</h3><p>html makes the 7, carved by the two shadows of body. The two p make the rings.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0527 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), under = fig.querySelector('[data-u]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#5aa4b7', INK = '#ebf6f0', GOLD = '#ffd166', VIOLET = '#7a5cc8', RED = '#d8504d', PINK = '#ffb8d2';
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [2, 8], s1: [3, 8], b2: [11.4, 17], s2: [11.4, 17], r3: [20, 27], i3: [23.4, 27], o4: [30.4, 36], l5: [37.4, 48], g5: [39.2, 48], m5: [42.6, 48], s5: [43.2, 48], a6: [48.4, 58], b6: [53, 58], t6: [53, 58], b7: [61.6, 68] };
+  return (t) => {
+    /* boxes measured in Chrome: body is 120px high as long as the margin of the last p stays inside it, 392px after */
+    const m = pr(t, 8.8, 11), r = pr(t, 17.6, 19.4), a = pr(t, 20.4, 23), o = pr(t, 27.6, 30.2);
+    const g = pr(t, 41, 42.6), u = pr(t, 50, 52.8), s = pr(t, 58.8, 61.6), end = 1 - pr(t, 68.4, 69.6);
+    const teach = fig.dataset.teach === '1' ? end : 0;
+    const { html, body, p1, p2 } = E;
+    put(html, 60, 45, 180, 210);
+    html.style.borderWidth = '60px';
+    html.style.borderColor = mix(teach, GOLD, INK);
+    html.style.opacity = pr(t, 0.3, 1.3);
+    put(body, 120 - 30 * m, 105 - 30 * m, 60 + 340 * m, 90 + 30 * m + 272 * s);
+    body.style.borderRadius = 30.6 * r + 'px';
+    body.style.boxShadow = `inset ${90 * a}px 0 ${mix(teach, VIOLET, BG)}, ${-59.5276 * o}px ${30.2362 * o}px ${mix(teach, RED, BG)}`;
+    body.style.outlineColor = `rgb(16 21 40 / ${(pr(t, 8.2, 8.8) * end).toFixed(3)})`;
+    put(p1, 240, 155, 100, 60 + 40 * g);
+    put(p2, 240, 317 - 272 * u, 100, 100);
+    for (const p of [p1, p2]) { p.style.borderWidth = '30px'; p.style.borderRadius = '68px'; p.style.borderColor = mix(teach, PINK, INK); p.style.backgroundColor = BG; }
+    p1.style.opacity = pr(t, 39.2, 40.2);
+    p2.style.opacity = pr(t, 48.6, 49.6);
+    under.style.opacity = t >= 69.6 ? 1 : 0; /* under the line where the two shadows meet: no seam in the final colors */
+    dash.forEach((d) => { d.style.opacity = d.dataset.d === 'l5' ? win(t, 36.8, 48) : win(t, 42.6, 48); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? n('7.5 × 8px = 60px')
+      : t < 17 ? '60 + 30 + 310 = 400px · 90 + 30 = 120px'
+      : t < 27 ? n('5 × 18px = 90px · 1.7 × 18px = 30.6px')
+      : t < 36 ? n('-63q = -59.5px · 32q = 30.2px')
+      : t < 48 ? n('7.5 × 4px = 30px · 30 + 40 + 30 = 100px')
+      : t < 58 ? '62 − 272 = -210px · 255 − 210 = 45'
+      : t < 68 ? '120 + 272 = 392px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
