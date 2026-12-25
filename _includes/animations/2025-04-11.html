@@ -1,0 +1,132 @@
+<figure class="anim t0411" data-duration="66" data-scene="t0411" data-wide="-55 -36 510 506" data-off-label="-51 -32" style="--bg:#a4c6bb">
+<style>
+.t0411 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0411 .scene [data-b="canvas"]{left:-60px;top:-40px;width:520px;height:520px}
+.t0411 .scene [data-b="html"]{left:105px;top:80px;width:190px;height:140px}
+.t0411 .scene [data-b="body"]{left:181px;top:73px;width:138px;height:377px;transform-origin:69px 188.5px}
+.t0411 .scene [data-front]{position:absolute;left:0;top:0;width:100.24px;height:140px;border-radius:50.08px 50.08px 0 0;background:#8d424d;visibility:hidden}
+.t0411 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) solid #101528;z-index:20;opacity:0}
+.t0411 .scene [data-o="body"]{border-color:#fff}
+.t0411 .scene [data-o^="hole"]{border-style:dashed;z-index:21}
+.t0411 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0411 .legend i.t0411-h{box-shadow:none;outline:2px dashed currentColor;outline-offset:-1px}
+.t0411 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0411 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert sauge, une boîte aux lettres rose au sommet arrondi, avec une face avant plus foncée à gauche et un poteau en bas à droite{% else %}On a sage green background, a pink mailbox with a round top, a darker front on the left and a post at the bottom right{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="html"><i data-front></i></div><div data-b="body"></div>
+<div data-o="holeH"></div><div data-o="holeB"></div><div data-o="html"></div><div data-o="body"></div>
+<span class="zlab" data-l="h2" style="--x:143px;--y:62px">html: 190 × 140px</span>
+<span class="zlab" data-l="b2" style="--x:250px;--y:262px">body: 138 × 377px</span>
+<span class="zlab" data-l="r3" style="--x:143px;--y:126px">{% if include.lang == "fr" %}50,08px{% else %}50.08px{% endif %}</span>
+<span class="zlab" data-l="h4" style="--x:143px;--y:150px">↓ 864px</span>
+<span class="zlab" data-l="b4" style="--x:250px;--y:262px">↓ 864px</span>
+<span class="zlab" data-l="h5" style="--x:58px;--y:150px">{% if include.lang == "fr" %}← 89,76px{% else %}← 89.76px{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:136px;--y:244px">{% if include.lang == "fr" %}← 89,76px{% else %}← 89.76px{% endif %}</span>
+<span class="zlab" data-l="s6" style="--x:326px;--y:262px">{% if include.lang == "fr" %}30,36 × 82,94px{% else %}30.36 × 82.94px{% endif %}</span>
+<span class="zlab" data-l="t6" style="--x:170px;--y:262px">{% if include.lang == "fr" %}← 19,75px{% else %}← 19.75px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#101528"></i>html</span><span><i style="--c:#ffffff"></i>body</span>
+{%- if include.lang == "fr" %}<span><i style="--c:#ff9d47"></i>ombre rose</span><span><i style="--c:#5b8def"></i>ombre foncée</span><span><i class="t0411-h" style="--c:transparent"></i>trou de l'ombre</span>
+{%- else %}<span><i style="--c:#ff9d47"></i>pink shadow</span><span><i style="--c:#5b8def"></i>dark shadow</span><span><i class="t0411-h" style="--c:transparent"></i>hole of the shadow</span>
+{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{box-shadow:<span data-on="5">inset -95q 0#E78C</span>,<span data-on="4">inset 0 9in#8D424D</span>}&amp;{<span data-on="2">margin:80 105</span>;<span data-on="3">border-radius:53q 53q 0 0</span>;<span data-on="1">background:#7a9a</span>;*{<span data-on="2" data-tone="2">margin:-7-24-230 76</span>;<span data-on="6">scale:.22</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un vert transparent"><h3>1. Un vert transparent</h3><p>Le quatrième chiffre de <code>#7a9a</code> est l'opacité&nbsp;: 67&nbsp;%. Posé sur le blanc de la page, ce vert devient un vert sauge clair, sur tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Deux boîtes"><h3>2. Deux boîtes</h3><p>Les marges donnent à html la taille de la boîte aux lettres. body a des marges négatives&nbsp;: il dépasse en haut, à droite, et surtout en bas, jusqu'à y = 450.</p></div>
+<div class="cap" data-t="20" data-step="Un sommet arrondi"><h3>3. Un sommet arrondi</h3><p><code>53q</code> fait 50,08px. Seuls les deux coins du haut de html sont arrondis. body garde ses coins carrés.</p></div>
+<div class="cap" data-t="27" data-step="L'ombre foncée remplit tout"><h3>4. L'ombre foncée remplit tout</h3><p>Une ombre intérieure est peinte partout, sauf dans un trou qui a la forme de la boîte. Ici, le trou descend de 9 pouces et sort des deux boîtes. Elles sont entièrement foncées.</p></div>
+<div class="cap" data-t="37" data-step="L'ombre rose laisse la face avant"><h3>5. L'ombre rose laisse la face avant</h3><p>Écrite en premier, elle est peinte par-dessus. Son trou ne va que 89,76px à gauche. Ce qui reste dans le trou est foncé&nbsp;: la face avant, avec son sommet arrondi.</p></div>
+<div class="cap" data-t="49" data-step="body devient le poteau"><h3>6. body devient le poteau</h3><p><code>scale:.22</code> rétrécit body autour de son centre, avec ses ombres. Le décalage de 89,76px n'en fait plus que 19,75. Le poteau est en place sous la boîte aux lettres.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="147 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 147 caractères</h3><p>Une seule liste de deux ombres pour la boîte aux lettres et pour son poteau.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A see-through green"><h3>1. A see-through green</h3><p>The fourth digit of <code>#7a9a</code> is the opacity: 67%. Over the white of the page, this green becomes a light sage green, on the whole canvas.</p></div>
+<div class="cap" data-t="9" data-step="Two boxes"><h3>2. Two boxes</h3><p>The margins give html the size of the mailbox. body has negative margins: it sticks out at the top, on the right, and above all at the bottom, down to y = 450.</p></div>
+<div class="cap" data-t="20" data-step="A round top"><h3>3. A round top</h3><p><code>53q</code> is 50.08px. Only the two top corners of html are round. body keeps its square corners.</p></div>
+<div class="cap" data-t="27" data-step="The dark shadow fills it all"><h3>4. The dark shadow fills it all</h3><p>An inset shadow is painted everywhere, except in a hole with the shape of the box. Here the hole goes down by 9 inches and leaves both boxes. They are dark all over.</p></div>
+<div class="cap" data-t="37" data-step="The pink shadow leaves the front"><h3>5. The pink shadow leaves the front</h3><p>Written first, it is painted on top. Its hole only goes 89.76px to the left. What is still in the hole stays dark: the front, with its round top.</p></div>
+<div class="cap" data-t="49" data-step="body becomes the post"><h3>6. body becomes the post</h3><p><code>scale:.22</code> shrinks body around its center, shadows included. The offset of 89.76px is now only 19.75px. The post is in place under the mailbox.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="147 characters · 100% match"><h3>7. Result: 147 characters</h3><p>One list of two shadows for the mailbox and for its post.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0411 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const O = Object.fromEntries($$('.scene [data-o]').map((e) => [e.dataset.o, e]));
+  const front = fig.querySelector('[data-front]');
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  if (fr) labels.forEach((l) => { l.textContent = l.textContent.replace(': ', '\u00a0: '); });
+  const num = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const rgba = (a, b, k) => { const c = lerp(a, b, k); return `rgb(${c.slice(0, 3).map((v) => v.toFixed(1)).join(' ')} / ${c[3].toFixed(3)})`; };
+  /* [r, g, b, alpha]: the colors of the code, then the teaching colors */
+  const PINK = [[238, 119, 136, 0.8], [255, 157, 71, 1]], DARK = [[141, 66, 77, 1], [91, 141, 239, 1]];
+  /* boxes [left, top, right, bottom], measured in Chrome; body before scale */
+  const HTML = [105, 80, 295, 220], BODY = [181, 73, 319, 450], CX = 250, CY = 261.5;
+  const OFF = 95 * 96 / 101.6, R = 53 * 96 / 101.6;
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const move = ([x, y, x2, y2], dx, dy) => [x + dx, y + dy, x2 + dx, y2 + dy];
+  const small = ([x, y, x2, y2], s) => [CX + (x - CX) * s, CY + (y - CY) * s, CX + (x2 - CX) * s, CY + (y2 - CY) * s];
+  const W = { h2: [12.6, 20], b2: [16, 20], r3: [22.6, 27], h4: [28.6, 37], b4: [28.6, 37], h5: [41.4, 49], b5: [41.4, 49], s6: [53.4, 60], t6: [53.8, 60] };
+  return (t) => {
+    const end = pr(t, 60.3, 61.5), line = 1 - end;
+    const teach = fig.dataset.teach === '1' ? line : 0;
+    const kh = pr(t, 10, 12.2), kb = pr(t, 13.4, 15.6), rad = R * pr(t, 20.8, 22.6);
+    const down = 864 * pr(t, 29.6, 33.6), left = OFF * pr(t, 38.8, 41), s = 1 - 0.78 * pr(t, 50, 53);
+    const shadows = `inset ${-left}px 0 ${rgba(...PINK, teach)}, inset 0 ${down}px ${rgba(...DARK, teach)}`;
+    E.canvas.style.background = `rgb(${lerp([255, 255, 255], [164, 198, 187], pr(t, 1.6, 3.6)).map((v) => v.toFixed(1)).join(' ')})`;
+    E.html.style.borderRadius = `${rad}px ${rad}px 0 0`;
+    E.html.style.boxShadow = E.body.style.boxShadow = shadows;
+    /* in the final colors, the same shapes without stacked shadows: no dark line along the pink edges */
+    const flat = t >= 61.5;
+    front.style.visibility = flat ? 'visible' : 'hidden';
+    if (flat) E.html.style.boxShadow = E.body.style.boxShadow = 'none';
+    E.html.style.background = flat ? 'linear-gradient(90deg, transparent 50px, #da6c7c 0) 0 0 / 100% 52px no-repeat, linear-gradient(90deg, transparent 99px, #da6c7c 0)' : 'none';
+    E.body.style.background = flat ? 'linear-gradient(90deg, #8d424d 10.43px, #da6c7c 0)' : 'none';
+    /* once small, body goes under html and up a little: no seam between the mailbox and the post */
+    const done = t >= 53;
+    E.html.style.zIndex = done ? 2 : 0;
+    E.body.style.zIndex = 1;
+    E.body.style.transform = flat ? 'none' : `translateY(${done ? -0.5 : 0}px) scale(${s})`;
+    E.body.style.left = flat ? '235px' : ''; E.body.style.top = flat ? '216px' : '';
+    E.body.style.width = flat ? '30px' : ''; E.body.style.height = flat ? '87px' : '';
+    const box = lerp([0, 0, 400, 300], HTML, kh);
+    put(O.html, box); put(O.body, small(lerp(HTML, BODY, kb), s));
+    O.html.style.borderRadius = `${rad}px ${rad}px 0 0`;
+    O.html.style.opacity = pr(t, 9.2, 9.9) * line;
+    O.body.style.opacity = pr(t, 12.6, 13.3) * line;
+    /* the hole of the dark shadow, then the hole of the pink one */
+    const pink = t >= 37;
+    const dx = pink ? -left : 0, dy = pink ? 0 : down;
+    put(O.holeH, move(HTML, dx, dy)); put(O.holeB, small(move(BODY, dx, dy), s));
+    O.holeH.style.borderRadius = `${rad}px ${rad}px 0 0`;
+    const hole = pink ? pr(t, 37.4, 38.4) * line : win(t, 27.6, 37);
+    O.holeH.style.opacity = hole * (1 - pr(t, 49.2, 49.9)); O.holeB.style.opacity = hole;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = num(t < 9 ? (fr ? '#77aa99 à 67\u00a0% sur blanc = #a4c6bb' : '#77aa99 at 67% over white = #a4c6bb')
+      : t < 13.4 ? '400 − 2 × 105 = 190px · 300 − 2 × 80 = 140px'
+      : t < 20 ? '190 − 76 + 24 = 138px · 140 + 7 + 230 = 377px'
+      : t < 27 ? '53q = 50.08px'
+      : t < 37 ? '9 × 96 = 864px'
+      : t < 49 ? '95q = 89.76px · 190 − 89.76 = 100.24px'
+      : t < 60 ? '138 × 0.22 = 30.36px · 89.76 × 0.22 = 19.75px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
