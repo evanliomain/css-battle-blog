@@ -1,0 +1,112 @@
+<figure class="anim t0202" data-duration="80" data-scene="t0202" data-wide="-50 -40 500 550" data-off-label="-46 484" style="--bg:#eed9d9">
+<style>
+.t0202 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0202 .scene .t0202-line{z-index:51;pointer-events:none}
+.t0202 .scene .t0202-line path{fill:none;stroke:#1b2036;stroke-width:1.6;vector-effect:non-scaling-stroke;opacity:0}
+.t0202 .scene .t0202-line .t0202-html{stroke:#2f6fd0;stroke-width:2.4}
+.t0202 .scene .t0202-line .t0202-dash{stroke-dasharray:6 4}
+.t0202 .scene .t0202-line .t0202-white{stroke:#fff}
+.t0202 .scene .t0202-line .t0202-dot{fill:#fff;stroke:none}
+.t0202 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0202 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0202 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose pâle, une barre bleu canard avec un carré au-dessus de son bout gauche et un carré sous son bout droit, et un disque violet foncé entre la barre et le bord du bas{% else %}On a pale pink background, a teal bar with a square above its left end and a square below its right end, and a dark violet disc between the bar and the bottom edge{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><defs><clipPath id="t0202-clip"><path clip-rule="evenodd" d="M-100 -100H500V600H-100ZM60 178V300H280V178Z"/></clipPath></defs><circle data-e="disc" cx="200" r="60" fill="#46487c"/><g data-e="s3-g"><path data-e="s3"/></g><g clip-path="url(#t0202-clip)"><path data-e="s2"/></g><g data-e="s1-g"><path data-e="s1"/></g></svg>
+<svg class="t0202-line" viewBox="0 0 400 300" aria-hidden="true"><path data-e="html" class="t0202-html"/><path data-e="body" class="t0202-dash" d="M60 180H280V300H60Z"/><path data-e="ml" d="M170 0V180M0 240H60M280 240H400"/><path data-e="old" class="t0202-dash" d="M0 300H400"/><path data-e="add" d="M330 300V480"/><path data-e="dot" class="t0202-dot"/><path data-e="rad" class="t0202-white" d="M200 240H260"/><path data-e="up" d="M46 300V180M41 188L46 180L51 188"/><path data-e="f2" class="t0202-dash" d="M120.47 119.53H340.47V239.53H120.47Z"/><path data-e="miss" class="t0202-dash" d="M120.47 180H280V239.53H120.47Z"/><path data-e="hid" class="t0202-dash" d="M120.47 60H280V120H120.47Z"/></svg>
+<span class="zlab" data-l="a1" style="--x:170px;--y:90px">180px</span>
+<span class="zlab" data-l="a2" style="--x:30px;--y:222px">60px</span>
+<span class="zlab" data-l="a3" style="--x:340px;--y:222px">120px</span>
+<span class="zlab" data-l="a4" style="--x:170px;--y:240px">{% if include.lang == "fr" %}body&nbsp;: 220 × 120px{% else %}body: 220 × 120px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:30px">{% if include.lang == "fr" %}html&nbsp;: 300px de haut{% else %}html: 300px high{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:30px">{% if include.lang == "fr" %}html&nbsp;: 480px de haut{% else %}html: 480px high{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:330px;--y:390px">+&nbsp;180px</span>
+<span class="zlab" data-l="b4" style="--x:100px;--y:240px">y&nbsp;=&nbsp;240</span>
+<span class="zlab" data-l="c1" style="--x:230px;--y:222px">60px</span>
+<span class="zlab" data-l="d1" style="--x:46px;--y:240px">120px</span>
+<span class="zlab" data-l="d2" style="--x:170px;--y:120px">220 × 120px</span>
+<span class="zlab" data-l="e1" style="--x:230px;--y:136px">220 × 120px</span>
+<span class="zlab" data-l="f1" style="--x:88px;--y:210px">{% if include.lang == "fr" %}aucune ombre{% else %}no shadow{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:230px;--y:30px">{% if include.lang == "fr" %}ombre rose{% else %}pink shadow{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:90px">{% if include.lang == "fr" %}partie cachée{% else %}hidden part{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f6fd0"></i>{% if include.lang == "fr" %}contour de html{% else %}outline of html{% endif %}</span><span><i style="--c:#d65db1"></i>{% if include.lang == "fr" %}ombre 1{% else %}shadow 1{% endif %}</span><span><i style="--c:#3fae7c"></i>{% if include.lang == "fr" %}ombre 2{% else %}shadow 2{% endif %}</span><span><i style="--c:#e8a02e"></i>{% if include.lang == "fr" %}ombre 3{% else %}shadow 3{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{background:radial-gradient(<span data-on="3">1q</span>,<span data-on="2 3">#46487C</span>,<span data-on="3" data-tone="2">60px</span>,#a443);*{<span data-on="4 5">color:469DBA</span>;<span data-on="1 2">margin:45%30%0 60</span>;box-shadow:<span data-on="7">64q -45vw#EED9D9</span>,<span data-on="5 6" data-tone="2">64q -64q</span>,<span data-on="4" data-tone="2">0-30vw</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de body"><h3>1. Les marges de body</h3><p>Les pourcentages se comptent sur la largeur, même en haut&nbsp;: 45&nbsp;% de 400px font 180px. body occupe le bas du canevas, et il est transparent.</p></div>
+<div class="cap" data-t="10" data-step="html s'allonge de 180px"><h3>2. html s'allonge de 180px</h3><p>html remplit la fenêtre, et la marge du haut de body s'y ajoute. Le milieu de html descend de y&nbsp;=&nbsp;150 à y&nbsp;=&nbsp;240. Le centre du disque descend avec lui.</p></div>
+<div class="cap" data-t="22" data-step="Une longueur seule"><h3>3. Une longueur seule</h3><p><code>60px</code> n'a pas de couleur&nbsp;: c'est une indication. Le rose est à <code>1q</code>, il est donc ramené à 60px lui aussi. Il ne reste rien à mélanger, et le bord est net.</p></div>
+<div class="cap" data-t="33" data-step="La troisième ombre"><h3>4. La troisième ombre</h3><p>Une copie de body, 120px plus haut. Elle n'a pas de couleur à elle&nbsp;: elle prend celle de <code>color</code>, le bleu canard.</p></div>
+<div class="cap" data-t="43" data-step="La deuxième ombre"><h3>5. La deuxième ombre</h3><p>La même copie, 64q à droite et 64q plus haut. Elle allonge la barre d'autant, et descend à droite de body.</p></div>
+<div class="cap" data-t="53" data-step="Rien sous body"><h3>6. Rien sous body</h3><p>Une ombre n'est jamais peinte sous sa propre boîte. Le bas de la deuxième s'arrête donc à x&nbsp;=&nbsp;280. body est transparent&nbsp;: on y voit le disque entier.</p></div>
+<div class="cap" data-t="63" data-step="Un cache rose"><h3>7. Un cache rose</h3><p>La première ombre de la liste passe devant les autres. Elle a la couleur du fond, et cache le haut de la troisième. Il reste un carré à gauche.</p></div>
+<div class="cap" data-t="75" data-step="Résultat" data-live="135 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 135 caractères</h3><p>Un disque sur html, trois ombres de body, et body lui-même ne peint rien.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of body"><h3>1. The margins of body</h3><p>Percentages are taken from the width, even at the top: 45% of 400px is 180px. body takes the bottom of the canvas, and it is see-through.</p></div>
+<div class="cap" data-t="10" data-step="html gets 180px taller"><h3>2. html gets 180px taller</h3><p>html fills the window, and the top margin of body comes on top of that. The middle of html goes down from y&nbsp;=&nbsp;150 to y&nbsp;=&nbsp;240. The center of the disc goes down with it.</p></div>
+<div class="cap" data-t="22" data-step="A length on its own"><h3>3. A length on its own</h3><p><code>60px</code> has no color: it is a hint. The pink is at <code>1q</code>, so it moves up to 60px too. Nothing is left to mix, and the edge is sharp.</p></div>
+<div class="cap" data-t="33" data-step="The third shadow"><h3>4. The third shadow</h3><p>A copy of body, 120px higher. It has no color of its own: it takes the one of <code>color</code>, the teal.</p></div>
+<div class="cap" data-t="43" data-step="The second shadow"><h3>5. The second shadow</h3><p>The same copy, 64q to the right and 64q higher. It makes the bar that much longer, and goes down to the right of body.</p></div>
+<div class="cap" data-t="53" data-step="Nothing under body"><h3>6. Nothing under body</h3><p>A shadow is never painted under its own box. So the bottom of the second one stops at x&nbsp;=&nbsp;280. body is see-through: the whole disc shows in it.</p></div>
+<div class="cap" data-t="63" data-step="A pink cover"><h3>7. A pink cover</h3><p>The first shadow in the list is in front of the others. It has the color of the background, and hides the top of the third one. A square is left on the left.</p></div>
+<div class="cap" data-t="75" data-step="Result" data-live="135 characters · 100% match"><h3>8. Result: 135 characters</h3><p>One disc on html, three shadows of body, and body itself paints nothing.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0202 = (fig) => {
+  const E = Object.fromEntries([...fig.querySelectorAll('.scene svg [data-e]')].map((e) => [e.dataset.e, e]));
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const TEAL = '#469dba', PINK = '#eed9d9', C = { s1: '#d65db1', s2: '#3fae7c', s3: '#e8a02e' };
+  const REAL = { s1: PINK, s2: TEAL, s3: TEAL };
+  /* offset of each shadow (measured in Chrome) and the time it leaves body */
+  const Q = 60.472, SH = { s3: [0, -120, 34.5], s2: [Q, -Q, 44.5], s1: [Q, -180, 64.5] };
+  const W = { a1: [2, 10], a2: [2.8, 10], a3: [3.6, 10], a4: [4.6, 10], b1: [11, 13.8], b2: [17, 22], b3: [17, 22], b4: [17.6, 22], c1: [24, 33], d1: [36.5, 43], d2: [37.5, 43], e1: [47.6, 53], f1: [55.4, 63], g1: [67.6, 75], g2: [68.6, 75] };
+  const V = { html: [10.6, 22], ml: [2, 10], old: [14, 22], add: [16.6, 22], dot: [12.4, 33], rad: [23.6, 33], up: [36.2, 43], f2: [46.8, 63], miss: [54.6, 63], hid: [68.2, 75] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 75.2, 76.4) : 0;
+    /* html grows from 300px to 480px, the disc stays in its middle */
+    const h = 300 + 180 * pr(t, 14, 16.8);
+    E.html.setAttribute('d', `M0 0H400V${h}H0Z`);
+    E.disc.setAttribute('cy', h / 2);
+    E.disc.style.opacity = pr(t, 11.6, 12.6);
+    E.dot.setAttribute('d', `M197 ${h / 2}a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z`);
+    Object.keys(SH).forEach((k) => {
+      const [x, y, a] = SH[k], p = pr(t, a, a + 2.2);
+      E[k].setAttribute('d', `M${60 + x * p} ${180 + y * p}h220v120h-220Z`);
+      E[k].style.opacity = t > a ? 1 : 0;
+      /* the clip stops 2px early, so a shadow that touches body keeps its own edge */
+      if (E[k + '-g']) E[k + '-g'].setAttribute('clip-path', p < 1 ? 'url(#t0202-clip)' : 'none');
+      E[k].style.fill = mix(teach, C[k], REAL[k]);
+    });
+    Object.keys(V).forEach((k) => { E[k].style.opacity = win(t, ...V[k]); });
+    E.body.style.opacity = win(t, 0.6, 75);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const pc = fr ? '\u00a0%' : '%', q = fr ? '60,47' : '60.47', to = fr ? ' à ' : ' to ';
+    const text = t < 10 ? `45${pc} × 400 = 180px · 400 − 60 − 120 = 220px`
+      : t < 22 ? '300 + 180 = 480px · 480 ÷ 2 = 240'
+      : t < 33 ? (fr ? '1q = 0,945px → 60px' : '1q = 0.945px → 60px')
+      : t < 43 ? `30vw = 120px · y = 60${to}180`
+      : t < 53 ? `64q = ${q}px · 280 + ${q} = ${fr ? '340,47' : '340.47'}`
+      : t < 63 ? (fr ? 'body : x = 60 à 280 · y = 180 à 300' : 'body: x = 60 to 280 · y = 180 to 300')
+      : t < 75 ? `45vw = 180px · y = 0${to}120`
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = t < 75 ? text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ') : text;
+  };
+};
+</script>
+</figure>
