@@ -1,0 +1,128 @@
+<figure class="anim t1225" data-duration="58" data-scene="t1225" data-wide="-30 -24 460 348" data-off-label="-27 -21" style="--bg:#d96c7b">
+<style>
+.t1225 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1225 .scene svg [data-b]{fill:none;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(6px * var(--k, 1));opacity:0}
+.t1225 .scene svg [data-b="html"]{stroke:#101528}
+.t1225 .scene svg [data-b="body"]{stroke:#fff;stroke-dashoffset:calc(6px * var(--k, 1))}
+.t1225 .scene svg [data-f]{fill:#f4bcc3;opacity:0}
+.t1225 .scene svg [data-a]{opacity:0}
+.t1225 .scene svg [data-a] path{fill:none;stroke:#fff;stroke-width:calc(2px * var(--k, 1));stroke-linecap:round;stroke-linejoin:round}
+.t1225 .scene svg [data-a] path:first-child{stroke:#101528;stroke-width:calc(5px * var(--k, 1))}
+.t1225 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1225 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1225 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose, huit barres blanches rangées par deux autour d'un centre vide&nbsp;: couchées en haut et en bas, debout à gauche et à droite{% else %}On a pink background, eight white bars in pairs around an empty middle: lying down at the top and at the bottom, standing on the left and on the right{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<g data-s="html"><path/><path/><path/><path/></g>
+<path data-f/>
+<g data-s="body"><path/><path/><path/><path/></g>
+<path data-b="html"/><path data-b="body"/>
+<g data-a><path/><path/></g>
+</svg>
+<span class="zlab" data-l="t1" style="--x:200px;--y:67px">135px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:233px">135px</span>
+<span class="zlab" data-l="l1" style="--x:77px;--y:150px">155px</span>
+<span class="zlab" data-l="r1" style="--x:323px;--y:150px">155px</span>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="u2" style="--x:290px;--y:80px">0 -74q</span>
+<span class="zlab" data-l="d2" style="--x:290px;--y:220px">0 74q</span>
+<span class="zlab" data-l="u3" style="--x:290px;--y:40px">0 -29mm</span>
+<span class="zlab" data-l="d3" style="--x:290px;--y:260px">0 29mm</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:150px">html + body</span>
+<span class="zlab" data-l="o4" style="--x:200px;--y:115px">{% if include.lang == "fr" %}body, par-dessus html{% else %}body, on top of html{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:324px;--y:76px">90°</span>
+<span class="zlab" data-l="b5" style="--x:326px;--y:224px">{% if include.lang == "fr" %}haut → droite{% else %}up → right{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:78px;--y:76px">{% if include.lang == "fr" %}bas → gauche{% else %}down → left{% endif %}</span>
+<span class="zlab" data-l="h6" style="--x:228px;--y:150px">html</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:118px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffcf4a"></i>{% if include.lang == "fr" %}ombres de html{% else %}shadows of html{% endif %}</span><span><i style="--c:#24407f"></i>{% if include.lang == "fr" %}ombres de body{% else %}shadows of body{% endif %}</span><span><i style="--c:#f4bcc3"></i>{% if include.lang == "fr" %}boîte de body{% else %}box of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="6">background:#d96c7b</span>;<span data-on="2">color:fff</span>;<span data-on="1">margin:135 155</span>;box-shadow:<span data-on="2 4 5">0-74q</span>,<span data-on="3 4 5">0-29mm</span>,<span data-on="2 4 5">0 74q</span>,<span data-on="3 4 5">0 29mm</span>;*{<span data-on="4" data-tone="2">margin:0</span>;<span data-on="5" data-tone="2">rotate:90deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, une boîte au centre"><h3>1. html, une boîte au centre</h3><p>Les marges laissent à html une boîte de 90 × 30px. Son fond rose va à tout le canevas.</p></div>
+<div class="cap" data-t="8" data-step="Deux ombres, 74q"><h3>2. Deux ombres, 74q</h3><p>Une ombre est une copie de la boîte. Une copie monte de 69,92px, une autre descend d'autant. Sans couleur écrite, elles prennent celle du texte.</p></div>
+<div class="cap" data-t="16" data-step="Deux ombres, 29mm"><h3>3. Deux ombres, 29mm</h3><p>Deux autres copies vont plus loin, à 109,61px. Les quatre barres couchées sont là.</p></div>
+<div class="cap" data-t="24" data-step="body, la même boîte"><h3>4. body, la même boîte</h3><p>Avec <code>margin:0</code>, body prend toute la place dans html. Il a la même taille et les mêmes ombres. Ses copies tombent pile sur celles de html.</p></div>
+<div class="cap" data-t="33" data-step="Un quart de tour"><h3>5. Un quart de tour</h3><p><code>rotate:90deg</code> fait tourner body et ses ombres. Ce qui montait part à droite, ce qui descendait part à gauche.</p></div>
+<div class="cap" data-t="43" data-step="Les boîtes, rose sur rose"><h3>6. Les boîtes, rose sur rose</h3><p>body peint sa boîte en rose, sur le rose du canevas&nbsp;: on ne la voit pas. Elle ne touche aucune barre. Le milieu reste vide.</p></div>
+<div class="cap" data-t="51" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 113 caractères</h3><p>Une seule liste de quatre ombres verticales, lue une fois couchée et une fois debout.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a box in the center"><h3>1. html, a box in the center</h3><p>The margins leave html a box of 90 × 30px. Its pink background goes to the whole canvas.</p></div>
+<div class="cap" data-t="8" data-step="Two shadows, 74q"><h3>2. Two shadows, 74q</h3><p>A shadow is a copy of the box. One copy goes 69.92px up, another one goes as far down. No color is written, so they take the one of the text.</p></div>
+<div class="cap" data-t="16" data-step="Two shadows, 29mm"><h3>3. Two shadows, 29mm</h3><p>Two more copies go further, to 109.61px. The four lying bars are there.</p></div>
+<div class="cap" data-t="24" data-step="body, the same box"><h3>4. body, the same box</h3><p>With <code>margin:0</code>, body takes all the room in html. It has the same size and the same shadows. Its copies land right on the ones of html.</p></div>
+<div class="cap" data-t="33" data-step="A quarter turn"><h3>5. A quarter turn</h3><p><code>rotate:90deg</code> turns body and its shadows. What went up goes to the right, what went down goes to the left.</p></div>
+<div class="cap" data-t="43" data-step="The boxes, pink on pink"><h3>6. The boxes, pink on pink</h3><p>body paints its box in pink, over the pink of the canvas: it doesn't show. It touches no bar. The middle stays empty.</p></div>
+<div class="cap" data-t="51" data-step="Result" data-live="113 characters · 100% match"><h3>7. Result: 113 characters</h3><p>One list of four vertical shadows, read once lying down and once standing up.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1225 = (fig) => {
+  const $ = (s) => fig.querySelector(s), svg = $('.scene svg'), live = $('.live');
+  const S = { html: [...svg.querySelectorAll('[data-s="html"] path')], body: [...svg.querySelectorAll('[data-s="body"] path')] };
+  const B = { html: svg.querySelector('[data-b="html"]'), body: svg.querySelector('[data-b="body"]') };
+  const fill = svg.querySelector('[data-f]'), arr = svg.querySelector('[data-a]'), copies = svg.querySelector('[data-s="body"]');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const Q = 74 * 96 / 101.6, MM = 29 * 96 / 25.4; /* 74q and 29mm, in px */
+  const INK = '#ffffff', GOLD = '#ffcf4a', NAVY = '#24407f';
+  /* a rectangle turned by a degrees around (200, 150) */
+  const rect = (x, y, x2, y2, a = 0) => {
+    const w = (a * Math.PI) / 180, cos = Math.cos(w), sin = Math.sin(w);
+    return 'M' + [[x, y], [x2, y], [x2, y2], [x, y2]].map(([u, v]) => `${(200 + (u - 200) * cos - (v - 150) * sin).toFixed(3)} ${(150 + (u - 200) * sin + (v - 150) * cos).toFixed(3)}`).join('L') + 'Z';
+  };
+  /* one shadow of the 90 × 30px box, moved by d; what is under the box is not painted */
+  const bar = (e, d, a) => {
+    e.setAttribute('d', rect(155, d < 0 ? 135 + d : Math.max(165, 135 + d), 245, d < 0 ? Math.min(135, 165 + d) : 165 + d, a));
+    e.style.opacity = Math.abs(d) < 0.01 ? 0 : 1;
+  };
+  const W = { t1: [2.8, 8], b1: [2.8, 8], l1: [2.8, 8], r1: [2.8, 8], h1: [2.8, 8], u2: [10.6, 16], d2: [10.6, 16], u3: [19, 24], d3: [19, 24], s4: [25, 33], o4: [28, 33], a5: [34.4, 43], b5: [38, 43], c5: [38, 43], h6: [44.6, 51], b6: [44.6, 51] };
+  return (t) => {
+    const end = 1 - pr(t, 51.4, 52.8), teach = fig.dataset.teach === '1' ? end : 0;
+    /* html: the canvas, then 90 × 30px */
+    const m = pr(t, 0.9, 2.7);
+    B.html.setAttribute('d', rect(155 * m, 135 * m, 400 - 155 * m, 300 - 135 * m));
+    B.html.style.opacity = end * pr(t, 0.2, 0.8);
+    /* four offsets; the last step settles on the edges of the target, less than 0.4px away */
+    const q = (Q + (70 - Q) * (1 - end)) * pr(t, 9, 11), mm = (MM + (110 - MM) * (1 - end)) * pr(t, 17, 19.4);
+    const a = 90 * pr(t, 34.2, 37.6);
+    [-mm, mm, -q, q].forEach((d, i) => { bar(S.html[i], d, 0); bar(S.body[i], d, a); });
+    copies.style.opacity = pr(t, 26.4, 27.8);
+    const box = rect(155, 135, 245, 165, a);
+    B.body.setAttribute('d', box); B.body.style.opacity = end * pr(t, 24.4, 25.2);
+    fill.setAttribute('d', box); fill.style.opacity = teach * pr(t, 43.4, 44.4);
+    /* the way up, carried along by the turn */
+    const w = ((a - 90) * Math.PI) / 180, x = 200 + 84 * Math.cos(w), y = 150 + 84 * Math.sin(w), p = (g) => `${x - 9 * Math.cos(w + g)} ${y - 9 * Math.sin(w + g)}`;
+    for (const e of arr.children) e.setAttribute('d', `M200 150L${x} ${y}M${p(0.7)}L${x} ${y}L${p(-0.7)}`);
+    arr.style.opacity = win(t, 33.3, 43);
+    for (const e of S.html) e.style.fill = mix(teach, GOLD, INK);
+    for (const e of S.body) e.style.fill = mix(teach, NAVY, INK);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = n(t < 8 ? '400 − 2 × 155 = 90px · 300 − 2 × 135 = 30px'
+      : t < 16 ? '74q = 74 × 96 ÷ 101.6 = 69.92px'
+      : t < 24 ? '29mm = 29 × 96 ÷ 25.4 = 109.61px'
+      : t < 33 ? (fr ? 'html' + c + '4 ombres · body' + c + '4 ombres' : 'html: 4 shadows · body: 4 shadows')
+      : t < 43 ? 'html' + c + '0° · body' + c + Math.round(a) + '°'
+      : t < 51 ? 'html' + c + '90 × 30px · body' + c + '30 × 90px'
+      : ($('.caps .cap:last-child').dataset.live || ''));
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
