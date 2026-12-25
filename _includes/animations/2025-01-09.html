@@ -1,0 +1,131 @@
+<figure class="anim t0109" data-duration="67" data-scene="t0109" data-wide="-50 -30 500 450" data-off-label="-44 392" style="--bg:#fade8b">
+<style>
+.t0109 .scene [data-b]{position:absolute;box-sizing:border-box;border:0 solid #61a74f;outline:calc(1.5px * var(--k, 1)) solid transparent;opacity:0}
+.t0109 .scene [data-m]{position:absolute;height:calc(3px * var(--k, 1));background:#1b2036;opacity:0}
+.t0109 .cap code{white-space:nowrap}
+.t0109 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0109 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0109[data-view="canvas"] .scene .zlab{left:var(--cx, var(--x));top:var(--cy, var(--y))}
+@media (max-width:700px){.t0109 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, un symbole de branche vert&nbsp;: une tige verticale descend dans un anneau, et une courbe en quart de cercle relie cet anneau à un second anneau, en haut à droite{% else %}On a pale yellow background, a green branch symbol: a vertical stem goes down into a ring, and a curve, a quarter of a circle, joins that ring to a second one at the top right{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div>
+<div data-m="a"></div><div data-m="z"></div>
+<span class="zlab" data-w="1.8 9" style="--x:200px;--y:130px">{% if include.lang == "fr" %}html&nbsp;: 190 × 230px{% else %}html: 190 × 230px{% endif %}</span>
+<span class="zlab" data-w="4.4 9" style="--x:125px;--y:90px">40px</span>
+<span class="zlab" data-w="4.4 9" style="--x:200px;--y:225px">40px</span>
+<span class="zlab" data-w="10 15.6" style="--x:72px;--y:256px">7pc = 112px</span>
+<span class="zlab" data-w="11 15.6" style="--x:330px;--y:270px">2in = 192px</span>
+<span class="zlab" data-w="16.8 21.4" style="--x:78px;--y:228px">70px</span>
+<span class="zlab" data-w="16.8 21.4" style="--x:312px;--y:218px">120px</span>
+<span class="zlab" data-w="22.8 25" style="--x:200px;--y:130px">{% if include.lang == "fr" %}intérieur&nbsp;: 110 × 150px{% else %}inside: 110 × 150px{% endif %}</span>
+<span class="zlab" data-w="27.2 32" style="--x:200px;--y:95px">{% if include.lang == "fr" %}body&nbsp;: 110 × 200px{% else %}body: 110 × 200px{% endif %}</span>
+<span class="zlab" data-w="28.6 32" style="--x:318px;--y:205px">{% if include.lang == "fr" %}rayon&nbsp;: 69,5px{% else %}radius: 69.5px{% endif %}</span>
+<span class="zlab" data-w="36.4 44" style="--x:112px;--y:118px">-5 + 18 + 152 = 165</span>
+<span class="zlab" data-w="40.4 44" style="--x:290px;--y:150px">285 − 340 + 70 = 15</span>
+<span class="zlab" data-w="44.8 47.4" style="--x:125px;--y:225px">0 7pc 2in</span>
+<span class="zlab" data-w="44.8 47.4" style="--x:275px;--y:75px">0 7pc 2in</span>
+<span class="zlab" data-w="48 53" style="--x:125px;--y:225px">2in</span>
+<span class="zlab" data-w="48 53" style="--x:275px;--y:75px">2in</span>
+<span class="zlab" data-w="55.4 60.6" style="--x:125px;--y:207px">-18px</span>
+<span class="zlab" data-w="55.4 60.6" style="--x:275px;--y:57px">-18px</span>
+<span class="zlab" data-w="55.4 60.6" style="--x:180px;--y:35px">{% if include.lang == "fr" %}visible{% else %}uncovered{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3f83d6"></i>html</span><span><i style="--c:#ffa595"></i>body</span><span><i style="--c:#8e5bd6"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="6">&nbsp;</span><span data-on="4">&lt;p&gt;&lt;p&gt;</span>&lt;style&gt;<span data-on="1">&amp;,p{border:solid 5ch#61A74F}</span>*{<span data-on="1">margin:15 105 55</span>;<span data-on="3">background:#FADE8B</span>;<span data-on="2 5">border-radius:var(--x,0 7pc)2in</span>;*{<span data-on="3">margin:-60 0</span>;*{<span data-on="4">margin:152 120-340-80;padding:20</span>;<span data-on="5" data-tone="2">--x:;</span>+*{<span data-on="4">margin:70</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre"><h3>1. Un cadre</h3><p>html est une boîte de 190 × 230px, avec une bordure de 40px (<code>5ch</code>). Son côté gauche sera la tige. Son bas et son côté droit seront la courbe.</p></div>
+<div class="cap" data-t="9" data-step="190px à partager"><h3>2. 190px à partager</h3><p>En bas, les deux coins demandent 112px et 192px. C'est trop pour 190px. Le navigateur réduit tous les rayons d'autant&nbsp;: il reste 70px et 120px. Le grand coin est la courbe. Le coin en haut à gauche a un rayon de 0.</p></div>
+<div class="cap" data-t="22" data-step="body efface le haut"><h3>3. body efface le haut</h3><p>Avec <code>margin:-60 0</code>, body remonte jusqu'à y&nbsp;=&nbsp;-5. Il a la couleur du fond et cache la barre du haut. Son rayon se réduit aussi, et son coin en bas à droite reste à l'intérieur de la courbe.</p></div>
+<div class="cap" data-t="32.5" data-step="Deux p"><h3>4. Deux p</h3><p>Chaque p fait 120 × 120px. Le premier se place sous une ligne de texte de 18px, puis descend de 152px. Sa marge basse de -340px fait remonter le second en haut à droite.</p></div>
+<div class="cap" data-t="44" data-step="Une variable vidée"><h3>5. Une variable vidée</h3><p>Avec le rayon de html, les p auraient trois coins ronds différents. <code>--x:;</code> vide la variable&nbsp;: il ne reste que <code>2in</code>, pour les quatre coins. Ce sont des anneaux, avec un trou de 40px.</p></div>
+<div class="cap" data-t="53.5" data-step="Sans l'espace insécable"><h3>6. Sans l'espace insécable</h3><p>Le code commence par un espace insécable, qui donne la ligne de texte. Sans lui, les deux anneaux remontent de 18px. Le haut de body descend à y&nbsp;=&nbsp;147, et la barre du haut se voit.</p></div>
+<div class="cap" data-t="61.5" data-step="Résultat" data-live="179 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 179 caractères</h3><p>L'espace revient, et tout est en place. Un seul <code>border-radius</code> dessine la courbe et les deux anneaux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A frame"><h3>1. A frame</h3><p>html is a box of 190 × 230px, with a 40px border (<code>5ch</code>). Its left side will be the stem. Its bottom and right sides will be the curve.</p></div>
+<div class="cap" data-t="9" data-step="190px to share"><h3>2. 190px to share</h3><p>At the bottom, the two corners ask for 112px and 192px. That is too much for 190px. The browser reduces all the radii alike: 70px and 120px are left. The big corner is the curve. The top left corner has a radius of 0.</p></div>
+<div class="cap" data-t="22" data-step="body wipes the top"><h3>3. body wipes the top</h3><p>With <code>margin:-60 0</code>, body goes up to y&nbsp;=&nbsp;-5. It has the color of the background and hides the top bar. Its radius is reduced too, and its bottom right corner stays inside the curve.</p></div>
+<div class="cap" data-t="32.5" data-step="Two p"><h3>4. Two p</h3><p>Each p is 120 × 120px. The first one starts below a line of text of 18px, then goes 152px down. Its bottom margin of -340px pulls the second one up, to the top right.</p></div>
+<div class="cap" data-t="44" data-step="A variable made empty"><h3>5. A variable made empty</h3><p>With the radius of html, the p would have three different round corners. <code>--x:;</code> empties the variable: only <code>2in</code> is left, for all four corners. They are rings, with a 40px hole.</p></div>
+<div class="cap" data-t="53.5" data-step="Without the no-break space"><h3>6. Without the no-break space</h3><p>The code starts with a no-break space, which makes the line of text. Without it, both rings go up by 18px. The top of body goes down to y&nbsp;=&nbsp;147, and the top bar shows.</p></div>
+<div class="cap" data-t="61.5" data-step="Result" data-live="179 characters · 100% match"><h3>7. Result: 179 characters</h3><p>With the space back, everything is in place. A single <code>border-radius</code> draws the curve and both rings.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0109 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const [ma, mz] = $$('.scene [data-m]'), timed = $$('.scene [data-w]');
+  const c = document.documentElement.lang === 'fr' ? '\u00a0: ' : ': ', fr = c.length > 2;
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (k, a, b) => a + (b - a) * k;
+  const BG = '#fade8b', INK = '#61a74f', BLUE = '#3f83d6', PINK = '#ffa595', VIOLET = '#8e5bd6', PALE = '#e6d8fa';
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  /* 0 7pc 2in, reduced the way the browser does it: one factor for the four corners */
+  const share = (w, h) => { const f = Math.min(1, w / 112, h / 304, w / 304, h / 112); return [0, 112 * f, 192 * f, 112 * f]; };
+  const round = (e, r) => { e.style.borderRadius = r.map((v) => v.toFixed(2) + 'px').join(' '); };
+  return (t) => {
+    const end = pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? 1 - end : 0, line = `rgb(27 32 54 / ${(0.75 * (1 - end)).toFixed(3)})`;
+    const gone = pr(t, 54, 55.4) - pr(t, 61.7, 63), { html, body, p1, p2 } = E;
+    /* html: margins, border, then its three radii */
+    const m = pr(t, 0.6, 1.8), b = 40 * pr(t, 3.2, 4.4);
+    put(html, 105 * m, 15 * m, 400 - 210 * m, 300 - 70 * m);
+    html.style.borderWidth = b + 'px';
+    html.style.borderColor = mix(teach, BLUE, INK);
+    html.style.opacity = pr(t, 0.1, 0.5);
+    const k = pr(t, 15.4, 16.8);
+    round(html, [0, 70, 120, 70].map((r) => r * k));
+    /* the two radii of the bottom side: what they ask for, then what they get */
+    const ka = pr(t, 9.8, 10.8), kz = pr(t, 10.8, 11.8), wz = lerp(k, 192, 120) * kz;
+    ma.style.left = '105px'; ma.style.width = lerp(k, 112, 70) * ka + 'px'; ma.style.top = lerp(k, 256, 264) + 'px';
+    mz.style.left = 295 - wz + 'px'; mz.style.width = wz + 'px'; mz.style.top = lerp(k, 270, 264) + 'px';
+    ma.style.background = '#c2334d'; mz.style.background = '#1b2036';
+    ma.style.opacity = mz.style.opacity = win(t, 9.6, 21.6);
+    /* body: the inside of html, then 60px higher */
+    const up = pr(t, 25.2, 26.8), y = lerp(gone, lerp(up, 55, -5), 147), low = lerp(up, 205, 195);
+    put(body, 145, y, 110, low - y);
+    round(body, share(110, low - y));
+    body.style.backgroundColor = mix(teach, PINK, BG);
+    body.style.opacity = pr(t, 22.4, 23.2);
+    /* the two p: from the place they would have without margins */
+    const a = pr(t, 34.4, 36), d = pr(t, 38, 40), o = pr(t, 47, 48);
+    put(p1, lerp(a, 145, 65), lerp(a, 13, 165) - 18 * gone, 120, 120);
+    put(p2, lerp(d, 145, 215), lerp(d, 285, 15) - 18 * gone, 120, 120);
+    [p1, p2].forEach((e, i) => {
+      round(e, share(120, 120).map((r) => lerp(o, r, 60)));
+      e.style.borderWidth = '40px';
+      e.style.borderColor = mix(teach, VIOLET, INK);
+      e.style.backgroundColor = mix(teach, PALE, BG);
+      e.style.opacity = pr(t, i ? 37 : 33, i ? 37.8 : 33.8);
+    });
+    [html, body, p1, p2].forEach((e) => { e.style.outlineColor = line; e.style.outlineStyle = t >= 64.6 ? 'none' : 'solid'; });
+    /* once the colors are real, the bar that body hides is cut out: no step on the side of the stem at any scale */
+    const done = t >= 64.6;
+    html.style.clipPath = done ? 'polygon(0 0,40px 0,40px 41px,100% 41px,100% 100%,0 100%)' : 'none';
+    body.style.visibility = done ? 'hidden' : 'visible';
+    timed.forEach((e) => { const [s, z] = e.dataset.w.split(' ').map(Number); e.style.opacity = win(t, s, z); });
+    const txt = t < 9 ? '400 − 2 × 105 = 190px · 300 − 15 − 55 = 230px'
+      : t < 22 ? '190 / (112 + 192) = ' + (fr ? '0,625' : '0.625') + ' · 112 → 70px · 192 → 120px'
+      : t < 32.5 ? '55 − 60 = -5px · body' + c + '-5 → 195'
+      : t < 44 ? '40 + 20 + 20 + 40 = 120px'
+      : t < 53.5 ? 'html' + c + '0 7pc 2in · p' + c + '2in'
+      : t < 61.5 ? '165 − 18 = 147px · 15 − 18 = -3px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    live.textContent = txt.split(' · ').map((s) => s.replace(/ /g, '\u00a0')).join(' · '); /* wrap between two parts only */
+  };
+};
+</script>
+</figure>
