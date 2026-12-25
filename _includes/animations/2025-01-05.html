@@ -1,0 +1,125 @@
+<figure class="anim t0105" data-duration="69" data-scene="t0105" data-wide="-195 -40 790 380" data-off-label="-188 -34" style="--bg:#b8f5a3">
+<style>
+.t0105 .scene [data-b]{position:absolute;box-sizing:border-box;opacity:0}
+.t0105 .scene [data-b="white"]{left:0;top:0;width:400px;height:300px;background:#fff}
+.t0105 .scene [data-b="cut"]{left:-175px;top:50px;width:750px;height:200px;opacity:1}
+.t0105 .scene [data-b="body"],.t0105 .scene [data-b="ring"]{border:calc(1.5px * var(--k, 1)) dashed #101528;box-shadow:0 0 0 calc(1px * var(--k, 1)) rgb(255 255 255 / .75)}
+.t0105 .scene [data-b="ring"]{left:100px;top:50px;width:200px;height:200px;border-radius:50%}
+.t0105 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0105[data-view="canvas"] .scene .t0105-out{display:none}
+.t0105 .legend i{box-shadow:0 0 0 1px currentColor}
+@media (max-width:700px){.t0105 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert clair, un disque vert plus foncé, coupé en quatre par une croix de la couleur du fond{% else %}On a light green background, a darker green disc, cut in four by a cross of the background color{% endif %}"><div class="scene">
+<div data-b="white"></div>
+<div data-b="cut">
+<div data-b="s"></div><div data-b="s"></div>
+<div data-b="d"></div><div data-b="d"></div><div data-b="d"></div><div data-b="d"></div>
+<div data-b="d"></div><div data-b="d"></div><div data-b="d"></div><div data-b="d"></div>
+<div data-b="slab"></div><div data-b="slab"></div>
+</div>
+<div data-b="body"></div><div data-b="ring"></div>
+<span class="zlab" data-w="2.8 8.5" style="--x:335px;--y:25px">50px</span>
+<span class="zlab" data-w="2.8 8.5" style="--x:335px;--y:275px">50px</span>
+<span class="zlab" data-w="2.8 8.5" style="--x:-87px;--y:150px">-175px</span>
+<span class="zlab" data-w="2.8 8.5" style="--x:487px;--y:150px">-175px</span>
+<span class="zlab" data-w="3.4 8.5" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 750 × 200px{% else %}body: 750 × 200px{% endif %}</span>
+<span class="zlab" data-w="10 17" style="--x:200px;--y:150px">{% if include.lang == "fr" %}60&nbsp;% de vert, 40&nbsp;% de blanc{% else %}60% green, 40% white{% endif %}</span>
+<span class="zlab" data-w="19.6 26" style="--x:200px;--y:87px">75px</span>
+<span class="zlab" data-w="19.6 26" style="--x:200px;--y:213px">75px</span>
+<span class="zlab" data-w="20.6 26" style="--x:200px;--y:150px">50px</span>
+<span class="zlab" data-w="28.4 36" style="--x:-100px;--y:87px">150px</span>
+<span class="zlab" data-w="28.4 36" style="--x:100px;--y:87px">150px</span>
+<span class="zlab" data-w="28.4 36" style="--x:300px;--y:87px">150px</span>
+<span class="zlab" data-w="28.4 36" style="--x:500px;--y:87px">150px</span>
+<span class="zlab t0105-out" data-w="30 36" style="--x:0px;--y:30px">50px</span>
+<span class="zlab" data-w="30 36" style="--x:200px;--y:30px">50px</span>
+<span class="zlab t0105-out" data-w="30 36" style="--x:400px;--y:30px">50px</span>
+<span class="zlab" data-w="40 44" style="--x:200px;--y:30px">{% if include.lang == "fr" %}600px&nbsp;: un tiret au milieu{% else %}600px: a dash in the middle{% endif %}</span>
+<span class="zlab" data-w="47.6 52" style="--x:200px;--y:30px">{% if include.lang == "fr" %}350px&nbsp;: 70px d'espace{% else %}350px: a gap of 70px{% endif %}</span>
+<span class="zlab" data-w="55.4 61" style="--x:200px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 100px{% else %}radius: 100px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#f0862e"></i>{% if include.lang == "fr" %}bordures du haut et du bas{% else %}top and bottom borders{% endif %}</span><span><i style="--c:#8f7cf0"></i>{% if include.lang == "fr" %}bordures des côtés{% else %}side borders{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style&gt;<span data-on="1">&amp;&gt;*</span>{<span data-on="2" data-tone="2">background:#8E69</span>;<span data-on="3 4">border:2cm dashed#3ba44d</span>;margin:<span data-on="1">50</span><span data-on="1 5">-175</span>;<span data-on="6">clip-path:circle(</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte très large"><h3>1. Une boîte très large</h3><p><code>&amp;&gt;*</code> vise head et body, mais head n'est pas affiché. Avec ses marges de -175px, body dépasse de 175px de chaque côté du canevas. Avec 50px en haut et en bas, il lui reste 200px de haut.</p></div>
+<div class="cap" data-t="8.5" data-step="Le fond va à la page"><h3>2. Le fond va à la page</h3><p>html n'a pas de fond, celui de body va donc à tout le canevas. <code>#8E69</code> est un vert opaque à 60&nbsp;%. Sur le blanc de la page, il devient <code>#b8f5a3</code>.</p></div>
+<div class="cap" data-t="17" data-step="Une bordure épaisse"><h3>3. Une bordure épaisse</h3><p><code>2cm</code> donne 75px. En haut et en bas, la bordure prend 150px sur 200. Il reste 50px au milieu&nbsp;: c'est le bras horizontal de la croix. Les côtés sont hors du canevas.</p></div>
+<div class="cap" data-t="26" data-step="Quatre tirets, trois espaces"><h3>4. Quatre tirets, trois espaces</h3><p>Un tiret fait deux fois l'épaisseur&nbsp;: 150px. Sur 750px, mon Chrome en met quatre, et il reste 50px pour chaque espace. Celui du milieu est le bras vertical. Les deux tirets des bouts sont hors du canevas.</p></div>
+<div class="cap" data-t="36" data-step="Et avec moins de large&nbsp;?"><h3>5. Et avec moins de large&nbsp;?</h3><p>À 600px, il n'y a plus que trois tirets, dont un au milieu. À 350px, il en reste deux, avec un espace de 70px entre eux. Il est au bon endroit, mais trop large.</p></div>
+<div class="cap" data-t="52" data-step="Un cercle sans rayon"><h3>6. Un cercle sans rayon</h3><p>body retrouve ses 750px. <code>circle(</code> est centré sur la boîte et touche les bords les plus proches, le haut et le bas. Son rayon fait 100px. Il cache le reste des tirets, mais pas le fond de la page.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="84 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 84 caractères</h3><p>Une boîte et une bordure font les quatre morceaux. La croix, c'est ce que la bordure laisse vide.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A very wide box"><h3>1. A very wide box</h3><p><code>&amp;&gt;*</code> matches head and body, but head is not displayed. With its margins of -175px, body goes 175px past the canvas on each side. With 50px at the top and bottom, it is 200px high.</p></div>
+<div class="cap" data-t="8.5" data-step="The page takes the background"><h3>2. The page takes the background</h3><p>html has no background, so the one of body goes to the whole canvas. <code>#8E69</code> is a green with an opacity of 60%. Over the white page, it becomes <code>#b8f5a3</code>.</p></div>
+<div class="cap" data-t="17" data-step="A thick border"><h3>3. A thick border</h3><p><code>2cm</code> gives 75px. At the top and bottom, the border takes 150px out of 200. The 50px left in the middle are the horizontal arm of the cross. The sides are out of the canvas.</p></div>
+<div class="cap" data-t="26" data-step="Four dashes, three gaps"><h3>4. Four dashes, three gaps</h3><p>A dash is twice as long as the border is thick: 150px. On 750px, my Chrome puts four of them, which leaves 50px for each gap. The middle one is the vertical arm. The two dashes at the ends are out of the canvas.</p></div>
+<div class="cap" data-t="36" data-step="And with a narrower box?"><h3>5. And with a narrower box?</h3><p>At 600px, there are only three dashes, and one is in the middle. At 350px, two are left, with a gap of 70px between them. It is in the right place, but it is too wide.</p></div>
+<div class="cap" data-t="52" data-step="A circle with no radius"><h3>6. A circle with no radius</h3><p>body is back to 750px. <code>circle(</code> is centered on the box and touches the closest sides, the top and the bottom. Its radius is 100px. It hides the rest of the dashes, but not the background of the page.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="84 characters · 100% match"><h3>7. Result: 84 characters</h3><p>One box and one border make the four pieces. The cross is what the border leaves empty.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0105 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const all = (n) => [...fig.querySelectorAll(`.scene [data-b="${n}"]`)];
+  const [white] = all('white'), [cut] = all('cut'), [body] = all('body'), [ring] = all('ring');
+  const sides = all('s'), dashes = all('d'), slabs = all('slab');
+  const timed = [...fig.querySelectorAll('.scene [data-w]')], live = fig.querySelector('.live');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (k, a, b) => a + (b - a) * k;
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const INK = '#3ba44d', ORANGE = '#f0862e', LILAC = '#8f7cf0';
+  /* the dashes of a 75px border, as measured in Chrome for each width */
+  const layout = (w) => {
+    const n = w >= 690 ? 4 : w > 450 ? 3 : 2, d = n === 2 ? Math.min(150, w * 0.4) : 150;
+    return { n, d, g: (w - n * d) / (n - 1) };
+  };
+  return (t) => {
+    const end = pr(t, 61.6, 63), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const flat = mix(teach, ORANGE, INK), side = mix(teach, LILAC, INK);
+    let w = lerp(pr(t, 0.8, 2.6), 400, 750), x;
+    if (t > 36) w = t < 44 ? lerp(pr(t, 37, 39.8), 750, 600) : t < 52 ? lerp(pr(t, 44.4, 47.4), 600, 350) : lerp(pr(t, 52.2, 54), 350, 750);
+    x = 200 - w / 2;
+    const y = 50 * pr(t, 0.8, 2.6), h = 300 - 2 * y, b = 75 * pr(t, 17.6, 19.4), L = layout(w);
+    put(body, x, y, w, h);
+    body.style.opacity = pr(t, 0.2, 0.6) * (1 - end);
+    white.style.opacity = 1 - pr(t, 9.2, 10.6);
+    /* inside "cut", whose corner is at (-175, 50) */
+    const on = t > 17.6 ? 1 : 0, x0 = x + 175;
+    sides.forEach((e, i) => { put(e, i ? x0 + w - b : x0, Math.min(b, 70), b, 200 - 2 * Math.min(b, 70)); e.style.background = side; e.style.opacity = on; });
+    slabs.forEach((e, i) => { put(e, x0, i ? 200 - b : 0, w, b); e.style.background = flat; e.style.opacity = on * (1 - pr(t, 26.8, 28.2)); });
+    dashes.forEach((e, i) => {
+      const k = i % 4;
+      put(e, x0 + k * (L.d + L.g), i > 3 ? 125 : 0, k < L.n ? L.d : 0, 75);
+      e.style.background = flat; e.style.opacity = t > 26.4 && k < L.n ? 1 : 0;
+    });
+    cut.style.clipPath = `circle(${lerp(pr(t, 55.8, 57.8), 400, 100)}px)`;
+    ring.style.opacity = pr(t, 54.4, 55) * (1 - end);
+    timed.forEach((e) => { const [p, q] = e.dataset.w.split(' ').map(Number); e.style.opacity = win(t, p, q); });
+    const px = (v) => (Math.abs(v - Math.round(v)) < 0.05 ? String(Math.round(v)) : v.toFixed(1)).replace('.', fr ? ',' : '.') + 'px';
+    const W = Math.round(w);
+    const txt = t < 8.5 ? '400 + 2 × 175 = 750px · 300 − 2 × 50 = 200px'
+      : t < 17 ? '136 × 0.6 + 255 × 0.4 = 183.6'.replace(/\./g, fr ? ',' : '.')
+      : t < 26 ? '200 − 2 × 75 = 50px'
+      : t < 36 ? '2 × 75 = 150px · (750 − 4 × 150) / 3 = 50px'
+      : t < 52 ? (fr ? `largeur ${W}px · ${L.n} tirets · espaces de ${px(L.g)}` : `width ${W}px · ${L.n} dashes · gaps of ${px(L.g)}`)
+      : t < 61 ? '200 / 2 = 100px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    live.textContent = txt.split(' · ').map((s) => s.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
