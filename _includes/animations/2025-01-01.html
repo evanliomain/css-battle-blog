@@ -1,0 +1,120 @@
+<figure class="anim t0101" data-duration="70" data-scene="t0101" data-wide="-50 -40 500 380" data-off-label="-46 -37" style="--bg:#3f9461">
+<style>
+.t0101 .scene [data-b],.t0101 .scene [data-u],.t0101 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0101 .scene [data-e]{position:absolute;inset:0;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) solid #fff}
+.t0101 .scene [data-d]{border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0101 .scene [data-u]{width:400px;height:300px;background:#fff;visibility:hidden;clip-path:polygon(40px 60px,80px 60px,80px 130px,120px 130px,120px 60px,240px 60px,240px 200px,280px 200px,280px 60px,320px 60px,320px 130px,360px 130px,360px 170px,320px 170px,320px 240px,200px 240px,200px 100px,160px 100px,160px 240px,120px 240px,120px 170px,80px 170px,80px 240px,40px 240px)}
+.t0101 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0101 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0101 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, quatre barres verticales blanches, reliées par un trait au milieu, un en haut et un en bas, avec un petit bras à droite de la dernière{% else %}On a green background, four white vertical bars, joined by a link in the middle, one at the top and one at the bottom, with a small arm to the right of the last one{% endif %}"><div class="scene">
+<div data-u></div>
+<div data-b="html"><i data-e></i></div><div data-b="body"><i data-e></i></div>
+<div data-d="p"></div><div data-d="h"></div><div data-d="b"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:188px">{% if include.lang == "fr" %}html&nbsp;: 80 × 40px{% else %}html: 80 × 40px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:80px;--y:116px">-120px</span>
+<span class="zlab" data-l="b2" style="--x:320px;--y:116px">+120px</span>
+<span class="zlab" data-l="c2" style="--x:160px;--y:46px">{% if include.lang == "fr" %}-40px&nbsp;; -70,4px{% else %}-40px, -70.4px{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:240px;--y:254px">{% if include.lang == "fr" %}+40px&nbsp;; +70,4px{% else %}+40px, +70.4px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:180px;--y:257px">{% if include.lang == "fr" %}body&nbsp;: 40 × 180px{% else %}body: 40 × 180px{% endif %}</span>
+<span class="zlab" data-l="x3" style="--x:160px;--y:32px">x = 160</span>
+<span class="zlab" data-l="u4" style="--x:78px;--y:16px">{% if include.lang == "fr" %}-70,4px{% else %}-70.4px{% endif %}</span>
+<span class="zlab" data-l="d4" style="--x:282px;--y:284px">{% if include.lang == "fr" %}+70,4px{% else %}+70.4px{% endif %}</span>
+<span class="zlab" data-l="z5" style="--x:200px;--y:36px">{% if include.lang == "fr" %}sur body&nbsp;: 4.4em = 0{% else %}on body: 4.4em = 0{% endif %}</span>
+<span class="zlab" data-l="p0" style="--x:80px;--y:42px">-30vw 0</span>
+<span class="zlab" data-l="p1" style="--x:320px;--y:42px">30vw 0</span>
+<span class="zlab" data-l="p2" style="--x:160px;--y:42px">-40px -4.4em</span>
+<span class="zlab" data-l="p3" style="--x:240px;--y:42px">40px 4.4em</span>
+<span class="zlab" data-l="b7" style="--x:180px;--y:258px">{% if include.lang == "fr" %}boîte de body{% else %}box of body{% endif %}</span>
+<span class="zlab" data-l="h7" style="--x:262px;--y:181px">{% if include.lang == "fr" %}boîte de html{% else %}box of html{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffd35c"></i>{% if include.lang == "fr" %}html et ses copies{% else %}html and its copies{% endif %}</span><span><i style="--c:#c3b2ff"></i>{% if include.lang == "fr" %}body et ses copies{% else %}body and its copies{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2 8">color:fff</span>;<span data-on="1">margin:130 160</span>;<span data-on="2 4 6">box-shadow:-30vw 0,30vw 0,-40px <span data-on="5" data-tone="2">-4.4em</span>,40px <span data-on="5" data-tone="2">4.4em</span></span>;*{<span data-on="7">background:#3F9461</span>;<span data-on="3">margin:-70 40-70 0</span>;<span data-on="5">font:0'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une petite boîte vide"><h3>1. Une petite boîte vide</h3><p><code>margin:130 160</code> ramène html à 80 × 40px, au milieu du canevas. html n'a pas de fond&nbsp;: on ne voit rien de cette boîte.</p></div>
+<div class="cap" data-t="8.5" data-step="Quatre copies couchées"><h3>2. Quatre copies couchées</h3><p>Chaque ombre est une copie de la boîte, de la couleur du texte. Deux copies vont sur les côtés. Les deux autres montent ou descendent aussi, de 4.4em.</p></div>
+<div class="cap" data-t="20" data-step="body, étroit et haut"><h3>3. body, étroit et haut</h3><p>Les -70px font dépasser body en haut et en bas de html. Les 40px à droite le coupent en deux. À gauche, la marge est de 0&nbsp;: les deux boîtes commencent à x&nbsp;=&nbsp;160.</p></div>
+<div class="cap" data-t="29" data-step="La même liste sur body"><h3>4. La même liste sur body</h3><p>body reçoit les quatre mêmes ombres. Sans <code>font:0'</code>, son em ferait 16px, et deux de ses copies partiraient en haut et en bas.</p></div>
+<div class="cap" data-t="38.5" data-step="Les em à zéro"><h3>5. Les em à zéro</h3><p><code>font:0'</code> met l'em de body à 0. Les quatre copies restent à la même hauteur&nbsp;: quatre barres debout. Celles de html ne bougent pas.</p></div>
+<div class="cap" data-t="46.5" data-step="Une barre et son bras"><h3>6. Une barre et son bras</h3><p>Chaque ombre de la liste donne une barre et une copie couchée (en pointillés), alignées à gauche. La copie dépasse de 40px à droite&nbsp;: c'est le bras.</p></div>
+<div class="cap" data-t="57" data-step="Les deux boîtes vides"><h3>7. Les deux boîtes vides</h3><p>Une ombre n'est pas peinte sous sa propre boîte, mais elle l'est sous celle d'un autre élément. On voit donc une copie de html en haut de body, et une barre de body dans html.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="131 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 131 caractères</h3><p>Une seule liste d'ombres, deux boîtes vides, et les lettres HNY.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A small empty box"><h3>1. A small empty box</h3><p><code>margin:130 160</code> shrinks html to 80 × 40px, in the middle of the canvas. html has no background: nothing of this box can be seen.</p></div>
+<div class="cap" data-t="8.5" data-step="Four copies lying down"><h3>2. Four copies lying down</h3><p>Each shadow is a copy of the box, in the text color. Two copies go to the sides. The two others also go up or down, by 4.4em.</p></div>
+<div class="cap" data-t="20" data-step="body, narrow and tall"><h3>3. body, narrow and tall</h3><p>The -70px make body stick out of html at the top and at the bottom. The 40px on the right cut it in half. On the left, the margin is 0: both boxes start at x&nbsp;=&nbsp;160.</p></div>
+<div class="cap" data-t="29" data-step="The same list on body"><h3>4. The same list on body</h3><p>body gets the same four shadows. Without <code>font:0'</code>, its em would be 16px, and two of its copies would go up and down.</p></div>
+<div class="cap" data-t="38.5" data-step="The em goes to zero"><h3>5. The em goes to zero</h3><p><code>font:0'</code> sets the em of body to 0. The four copies stay at the same height: four standing bars. The ones of html don't move.</p></div>
+<div class="cap" data-t="46.5" data-step="A bar and its arm"><h3>6. A bar and its arm</h3><p>Each shadow of the list gives a bar and a copy lying down (dashed), aligned on the left. The copy sticks out by 40px on the right: this is the arm.</p></div>
+<div class="cap" data-t="57" data-step="The two empty boxes"><h3>7. The two empty boxes</h3><p>A shadow is not painted under its own box, but it is under another one. So a copy of html shows at the top of body, and a bar of body shows in html.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="131 characters · 100% match"><h3>8. Result: 131 characters</h3><p>One list of shadows, two empty boxes, and the letters HNY.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0101 = (fig) => {
+  const q = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = q('.live'), html = q('.scene [data-b="html"]'), body = q('.scene [data-b="body"]');
+  const pair = q('.scene [data-d="p"]'), dh = q('.scene [data-d="h"]'), db = q('.scene [data-d="b"]');
+  const whole = q('.scene [data-u]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', dec = (n) => (fr ? String(n).replace('.', ',') : String(n));
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const see = (k, a) => mix(k, a, 'transparent');
+  const INK = '#ffffff', GOLD = '#ffd35c', LILAC = '#c3b2ff';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* the four shadows, drawn where the target has them: 70px up and down (4.4em is 70.4px) */
+  const X = [-120, 120, -40, 40], Y = [0, 0, -70, 70];
+  const PAIR = [[47.4, 49.6], [49.6, 51.8], [51.8, 54], [54, 56.2]];
+  const W = { h1: [5, 8.5], a2: [11.6, 20], b2: [11.6, 20], c2: [16.4, 20], d2: [16.4, 20], b3: [25.6, 29], x3: [25.6, 29], u4: [35, 38.5], d4: [35, 38.5], z5: [42, 46.5], p0: PAIR[0], p1: PAIR[1], p2: PAIR[2], p3: PAIR[3], b7: [58, 65], h7: [58, 65] };
+  put(dh, 160, 130, 240, 170); put(db, 160, 60, 200, 240);
+  return (t) => {
+    const fade = 1 - pr(t, 65.4, 66.6), teach = fig.dataset.teach === '1' ? fade : 0, line = (t < 57 ? 1 : 1 - pr(t, 57, 57.6));
+    const gold = mix(teach, GOLD, INK), lilac = mix(teach, LILAC, INK);
+    const m = pr(t, 1.6, 4.4), hi = pr(t, 21.4, 23), nar = pr(t, 23.4, 25);
+    put(html, 160 * m, 130 * m, 400 - 160 * m, 300 - 130 * m);
+    put(body, 160, 130 - 70 * hi, 240 - 40 * nar, 170 + 70 * hi);
+    body.style.opacity = pr(t, 20.2, 21);
+    html.style.backgroundColor = see(0.35 * teach * (1 - pr(t, 29, 30)), GOLD);
+    body.style.backgroundColor = see(0.35 * teach * (1 - pr(t, 29, 30)), LILAC);
+    html.firstChild.style.opacity = body.firstChild.style.opacity = line;
+    html.firstChild.style.borderColor = gold; body.firstChild.style.borderColor = lilac;
+    /* step 6: one shadow of the list at a time, on the two boxes */
+    const on = PAIR.map(([a, b]) => win(t, a, b)), some = Math.min(1, on[0] + on[1] + on[2] + on[3] + (t > 48 && t < 55.8 ? 1 : 0));
+    const lit = (i) => 1 - 0.8 * some * (1 - on[i]);
+    const hx = [pr(t, 9.4, 11.4), pr(t, 9.4, 11.4), pr(t, 12.4, 14), pr(t, 12.4, 14)], hy = pr(t, 14.4, 16.2);
+    const bx = pr(t, 30.2, 32.2), by = pr(t, 32.8, 34.8) * (1 - pr(t, 39.6, 41.6));
+    const calm = 1 - 0.55 * win(t, 20.4, 29.8); /* the copies of html step back while body takes its shape */
+    html.style.boxShadow = t < 9.4 ? 'none' : X.map((x, i) => `${x * hx[i]}px ${Y[i] * hy}px 0 0 ${see(lit(i) * calm, gold)}`).join();
+    body.style.boxShadow = t < 30.2 ? 'none' : X.map((x, i) => `${x * bx}px ${Y[i] * by}px 0 0 ${see(lit(i), lilac)}`).join();
+    const n = Math.max(0, PAIR.findIndex(([, b]) => t < b));
+    put(pair, 160 + X[n], 130 + Y[n], 240 + X[n], 170 + Y[n]); pair.style.opacity = on[n];
+    dh.style.opacity = db.style.opacity = win(t, 57.4, 65);
+    /* all white and at rest, the eight copies are drawn as one shape: no seam where they meet */
+    const one = teach === 0 && ((t >= 41.6 && t < 47.4) || t >= 56.2);
+    whole.style.visibility = one ? 'visible' : 'hidden';
+    if (one) html.style.boxShadow = body.style.boxShadow = 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8.5 ? '400 − 2 × 160 = 80px · 300 − 2 × 130 = 40px'
+      : t < 20 ? '30vw = 120px · 4.4em = 4.4 × 16 = 70.4px'.replace(/4\.4 ×|70\.4/g, (s) => dec(s))
+      : t < 29 ? '80 − 40 = 40px · 40 + 2 × 70 = 180px'
+      : t < 38.5 ? (fr ? 'sur body, sans font:0\'' : 'on body, without font:0\'') + c + '4.4em = ' + dec(70.4) + 'px'
+      : t < 46.5 ? 'html' + c + '4.4em = ' + dec(70.4) + 'px · body' + c + '4.4em = 0'
+      : t < 57 ? (fr ? 'copie de html' : 'copy of html') + c + '80px = 40px + 40px'
+      : t < 65 ? (fr ? 'boîte de body' : 'box of body') + c + 'x\u00a0=\u00a0160' + (fr ? ' à ' : ' to ') + '200 · html' + c + 'x\u00a0=\u00a0160' + (fr ? ' à ' : ' to ') + '240'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
