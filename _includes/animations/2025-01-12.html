@@ -1,0 +1,105 @@
+<figure class="anim t0112" data-duration="86" data-scene="t0112" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#668884">
+<style>
+.t0112 .scene [data-b]{position:absolute;left:30px;width:340px}
+.t0112 .scene [data-b] i{position:absolute;top:0;bottom:0}
+.t0112 .scene [data-b] i:first-child{left:0}
+.t0112 .scene [data-b] i:last-child{right:0}
+.t0112 .scene [data-o]{position:absolute;box-sizing:border-box;left:30px;width:340px;border:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t0112 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0112 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0112 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-vert, deux escaliers rose pâle de six marches, l'un à gauche et l'autre à droite{% else %}On a gray-green background, two pale pink staircases with six steps each, one on the left and one on the right{% endif %}"><div class="scene"></div></div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#ff7a66"></i>ombre en lh</span><span><i style="--c:#45c486"></i>ombre en em</span><span><i style="--c:#8480b1"></i>fond des boîtes dans html</span>{% else %}<span><i style="--c:#ff7a66"></i>shadow in lh</span><span><i style="--c:#45c486"></i>shadow in em</span><span><i style="--c:#8480b1"></i>background of the boxes inside html</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2">&lt;dl>&lt;dl>&lt;dl>&lt;p></span>&lt;style>*{<span data-on="1">margin:30</span>;<span data-on="2">*{margin:0}padding:40 0 0</span>;<span data-on="4">background:#668884</span>;<span data-on="3">color:EED9D9</span>;box-shadow:<span data-on="3 5">inset.717lh 0</span>,<span data-on="3 6" data-tone="2">inset -23.45em 0</span>;font:<span data-on="6 7" data-tone="2">62%</span>/<span data-on="5 7">1.62lh</span>'</pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, sans les marges"><h3>1. html, sans les marges</h3><p><code>margin:30</code> laisse 30px tout autour de html. Il reste un rectangle de 340 × 240px. Les deux escaliers seront dedans.</p></div>
+<div class="cap" data-t="8" data-step="Six boîtes, l'une dans l'autre"><h3>2. Six boîtes, l'une dans l'autre</h3><p>Les cinq boîtes à l'intérieur de html n'ont pas de marge. Avec 40px de padding en haut, chacune commence 40px plus bas que son parent. Elles finissent toutes à y&nbsp;=&nbsp;270.</p></div>
+<div class="cap" data-t="19" data-step="Deux ombres sur html"><h3>3. Deux ombres sur html</h3><p>Deux ombres intérieures, sans flou&nbsp;: une bande à gauche et une bande à droite. Elles prennent la couleur du texte. Elles descendent jusqu'en bas de html.</p></div>
+<div class="cap" data-t="29" data-step="Chaque boîte couvre la suite"><h3>4. Chaque boîte couvre la suite</h3><p>Chaque boîte a un fond uni, et ses deux bandes à elle. Elle cache son parent, sauf les 40px du haut&nbsp;: une rangée par boîte.</p></div>
+<div class="cap" data-t="41" data-step="lh&nbsp;: × 1,62 par boîte"><h3>5. lh&nbsp;: × 1,62 par boîte</h3><p><code>1.62lh</code> se compte sur la hauteur de ligne du parent, 18px au départ. Elle grandit à chaque boîte, et la bande de gauche aussi.</p></div>
+<div class="cap" data-t="56" data-step="em&nbsp;: × 0,62 par boîte"><h3>6. em&nbsp;: × 0,62 par boîte</h3><p><code>62%</code> se compte sur la police du parent, 16px au départ. Elle rétrécit à chaque boîte, et la bande de droite aussi.</p></div>
+<div class="cap" data-t="71" data-step="Six nombres de Fibonacci"><h3>7. Six nombres de Fibonacci</h3><p>Sur la cible, les marches font 21, 34, 55, 89, 144 et 233px. Chacune fait environ 1,62 fois la précédente&nbsp;: c'est presque le nombre d'or.</p></div>
+<div class="cap" data-t="80" data-step="Résultat" data-live="150 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 150 caractères</h3><p>Une seule paire d'ombres, et une police qui l'agrandit d'un côté et la réduit de l'autre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, without the margins"><h3>1. html, without the margins</h3><p><code>margin:30</code> leaves 30px all around html. What is left is a rectangle of 340 × 240px. Both staircases will be inside.</p></div>
+<div class="cap" data-t="8" data-step="Six boxes, one inside the other"><h3>2. Six boxes, one inside the other</h3><p>The five boxes inside html have no margin. With 40px of padding at the top, each one starts 40px lower than its parent. They all end at y&nbsp;=&nbsp;270.</p></div>
+<div class="cap" data-t="19" data-step="Two shadows on html"><h3>3. Two shadows on html</h3><p>Two inner shadows with no blur: one strip on the left, one strip on the right. They take the color of the text. They go down to the bottom of html.</p></div>
+<div class="cap" data-t="29" data-step="Each box covers the rest"><h3>4. Each box covers the rest</h3><p>Each box has a plain background, and two strips of its own. It hides its parent, except for the top 40px: one row per box.</p></div>
+<div class="cap" data-t="41" data-step="lh: × 1.62 per box"><h3>5. lh: × 1.62 per box</h3><p><code>1.62lh</code> is measured on the line height of the parent, 18px at the start. It grows with each box, and so does the left strip.</p></div>
+<div class="cap" data-t="56" data-step="em: × 0.62 per box"><h3>6. em: × 0.62 per box</h3><p><code>62%</code> is measured on the font of the parent, 16px at the start. It shrinks with each box, and so does the right strip.</p></div>
+<div class="cap" data-t="71" data-step="Six Fibonacci numbers"><h3>7. Six Fibonacci numbers</h3><p>On the target, the steps are 21, 34, 55, 89, 144 and 233px wide. Each one is about 1.62 times the one before: nearly the golden ratio.</p></div>
+<div class="cap" data-t="80" data-step="Result" data-live="150 characters · 100% match"><h3>8. Result: 150 characters</h3><p>A single pair of shadows, and a font that makes it wider on one side and narrower on the other.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0112 = (fig) => {
+  const scene = fig.querySelector('.scene'), live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? String(s).replace(/\./g, ',') : String(s));
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#668884', INK = '#eed9d9', RED = '#ff7a66', GREEN = '#45c486', LILAC = '#8480b1';
+  const NAMES = ['html', 'body', 'dl', 'dl', 'dl', 'p'];
+  /* strips measured in Chrome, then on the target */
+  const L = [20.908, 33.871, 54.87, 88.89, 144.001, 233.282], R = [232.624, 144.227, 89.421, 55.441, 34.373, 21.312];
+  const FL = [21, 34, 55, 89, 144, 233], FR = [233, 144, 89, 55, 34, 21];
+  const LH = ['18', '29.16', '47.24', '76.53', '123.97', '200.84', '325.36'], EM = ['16', '9.92', '6.15', '3.81', '2.36', '1.47', '0.91'];
+  const mk = (tag, css, key) => { const e = document.createElement(tag); if (key) e.dataset[key] = ''; e.style.cssText = css; scene.append(e); return e; };
+  const boxes = NAMES.map((_, i) => { const e = mk('div', `top:${30 + 40 * i}px;height:${240 - 40 * i}px`, 'b'); e.append(document.createElement('i'), document.createElement('i')); return e; });
+  const outs = NAMES.map((_, i) => mk('div', `top:${30 + 40 * i}px;height:${240 - 40 * i}px`, 'o'));
+  const labels = [];
+  const lab = (text, x, y, a, b) => { const e = mk('span', `--x:${x.toFixed(1)}px;--y:${y}px`); e.className = 'zlab'; e.textContent = n(text); labels.push([e, a, b]); };
+  const at5 = (i) => 42 + 2.2 * i, at6 = (i) => 57 + 2.2 * i, in4 = (i) => 30 + 1.9 * (i - 1);
+  lab('html', 200, 130, 1.6, 8); lab('340 × 240px', 200, 165, 2.2, 8);
+  lab('20.9px', 97, 50, 22.4, 29); lab('232.6px', 254, 50, 24.4, 29);
+  const inL = (w) => (w < 80 ? w + 22 : w / 2); /* next to a narrow strip, inside a wide one */
+  NAMES.forEach((name, i) => {
+    const y = 50 + 40 * i, mid = (30 + L[i] + 370 - R[i]) / 2;
+    lab(name, 200, y, 8.6 + 1.5 * i, 19);
+    lab(name, mid, y, i ? in4(i) + 0.8 : 29.4, 41);
+    lab(L[i].toFixed(1) + 'px', 74 + L[i], y, at5(i), 56);
+    lab(R[i].toFixed(1) + 'px', 326 - R[i], y, at6(i), 71);
+    lab(FL[i], 30 + inL(FL[i]), y, 72 + 0.3 * i, 80); lab(FR[i], 370 - inL(FR[i]), y, 74 + 0.3 * i, 80);
+  });
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 80.4, 81.8) : 0;
+    const fit = pr(t, 71.4, 72.4); /* the last half pixel: the target has whole numbers */
+    const done = t >= 81.8;
+    const dimL = 1 - 0.7 * win(t, 56.2, 71.2), dimR = 1 - 0.7 * win(t, 41.2, 56.2);
+    boxes.forEach((e, i) => {
+      const [l, r] = e.children, early = i ? win(t, 8.4 + 1.5 * i, 19.8) : 0, on = i ? pr(t, in4(i), in4(i) + 1) : 1;
+      e.style.opacity = i ? Math.max(early, on) : 1;
+      e.style.background = !i || done ? 'none' : mix(teach, LILAC, BG);
+      l.style.width = (L[i] + (FL[i] - L[i]) * fit) * (i ? 1 : pr(t, 20, 21.6)) + 'px';
+      r.style.width = (R[i] + (FR[i] - R[i]) * fit) * (i ? 1 : pr(t, 22.4, 24)) + 'px';
+      l.style.opacity = i && t < 28 ? 0 : dimL; r.style.opacity = i && t < 28 ? 0 : dimR;
+      l.style.background = mix(teach, RED, INK); r.style.background = mix(teach, GREEN, INK);
+      /* at the end, the strips overlap from row to row and nothing has to be hidden: no seam */
+      r.style.top = done ? -40 * i + 'px' : 0; r.style.bottom = done ? 200 - 40 * i + 'px' : 0;
+      outs[i].style.opacity = (i ? Math.max(early, on) : pr(t, 0.4, 1.4)) * (1 - 0.65 * pr(t, 40.6, 41.4)) * (1 - pr(t, 71, 72));
+    });
+    labels.forEach(([e, a, b]) => { e.style.opacity = win(t, a, b); });
+    const i5 = Math.min(5, Math.max(0, Math.floor((t - 42) / 2.2))), i6 = Math.min(5, Math.max(0, Math.floor((t - 57) / 2.2)));
+    live.textContent = t < 8 ? '400 − 2 × 30 = 340px · 300 − 2 × 30 = 240px'
+      : t < 19 ? '6 × 40 = 240px'
+      : t < 29 ? n('0.717 × 29.16 = 20.9px · 23.45 × 9.92 = 232.6px')
+      : t < 41 ? '240 → 200 → 160 → 120 → 80 → 40px'
+      : t < 56 ? NAMES[i5] + c + n(`${LH[i5]} × 1.62 = ${LH[i5 + 1]}px`)
+      : t < 71 ? NAMES[i6] + c + n(`${EM[i6]} × 0.62 = ${EM[i6 + 1]}px`)
+      : t < 80 ? n('34 / 21 = 1.619 · 233 / 144 = 1.618')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
