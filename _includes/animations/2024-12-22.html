@@ -1,0 +1,101 @@
+<figure class="anim t1222" data-duration="68" data-scene="t1222" data-wide="-205 -50 640 400" data-off-label="-200 -45" style="--bg:#fade8b">
+<style>
+.t1222 .scene [data-g]{position:absolute;left:0;top:0;width:185px;height:300px;transform-origin:92.5px 150px}
+.t1222 .scene [data-b]{position:absolute;box-sizing:border-box;top:30px;border:0 solid #594c94;border-width:0 20px}
+.t1222 .scene [data-b]::before{content:"";position:absolute;inset:0 -20px;border:calc(1.5px * var(--k, 1)) dashed var(--t1222-c);opacity:var(--t1222-o, 0)}
+.t1222 .scene [data-b=html]{left:-25px;width:235px;height:240px;--t1222-c:#178a55}
+.t1222 .scene [data-b=body]{left:-77px;width:123px;height:120px;--t1222-c:#e04a36}
+.t1222 .scene [data-b=dt]{left:-127px;width:223px;height:60px;--t1222-c:#2378cf}
+.t1222 .scene [data-b=p]{left:-177px;width:323px;height:30px;--t1222-c:#c23a9c}
+.t1222 .scene [data-dot]{position:absolute;left:92.5px;top:150px;width:0;height:0;opacity:0}
+.t1222 .scene [data-dot]::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:#101528;box-shadow:0 0 0 2px #fff;transform:scale(var(--k, 1))}
+.t1222 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1222 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1222 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, sept barres verticales violettes posées sur la même ligne, la plus haute au milieu, les autres deux fois moins hautes à chaque pas{% else %}On a pale yellow background, seven purple vertical bars standing on the same line, the tallest in the middle, the others half as high at each step{% endif %}"><div class="scene">
+<div data-g><div data-b="html"></div><div data-b="body"></div><div data-b="dt"></div><div data-b="p"></div></div>
+<div data-dot></div>
+<span class="zlab" data-l="h1" style="--x:92px;--y:55px">html</span>
+<span class="zlab" data-l="s1" style="--x:252px;--y:150px">240px</span>
+<span class="zlab" data-l="o1" style="--x:-68px;--y:150px">x = -25</span>
+<span class="zlab" data-l="i1" style="--x:254px;--y:55px">x = 190</span>
+<span class="zlab" data-l="b2" style="--x:42px;--y:168px">{% if include.lang == "fr" %}body&nbsp;: 120px{% else %}body: 120px{% endif %}</span>
+<span class="zlab" data-l="d3" style="--x:104px;--y:107px">{% if include.lang == "fr" %}dt&nbsp;: 60px{% else %}dt: 60px{% endif %}</span>
+<span class="zlab" data-l="p3" style="--x:136px;--y:12px">{% if include.lang == "fr" %}p&nbsp;: 30px{% else %}p: 30px{% endif %}</span>
+<span class="zlab" data-l="c4" style="--x:92px;--y:125px">{% if include.lang == "fr" %}(92,5&nbsp;; 150){% else %}(92.5, 150){% endif %}</span>
+<span class="zlab" data-l="y4" style="--x:-100px;--y:292px">y = 270</span>
+<span class="zlab" data-l="h6" style="--x:242px;--y:46px">html</span>
+<span class="zlab" data-l="b6" style="--x:252px;--y:129px">body</span>
+<span class="zlab" data-l="d6" style="--x:302px;--y:189px">dt</span>
+<span class="zlab" data-l="p6" style="--x:352px;--y:219px">p</span>
+<span class="zlab" data-l="o6" style="--x:-62px;--y:150px">html</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#178a55"></i>html</span><span><i style="--c:#e04a36"></i>body</span><span><i style="--c:#2378cf"></i>dt</span><span><i style="--c:#c23a9c"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;dt>&lt;p></span>&lt;style>&amp;{<span data-on="4 5">scale:-1</span>;<span data-on="1">background:#FADE8B</span>}*{<span data-on="1">margin:30 190 30-25</span>;<span data-on="1 2 3 6" data-tone="2">border-inline:solid 5vw#594C94</span>;*{<span data-on="2">margin:0 74%0-72</span>;<span data-on="2 3">height:50%</span>;*{<span data-on="3">margin:0-70</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait la grande barre"><h3>1. html fait la grande barre</h3><p>Une seule bordure donne deux barres par boîte, à gauche et à droite. html fait 240px de haut et commence à x = -25 : sa barre de gauche est hors du canevas. Pour l'instant, rien n'est retourné.</p></div>
+<div class="cap" data-t="11" data-step="body, la moitié de html"><h3>2. body, la moitié de html</h3><p>body part du haut de html, et <code>height:50%</code> lui donne la moitié de sa hauteur. Sa marge de -72px le fait dépasser à gauche. Les 74 % à droite règlent sa largeur.</p></div>
+<div class="cap" data-t="21" data-step="Encore la moitié, deux fois"><h3>3. Encore la moitié, deux fois</h3><p>dt fait la moitié de body, et p la moitié de dt. Leur marge de -70px part de l'intérieur de la bordure du parent, épaisse de 20px : chaque boîte dépasse de 50px de chaque côté.</p></div>
+<div class="cap" data-t="33" data-step="La tête en bas"><h3>4. La tête en bas</h3><p><code>scale:-1</code> fait deux miroirs d'un coup, autour du centre de html. Voici le premier : le haut passe en bas. Les barres sont toutes posées sur la ligne y = 270.</p></div>
+<div class="cap" data-t="43" data-step="La gauche passe à droite"><h3>5. La gauche passe à droite</h3><p>Le second miroir échange la gauche et la droite. html reste au même endroit, mais les trois autres boîtes viennent se placer dans le canevas.</p></div>
+<div class="cap" data-t="53" data-step="Huit barres, sept visibles"><h3>6. Huit barres, sept visibles</h3><p>Chaque paire vient d'une boîte. Seul html n'a qu'une barre dans l'image : l'autre est restée dehors, à gauche.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="140 caractères · 100 % identique"><h3>7. Résultat : 140 caractères</h3><p>Quatre boîtes, une bordure, et une hauteur divisée par deux à chaque niveau.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes the tall bar"><h3>1. html makes the tall bar</h3><p>One border gives two bars per box, on the left and on the right. html is 240px high and starts at x = -25: its left bar is off the canvas. For now, nothing is turned over.</p></div>
+<div class="cap" data-t="11" data-step="body, half of html"><h3>2. body, half of html</h3><p>body starts at the top of html, and <code>height:50%</code> gives it half of its height. Its margin of -72px makes it stick out on the left. The 74% on the right set its width.</p></div>
+<div class="cap" data-t="21" data-step="Half again, twice"><h3>3. Half again, twice</h3><p>dt is half of body, and p is half of dt. Their margin of -70px starts inside the border of the parent, 20px thick: each box sticks out by 50px on each side.</p></div>
+<div class="cap" data-t="33" data-step="Upside down"><h3>4. Upside down</h3><p><code>scale:-1</code> is two mirrors in one, around the center of html. Here is the first: the top goes to the bottom. All the bars now stand on the line y = 270.</p></div>
+<div class="cap" data-t="43" data-step="Left becomes right"><h3>5. Left becomes right</h3><p>The second mirror swaps left and right. html stays in the same place, but the three other boxes move into the canvas.</p></div>
+<div class="cap" data-t="53" data-step="Eight bars, seven visible"><h3>6. Eight bars, seven visible</h3><p>Each pair comes from one box. Only html has a single bar in the picture: the other one stayed outside, on the left.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="140 characters · 100% match"><h3>7. Result: 140 characters</h3><p>Four boxes, one border, and a height cut in half at every level.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1222 = (fig) => {
+  const $ = (s) => fig.querySelector(s);
+  const live = $('.live'), group = $('[data-g]'), dot = $('[data-dot]');
+  const [html, body, dt, p] = ['html', 'body', 'dt', 'p'].map((n) => $(`.scene [data-b=${n}]`));
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a) => (k <= 0 ? '#594c94' : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, #594c94)`);
+  const C = [[html, '#178a55', 0.4], [body, '#e04a36', 11.6], [dt, '#2378cf', 21.6], [p, '#c23a9c', 25]];
+  const W = { h1: [2, 11], s1: [3, 21], o1: [4.4, 11], i1: [4.4, 11], b2: [14.6, 33], d3: [23, 33], p3: [26.4, 33], c4: [34, 53], y4: [37.6, 43], h6: [54, 61.6], b6: [54, 61.6], d6: [54, 61.6], p6: [54, 61.6], o6: [55.4, 61.6] };
+  return (t) => {
+    const end = pr(t, 62, 63.6);
+    const teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    C.forEach(([e, c, at]) => {
+      e.style.opacity = pr(t, at, at + 1.2);
+      e.style.borderColor = mix(teach, c);
+      e.style.setProperty('--t1222-o', (0.9 * (1 - end)).toFixed(3));
+    });
+    /* body, dt and p appear as high as their parent, then lose half of it */
+    body.style.height = 240 - 120 * pr(t, 13, 14.6) + 'px';
+    dt.style.height = 120 - 60 * pr(t, 22.2, 23.6) + 'px';
+    p.style.height = 60 - 30 * pr(t, 25.6, 27) + 'px';
+    group.style.transform = `scale(${1 - 2 * pr(t, 45, 48)}, ${1 - 2 * pr(t, 35, 38)})`;
+    dot.style.opacity = win(t, 33.6, 53);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 11 ? '400 − 190 + 25 = 235px · 300 − 2 × 30 = 240px'
+      : t < 21 ? '240 ÷ 2 = 120px'
+      : t < 33 ? '120 ÷ 2 = 60px · 60 ÷ 2 = 30px'
+      : t < 43 ? 'y' + (fr ? '\u00a0' : '') + ': 30 → 270'
+      : t < 53 ? 'x' + (fr ? '\u00a0' : '') + ': -77 → 262'
+      : t < 62 ? '4 × 2 − 1 = 7'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
