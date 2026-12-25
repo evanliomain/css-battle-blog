@@ -1,0 +1,108 @@
+<figure class="anim t0404" data-duration="69" data-scene="t0404" data-wide="-110 -55 620 960" data-off-label="-100 -45" style="--bg:#ffeeee">
+<style>
+.t0404 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0404 .scene [data-b] i{position:absolute;inset:0;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #1b2036;border-radius:inherit}
+.t0404 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0404 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0404 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond rose très pâle, une lettre R verte au trait épais, aux coins carrés à gauche, avec une panse ronde à droite{% else %}On a very pale pink background, a green letter R drawn with a thick line, with square corners on the left and a round bowl on the right{% endif %}"><div class="scene">
+<div data-b="html"><i></i></div><div data-b="body"><i></i></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:238px">html 180 × 115px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:232px">html</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:115px">{% if include.lang == "fr" %}body 180 × 79,8px{% else %}body 180 × 79.8px{% endif %}</span>
+<span class="zlab" data-l="g3" style="--x:356px;--y:115px">{% if include.lang == "fr" %}30,24px{% else %}30.24px{% endif %}</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:232px">html</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:115px">body</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:600px">{% if include.lang == "fr" %}ombre rose de html{% else %}html's pink shadow{% endif %}</span>
+<span class="zlab" data-l="y4" style="--x:200px;--y:392px">y = 365</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:500px">{% if include.lang == "fr" %}ombre rose de body{% else %}body's pink shadow{% endif %}</span>
+<span class="zlab" data-l="y5" style="--x:335px;--y:282px">y = 255</span>
+<span class="zlab" data-l="q5" style="--x:200px;--y:815px">{% if include.lang == "fr" %}ombre rose de html{% else %}html's pink shadow{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:262px;--y:103px">{% if include.lang == "fr" %}39,7px{% else %}39.7px{% endif %}</span>
+<span class="zlab" data-l="o6" style="--x:352px;--y:52px">{% if include.lang == "fr" %}69,9px{% else %}69.9px{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:180px;--y:60px">body</span>
+<span class="zlab" data-l="h7" style="--x:95px;--y:226px">html</span>
+<span class="zlab" data-l="n7" style="--x:352px;--y:170px">y = 170</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3d7bd9"></i>{% if include.lang == "fr" %}cadre vert de html{% else %}html's green frame{% endif %}</span><span><i style="--c:#ef7d32"></i>{% if include.lang == "fr" %}cadre vert de body{% else %}body's green frame{% endif %}</span><span><i style="--c:#c7b2f7"></i>{% if include.lang == "fr" %}ombre rose de html{% else %}html's pink shadow{% endif %}</span><span><i style="--c:#ffd166"></i>{% if include.lang == "fr" %}ombre rose de body{% else %}body's pink shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{box-shadow:<span data-on="4 5">0 4in 0 216q#fee</span>,<span data-on="3">0 0 0 32q#56AE68</span>;<span data-on="6">border-radius:0 42q 42q 0</span>;<span data-on="1">margin:185 110-0</span>;*{<span data-on="7" data-tone="2">background:#fee</span>;<span data-on="2">margin:-61%0 145</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="La boîte de html"><h3>1. La boîte de html</h3><p><code>margin:185 110-0</code>, c'est 185px en haut, 110px de chaque côté et 0 en bas. Il reste une boîte de 180 × 115px, posée sur le bas du canevas. Elle est vide.</p></div>
+<div class="cap" data-t="9" data-step="body monte"><h3>2. body monte</h3><p>Le haut de body recule de 61&nbsp;% de 180px, donc 109,8px&nbsp;: il dépasse de html. En bas, 145px de marge le raccourcissent. body s'arrête à y&nbsp;=&nbsp;155, 30px au-dessus de html.</p></div>
+<div class="cap" data-t="19" data-step="Une ombre verte pour chacun"><h3>3. Une ombre verte pour chacun</h3><p>L'ombre verte n'est pas décalée. Elle dépasse juste de 30,24px tout autour de sa boîte. Les deux cadres se recouvrent entre y&nbsp;=&nbsp;155 et y&nbsp;=&nbsp;185.</p></div>
+<div class="cap" data-t="28" data-step="L'ombre rose de html passe à côté"><h3>4. L'ombre rose de html passe à côté</h3><p>L'autre ombre part 384px plus bas, puis s'agrandit de 204px de chaque côté. Celle de html ne commence qu'à y&nbsp;=&nbsp;365&nbsp;: elle ne touche jamais le canevas.</p></div>
+<div class="cap" data-t="38" data-step="L'ombre rose de body coupe"><h3>5. L'ombre rose de body coupe</h3><p>body est 110px plus haut, son ombre rose aussi. Elle monte jusqu'à y&nbsp;=&nbsp;255, et elle est peinte après le cadre de html. Elle en cache le bas&nbsp;: pour l'instant, c'est un A.</p></div>
+<div class="cap" data-t="48" data-step="Deux coins ronds&nbsp;: un R"><h3>6. Deux coins ronds&nbsp;: un R</h3><p><code>border-radius</code> arrondit les deux coins de droite de chaque boîte, de 39,7px. Les ombres suivent, avec un rayon de 69,9px pour les vertes. Le A devient un R.</p></div>
+<div class="cap" data-t="56" data-step="Ce que body cache"><h3>7. Ce que body cache</h3><p>Le cadre de body, ici semi-transparent, passe devant celui de html. Le haut de l'arrondi de html ne ressort qu'à partir de y&nbsp;=&nbsp;170. Le rose vient du fond de body, qui va à tout le canevas.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="131 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 131 caractères</h3><p>body fait la panse, html fait les deux jambes, et une ombre de la couleur du fond les coupe.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The box of html"><h3>1. The box of html</h3><p><code>margin:185 110-0</code> is 185px at the top, 110px on each side and 0 at the bottom. A box of 180 × 115px is left, at the bottom of the canvas. It is empty.</p></div>
+<div class="cap" data-t="9" data-step="body moves up"><h3>2. body moves up</h3><p>The top of body goes back by 61% of 180px, so 109.8px: it sticks out of html. At the bottom, a margin of 145px makes it shorter. body stops at y&nbsp;=&nbsp;155, 30px above html.</p></div>
+<div class="cap" data-t="19" data-step="A green shadow for each"><h3>3. A green shadow for each</h3><p>The green shadow is not shifted. It only sticks out by 30.24px all around its box. The two frames overlap between y&nbsp;=&nbsp;155 and y&nbsp;=&nbsp;185.</p></div>
+<div class="cap" data-t="28" data-step="html's pink shadow misses"><h3>4. html's pink shadow misses</h3><p>The other shadow starts 384px lower, then grows by 204px on each side. The one of html only starts at y&nbsp;=&nbsp;365: it never touches the canvas.</p></div>
+<div class="cap" data-t="38" data-step="body's pink shadow cuts"><h3>5. body's pink shadow cuts</h3><p>body is 110px higher, and so is its pink shadow. It goes up to y&nbsp;=&nbsp;255, and it is painted after the frame of html. It hides the bottom of it: for now, this is an A.</p></div>
+<div class="cap" data-t="48" data-step="Two round corners: an R"><h3>6. Two round corners: an R</h3><p><code>border-radius</code> rounds the two right corners of each box, by 39.7px. The shadows follow, with a radius of 69.9px for the green ones. The A becomes an R.</p></div>
+<div class="cap" data-t="56" data-step="What body hides"><h3>7. What body hides</h3><p>The frame of body, half see-through here, is in front of the one of html. The curve of html only comes out from y&nbsp;=&nbsp;170. The pink is the background of body, which goes to the whole canvas.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="131 characters · 100% match"><h3>8. Result: 131 characters</h3><p>body makes the bowl, html makes the two legs, and a shadow in the background color cuts them.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0404 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), labels = $$('.scene [data-l]');
+  const [html, body] = $$('.scene [data-b]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s), c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#ffeeee', INK = '#56ae68';
+  /* boxes measured in Chrome: html 110..290 × 185..300, body 110..290 × 75.2..155 (painted from 75) */
+  const put = (e, x, y, x2, y2) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [3, 9], h2: [9.4, 19], b2: [15.6, 19], g3: [24.4, 28], h3: [21, 28], b3: [23.6, 28], p4: [33.6, 38], y4: [34.2, 38], p5: [43.6, 48], y5: [44.2, 48], q5: [43.6, 48], r6: [51.6, 56], o6: [52.2, 56], b7: [57.6, 64], h7: [57.6, 64], n7: [58.4, 64] };
+  /* in the result, the green frames are 30px thick, like the line of the target (32q is 30.24px) */
+  return (t) => {
+    const end = pr(t, 64.4, 65.8), line = 1 - end, teach = fig.dataset.teach === '1' ? line : 0;
+    const m = pr(t, 0.8, 2.8), up = pr(t, 9.8, 12), cut = pr(t, 13.2, 15.2), R = 39.685 * pr(t, 49, 51.2);
+    put(html, 110 * m, 185 * m, 400 - 110 * m, 300);
+    put(body, 110, 185 - 110 * up, 290, 300 - 145 * cut);
+    const see = win(t, 56.8, 64);
+    const paint = (e, green, away, spread, ink, pink) => {
+      const s = [];
+      const w = `calc(${(204.095 * spread).toFixed(2)}px + ${(1.5 * line).toFixed(2)}px * var(--k, 1))`;
+      if (away > 0) {
+        s.push(`0 ${384 * away}px 0 ${204.095 * spread}px ${pink}`);
+        if (line > 0) s.push(`0 ${384 * away}px 0 ${w} ${mix(0.6, '#1b2036', pink)}`);
+      }
+      if (green > 0) s.push(`0 0 0 ${(30.236 - 0.236 * end) * green}px ${ink}`);
+      e.style.boxShadow = s.join(',') || 'none';
+      e.style.borderRadius = `0 ${R}px ${R}px 0`;
+      e.firstElementChild.style.opacity = line;
+    };
+    paint(html, pr(t, 19.8, 21.4), pr(t, 28.8, 31), pr(t, 31.2, 33.4), mix(teach, '#3d7bd9', INK), mix(teach, '#c7b2f7', BG));
+    const ink = mix(teach, '#ef7d32', INK);
+    paint(body, pr(t, 22.2, 23.8), pr(t, 38.8, 41), pr(t, 41.2, 43.4), see > 0 ? `color-mix(in srgb, ${ink} ${(100 - 45 * see).toFixed(1)}%, transparent)` : ink, mix(teach, '#ffd166', BG));
+    body.style.opacity = pr(t, 9, 9.6);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 110 = 180px · 300 − 185 = 115px'
+      : t < 19 ? n('115 + 109.8 − 145 = 79.8px')
+      : t < 28 ? n('32q = 30.24px')
+      : t < 38 ? n('html') + c + n('185 + 384 − 204.1 = 364.9')
+      : t < 48 ? n('body') + c + n('75.2 + 384 − 204.1 = 255.1')
+      : t < 56 ? n('42q = 39.7px · 39.7 + 30.2 = 69.9px')
+      : t < 64 ? (fr ? 'recouvrement' : 'overlap') + c + 'y = 155 → 185'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
