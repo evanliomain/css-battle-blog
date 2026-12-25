@@ -1,0 +1,131 @@
+<figure class="anim t1230" data-duration="78" data-scene="t1230" data-wide="-110 -60 800 420" data-off-label="-105 -55" style="--bg:#3f4869">
+<style>
+.t1230 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1230 .scene [data-b=page]{width:400px;height:300px;background:#e9ecf5}
+.t1230 .scene [data-b=html]{width:400px;height:300px;background:#3f4869}
+.t1230 .scene [data-b=body]{left:8px;top:8px;width:384px;height:284px;overflow:hidden;opacity:0}
+.t1230 .scene [data-b=body] i,.t1230 .scene [data-g]{position:absolute;top:0;left:0;width:384px;height:284px}
+.t1230 .scene [data-g]{top:8px;opacity:0}
+.t1230 .scene [data-b=body] [data-i=near]{width:385px}
+.t1230 .scene [data-o]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) solid #0d6b45;opacity:0}
+.t1230 .scene [data-o=html]{left:0;top:0;width:400px;height:300px}
+.t1230 .scene [data-o=body]{left:8px;top:8px;width:384px;height:284px;border-color:#a3264f}
+.t1230 .scene [data-o=near],.t1230 .scene [data-o=code]{top:8px;width:384px;height:284px;border-style:dashed;border-color:#0d6b45}
+.t1230 .scene [data-o=code]{border-color:#2743c4}
+.t1230 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;fill:none}
+.t1230 .scene svg *{stroke:#1b2036;stroke-width:2;vector-effect:non-scaling-stroke;opacity:0}
+.t1230 .scene svg [data-s=cut]{stroke:#fff;stroke-dasharray:6 5}
+.t1230 .scene svg [data-s=left]{stroke:#0d6b45;stroke-width:3}
+.t1230 .scene svg [data-s=right]{stroke:#2743c4;stroke-width:3}
+.t1230 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1230 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1230 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, un disque jaune entamé à gauche, avec une bande olive le long de l'entaille{% else %}On a slate blue background, a yellow disc with a bite on its left, and an olive band along the bite{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="html"></div><div data-g="near"></div><div data-g="code"></div><div data-b="body"><i data-i="near"></i><i data-i="code"></i></div><div data-o="html"></div><div data-o="body"></div><div data-o="near"></div><div data-o="code"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-s="r1" d="M200 150V83.92"/><path data-s="r2" d="M200 150L267.88 217.88"/><path data-s="right" d="M200 150H482M474 142L482 150L474 158"/><path data-s="left" d="M200 150H98M106 142L98 150L106 158"/><circle data-s="cut" cx="200" cy="150" r="65.2"/></svg>
+<span class="zlab" data-l="a1" style="--x:140px;--y:30px">{% if include.lang == "fr" %}html&nbsp;: 400 × 300px{% else %}html: 400 × 300px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 384 × 284px{% else %}body: 384 × 284px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 59em = 944px{% else %}html: 59em = 944px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:166px">{% if include.lang == "fr" %}66,1px{% else %}66.1px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:296px;--y:240px">96px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:166px">{% if include.lang == "fr" %}repère&nbsp;: 66,1px{% else %}hint: 66.1px{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:92px;--y:30px">{% if include.lang == "fr" %}tuile d'à côté{% else %}tile next door{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:482px;--y:30px">{% if include.lang == "fr" %}tuile déplacée{% else %}moved tile{% endif %}</span>
+<span class="zlab" data-l="e3" style="--x:330px;--y:126px">94vh = 282px</span>
+<span class="zlab" data-l="f1" style="--x:330px;--y:126px">+282px</span>
+<span class="zlab" data-l="f2" style="--x:149px;--y:126px">-102px</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:62px">69q = {% if include.lang == "fr" %}65,2px{% else %}65.2px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#c2557a"></i>{% if include.lang == "fr" %}bleu de body{% else %}blue of body{% endif %}</span><span><i style="--c:#0d6b45"></i>{% if include.lang == "fr" %}tuile d'à côté{% else %}tile next door{% endif %}</span><span><i style="--c:#2743c4"></i>{% if include.lang == "fr" %}tuile déplacée{% else %}moved tile{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE><span data-on="1">*{</span>background:<span data-on="2">radial-gradient(1q,#3F4869,</span><span data-on="2 3 4">59em</span>,<span data-on="3 4">#978963</span> <span data-on="4" data-tone="2">0</span> <span data-on="3 4">1in</span><span data-on="3">,#EFCB5C</span>)<span data-on="5 6">94vh</span>;<span data-on="1">*{</span><span data-on="3" data-tone="2">font:7%a</span>;<span data-on="7">clip-path:circle(69q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html remplit le canevas. body garde sa marge par défaut de 8px. Les deux ont le même dégradé, et il n'y a pas d'autre fond.</p></div>
+<div class="cap" data-t="9" data-step="html est tout bleu"><h3>2. html est tout bleu</h3><p>Le dégradé est bleu jusqu'à <code>59em</code>. Sur html, la police fait 16px, donc cela donne 944px. Le bleu dépasse largement le canevas.</p></div>
+<div class="cap" data-t="18" data-step="body a une police minuscule"><h3>3. body a une police minuscule</h3><p>Avec <code>font:7%a</code>, 1em passe à 1,12px. Le bleu se resserre à 66,1px. Viennent ensuite l'olive, jusqu'à 96px, puis le jaune.</p></div>
+<div class="cap" data-t="29" data-step="Un 0 pour un bord net"><h3>4. Un 0 pour un bord net</h3><p><code>59em</code> n'a pas de couleur&nbsp;: c'est un repère, le milieu du mélange. Ici, l'olive commence d'abord à 96px, et le mélange se voit. Dans le code, son <code>0</code> est repoussé au repère&nbsp;: plus de mélange.</p></div>
+<div class="cap" data-t="39" data-step="La tuile part à droite"><h3>5. La tuile part à droite</h3><p><code>94vh</code> pousse la tuile de 282px. Son disque sort du canevas. Le fond se répète, donc la tuile d'à côté prend la place, avec son propre disque.</p></div>
+<div class="cap" data-t="50" data-step="Pas de signe moins"><h3>6. Pas de signe moins</h3><p>Une tuile fait 384px de large. Aller 282px à droite ou 102px à gauche donne donc la même image. <code>94vh</code> prend un caractère de moins que <code>-34vh</code>.</p></div>
+<div class="cap" data-t="60" data-step="body devient un disque"><h3>7. body devient un disque</h3><p><code>circle(69q</code> ne garde de body qu'un disque, au centre du canevas. Le bleu de body l'entame à gauche, et il a la couleur de html.</p></div>
+<div class="cap" data-t="70" data-step="Résultat" data-live="110 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 110 caractères</h3><p>Le même dégradé peint la nuit sur html et la lune sur body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html fills the canvas. body keeps its default margin of 8px. Both have the same gradient, and there is no other background.</p></div>
+<div class="cap" data-t="9" data-step="html is all blue"><h3>2. html is all blue</h3><p>The gradient is blue up to <code>59em</code>. On html, the font size is 16px, so that is 944px. The blue goes far past the canvas.</p></div>
+<div class="cap" data-t="18" data-step="body has a tiny font"><h3>3. body has a tiny font</h3><p>With <code>font:7%a</code>, 1em drops to 1.12px. The blue shrinks to 66.1px. After it come the olive, up to 96px, then the yellow.</p></div>
+<div class="cap" data-t="29" data-step="A 0 for a sharp edge"><h3>4. A 0 for a sharp edge</h3><p><code>59em</code> has no color: it is a hint, the middle of the blend. Here, the olive first starts at 96px, and the blend shows. In the code, its <code>0</code> is pushed to the hint: no blend is left.</p></div>
+<div class="cap" data-t="39" data-step="The tile goes right"><h3>5. The tile goes right</h3><p><code>94vh</code> pushes the tile by 282px. Its disc leaves the canvas. The background repeats, so the tile next door takes its place, with a disc of its own.</p></div>
+<div class="cap" data-t="50" data-step="No minus sign"><h3>6. No minus sign</h3><p>A tile is 384px wide. So 282px to the right and 102px to the left give the same picture. <code>94vh</code> is one character shorter than <code>-34vh</code>.</p></div>
+<div class="cap" data-t="60" data-step="body becomes a disc"><h3>7. body becomes a disc</h3><p><code>circle(69q</code> only keeps a disc of body, at the center of the canvas. The blue of body bites it on the left, and it has the color of html.</p></div>
+<div class="cap" data-t="70" data-step="Result" data-live="110 characters · 100% match"><h3>8. Result: 110 characters</h3><p>The same gradient paints the night on html and the moon on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1230 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s);
+  const html = $('[data-b=html]'), body = $('[data-b=body]');
+  const inn = { near: $('[data-i=near]'), code: $('[data-i=code]') }, ghost = { near: $('[data-g=near]'), code: $('[data-g=code]') };
+  const out = {}; fig.querySelectorAll('.scene [data-o]').forEach((e) => { out[e.dataset.o] = e; });
+  const s = {}; fig.querySelectorAll('.scene [data-s]').forEach((e) => { s[e.dataset.s] = e; });
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const num = (v, n) => { const x = v.toFixed(n); return fr ? x.replace('.', ',') : x; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const W = { a1: [1.4, 9], a2: [3, 9], b1: [12, 18], c1: [25, 29], c2: [25.6, 29], d1: [30, 39], e1: [44, 60], e2: [44.4, 60], e3: [41, 50], f1: [51, 60], f2: [53.4, 60], g1: [64, 70] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 70, 71) : 0;
+    /* html: the blue spreads from the center */
+    const R = t >= 12.4 ? 0 : 260 * Math.max(0, (t - 9.5) / 2.9);
+    html.style.clipPath = t >= 12.4 ? 'none' : `circle(${R.toFixed(1)}px at 200px 150px)`;
+    /* body: the font size goes from 16px to 1.12px, and the hint follows it */
+    const f = 16 * Math.pow(1.12 / 16, pr(t, 20, 24.6)), h = 59 * f;
+    /* step 4: the olive first starts at 96px, then its position goes back to 0 */
+    const o = t < 29 || t >= 39 ? 0 : 96 * Math.min(pr(t, 29.4, 30.6), 1 - pr(t, 34.4, 37));
+    const bg = `radial-gradient(1q,${mix(teach, '#c2557a', '#3f4869')},${h.toFixed(4)}px,#978963 ${o.toFixed(2)}px 1in,#efcb5c)`;
+    const x = 282 * pr(t, 40.4, 43.6), g = pr(t, 39.4, 40.2) * (1 - pr(t, 60.4, 61.6));
+    for (const [k, d] of [['near', x - 384], ['code', x]]) {
+      /* the near tile is 1px wider, under the other one, so that no thin line shows between them */
+      inn[k].style.background = ghost[k].style.background = bg + ' 0 0 / 384px 284px';
+      inn[k].style.left = d + 'px';
+      ghost[k].style.left = out[k].style.left = d + 8 + 'px';
+      ghost[k].style.opacity = 0.45 * g;
+      out[k].style.opacity = g;
+    }
+    body.style.opacity = pr(t, 18.4, 19.4);
+    /* the cut */
+    const c = pr(t, 61.6, 64);
+    body.style.clipPath = c <= 0 ? 'none' : `circle(${(240 - (240 - 65.1969) * c).toFixed(4)}px)`;
+    /* outlines and guides */
+    out.html.style.opacity = win(t, 0.4, 18);
+    out.body.style.opacity = Math.max(win(t, 2, 9), win(t, 18.4, 39.4));
+    s.r1.style.opacity = win(t, 24.8, 39);
+    s.r2.style.opacity = win(t, 25.4, 39);
+    s.right.style.opacity = win(t, 40.8, 60);
+    s.left.style.opacity = win(t, 53, 60);
+    s.cut.style.opacity = win(t, 61, 70);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 9 ? '400 − 2 × 8 = 384px · 300 − 2 × 8 = 284px'
+      : t < 18 ? 'html: 59 × 16 = 944px'
+      : t < 29 ? `body: 59 × ${num(f, 2)} = ${num(h, 1)}px`
+      : t < 39 ? `olive: ${Math.round(Math.max(h, o))}px`
+      : t < 50 ? `x = ${Math.round(200 + x)}px · ${Math.round(x - 184)}px`
+      : t < 60 ? '282 − 384 = -102px'
+      : t < 70 ? `69 × ${num(0.945, 3)} = ${num(65.2, 1)}px`
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = (fr && t < 70 ? text.replace(':', '\u00a0:') : text).split(' · ').map((v) => (t < 70 ? v.replace(/ /g, '\u00a0') : v)).join(' · ');
+  };
+};
+</script>
+</figure>
