@@ -1,0 +1,108 @@
+<figure class="anim t0125" data-duration="75" data-scene="t0125" data-wide="-150 -225 700 975" data-off-label="-143 -217" style="--bg:#ea9a52">
+<style>
+.t0125 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0125 .scene [data-g]{position:absolute;box-sizing:border-box;left:-26px;top:120px;width:20px;height:60px;border:calc(2px * var(--k, 1)) solid #101528;border-right:0;opacity:0}
+.t0125 .caps code{white-space:nowrap}
+.t0125 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0125 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0125 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange clair, deux grands arcs bleus épais, l'un ouvert vers le haut, l'autre vers le bas, se croisent au milieu. Une barre blanche verticale passe sur le premier et sous le second{% else %}On a light orange background, two large thick blue arches, one open at the top and one at the bottom, cross in the middle. A vertical white bar goes over the first one and under the second one{% endif %}"><div class="scene">
+<div data-b="dt1"></div><div data-b="p1"></div><div data-b="dt2"></div><div data-b="p2"></div><div data-g></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:60px">dt 1</span>
+<span class="zlab" data-l="b1" style="--x:38px;--y:190px">p 1</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:560px">dt 2</span>
+<span class="zlab" data-l="d1" style="--x:38px;--y:554px">p 2</span>
+<span class="zlab" data-l="a2" style="--x:80px;--y:190px">{% if include.lang == "fr" %}dt&nbsp;: 30,75px{% else %}dt: 30.75px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:310px;--y:190px">{% if include.lang == "fr" %}p&nbsp;: 60px{% else %}p: 60px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:80px;--y:554px">{% if include.lang == "fr" %}dt&nbsp;: 30,75px{% else %}dt: 30.75px{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:310px;--y:554px">{% if include.lang == "fr" %}p&nbsp;: 60px{% else %}p: 60px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:-25px">{% if include.lang == "fr" %}310,75px{% else %}310.75px{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:118px;--y:95px">155px</span>
+<span class="zlab" data-l="a5" style="--x:412px;--y:-165px">{% if include.lang == "fr" %}paire 1&nbsp;: y = -184{% else %}pair 1: y = -184{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:376px">{% if include.lang == "fr" %}paire 2&nbsp;: y = -12{% else %}pair 2: y = -12{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:412px;--y:-165px">{% if include.lang == "fr" %}paire 1&nbsp;: y = -184{% else %}pair 1: y = -184{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:505px">{% if include.lang == "fr" %}paire 2&nbsp;: y = 120{% else %}pair 2: y = 120{% endif %}</span>
+<span class="zlab" data-l="c6" style="--x:-64px;--y:150px">60px</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:40px">1 · dt</span>
+<span class="zlab" data-l="b7" style="--x:64px;--y:60px">2 · p</span>
+<span class="zlab" data-l="c7" style="--x:200px;--y:215px">3 · dt</span>
+<span class="zlab" data-l="d7" style="--x:64px;--y:212px">4 · p</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#fff3a0"></i>dt 1</span><span><i style="--c:#7a3f9d"></i>p 1</span><span><i style="--c:#b8ecff"></i>dt 2</span><span><i style="--c:#0f7d6c"></i>p 2</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 7">&lt;dt>&lt;p>&lt;dt>&lt;p></span>&lt;style>&amp;{background:#EA9A52}dt{margin:<span data-on="5">-50%</span><span data-on="2">46%</span><span data-on="6">132</span>;<span data-on="1" data-tone="2">background:#fff</span>}p{<span data-on="3">margin:-140</span>;<span data-on="1" data-tone="2">height:304;border:solid 32q#435998</span>;<span data-on="4">border-radius:9in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux fois la même paire"><h3>1. Deux fois la même paire</h3><p>Le second <code>&lt;dt></code> ferme le premier. body reçoit deux dt, l'un sous l'autre, avec un p dans chacun. dt est blanc, p n'a qu'une bordure. Ici, toutes leurs marges sont à 0.</p></div>
+<div class="cap" data-t="10" data-step="dt devient une barre"><h3>2. dt devient une barre</h3><p><code>46%</code> de chaque côté, sur les 384px de body&nbsp;: il reste 30,75px. p rétrécit avec dt, jusqu'à ses deux bordures de 30px.</p></div>
+<div class="cap" data-t="19" data-step="p déborde de dt"><h3>3. p déborde de dt</h3><p><code>-140</code> élargit p de 140px de chaque côté. dt ne bouge pas.</p></div>
+<div class="cap" data-t="28" data-step="9in, réduit à 155px"><h3>4. 9in, réduit à 155px</h3><p><code>9in</code> fait 864px. Le navigateur réduit les rayons à la moitié de la largeur. Chaque p devient un anneau allongé.</p></div>
+<div class="cap" data-t="37" data-step="Tout monte"><h3>5. Tout monte</h3><p><code>-50%</code> de 384px font -192px. La première paire sort en haut du canevas, et la seconde vient sur la première.</p></div>
+<div class="cap" data-t="47" data-step="132 place la seconde paire"><h3>6. 132 place la seconde paire</h3><p>Entre les deux paires, les marges fusionnent&nbsp;: 132 − 192 = -60px. La seconde paire ne recouvre plus la première que sur 60px.</p></div>
+<div class="cap" data-t="57" data-step="Dans l'ordre du code"><h3>7. Dans l'ordre du code</h3><p>Chaque anneau passe sur sa barre. La seconde barre coupe le bas du premier anneau, puis le second anneau passe sur elle.</p></div>
+<div class="cap" data-t="69" data-step="Résultat" data-live="145 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 145 caractères</h3><p>Une barre, un anneau, puis les deux mêmes 304px plus bas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The same pair twice"><h3>1. The same pair twice</h3><p>The second <code>&lt;dt></code> closes the first one. body gets two dt, one below the other, with a p in each. dt is white, p only has a border. Here, all their margins are 0.</p></div>
+<div class="cap" data-t="10" data-step="dt becomes a bar"><h3>2. dt becomes a bar</h3><p><code>46%</code> on each side, out of the 384px of body: 30.75px are left. p shrinks with dt, down to its two 30px borders.</p></div>
+<div class="cap" data-t="19" data-step="p sticks out of dt"><h3>3. p sticks out of dt</h3><p><code>-140</code> makes p stick out by 140px on each side. dt does not move.</p></div>
+<div class="cap" data-t="28" data-step="9in, cut down to 155px"><h3>4. 9in, cut down to 155px</h3><p><code>9in</code> is 864px. The browser cuts the radii down to half the width. Each p becomes a tall ring.</p></div>
+<div class="cap" data-t="37" data-step="Everything goes up"><h3>5. Everything goes up</h3><p><code>-50%</code> of 384px is -192px. The first pair goes past the top of the canvas, and the second one comes over the first.</p></div>
+<div class="cap" data-t="47" data-step="132 places the second pair"><h3>6. 132 places the second pair</h3><p>Between the two pairs, the margins merge: 132 − 192 = -60px. The second pair now overlaps the first one by only 60px.</p></div>
+<div class="cap" data-t="57" data-step="In the order of the code"><h3>7. In the order of the code</h3><p>Each ring goes over its own bar. The second bar cuts the bottom of the first ring, then the second ring goes over that bar.</p></div>
+<div class="cap" data-t="69" data-step="Result" data-live="145 characters · 100% match"><h3>8. Result: 145 characters</h3><p>A bar, a ring, then the same two 304px lower.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0125 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), gap = fig.querySelector('.scene [data-g]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const d = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#435998', T = { dt1: '#fff3a0', p1: '#7a3f9d', dt2: '#b8ecff', p2: '#0f7d6c' };
+  /* left and right edges, then the top of each pair, measured in Chrome with the declarations added one at a time; each box is 364px high */
+  const X = { dt: [[8, 392], [184.625, 215.375], [184.625, 215.375]], p: [[8, 392], [184.625, 244.625], [44.625, 355.375]] };
+  const Y = { 1: [8, -184, -184], 2: [372, -12, 120] };
+  const at = (list, ks) => list.slice(1).reduce((v, x, n) => v + (x - list[n]) * ks[n], list[0]);
+  const W = { a1: [2, 10], b1: [3, 10], c1: [2.6, 10], d1: [3.6, 10], a2: [12.6, 19], b2: [12.6, 19], c2: [12.6, 19], d2: [12.6, 19], a3: [21.6, 28], a4: [31, 37], a5: [40, 47], b5: [40, 47], a6: [47.4, 57], b6: [50.4, 57], c6: [51, 57], a7: [59, 69], b7: [60.8, 69], c7: [63, 69], d7: [65.6, 69] };
+  const FIRST = { dt1: 0.3, p1: 1, dt2: 1.6, p2: 2.3 }, IN = { dt1: 58.4, p1: 60.2, dt2: 62.4, p2: 65 };
+  return (t) => {
+    const kx = [pr(t, 10.8, 12.8), pr(t, 19.8, 21.8)], ky = [pr(t, 37.8, 40), pr(t, 47.8, 50)];
+    const r = 155.375 * pr(t, 28.8, 30.8);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 69.4, 70.6) : 0;
+    for (const n of [1, 2]) for (const k of ['dt', 'p']) {
+      const id = k + n, e = E[id], a = at(X[k].map((v) => v[0]), kx), b = at(X[k].map((v) => v[1]), kx);
+      e.style.left = a + 'px'; e.style.top = at(Y[n], ky) + 'px'; e.style.width = b - a + 'px'; e.style.height = '364px';
+      if (k === 'dt') e.style.background = mix(teach, T[id], '#ffffff');
+      else { e.style.border = '30px solid ' + mix(teach, T[id], INK); e.style.borderRadius = r + 'px'; }
+      e.style.opacity = t < 57 ? pr(t, FIRST[id], FIRST[id] + 0.7) : t < 58 ? 1 - pr(t, 57.2, 57.9) : pr(t, IN[id], IN[id] + 1);
+    }
+    /* p is see-through in step 2, to show dt behind it */
+    if (t < 28) for (const n of [1, 2]) E['p' + n].style.opacity *= 1 - 0.5 * (pr(t, 11.6, 12.4) - pr(t, 19.4, 20.4));
+    gap.style.opacity = win(t, 50.6, 57);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? d('32q = 30.24px') + ' → 30px · 304 + 2 × 30 = 364px'
+      : t < 19 ? d('384 − 2 × 176.625 = 30.75px')
+      : t < 28 ? d('30.75 + 2 × 140 = 310.75px')
+      : t < 37 ? d('310.75 ÷ 2 = 155.375px')
+      : t < 47 ? '8 − 192 = -184'
+      : t < 57 ? '132 − 192 = -60 · 180 − 60 = 120'
+      : t < 69 ? 'dt → p → dt → p'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
