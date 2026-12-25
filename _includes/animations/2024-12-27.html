@@ -1,0 +1,113 @@
+<figure class="anim t1227" data-duration="66" data-scene="t1227" data-wide="-80 -45 560 390" data-off-label="-75 -40" style="--bg:#61a74e">
+<style>
+.t1227 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #eff8fe;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1227 .scene [data-d]{position:absolute;box-sizing:border-box;left:160px;width:80px;height:40px;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1227 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1227 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1227 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, un dièse blanc bleuté&nbsp;: deux barres horizontales sur toute la largeur, croisées par deux barres verticales plus courtes{% else %}On a green background, a bluish white hash sign: two horizontal bars over the full width, crossed by two shorter vertical bars{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d style="top:70px"></div><div data-d style="top:190px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:20px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:60px">body</span>
+<span class="zlab" data-l="m2" style="--x:260px;--y:35px">70px</span>
+<span class="zlab" data-l="n2" style="--x:260px;--y:265px">70px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:90px">{% if include.lang == "fr" %}html&nbsp;: 400 × 160px{% else %}html: 400 × 160px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:90px">{% if include.lang == "fr" %}html&nbsp;: 480 × 160px{% else %}html: 480 × 160px{% endif %}</span>
+<span class="zlab" data-l="l3" style="--x:-34px;--y:150px">40px</span>
+<span class="zlab" data-l="r3" style="--x:434px;--y:150px">40px</span>
+<span class="zlab" data-l="l4" style="--x:60px;--y:150px">120px</span>
+<span class="zlab" data-l="r4" style="--x:340px;--y:150px">120px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:150px">160px</span>
+<span class="zlab" data-l="t5" style="--x:200px;--y:50px">↑ 80px</span>
+<span class="zlab" data-l="u5" style="--x:200px;--y:250px">↓ 80px</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:14px">160 × 240px</span>
+<span class="zlab" data-l="t6" style="--x:200px;--y:50px">{% if include.lang == "fr" %}supprimé{% else %}deleted{% endif %}</span>
+<span class="zlab" data-l="u6" style="--x:200px;--y:250px">{% if include.lang == "fr" %}supprimé{% else %}deleted{% endif %}</span>
+<span class="zlab" data-l="l6" style="--x:-40px;--y:150px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:440px;--y:150px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="w7" style="--x:200px;--y:14px">{% if include.lang == "fr" %}si html avait un fond{% else %}if html had a background{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffb84d"></i>html</span><span><i style="--c:#7d5be0"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;STYLE>*{<span data-on="1">border:5ch solid#EFF8FE</span>;<span data-on="2 3">margin:70-40</span>;*{<span data-on="4 5">margin:-80 120</span>;<span data-on="7">background:#61A74E</span>;<span data-on="6">border-block:0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure, deux boîtes"><h3>1. Une bordure, deux boîtes</h3><p>Le premier <code>*</code> vise html et body. Les deux ont une bordure de <code>5ch</code>, soit 40px dans mon Chrome. Ici, toutes les marges sont encore à 0.</p></div>
+<div class="cap" data-t="8" data-step="html descend de 70px"><h3>2. html descend de 70px</h3><p>70px en haut et en bas laissent 160px de haut. Les côtés haut et bas de html sont déjà les deux barres horizontales.</p></div>
+<div class="cap" data-t="17" data-step="Deux côtés hors du canevas"><h3>3. Deux côtés hors du canevas</h3><p>Les marges de -40px élargissent html de 40px à gauche et à droite. C'est l'épaisseur de la bordure&nbsp;: ces deux côtés sortent juste du canevas.</p></div>
+<div class="cap" data-t="26" data-step="body se resserre"><h3>4. body se resserre</h3><p>L'intérieur de html fait maintenant 400px de large, comme le canevas. 120px de chaque côté laissent 160px à body.</p></div>
+<div class="cap" data-t="34" data-step="body s'allonge"><h3>5. body s'allonge</h3><p>Les marges de -80px font grandir body de 80px en haut et en bas. Il va de y&nbsp;=&nbsp;30 à y&nbsp;=&nbsp;270, et passe par-dessus les barres de html.</p></div>
+<div class="cap" data-t="43" data-step="Deux côtés supprimés"><h3>6. Deux côtés supprimés</h3><p><code>border-block:0</code> enlève les côtés haut et bas de body. Il lui reste les deux barres verticales. Chaque boîte montre deux côtés, et perd les deux autres.</p></div>
+<div class="cap" data-t="52" data-step="Un fond qui ne cache rien"><h3>7. Un fond qui ne cache rien</h3><p>html n'a pas de fond, celui de body va donc à tout le canevas, derrière les barres. Avec un fond sur html, body peindrait le sien dans sa boîte, et cacherait ces deux morceaux.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="96 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 96 caractères</h3><p>html fait les barres horizontales, body les verticales, avec une seule bordure.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One border, two boxes"><h3>1. One border, two boxes</h3><p>The first <code>*</code> matches html and body. Both get a border of <code>5ch</code>, which is 40px in my Chrome. Here, all the margins are still 0.</p></div>
+<div class="cap" data-t="8" data-step="html starts 70px down"><h3>2. html starts 70px down</h3><p>70px at the top and at the bottom leave a height of 160px. The top and bottom sides of html are already the two horizontal bars.</p></div>
+<div class="cap" data-t="17" data-step="Two sides off the canvas"><h3>3. Two sides off the canvas</h3><p>The -40px margins make html 40px wider on the left and on the right. That is the thickness of the border: these two sides end up just outside the canvas.</p></div>
+<div class="cap" data-t="26" data-step="body gets narrower"><h3>4. body gets narrower</h3><p>The inside of html is now 400px wide, like the canvas. 120px on each side leave 160px for body.</p></div>
+<div class="cap" data-t="34" data-step="body gets taller"><h3>5. body gets taller</h3><p>The -80px margins make body grow by 80px at the top and at the bottom. It goes from y&nbsp;=&nbsp;30 to y&nbsp;=&nbsp;270, over the bars of html.</p></div>
+<div class="cap" data-t="43" data-step="Two sides deleted"><h3>6. Two sides deleted</h3><p><code>border-block:0</code> removes the top and bottom sides of body. The two vertical bars are left. Each box shows two sides, and loses the two others.</p></div>
+<div class="cap" data-t="52" data-step="A background that hides nothing"><h3>7. A background that hides nothing</h3><p>html has no background, so the one of body goes to the whole canvas, behind the bars. If html had one, body would paint its own in its box, and hide these two pieces.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="96 characters · 100% match"><h3>8. Result: 96 characters</h3><p>html makes the horizontal bars, body the vertical ones, with a single border.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1227 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { html, body } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#eff8fe', AMBER = '#ffb84d', VIOLET = '#7d5be0';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [0, 70, 400, 230], [-40, 70, 440, 230]],
+    body: [[40, 40, 360, 260], [40, 110, 360, 190], [0, 110, 400, 190], [120, 110, 280, 190], [120, 30, 280, 270]],
+  };
+  const at = (list, k) => list[0].map((v, j) => list.slice(1).reduce((x, s, n) => x + (s[j] - list[n][j]) * k[n], v));
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.6, 8], b1: [3.8, 8], m2: [11, 17], n2: [11, 17], h2: [11.4, 17], b2: [11.8, 17], h3: [20.4, 26], l3: [20, 26], r3: [20, 26], l4: [29, 34], r4: [29, 34], b4: [29.4, 34], t5: [37.2, 43], u5: [37.2, 43], b5: [37.8, 43], t6: [45.8, 52], u6: [45.8, 52], l6: [47, 52], r6: [47, 52], w7: [54.8, 59.6] };
+  return (t) => {
+    const k = [pr(t, 8.8, 10.8), pr(t, 17.8, 19.8), pr(t, 26.8, 28.8), pr(t, 34.8, 37)];
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const line = `rgb(16 21 40 / ${(1 - pr(t, 61.4, 62.6)).toFixed(3)})`;
+    put(html, at(S.html, k)); put(body, at(S.body, k));
+    html.style.borderWidth = '40px';
+    body.style.borderWidth = `${40 * (1 - pr(t, 43.8, 45.6))}px 40px`;
+    html.style.borderColor = mix(teach, AMBER, INK);
+    body.style.borderColor = mix(teach, VIOLET, INK);
+    html.style.outlineColor = body.style.outlineColor = line;
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 2.4, 3.4);
+    /* step 7: body with its own background, as if html had one too */
+    const cover = win(t, 54.4, 59.6);
+    body.style.backgroundColor = `rgb(97 167 78 / ${cover.toFixed(3)})`;
+    dash.forEach((d) => { d.style.opacity = win(t, 53, 61); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 8 ? '5ch = 5 × 8px = 40px'
+      : t < 17 ? '300 − 2 × 70 = 160px'
+      : t < 26 ? '400 + 2 × 40 = 480px'
+      : t < 34 ? '480 − 2 × 40 = 400px · 400 − 2 × 120 = 160px'
+      : t < 43 ? '80 + 2 × 80 = 240px'
+      : t < 52 ? 'html' + c + (fr ? '2 côtés cachés · body\u00a0: 2 supprimés' : '2 sides hidden · body: 2 deleted')
+      : t < 61 ? (cover > 0.5 ? (fr ? 'morceaux cachés' : 'hidden pieces') + c + '2 × 80 × 40px' : (fr ? 'fond de html' : 'background of html') + c + (fr ? 'aucun' : 'none'))
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
