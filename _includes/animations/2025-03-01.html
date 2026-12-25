@@ -1,0 +1,113 @@
+<figure class="anim t0301" data-duration="68" data-scene="t0301" data-wide="-50 -40 500 380" data-off-label="-46 304" style="--bg:#5aed9c">
+<style>
+.t0301 .scene [data-b],.t0301 .scene [data-o]{position:absolute;box-sizing:border-box}
+.t0301 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t0301 .scene [data-s]{position:absolute;left:-50px;top:-50px;width:500px;height:400px}
+.t0301 .scene [data-o]{border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0301 .scene [data-p]{position:absolute;width:8px;height:8px;margin:-4px;border-radius:50%;background:#101528;box-shadow:0 0 0 1.5px #fff;opacity:0}
+.t0301 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0301 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0301 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert menthe, trois L violets identiques, placés en escalier sur une diagonale, du bas à gauche vers le haut à droite{% else %}On a mint green background, three identical purple Ls, set like stairs on a diagonal, from the bottom left to the top right{% endif %}"><div class="scene">
+<div data-s="html"></div><div data-b="html"></div><div data-s="body"></div><div data-b="body"></div><div data-s="p"></div><div data-b="p"></div>
+<div data-o></div><i data-p="a" style="left:180px;top:170px"></i><i data-p="b" style="left:230px;top:120px"></i>
+<span class="zlab" data-l="a1" style="--x:180px;--y:112px">{% if include.lang == "fr" %}html&nbsp;: 80 × 80px{% else %}html: 80 × 80px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:180px;--y:170px">html</span>
+<span class="zlab" data-l="b2" style="--x:150px;--y:258px">{% if include.lang == "fr" %}ombre&nbsp;: 80 × 80px{% else %}shadow: 80 × 80px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:180px;--y:112px">html</span>
+<span class="zlab" data-l="b3" style="--x:282px;--y:185px">{% if include.lang == "fr" %}non peint{% else %}not painted{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:112px;--y:142px">html</span>
+<span class="zlab" data-l="b4" style="--x:230px;--y:120px">body</span>
+<span class="zlab" data-l="a5" style="--x:160px;--y:92px">body</span>
+<span class="zlab" data-l="b5" style="--x:280px;--y:70px">p</span>
+<span class="zlab" data-l="a6" style="--x:308px;--y:210px">{% if include.lang == "fr" %}body&nbsp;: 180px{% else %}body: 180px{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:308px;--y:155px">{% if include.lang == "fr" %}body&nbsp;: 80px{% else %}body: 80px{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:245px;--y:204px">html</span>
+<span class="zlab" data-l="b7" style="--x:296px;--y:155px">body</span>
+<span class="zlab" data-l="c7" style="--x:280px;--y:70px">p</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#c2410c"></i>html</span><span><i style="--c:#1d5fd1"></i>body</span><span><i style="--c:#a3177a"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p></span>&lt;style>*{<span data-on="1">margin:130 50%40%140;padding:40</span>;<span data-on="2 3">box-shadow:-32q 32q#4B4D88</span>;<span data-on="7">background:#5AED9C</span>;<span data-on="4 5 6" data-tone="2">*{margin:-90 10 10</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html&nbsp;: une boîte vide"><h3>1. html&nbsp;: une boîte vide</h3><p>Les marges ne laissent aucune place au contenu de html. Il lui reste ses 40px de <code>padding</code> de chaque côté&nbsp;: un carré de 80px, à partir de (140&nbsp;;&nbsp;130).</p></div>
+<div class="cap" data-t="8" data-step="Une ombre décalée"><h3>2. Une ombre décalée</h3><p>L'ombre a la taille de la boîte. Elle part de 32q vers la gauche et de 32q vers le bas, soit 30,24px.</p></div>
+<div class="cap" data-t="16" data-step="Rien sous la boîte"><h3>3. Rien sous la boîte</h3><p>La boîte devient transparente&nbsp;: l'ombre n'est pas dessinée dessous. Il en reste deux bandes de 30px, donc un L.</p></div>
+<div class="cap" data-t="25" data-step="body&nbsp;: 50px plus loin"><h3>4. body&nbsp;: 50px plus loin</h3><p>Sans marge, body partirait du point (180&nbsp;;&nbsp;170), à l'intérieur du <code>padding</code> de html. Ses marges le décalent de 10px à droite et de 90px vers le haut.</p></div>
+<div class="cap" data-t="35" data-step="p&nbsp;: encore 50px"><h3>5. p&nbsp;: encore 50px</h3><p>p a les mêmes marges, comptées cette fois depuis body. Il arrive 50px plus à droite et 50px plus haut que body.</p></div>
+<div class="cap" data-t="44" data-step="Le dernier 10"><h3>6. Le dernier 10</h3><p>Sans la troisième valeur, la marge du bas ferait aussi -90px. body s'étirerait à 180px. Avec 10, il garde ses 80px.</p></div>
+<div class="cap" data-t="55" data-step="Vert sur vert"><h3>7. Vert sur vert</h3><p>Le fond de html colore tout le canevas. body et p ont le même vert&nbsp;: leurs boîtes disparaissent. Le L de body passe sur la boîte de html.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="108 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 108 caractères</h3><p>Une ombre écrite une fois, trois boîtes vides, trois L.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html: an empty box"><h3>1. html: an empty box</h3><p>The margins leave no room for the content of html. Only its 40px of <code>padding</code> on each side are left: an 80px square, starting at (140,&nbsp;130).</p></div>
+<div class="cap" data-t="8" data-step="A shadow moved away"><h3>2. A shadow moved away</h3><p>The shadow has the size of the box. It goes 32q to the left and 32q down, which is 30.24px.</p></div>
+<div class="cap" data-t="16" data-step="Nothing under the box"><h3>3. Nothing under the box</h3><p>The box turns see-through: the shadow is not drawn under it. Two strips of 30px are left, so an L.</p></div>
+<div class="cap" data-t="25" data-step="body: 50px further"><h3>4. body: 50px further</h3><p>With no margin, body would start at (180,&nbsp;170), inside the <code>padding</code> of html. Its margins move it 10px to the right and 90px up.</p></div>
+<div class="cap" data-t="35" data-step="p: 50px again"><h3>5. p: 50px again</h3><p>p has the same margins, this time counted from body. It ends up 50px to the right of body and 50px higher.</p></div>
+<div class="cap" data-t="44" data-step="The last 10"><h3>6. The last 10</h3><p>Without the third value, the bottom margin would be -90px too. body would stretch to 180px. With 10, it keeps its 80px.</p></div>
+<div class="cap" data-t="55" data-step="Green on green"><h3>7. Green on green</h3><p>The background of html colors the whole canvas. body and p have the same green: their boxes disappear. The L of body goes over the box of html.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="108 characters · 100% match"><h3>8. Result: 108 characters</h3><p>One shadow written once, three empty boxes, three Ls.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0301 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.dataset[a], e]));
+  const B = by('b'), S = by('s'), P = by('p'), dash = fig.querySelector('.scene [data-o]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#5aed9c', INK = '#4b4d88', Q = 32 * 96 / 101.6;
+  const C = { html: '#c2410c', body: '#1d5fd1', p: '#a3177a' }, F = { html: '#ffc9a3', body: '#b5d3ff', p: '#ffc2ea' };
+  const W = { a1: [2.6, 8], a2: [8.4, 16], b2: [11.6, 16], a3: [16.6, 25], b3: [19.2, 25], a4: [25.6, 35], b4: [26.6, 35], a5: [35.6, 44], b5: [40.6, 44], a6: [47.2, 50], b6: [52.2, 55], a7: [55.6, 58.6], b7: [55.6, 58.6], c7: [55.6, 58.6] };
+  /* one box and what is left of its shadow, moved by d; full = the shadow is still whole, hidden by the opaque box */
+  const put = (n, x, y, w, h, d, full) => {
+    const b = B[n].style, X = x + 50 - d, Y = y + 50 + d, r = X + w, z = Y + h;
+    b.left = x + 'px'; b.top = y + 'px'; b.width = w + 'px'; b.height = h + 'px';
+    const pts = full ? [[X, Y], [r, Y], [r, z], [X, z]] : [[X, Y], [X + d, Y], [X + d, z - d], [r, z - d], [r, z], [X, z]];
+    S[n].style.clipPath = `polygon(${pts.map(([a, e]) => `${a.toFixed(3)}px ${e.toFixed(3)}px`).join(',')})`;
+  };
+  return (t) => {
+    const real = pr(t, 59, 60.6), teach = fig.dataset.teach === '1' ? 1 - real : 0, line = 1 - real;
+    const grow = pr(t, 0.6, 2.4), d = Q * pr(t, 9, 11.4), see = win(t, 16.8, 24.6);
+    const kb = pr(t, 28.4, 31.4), kp = pr(t, 37.6, 40.4), tall = pr(t, 45, 47) - pr(t, 50, 52);
+    put('html', 180 - 40 * grow, 170 - 40 * grow, 80 * grow, 80 * grow, d, false);
+    put('body', 180 + 10 * kb, 170 - 90 * kb, 80, 80 + 100 * tall, Q, false);
+    put('p', 230 + 10 * kp, 120 - 90 * kp, 80, 80, Q, false);
+    const on = { html: 1, body: pr(t, 25.8, 26.8), p: pr(t, 35.8, 36.8) };
+    for (const n in B) {
+      B[n].style.opacity = on[n] * (t >= 60.6 ? 0 : 1); S[n].style.opacity = on[n];
+      B[n].style.outlineColor = `color-mix(in srgb, ${mix(teach, C[n], '#101528')} ${(line * 100).toFixed(1)}%, transparent)`;
+      B[n].style.backgroundColor = `color-mix(in srgb, ${mix(teach, F[n], BG)} ${(100 - (n === 'html' ? 100 * see : 0)).toFixed(1)}%, transparent)`;
+      S[n].style.backgroundColor = mix(teach, C[n], INK);
+    }
+    dash.style.cssText = `left:140px;top:${130 + Q}px;width:${80 - Q}px;height:${80 - Q}px;opacity:${win(t, 18.4, 24.6)}`;
+    P.a.style.opacity = win(t, 26.4, 34.6); P.b.style.opacity = win(t, 36.4, 43.6);
+    labels.forEach((l) => {
+      l.style.opacity = win(t, ...W[l.dataset.l]);
+      if (l.dataset.l === 'b4') { l.style.setProperty('--x', 225 + 10 * kb + 'px'); l.style.setProperty('--y', 215 - 95 * kb + 'px'); }
+    });
+    live.textContent = t < 8 ? '40 + 0 + 40 = 80px'
+      : t < 16 ? (fr ? '32q = 30,24px' : '32q = 30.24px')
+      : t < 25 ? (fr ? '80 − 30,24 = 49,76px' : '80 − 30.24 = 49.76px')
+      : t < 35 ? '180 + 10 = 190 · 170 − 90 = 80'
+      : t < 44 ? '230 + 10 = 240 · 120 − 90 = 30'
+      : t < 55 ? (t < 50 ? '0 + 90 + 90 = 180px' : '0 + 90 − 10 = 80px')
+      : t < 63 ? 'html, body, p' + c + '#5AED9C'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
