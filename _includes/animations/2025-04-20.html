@@ -1,0 +1,121 @@
+<figure class="anim t0420" data-duration="69" data-scene="t0420" data-wide="-60 -100 520 500" data-off-label="-56 -96" style="--bg:#2b2a4a">
+<style>
+.t0420 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t0420 .scene [data-b="tile"],.t0420 .scene [data-b="copy"],.t0420 .scene [data-b="body"]{overflow:hidden}
+.t0420 .scene [data-b] i{position:absolute;border-radius:50%}
+.t0420 .scene [data-o]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) solid #fff;opacity:0}
+.t0420 .scene [data-r]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;border-radius:50%;opacity:0}
+.t0420 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0420 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0420 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, trois formes saumon de même largeur, l'une sous l'autre&nbsp;: une barre, un sablier, une barre{% else %}On a midnight blue background, three salmon shapes of the same width, one below the other: a bar, an hourglass, a bar{% endif %}"><div class="scene">
+<div data-b="canvas" style="width:400px;height:300px"></div>
+<div data-b="hout"></div>
+<div data-b="bout"></div>
+<div data-b="body" style="left:120px;top:110px;width:160px;height:80px"><div data-b="copy" style="width:160px;height:80.5px"><i></i></div><div data-b="tile" style="width:160px;height:80px"><i></i></div></div>
+<div data-o="html" style="left:120px;top:40px;width:160px;height:220px"></div>
+<div data-o="body" style="left:120px;top:110px;width:160px;height:80px"></div>
+<div data-r="html"></div><div data-r="tile"></div><div data-r="copy"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:74px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="h1s" style="--x:200px;--y:22px">160 × 220px</span>
+<span class="zlab" data-l="b1s" style="--x:340px;--y:150px">160 × 80px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:6px">9 × 16 = 144px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:208px">{% if include.lang == "fr" %}9 × 3,78 = 34px{% else %}9 × 3.78 = 34px{% endif %}</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:18px">{% if include.lang == "fr" %}html : 338px{% else %}html: 338px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body : 80px{% else %}body: 80px{% endif %}</span>
+<span class="zlab" data-l="t4" style="--x:200px;--y:172px">{% if include.lang == "fr" %}la tuile{% else %}the tile{% endif %}</span>
+<span class="zlab" data-l="c4" style="--x:200px;--y:129px">{% if include.lang == "fr" %}sa copie{% else %}its copy{% endif %}</span>
+<span class="zlab" data-l="h5" style="--x:56px;--y:150px">128px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:95px">30px</span>
+<span class="zlab" data-l="b6b" style="--x:200px;--y:205px">30px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#45c486"></i>fond de html</span><span><i style="--c:#a99bff"></i>contour de html</span><span><i style="--c:#ff7a66"></i>tuile de body</span><span><i style="--c:#ffd166"></i>sa copie</span><span><i style="--c:#5aa9ff"></i>contour de body</span>{% else %}<span><i style="--c:#45c486"></i>html background</span><span><i style="--c:#a99bff"></i>html outline</span><span><i style="--c:#ff7a66"></i>body tile</span><span><i style="--c:#ffd166"></i>its copy</span><span><i style="--c:#5aa9ff"></i>body outline</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:40 120</span>;background:radial-gradient(<span data-on="2 3">9em</span>,<span data-on="3">#DE9473 235%</span>,<span data-on="3" data-tone="2">#2B2A4A</span>)<span data-on="4">0 42q</span>;<span data-on="5 6">outline:solid 8em#2B2A4A</span>;*{<span data-on="1">margin:70 0</span>;<span data-on="2 6" data-tone="2">font:4q'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>Le premier <code>*</code> donne ses marges à html. Le second, imbriqué, vise body et lui donne les siennes. body a la largeur de html, et 70px de moins en haut et en bas.</p></div>
+<div class="cap" data-t="9" data-step="Deux tailles de police"><h3>2. Deux tailles de police</h3><p>Le rayon <code>9em</code> n'est écrit qu'une fois, mais chaque boîte le calcule avec sa propre police. html garde 16px. <code>font:4q'</code> met body à 3,78px.</p></div>
+<div class="cap" data-t="19" data-step="Deux disques"><h3>3. Deux disques</h3><p>Le saumon va jusqu'à 235 % du rayon. Sur html, le disque est plus grand que la tuile : tout est uni. Sur body, il fait 80px de rayon, et la boîte lui coupe le haut et le bas.</p></div>
+<div class="cap" data-t="31" data-step="Une demi-tuile plus bas"><h3>4. Une demi-tuile plus bas</h3><p><code>42q</code> descend la tuile de 39,7px, la moitié de body. Une copie arrive par le haut. On voit le bas d'un disque, puis le haut de l'autre : un sablier.</p></div>
+<div class="cap" data-t="43" data-step="Le contour de html"><h3>5. Le contour de html</h3><p>Le fond de html va à tout le canevas. Son contour de 8 × 16 = 128px en cache tout ce qui est en dehors de la boîte.</p></div>
+<div class="cap" data-t="52" data-step="Le contour de body"><h3>6. Le contour de body</h3><p>Avec la petite police, <code>8em</code> ne fait plus que 30px. Ce contour coupe html en deux bandes sombres. Il reste une barre en haut et une en bas.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="128 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 128 caractères</h3><p>html fait les deux barres, et body fait le sablier.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>The first <code>*</code> gives its margins to html. The second one, nested, matches body and gives it its own. body is as wide as html, and 70px shorter at the top and at the bottom.</p></div>
+<div class="cap" data-t="9" data-step="Two font sizes"><h3>2. Two font sizes</h3><p>The radius <code>9em</code> is written once, but each box computes it with its own font. html keeps 16px. <code>font:4q'</code> sets body to 3.78px.</p></div>
+<div class="cap" data-t="19" data-step="Two discs"><h3>3. Two discs</h3><p>The salmon goes up to 235% of the radius. On html, the disc is bigger than the tile: everything is plain. On body, its radius is 80px, and the box cuts its top and its bottom.</p></div>
+<div class="cap" data-t="31" data-step="Half a tile down"><h3>4. Half a tile down</h3><p><code>42q</code> moves the tile down by 39.7px, half of body. A copy comes in from the top. The bottom of one disc shows, then the top of the other: an hourglass.</p></div>
+<div class="cap" data-t="43" data-step="The outline of html"><h3>5. The outline of html</h3><p>The background of html goes to the whole canvas. Its outline of 8 × 16 = 128px hides everything outside the box.</p></div>
+<div class="cap" data-t="52" data-step="The outline of body"><h3>6. The outline of body</h3><p>With the small font, <code>8em</code> is only 30px. This outline cuts two dark bands into html. One bar is left at the top, and one at the bottom.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="128 characters · 100% match"><h3>7. Result: 128 characters</h3><p>html makes the two bars, and body makes the hourglass.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0420 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const pick = (a) => Object.fromEntries($$('.scene [data-' + a + ']').map((e) => [e.dataset[a], e]));
+  const E = pick('b'), O = pick('o'), R = pick('r'), labels = $$('.scene [data-l]');
+  const dt = E.tile.querySelector('i'), dc = E.copy.querySelector('i');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#2b2a4a', INK = '#de9473';
+  const ring = (e, x, y, r) => { e.style.left = x - r + 'px'; e.style.top = y - r + 'px'; e.style.width = e.style.height = 2 * r + 'px'; };
+  const W = { h1: [2, 9], h1s: [2.4, 9], b1: [4.6, 9], b1s: [5, 9], h2: [12.4, 19], b2: [14.6, 19], h3: [23.4, 31], b3: [26.6, 31], t4: [36, 43], c4: [36.8, 43], h5: [46.6, 52], b6: [55.6, 62], b6b: [55.6, 62] };
+  return (t) => {
+    const grow = pr(t, 20, 23), shift = 40 * pr(t, 32.4, 35.6);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 62.4, 63.6) : 0;
+    const rb = 34.02 + (79.94 - 34.02) * grow, rh = 144 + (338.4 - 144) * grow;
+    /* backgrounds */
+    E.canvas.style.background = mix(teach, '#45c486', INK);
+    E.canvas.style.opacity = pr(t, 21.6, 23);
+    E.body.style.background = mix(teach * 0.3, '#ff7a66', BG);
+    E.body.style.opacity = pr(t, 24.6, 26);
+    dt.style.background = mix(teach, '#ff7a66', INK); dc.style.background = mix(teach, '#ffd166', INK);
+    ring(dt, 80, 40, 79.94); ring(dc, 80, 40, 79.94);
+    E.tile.style.top = shift + 'px'; E.copy.style.top = shift - 80 + 'px';
+    /* outlines */
+    const a = 128 * pr(t, 44, 46.4), b = 30 * pr(t, 53, 55.2);
+    const h = E.hout.style, u = E.bout.style;
+    h.left = 120 - a + 'px'; h.top = 40 - a + 'px'; h.width = 160 + 2 * a + 'px'; h.height = 220 + 2 * a + 'px';
+    h.border = `${a}px solid ${mix(teach * 0.7, '#a99bff', BG)}`;
+    u.left = 120 - b + 'px'; u.top = 110 - b + 'px'; u.width = 160 + 2 * b + 'px'; u.height = 80 + 2 * b + 'px';
+    u.background = mix(teach * 0.8, '#5aa9ff', BG); u.opacity = b > 0 ? 1 : 0;
+    /* in the final colors, only the salmon parts are left on the dark canvas: no seam along the dark edges */
+    const done = t >= 63.6;
+    E.canvas.style.clipPath = done ? 'polygon(120px 40px,280px 40px,280px 80px,120px 80px,120px 220px,280px 220px,280px 260px,120px 260px,120px 220px,120px 80px)' : 'none';
+    h.visibility = u.visibility = done ? 'hidden' : 'visible';
+    if (done) E.body.style.background = 'none';
+    /* box edges and dashed circles */
+    const end = 1 - pr(t, 62.2, 63);
+    O.html.style.opacity = Math.min(pr(t, 0.4, 1.4), end); O.body.style.opacity = Math.min(pr(t, 3.2, 4.2), end);
+    ring(R.html, 200, 150, rh); ring(R.tile, 200, 150 + shift, rb); ring(R.copy, 200, 70 + shift, rb);
+    R.html.style.opacity = win(t, 11, 24); R.tile.style.opacity = win(t, 13.2, 43); R.copy.style.opacity = win(t, 33, 43);
+    R.html.style.borderColor = '#fff';
+    R.tile.style.borderColor = R.copy.style.borderColor = mix(pr(t, 21.6, 23), '#101528', '#fff');
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 120 = 160px · 220 − 2 × 70 = 80px'
+      : t < 19 ? 'html' + c + '1em = 16px · body' + c + n('1em = 3.78px')
+      : t < 31 ? n('2.35 × 144 = 338.4px · 2.35 × 34.02 = 79.9px')
+      : t < 43 ? n('42 × 0.945 = 39.7px')
+      : t < 52 ? '120 − 128 = -8 · 280 + 128 = 408'
+      : t < 62 ? n('8 × 3.78 = 30.2px → 30px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
