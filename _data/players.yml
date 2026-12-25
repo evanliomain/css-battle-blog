@@ -141,3 +141,6 @@ melody:
 copper_forest:
   name: "Copper Forest"
   avatar: /assets/avatars/copper_forest.webp
+zpiboo:
+  name: "Zpiboo"
+  avatar: /assets/avatars/zpiboo.webp

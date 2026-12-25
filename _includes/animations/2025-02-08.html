@@ -1,0 +1,132 @@
+<figure class="anim t0208" data-duration="72" data-scene="t0208" data-wide="-60 -100 520 500" data-off-label="-55 -95" style="--bg:#ededc0">
+<style>
+.t0208 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0208 .scene [data-b=canvas],.t0208 .scene [data-b=paint],.t0208 .scene [data-b=raw]{left:0;top:0;width:400px;height:300px}
+.t0208 .scene [data-b=paint] [data-b=raw]{width:200px}
+.t0208 .scene [data-b=canvas]{background:#fff}
+.t0208 .scene [data-b=raw]{background:#bb1;opacity:0}
+.t0208 .scene [data-b=body]{left:125px;top:125px;width:150px;height:50px;overflow:hidden;opacity:0}
+.t0208 .scene [data-b=dot]{left:256px;top:144px;width:12px;height:12px;border-radius:50%;background:#fff;transform-origin:-56px 6px;opacity:0}
+.t0208 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;fill:none}
+.t0208 .scene [data-b=body] svg{left:-125px;top:-125px}
+.t0208 .scene [data-o]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) solid #0d5c36;opacity:0}
+.t0208 .scene [data-o=html]{left:0;top:0;width:400px;height:300px}
+.t0208 .scene [data-o=body]{left:125px;top:125px;width:150px;height:50px;border-color:#4b1fa6}
+.t0208 .scene [data-g] circle{stroke:#4b1fa6;stroke-width:2.5;stroke-dasharray:6 5;vector-effect:non-scaling-stroke}
+.t0208 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0208 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0208 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond beige pâle, un anneau rouge épais barré d'une diagonale rouge qui monte vers la droite, comme un panneau d'interdiction{% else %}On a pale beige background, a thick red ring crossed by a red bar that goes up to the right, like a prohibition sign{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="paint"><div data-b="raw"></div><svg viewBox="0 0 400 300" aria-hidden="true"><circle cx="200" cy="150"/></svg></div><div data-b="body"><svg viewBox="0 0 400 300" aria-hidden="true"><circle cx="200" cy="150"/></svg></div><div data-b="dot"></div><div data-o="html"></div><div data-o="body"></div>
+<svg data-g viewBox="0 0 400 300" aria-hidden="true" style="opacity:0"><circle cx="200" cy="150" r="125"/><circle cx="200" cy="150" r="75.2"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:20px">{% if include.lang == "fr" %}html&nbsp;: 400 × 300px{% else %}html: 400 × 300px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 150 × 50px{% else %}body: 150 × 50px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:62px;--y:150px">125px</span>
+<span class="zlab" data-l="a4" style="--x:338px;--y:150px">125px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:78px">125px</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:226px">125px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:102px">{% if include.lang == "fr" %}75,2px{% else %}75.2px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:50px">125px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:202px">{% if include.lang == "fr" %}body&nbsp;: 1em = 16px{% else %}body: 1em = 16px{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:202px">{% if include.lang == "fr" %}body&nbsp;: 1em = 0{% else %}body: 1em = 0{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:18px">{% if include.lang == "fr" %}le fond ne tourne pas{% else %}the background does not turn{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:318px;--y:264px">{% if include.lang == "fr" %}html&nbsp;: 75°{% else %}html: 75°{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:318px;--y:264px">75° + 75° = 150°</span>
+<span class="zlab" data-l="g1" style="--x:60px;--y:24px">#BB1</span>
+<span class="zlab" data-l="g2" style="--x:340px;--y:24px">#BB14</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e6e"></i>{% if include.lang == "fr" %}rouge de html{% else %}red of html{% endif %}</span><span><i style="--c:#cdeedb"></i>{% if include.lang == "fr" %}beige de html{% else %}beige of html{% endif %}</span><span><i style="--c:#7a52cc"></i>{% if include.lang == "fr" %}rouge de body{% else %}red of body{% endif %}</span><span><i style="--c:#e0d4fa"></i>{% if include.lang == "fr" %}beige de body{% else %}beige of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{<span data-on="1">margin:125</span>;<span data-on="4">font:0''</span>}<span data-on="5 6">rotate:75deg</span>;background:<span data-on="2 3">radial-gradient(1q,</span><span data-on="2 3 7">#BB14</span><span data-on="2 3"> </span><span data-on="2 3 4">4.7em</span><span data-on="2 3">,#CC5252 0 125px,</span><span data-on="2 3 7">#BB14</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte dans une autre"><h3>1. Une boîte dans une autre</h3><p><code>margin:125</code> retire 125px de chaque côté de body. Il en reste 150&nbsp;×&nbsp;50px, au milieu du canevas.</p></div>
+<div class="cap" data-t="9" data-step="L'anneau de html"><h3>2. L'anneau de html</h3><p>Le dégradé part du centre&nbsp;: beige jusqu'à 4.7em, rouge jusqu'à 125px, puis beige. Dans html, 1em fait 16px. Le trou a donc un rayon de 75,2px.</p></div>
+<div class="cap" data-t="18" data-step="Le même fond sur body"><h3>3. Le même fond sur body</h3><p>body reçoit le même dégradé. Avec la même taille de police, il aurait le même trou, et la barre serait beige.</p></div>
+<div class="cap" data-t="27" data-step="Une police de 0"><h3>4. Une police de 0</h3><p><code>font:0''</code> met la police de body à 0. 4.7em font alors 0 aussi. Le trou se ferme, et body est tout rouge.</p></div>
+<div class="cap" data-t="37" data-step="Tourner de 75°"><h3>5. Tourner de 75°</h3><p>html tourne de 75°, et body avec lui. L'anneau reste le même. Le fond du canevas, lui, ne tourne pas.</p></div>
+<div class="cap" data-t="46" data-step="Encore 75°"><h3>6. Encore 75°</h3><p>body a la même rotation, en plus de celle de html. 75&nbsp;+&nbsp;75&nbsp;=&nbsp;150°. Pour une barre, c'est pareil que -30°.</p></div>
+<div class="cap" data-t="56" data-step="Un beige transparent"><h3>7. Un beige transparent</h3><p><code>#BB1</code> est un jaune foncé. Le <code>4</code> final le rend transparent. Sur la page blanche, il donne le beige de la cible, à 2 niveaux près.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="107 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 107 caractères</h3><p>Un anneau, le même anneau sans trou, et deux fois 75°.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One box in another"><h3>1. One box in another</h3><p><code>margin:125</code> takes 125px off each side of body. 150&nbsp;×&nbsp;50px are left, in the middle of the canvas.</p></div>
+<div class="cap" data-t="9" data-step="The ring of html"><h3>2. The ring of html</h3><p>The gradient starts at the center: beige up to 4.7em, red up to 125px, then beige. In html, 1em is 16px. So the hole has a radius of 75.2px.</p></div>
+<div class="cap" data-t="18" data-step="The same background on body"><h3>3. The same background on body</h3><p>body gets the same gradient. With the same font size, it would have the same hole, and the bar would be beige.</p></div>
+<div class="cap" data-t="27" data-step="A font size of 0"><h3>4. A font size of 0</h3><p><code>font:0''</code> sets the font size of body to 0. Then 4.7em is 0 too. The hole closes, and body is all red.</p></div>
+<div class="cap" data-t="37" data-step="Turned by 75°"><h3>5. Turned by 75°</h3><p>html turns by 75°, and body goes with it. The ring stays the same. The background of the canvas does not turn.</p></div>
+<div class="cap" data-t="46" data-step="75° more"><h3>6. 75° more</h3><p>body has the same rotation, on top of the one of html. 75&nbsp;+&nbsp;75&nbsp;=&nbsp;150°. For a bar, that is the same as -30°.</p></div>
+<div class="cap" data-t="56" data-step="A see-through beige"><h3>7. A see-through beige</h3><p><code>#BB1</code> is a dark yellow. The final <code>4</code> makes it see-through. Over the white page, it gives the beige of the target, within 2 levels.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="107 characters · 100% match"><h3>8. Result: 107 characters</h3><p>A ring, the same ring without its hole, and 75° twice.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0208 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s);
+  const paint = $('[data-b=paint]'), raw = $('[data-b=raw]'), body = $('[data-b=body]'), dot = $('[data-b=dot]'), oh = $('[data-o=html]'), ob = $('[data-o=body]'), ghost = $('[data-g]');
+  const ring = $('[data-b=paint] circle'), disc = $('[data-b=body] circle'), hole = ghost.querySelectorAll('circle')[1];
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const dec = document.documentElement.lang === 'fr' ? ',' : '.';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  /* a ring from radius a to radius b; with no hole, the stroke goes past the center */
+  const annulus = (c, a, b) => { const i = a < 0.05 ? -10 : a; c.setAttribute('r', (i + b) / 2); c.style.strokeWidth = b - i; };
+  const RED = '#cc5252', BEIGE = '#ededc0';
+  const W = { a1: [1.4, 9], a2: [4.4, 9], a3: [5.2, 9], a4: [5.2, 9], a5: [5.2, 9], a6: [5.2, 9], b1: [13.6, 18], b2: [15, 18], c1: [21.4, 27], d1: [32, 37], e1: [42, 46], e2: [41, 46], f1: [50.4, 56], g1: [58.6, 62.6], g2: [58.6, 62.6] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 56, 57) : 0, out = 1 - pr(t, 55.6, 56.6);
+    /* html: the gradient spreads from the center, then fills the canvas */
+    const R = t >= 15.4 ? 260 : 260 * Math.max(0, (t - 9.6) / 5.8);
+    paint.style.background = mix(teach, '#cdeedb', BEIGE);
+    paint.style.clipPath = `circle(${R.toFixed(1)}px at 200px 150px)`;
+    ring.style.stroke = mix(teach, '#2f9e6e', RED);
+    annulus(ring, 75.2, 125);
+    /* in the last step, a real gradient with a hole of 75px, and a bar 2px longer: no thin line at its ends */
+    const done = t >= 65;
+    if (done) paint.style.background = `radial-gradient(circle,${BEIGE} 75px,${RED} 0 125px,${BEIGE} 0)`;
+    ring.style.opacity = done ? 0 : 1;
+    body.style.left = done ? '124px' : ''; body.style.width = done ? '152px' : '';
+    /* body: the same gradient, and its hole closes with the font size */
+    const h = 75.2 * (1 - pr(t, 28.4, 31.6)), red = mix(teach, '#7a52cc', RED);
+    disc.style.stroke = red;
+    annulus(disc, h, 125);
+    body.style.background = h < 0.05 ? red : mix(teach, '#e0d4fa', 'rgb(187 187 17 / .267)');
+    body.style.opacity = pr(t, 18.6, 20);
+    hole.setAttribute('r', h);
+    ghost.style.opacity = win(t, 20.2, 35);
+    /* the turns */
+    const a = 75 * pr(t, 38, 40.6), b = a + 75 * pr(t, 47, 49.8);
+    oh.style.transform = `rotate(${a}deg)`;
+    ob.style.transform = body.style.transform = dot.style.transform = `rotate(${b}deg)`;
+    dot.style.opacity = win(t, 37.2, 55.8);
+    oh.style.opacity = pr(t, 0.3, 1) * out;
+    /* the outline of body: from the edges of html to its own box */
+    const m = pr(t, 2.4, 4), q = 125 * m;
+    ob.style.left = ob.style.top = q + 'px'; ob.style.width = 400 - 2 * q + 'px'; ob.style.height = 300 - 2 * q + 'px';
+    ob.style.opacity = pr(t, 1.8, 2.4) * out;
+    /* step 7: the left half with no transparency, then back */
+    raw.style.opacity = win(t, 57.6, 63);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 9 ? '400 − 2 × 125 = 150px · 300 − 2 × 125 = 50px'
+      : t < 18 ? `html: 4${dec}7 × 16 = 75${dec}2px`
+      : t < 27 ? `body: 4${dec}7 × 16 = 75${dec}2px`
+      : t < 37 ? `body: 4${dec}7 × 0 = 0px`
+      : t < 46 ? `html: ${Math.round(a)}°`
+      : t < 56 ? `body: ${Math.round(a)}° + ${Math.round(b - a)}° = ${Math.round(b)}°`
+      : t < 66 ? '4 / 15 ≈ 27%'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = (dec === ',' && t < 66 ? text.replace(':', '\u00a0:').replace('%', '\u00a0%') : text).split(' · ').map((v) => (t < 66 ? v.replace(/ /g, '\u00a0') : v)).join(' · ');
+  };
+};
+</script>
+</figure>
