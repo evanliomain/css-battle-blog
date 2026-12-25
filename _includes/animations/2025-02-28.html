@@ -1,0 +1,115 @@
+<figure class="anim t0228" data-duration="71" data-scene="t0228" data-wide="-20 -30 610 370" data-off-label="212 304" style="--bg:#ebe77e">
+<style>
+.t0228 .scene [data-b],.t0228 .scene [data-g]{position:absolute;box-sizing:border-box}
+.t0228 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t0228 .scene [data-s]{position:absolute;left:-50px;top:-50px;width:700px;height:450px}
+.t0228 .scene [data-g]{border:calc(1.5px * var(--k, 1)) dashed #2b2a14;opacity:0}
+.t0228 .scene [data-g^="m"]{background:rgb(43 42 20 / .16)}
+.t0228 .scene [data-p]{position:absolute;width:calc(9px * var(--k, 1));height:calc(9px * var(--k, 1));margin:calc(-4.5px * var(--k, 1));border-radius:50%;background:#2b2a14;box-shadow:0 0 0 1.5px #fff;opacity:0}
+.t0228 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0228 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#23220f;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(35 34 15 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0228 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune clair, trois L rose saumon identiques descendent en escalier, du haut à gauche vers le bas à droite{% else %}On a light yellow background, three identical salmon pink Ls go down like stairs, from the top left to the bottom right{% endif %}"><div class="scene">
+<div data-s="html"></div><div data-b="html"></div><div data-s="body"></div><div data-b="body"></div><div data-s="p"></div><div data-b="p"></div>
+<div data-g="m1"></div><div data-g="m2"></div><div data-g="m3"></div><div data-g="m4"></div><div data-g="cut"></div>
+<i data-p="a" style="left:190px;top:80px"></i><i data-p="b" style="left:270px;top:160px"></i>
+<span class="zlab" data-l="l" style="--x:55px;--y:40px">110px</span>
+<span class="zlab" data-l="r" style="--x:290px;--y:40px">220px</span>
+<span class="zlab" data-l="m" style="--x:145px;--y:98px">{% if include.lang == "fr" %}reste&nbsp;: 70px{% else %}left: 70px{% endif %}</span>
+<span class="zlab" data-l="html" style="--x:150px;--y:40px">html</span>
+<span class="zlab" data-l="body" style="--x:230px;--y:120px">body</span>
+<span class="zlab" data-l="p" style="--x:310px;--y:200px">p</span>
+<span class="zlab" data-l="c" style="--x:305px;--y:80px">{% if include.lang == "fr" %}contenu&nbsp;: 0 × 0px{% else %}content: 0 × 0px{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:245px;--y:120px">110px</span>
+<span class="zlab" data-l="g2" style="--x:435px;--y:200px">110px</span>
+<span class="zlab" data-l="n" style="--x:278px;--y:55px">{% if include.lang == "fr" %}non peint{% else %}not painted{% endif %}</span>
+<span class="zlab" data-l="h7" style="--x:150px;--y:40px">{% if include.lang == "fr" %}html&nbsp;: 300px{% else %}html: 300px{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:230px;--y:130px">{% if include.lang == "fr" %}body&nbsp;: 220px{% else %}body: 220px{% endif %}</span>
+<span class="zlab" data-l="p7" style="--x:312px;--y:200px">{% if include.lang == "fr" %}p&nbsp;: 80px{% else %}p: 80px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#7a35b5"></i>html</span><span><i style="--c:#0a66b0"></i>body</span><span><i style="--c:#13753a"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span>&lt;style>*{<span data-on="7" data-tone="2">height:0</span>;<span data-on="1 3 4">margin:0 55%0 27.5%</span>;<span data-on="2 3">padding:80 0 0 80</span>;<span data-on="5 6">box-shadow:-32q 32q#DE817E</span>;<span data-on="8">background:#EBE77E</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>Pour html, les pourcentages se comptent sur les 400px du canevas&nbsp;: 110px à gauche, 220px à droite. Il reste 70px au milieu.</p></div>
+<div class="cap" data-t="8" data-step="80px de padding"><h3>2. 80px de padding</h3><p>Le <code>padding</code> demande 80px à gauche&nbsp;: c'est plus que les 70px. La boîte fait donc 80&nbsp;×&nbsp;80px, et son contenu est réduit à un point, dans l'angle en bas à droite.</p></div>
+<div class="cap" data-t="16" data-step="body, puis p"><h3>3. body, puis p</h3><p>body part de ce point. Ses marges sont des pourcentages de 0px&nbsp;: elles font 0. p part à son tour de l'angle de body.</p></div>
+<div class="cap" data-t="26" data-step="Et avec des px&nbsp;?"><h3>4. Et avec des px&nbsp;?</h3><p>Avec <code>margin:0 220 0 110</code>, chaque boîte aurait 110px de marge à gauche. body irait trop loin, et p sortirait du canevas.</p></div>
+<div class="cap" data-t="37" data-step="Une ombre par boîte"><h3>5. Une ombre par boîte</h3><p>Chaque ombre a la taille de sa boîte. Elle part de 32q vers la gauche et vers le bas.</p></div>
+<div class="cap" data-t="45" data-step="Il reste un L"><h3>6. Il reste un L</h3><p>Avec des boîtes transparentes, on voit que rien n'est peint dessous. Chaque carré d'ombre perd un angle et devient un L.</p></div>
+<div class="cap" data-t="53" data-step="height:0"><h3>7. height:0</h3><p>Sans cette déclaration, html remplirait la hauteur du canevas, et body le contenu de html. Leurs L s'étireraient. p ne changerait pas.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="104 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 104 caractères</h3><p>Les boîtes ont le jaune du fond&nbsp;: elles disparaissent, et les trois L restent.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>For html, the percentages are taken from the 400px of the canvas: 110px on the left, 220px on the right. 70px are left in the middle.</p></div>
+<div class="cap" data-t="8" data-step="80px of padding"><h3>2. 80px of padding</h3><p>The <code>padding</code> asks for 80px on the left: that is more than the 70px. So the box is 80&nbsp;×&nbsp;80px, and its content shrinks to a point, in the bottom right corner.</p></div>
+<div class="cap" data-t="16" data-step="body, then p"><h3>3. body, then p</h3><p>body starts from that point. Its margins are percentages of 0px, so they are 0. Then p starts from the corner of body.</p></div>
+<div class="cap" data-t="26" data-step="What about px?"><h3>4. What about px?</h3><p>With <code>margin:0 220 0 110</code>, every box would have a left margin of 110px. body would go too far, and p would leave the canvas.</p></div>
+<div class="cap" data-t="37" data-step="One shadow per box"><h3>5. One shadow per box</h3><p>Each shadow has the size of its box. It goes 32q to the left and 32q down.</p></div>
+<div class="cap" data-t="45" data-step="An L is left"><h3>6. An L is left</h3><p>With see-through boxes, you can see that nothing is painted under them. Each square of shadow loses a corner and turns into an L.</p></div>
+<div class="cap" data-t="53" data-step="height:0"><h3>7. height:0</h3><p>Without it, html would fill the height of the canvas, and body the content of html. Their Ls would stretch. p would not change.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="104 characters · 100% match"><h3>8. Result: 104 characters</h3><p>The boxes have the yellow of the background: they disappear, and the three Ls stay.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0228 = (fig) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const B = by('b'), S = by('s'), G = by('g'), P = by('p'), L = by('l'), live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.4, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#ebe77e', INK = '#de817e', Q = 32 * 96 / 101.6;
+  const C = { html: '#7a35b5', body: '#0a66b0', p: '#13753a' }, F = { html: '#dcc2f5', body: '#b4dafa', p: '#b5e6c4' };
+  const W = { l: [[1.2, 8]], r: [[2.6, 8]], m: [[4, 8]], html: [[10.4, 54.6], [61.2, 64.6]], body: [[18.4, 54.6], [61.2, 64.6]], p: [[22.4, 54.6], [61.2, 64.6]], c: [[12.4, 16]], g1: [[29.4, 33.6]], g2: [[29.4, 33.6]], n: [[47.8, 53]], h7: [[56.4, 60]], b7: [[56.4, 60]], p7: [[56.4, 60]] };
+  /* a box, and what is left of its shadow once it has moved by d */
+  const put = (n, x, y, w, h, d) => {
+    const X = x + 50 - d, Y = y + 50 + d, r = X + w, z = Y + h;
+    Object.assign(B[n].style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+    S[n].style.clipPath = `polygon(${[[X, Y], [X + d, Y], [X + d, z - d], [r, z - d], [r, z], [X, z]].map(([a, e]) => `${a.toFixed(3)}px ${e.toFixed(3)}px`).join(',')})`;
+  };
+  const box = (n, x, y, w, h, o) => { G[n].style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px;opacity:${o}`; };
+  return (t) => {
+    const real = pr(t, 64.4, 66), teach = fig.dataset.teach === '1' ? 1 - real : 0;
+    const d = Q * pr(t, 38, 41), see = win(t, 45.6, 52.8), px = 110 * (pr(t, 27, 29.4) - pr(t, 33.4, 35.6));
+    const tall = pr(t, 54.4, 56.6) - pr(t, 60, 61.6), g = { html: pr(t, 8.6, 10.6), body: pr(t, 16.8, 18.8), p: pr(t, 20.8, 22.8) };
+    put('html', 110, 0, 80 * g.html, 80 * g.html + 220 * tall, d);
+    put('body', 190 + px, 80, 80 * g.body, 80 * g.body + 140 * tall, d);
+    put('p', 270 + 2 * px, 160, 80 * g.p, 80 * g.p, d);
+    for (const n in B) {
+      B[n].style.opacity = g[n] > 0 && real < 1 ? 1 : 0; S[n].style.opacity = d > 0 ? 1 : 0;
+      B[n].style.outlineColor = `color-mix(in srgb, ${mix(teach, C[n], '#2b2a14')} ${((1 - real) * 100).toFixed(1)}%, transparent)`;
+      B[n].style.backgroundColor = `color-mix(in srgb, ${mix(teach, F[n], BG)} ${(100 - 100 * see).toFixed(1)}%, transparent)`;
+      S[n].style.backgroundColor = mix(teach, C[n], INK);
+    }
+    const bars = 1 - pr(t, 8, 8.8);
+    box('m1', 0, 0, 110 * pr(t, 0.4, 1.4), 80, bars);
+    const w2 = 220 * pr(t, 1.8, 3); box('m2', 400 - w2, 0, w2, 80, w2 ? bars : 0);
+    const gap = px > 1 ? 1 : 0;
+    box('m3', 190, 80, px, 80, gap); box('m4', 270 + px, 160, px, 80, gap);
+    box('cut', 110, Q, 80 - Q, 80 - Q, win(t, 47, 52.8));
+    P.a.style.opacity = win(t, 11.6, 25.6); P.b.style.opacity = win(t, 19.6, 25.6);
+    for (const k in L) L[k].style.opacity = Math.max(...W[k].map((w) => win(t, ...w)));
+    L.html.style.setProperty('--y', 40 - 25 * (pr(t, 45.6, 47) - pr(t, 53, 54)) + 'px');
+    L.body.style.setProperty('--x', 230 + px + 'px'); L.p.style.setProperty('--x', 310 + 2 * px + 'px');
+    live.textContent = t < 8 ? '400 − 110 − 220 = 70px'
+      : t < 16 ? '80 + 0 = 80px'
+      : t < 26 ? (fr ? '27,5\u00a0% × 0px = 0px' : '27.5% × 0px = 0px')
+      : t < 37 ? '190 + 110 = 300 · 300 + 80 + 110 = 490'
+      : t < 45 ? (fr ? '32q = 30,24px' : '32q = 30.24px')
+      : t < 53 ? (fr ? '80 − 30,24 = 49,76px' : '80 − 30.24 = 49.76px')
+      : t < 64 ? (t < 60 ? 'html 300 − 80 = 220 body' : 'html 80 · body 80 · p 80')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
