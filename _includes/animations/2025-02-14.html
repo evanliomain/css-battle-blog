@@ -1,0 +1,112 @@
+<figure class="anim t0214" data-duration="66" data-scene="t0214" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#75cf34">
+<style>
+.t0214 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t0214 .scene path,.t0214 .scene rect{shape-rendering:crispEdges}
+.t0214 .scene [data-o]{fill:none;stroke:#1b2036;stroke-width:calc(1.5px * var(--k, 1));stroke-dasharray:calc(4px * var(--k, 1)) calc(3px * var(--k, 1))}
+.t0214 .scene [data-g]{fill:rgb(255 255 255 / .35);stroke:#1b2036;stroke-width:calc(2px * var(--k, 1))}
+.t0214 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0214 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0214 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert vif, deux briques de jeu rouge brique, l'une au-dessus de l'autre : deux plots sur la première, deux plots sous la seconde{% else %}On a bright green background, two brick red toy bricks, one above the other: two studs on top of the first one, two studs under the second one{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true"><rect data-p="canvas" width="400" height="300" fill="#fff"/><path data-p="html"/><path data-p="body"/><path data-o="html"/><path data-o="body"/><path data-g d="M120 100h80v40h-80zM200 100h80v40h-80z"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="a2" style="--x:75px;--y:150px">150px</span>
+<span class="zlab" data-l="a3" style="--x:325px;--y:150px">150px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:40px">80px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:260px">80px</span>
+<span class="zlab" data-l="b1" style="--x:166px;--y:64px">40px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:114px">20px</span>
+<span class="zlab" data-l="b3" style="--x:234px;--y:64px">40px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:64px">html</span>
+<span class="zlab" data-l="c3" style="--x:278px;--y:110px">20px</span>
+<span class="zlab" data-l="d1" style="--x:278px;--y:120px">40px</span>
+<span class="zlab" data-l="d2" style="--x:278px;--y:180px">40px</span>
+<span class="zlab" data-l="d3" style="--x:278px;--y:150px">20px</span>
+<span class="zlab" data-l="e1" style="--x:112px;--y:150px">-10px</span>
+<span class="zlab" data-l="e2" style="--x:288px;--y:150px">-10px</span>
+<span class="zlab" data-l="e3" style="--x:200px;--y:240px">{% if include.lang == "fr" %}body&nbsp;: 120 × 100px{% else %}body: 120 × 100px{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:156px;--y:64px">80px</span>
+<span class="zlab" data-l="f2" style="--x:244px;--y:64px">80px</span>
+<span class="zlab" data-l="f3" style="--x:200px;--y:240px">{% if include.lang == "fr" %}body&nbsp;: 120px{% else %}body: 120px{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:36px">{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f6fde"></i>html</span><span><i style="--c:#a13be0"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:80 150</span>;<span data-on="2 3 6">border-block:5vw dashed#963032</span>;*{<span data-on="4 6" data-tone="2">zoom:2</span>;<span data-on="5">margin:0-5</span>;<span data-on="7">background:#75CF34</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>150px de chaque côté laissent 100px de large. 80px en haut et en bas laissent 140px de haut. Pour l'instant, le canevas est blanc.</p></div>
+<div class="cap" data-t="8" data-step="Quatre plots"><h3>2. Quatre plots</h3><p><code>border-block</code> dessine une bordure en haut et une en bas, de 20px. Sur 100px de large, Chrome place deux tirets de 40px et un vide de 20px.</p></div>
+<div class="cap" data-t="17" data-step="La même bordure sur body"><h3>3. La même bordure sur body</h3><p>Le premier <code>*</code> vise aussi body. Ici, sa marge est à 0 : il remplit l'intérieur de html, et il a les mêmes tirets.</p></div>
+<div class="cap" data-t="25" data-step="Le zoom double la bordure"><h3>4. Le zoom double la bordure</h3><p>Avec <code>zoom:2</code>, la bordure de body passe à 40px. Les vides disparaissent en route. Entre les deux barres, il reste 20px.</p></div>
+<div class="cap" data-t="34" data-step="body s'élargit"><h3>5. body s'élargit</h3><p>Le zoom double aussi la marge : -5 devient -10px. body dépasse de html de 10px à gauche et à droite.</p></div>
+<div class="cap" data-t="42" data-step="Pas de place pour un vide"><h3>6. Pas de place pour un vide</h3><p>Pour une bordure de 40px, un tiret fait 80px. Deux tirets prendraient 160px, et body n'en fait que 120. Chrome trace alors une barre pleine.</p></div>
+<div class="cap" data-t="52" data-step="Le fond de body"><h3>7. Le fond de body</h3><p>html n'a pas de fond. Celui de body va donc à tout le canevas. On le voit aussi entre les plots.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="92 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 92 caractères</h3><p>Une seule bordure en tirets : html en fait les quatre plots, body les deux barres.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>150px on each side leave a width of 100px. 80px at the top and at the bottom leave a height of 140px. For now, the canvas is white.</p></div>
+<div class="cap" data-t="8" data-step="Four studs"><h3>2. Four studs</h3><p><code>border-block</code> draws a border at the top and one at the bottom, 20px thick. On a width of 100px, Chrome puts two dashes of 40px and a gap of 20px.</p></div>
+<div class="cap" data-t="17" data-step="The same border on body"><h3>3. The same border on body</h3><p>The first <code>*</code> matches body too. Here, its margin is 0: it fills the inside of html, and it has the same dashes.</p></div>
+<div class="cap" data-t="25" data-step="The zoom doubles the border"><h3>4. The zoom doubles the border</h3><p>With <code>zoom:2</code>, the border of body goes to 40px. The gaps disappear on the way. Between the two bars, 20px are left.</p></div>
+<div class="cap" data-t="34" data-step="body gets wider"><h3>5. body gets wider</h3><p>The zoom doubles the margin too: -5 becomes -10px. body sticks out of html by 10px on the left and on the right.</p></div>
+<div class="cap" data-t="42" data-step="No room for a gap"><h3>6. No room for a gap</h3><p>For a 40px border, a dash is 80px long. Two dashes would take 160px, and body is only 120px wide. So Chrome draws one solid bar.</p></div>
+<div class="cap" data-t="52" data-step="The background of body"><h3>7. The background of body</h3><p>html has no background. So the one of body goes to the whole canvas. It also shows between the studs.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="92 characters · 100% match"><h3>8. Result: 92 characters</h3><p>One dashed border: html turns it into the four studs, body into the two bars.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0214 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s);
+  const canvas = $('[data-p=canvas]'), html = $('[data-p=html]'), body = $('[data-p=body]');
+  const oh = $('[data-o=html]'), ob = $('[data-o=body]'), ghost = $('[data-g]');
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#963032', BLUE = '#2f6fde', VIOLET = '#a13be0';
+  const box = (x, y, w, h) => `M${x} ${y}h${w}v${h}h${-w}z`;
+  /* up to 5 times the thickness, as measured in Chrome: solid up to 4 times, then two dashes and a gap, in proportion 2, 1, 2 */
+  const line = (x, y, w, h) => (w <= 4 * h ? box(x, y, w, h) : box(x, y, w * 0.4, h) + box(x + w * 0.6, y, w * 0.4, h));
+  const W = { a1: [2, 8], a2: [3, 8], a3: [3, 8], a4: [4, 8], a5: [4, 8], b1: [10.6, 17], b2: [11.4, 17], b3: [10.6, 17], c1: [19, 25], c2: [19, 25], c3: [20, 25], d1: [28.6, 34], d2: [28.6, 34], d3: [29.4, 34], e1: [36.8, 42], e2: [36.8, 42], e3: [37.6, 42], f1: [44, 52], f2: [44.8, 52], f3: [45.6, 52], g1: [54.6, 60] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 60.4, 61.6) : 0;
+    const done = t >= 61.6;
+    const b = 20 + 20 * pr(t, 26, 28.4), m = 10 * pr(t, 35, 36.8);
+    const left = 150 - m, wide = 100 + 2 * m;
+    /* in the final colors, the studs go 1px under the bars: no seam where they touch */
+    const over = done ? 1 : 0;
+    html.setAttribute('d', done ? [[150, 80], [210, 80], [150, 199], [210, 199]].map(([x, y]) => box(x, y, 40, 20 + over)).join('') : line(150, 80, 100, 20) + line(150, 200, 100, 20));
+    body.setAttribute('d', line(left, 100, wide, b) + line(left, 200 - b, wide, b));
+    oh.setAttribute('d', box(150, 80, 100, 140)); ob.setAttribute('d', box(left, 100, wide, 100));
+    html.style.fill = mix(teach, BLUE, INK); body.style.fill = mix(teach, VIOLET, INK);
+    html.style.opacity = pr(t, 9, 10.2); body.style.opacity = pr(t, 17.8, 19);
+    const out = 1 - pr(t, 60.4, 61.6);
+    oh.style.opacity = pr(t, 0.6, 1.6) * out; ob.style.opacity = pr(t, 17.6, 18.4) * out;
+    canvas.style.opacity = 1 - pr(t, 53, 54.6);
+    ghost.style.opacity = win(t, 43.4, 52);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 8 ? '400 − 2 × 150 = 100px · 300 − 2 × 80 = 140px'
+      : t < 17 ? '5vw = 20px · 40 + 20 + 40 = 100px'
+      : t < 25 ? 'body' + c + '100 × 100px'
+      : t < 34 ? '2 × 20 = 40px · 100 − 2 × 40 = 20px'
+      : t < 42 ? '100 + 2 × 10 = 120px'
+      : t < 52 ? '2 × 80 = 160px > 120px'
+      : t < 60 ? '#75CF34'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((x) => x.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
