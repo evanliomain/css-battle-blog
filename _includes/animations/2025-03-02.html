@@ -1,0 +1,134 @@
+<figure class="anim t0302" data-duration="74" data-scene="t0302" data-wide="-50 -40 500 380" data-off-label="-46 304" style="--bg:#84b9c7">
+<style>
+.t0302 .scene [data-b],.t0302 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;width:400px;height:300px}
+.t0302 .scene [data-o]{border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0302 .scene [data-o=tile]{border-style:solid;border-color:#f7e04b;box-shadow:0 0 0 calc(1px * var(--k, 1)) #101528,inset 0 0 0 calc(1px * var(--k, 1)) #101528}
+.t0302 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0302 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0302 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu clair grisé, une barre horizontale bleu très foncé&nbsp;; en dessous, deux crochets en miroir, chacun fait de la moitié basse d'un anneau et d'un pied vertical côté centre{% else %}On a light grayish blue background, a very dark blue horizontal bar; below it, two mirrored hooks, each made of the lower half of a ring and a vertical leg on the inner side{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-o="html"></div><div data-o="body"></div><div data-o="p"></div><div data-o="tile"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:30px">html{% if include.lang == "fr" %}&nbsp;{% endif %}: 400 × 300px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:205px">body{% if include.lang == "fr" %}&nbsp;{% endif %}: 140 × 164px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:120px">p{% if include.lang == "fr" %}&nbsp;{% endif %}: 320 × 60px</span>
+<span class="zlab" data-l="a2" style="--x:100px;--y:252px">200 × 300px</span>
+<span class="zlab" data-l="b2" style="--x:100px;--y:150px">32q</span>
+<span class="zlab" data-l="c2" style="--x:100px;--y:78px">60px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:30px">html</span>
+<span class="zlab" data-l="a4" style="--x:100px;--y:252px">{% if include.lang == "fr" %}200 × 2,67px{% else %}200 × 2.67px{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:205px">body</span>
+<span class="zlab" data-l="b5" style="--x:255px;--y:270px">y = 254</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:252px">{% if include.lang == "fr" %}1,13 × 320px{% else %}1.13 × 320px{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:78px">p</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:171px">y = 150</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#5b74c9"></i>html</span><span><i style="--c:#c9603f"></i>body</span><span><i style="--c:#3a8f63"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;p>&lt;style>*{background:<span data-on="2">radial-gradient(1q,#84B9C7 32q,#1A353C 0 60px,#84B9C7)</span>0 0/<span data-on="3 4 6">25ch 16.67lh</span> <span data-on="5 7">fixed</span>;*{<span data-on="1">margin:90 130 46</span>;<span data-on="4" data-tone="2">font:1em/1%a</span>;*{<span data-on="1">margin:0-90;height:60</span>;<span data-on="6" data-tone="2">font:.1q/205'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois boîtes, un seul fond"><h3>1. Trois boîtes, un seul fond</h3><p>html remplit le canevas, body est au milieu, p dépasse de body de 90px de chaque côté. Le premier <code>*</code> leur donne à tous les trois le même fond.</p></div>
+<div class="cap" data-t="9" data-step="L'image&nbsp;: un anneau"><h3>2. L'image&nbsp;: un anneau</h3><p>Le dégradé est clair jusqu'à 32q, foncé jusqu'à 60px, puis clair à nouveau. Les bords sont nets.</p></div>
+<div class="cap" data-t="18" data-step="html&nbsp;: deux anneaux"><h3>3. html&nbsp;: deux anneaux</h3><p>La taille de l'image est écrite en <code>ch</code> et en <code>lh</code>. Avec la police par défaut, elle fait 200&nbsp;×&nbsp;300px. Il y en a deux côte à côte.</p></div>
+<div class="cap" data-t="26" data-step="body&nbsp;: l'image s'aplatit"><h3>4. body&nbsp;: l'image s'aplatit</h3><p>La hauteur de ligne passe à 1&nbsp;%. L'image n'a plus que 2,67px de haut&nbsp;: une fine tranche prise au milieu de l'anneau. Répétée, elle fait des bandes verticales.</p></div>
+<div class="cap" data-t="37" data-step="body&nbsp;: les deux pieds"><h3>5. body&nbsp;: les deux pieds</h3><p>body est une fenêtre sur ces bandes. Il en montre deux, de x&nbsp;=&nbsp;130 à 160 et de 240 à 270. En bas, elles s'arrêtent avec lui.</p></div>
+<div class="cap" data-t="46" data-step="p&nbsp;: l'image s'amincit"><h3>6. p&nbsp;: l'image s'amincit</h3><p>Avec une police de 0,1q, l'image ne fait plus que 1,13px de large. La hauteur de ligne la garde haute&nbsp;: 320px. Répétée, elle fait des bandes horizontales.</p></div>
+<div class="cap" data-t="57" data-step="p&nbsp;: la barre"><h3>7. p&nbsp;: la barre</h3><p>p ne montre qu'une bande. Le reste de p est clair et cache le haut des anneaux et des pieds, jusqu'à y&nbsp;=&nbsp;150.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="169 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 169 caractères</h3><p>Un seul dégradé, lu avec trois polices.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three boxes, one background"><h3>1. Three boxes, one background</h3><p>html fills the canvas, body is in the middle, and p sticks out of body by 90px on each side. The first <code>*</code> gives all three the same background.</p></div>
+<div class="cap" data-t="9" data-step="The image: a ring"><h3>2. The image: a ring</h3><p>The gradient is light up to 32q, dark up to 60px, then light again. The edges are sharp.</p></div>
+<div class="cap" data-t="18" data-step="html: two rings"><h3>3. html: two rings</h3><p>The size of the image is written in <code>ch</code> and <code>lh</code>. With the default font, it is 200&nbsp;×&nbsp;300px. Two of them fit side by side.</p></div>
+<div class="cap" data-t="26" data-step="body: the image gets flat"><h3>4. body: the image gets flat</h3><p>The line height goes down to 1%. The image is now only 2.67px high: a thin slice from the middle of the ring. Repeated, it makes vertical stripes.</p></div>
+<div class="cap" data-t="37" data-step="body: the two legs"><h3>5. body: the two legs</h3><p>body is a window on these stripes. It shows two of them, from x&nbsp;=&nbsp;130 to 160 and from 240 to 270. At the bottom, they stop where it stops.</p></div>
+<div class="cap" data-t="46" data-step="p: the image gets thin"><h3>6. p: the image gets thin</h3><p>With a font of 0.1q, the image is only 1.13px wide. The line height keeps it tall: 320px. Repeated, it makes horizontal stripes.</p></div>
+<div class="cap" data-t="57" data-step="p: the bar"><h3>7. p: the bar</h3><p>p shows only one stripe. The rest of p is light, and it hides the top of the rings and of the legs, down to y&nbsp;=&nbsp;150.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="169 characters · 100% match"><h3>8. Result: 169 characters</h3><p>A single gradient, read with three fonts.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0302 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const O = Object.fromEntries($$('.scene [data-o]').map((e) => [e.dataset.o, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k, geo = (a, b, k) => a * Math.pow(b / a, k);
+  const L = '#84b9c7', D = '#1a353c';
+  const T = { html: ['#c9d4f2', '#5b74c9'], body: ['#f3d3c4', '#c9603f'], p: ['#cdebd6', '#3a8f63'] };
+  /* boxes measured with getBoundingClientRect: x, y, width, height */
+  const R = { html: [0, 0, 400, 300], body: [130, 90, 140, 164], p: [40, 90, 320, 60] };
+  const place = (e, [x, y, w, h]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const clip = (e, [x, y, w, h]) => { e.style.clipPath = `inset(${y}px ${400 - x - w}px ${300 - y - h}px ${x}px)`; };
+  /* the pattern of an image of w × h px; past 4px the slice is a plain stripe */
+  const paint = (e, w, h, l, d) => {
+    let g, s = '100% 100%';
+    if (h < 4) g = `linear-gradient(90deg,${l} 40px,${d} 0 70px,${l} 0 130px,${d} 0 160px,${l} 0 240px,${d} 0 270px,${l} 0 330px,${d} 0 360px,${l} 0)`;
+    else if (w < 4) g = `linear-gradient(${l} 100.19px,${d} 0 129.95px,${l} 0 190.43px,${d} 0 220.19px,${l} 0)`;
+    else { g = `radial-gradient(1px,${l} 30.24px,${d} 0 60px,${l} 0)`; s = `${w}px ${h}px`; }
+    e.style.background = `${g} 0 0/${s}`;
+  };
+  const part = (k, r) => R.html.map((v, i) => lerp(v, r[i], k));
+  const W = { a1: [1, 9], b1: [2.4, 9], c1: [3.8, 9], a2: [10, 18], b2: [12, 18], c2: [14.4, 18], a3: [22, 26], a4: [33.4, 37], a5: [41, 46], b5: [41.6, 46], a6: [53.4, 57], a7: [61.4, 67], b7: [62.2, 67] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 67.4, 68.8) : 0;
+    const col = (k) => [mix(teach, T[k][0], L), mix(teach, T[k][1], D)];
+    /* html */
+    const [hl, hd] = col('html'), ring = pr(t, 10, 13.6);
+    if (t < 9) E.html.style.background = hl;
+    else {
+      const a = 30.24 * Math.min(1, ring * 2), b = 30.24 + 29.76 * Math.max(0, ring * 2 - 1);
+      const g = `radial-gradient(1px,${hl} ${a}px,${hd} 0 ${b}px,${hl} 0)`;
+      E.html.style.background = ring <= 0 ? hl : t < 18 ? `${g} 0 0/200px 300.06px no-repeat,${hl}` : `${g} 0 0/200px 300.06px`;
+    }
+    /* the second image appears from left to right */
+    const two = pr(t, 18.8, 21.4);
+    /* real colors, p in place: nothing left to hide above y = 149.5, so no antialiased line under the edge of p */
+    const cut = t > 61 && teach === 0;
+    if (t < 18) clip(E.html, R.html);
+    else clip(E.html, cut ? [0, 149.5, 400, 150.5] : [0, 0, 200 + 200 * two, 300]);
+    /* body: first its box, then its whole pattern, then the window */
+    const [bl, bd] = col('body'), bh = geo(300.06, 2.667, pr(t, 28.4, 33)), bw = pr(t, 38, 41);
+    if (t < 9) { E.body.style.background = bl; clip(E.body, R.body); E.body.style.opacity = win(t, 2, 8.8); }
+    else { paint(E.body, 200, bh, bl, bd); clip(E.body, cut ? [130, 149.5, 140, 104.5] : part(bw, R.body)); E.body.style.opacity = pr(t, 26.4, 27.8); }
+    /* p: same story */
+    const [pl, pd] = col('p'), k = pr(t, 48.4, 53), pw = pr(t, 58, 61);
+    if (t < 9) { E.p.style.background = pl; clip(E.p, R.p); E.p.style.opacity = win(t, 3.4, 8.8); }
+    else { paint(E.p, geo(200, 1.125, k), lerp(300.06, 320.38, k), pl, pd); clip(E.p, part(pw, R.p)); E.p.style.opacity = pr(t, 46.4, 47.8); }
+    /* outlines */
+    place(O.html, R.html); place(O.body, t < 26 ? R.body : part(bw, R.body)); place(O.p, t < 46 ? R.p : part(pw, R.p));
+    O.html.style.opacity = win(t, 0.4, 9);
+    O.body.style.opacity = t < 26 ? win(t, 2, 9) : win(t, 37.4, 46);
+    O.p.style.opacity = t < 46 ? win(t, 3.4, 9) : win(t, 57.4, 67);
+    /* one image */
+    const flat = t >= 26 && t < 46, thin = t >= 46;
+    place(O.tile, flat ? [0, 0, 200, bh] : thin ? [0, 0, geo(200, 1.125, k), lerp(300.06, 320.38, k)] : [0, 0, 200, 300.06]);
+    O.tile.style.opacity = flat ? win(t, 27, 33.6) : thin ? win(t, 47, 53.6) : win(t, 9.4, 26);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 130 − 130 = 140px · 140 + 2 × 90 = 320px'
+      : t < 18 ? n('32q = 30.24px')
+      : t < 26 ? n('25 × 8 = 200px · 16.67 × 18 = 300.06px')
+      : t < 37 ? n(`16 × 1% = 0.16px · 200 × ${bh.toFixed(2)}px`)
+      : t < 46 ? '100 + 60 = 160 · 300 − 60 = 240'
+      : t < 57 ? `${n(geo(200, 1.125, k).toFixed(2))} × ${n(lerp(300.06, 320.38, k).toFixed(2))}px`
+      : t < 67 ? n('160.19 − 60 = 100.19 · 160.19 − 30.24 = 129.95')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
