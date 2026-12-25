@@ -1,0 +1,105 @@
+<figure class="anim t0415" data-duration="66" data-scene="t0415" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#4c3ab3">
+<style>
+.t0415 .scene [data-b]{position:absolute;box-sizing:border-box;border-style:solid;border-width:0}
+.t0415 .scene [data-b="html"],.t0415 .scene [data-f="html"]{left:100px;top:30px;width:200px;height:240px}
+.t0415 .scene [data-b="body"],.t0415 .scene [data-f="body"]{left:140px;top:70px;width:120px;height:200px}
+.t0415 .scene [data-b="h6"],.t0415 .scene [data-f="h6"]{left:180px;top:110px;width:40px;height:40px}
+.t0415 .scene [data-f]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0415 .scene [data-u]{position:absolute;top:240px;width:20px;height:29.4px;background:#d86e9d;opacity:0}
+.t0415 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0415 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0415 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet-bleu, deux arches roses emboîtées, reliées en bas de chaque côté par une petite bande, et un disque rose dans l'ouverture de la petite arche{% else %}On a purple-blue background, two nested pink arches, joined at the bottom on each side by a small strip, and a pink disc in the opening of the small arch{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="h6"></div>
+<div data-u style="left:125px"></div><div data-u style="left:255px"></div><div data-u style="left:171px;top:268px;width:58px;height:4px;background:#4c3ab3"></div>
+<div data-f="html"></div><div data-f="body"></div><div data-f="h6"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:14px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 200 × 240px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:54px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 120 × 200px</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:168px">h6{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 40 × 40px</span>
+<span class="zlab" data-l="h2" style="--x:115px;--y:200px">30px</span>
+<span class="zlab" data-l="b2" style="--x:245px;--y:200px">30px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:168px">h6{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 20px</span>
+<span class="zlab" data-l="h3" style="--x:122px;--y:42px">100px</span>
+<span class="zlab" data-l="b3" style="--x:240px;--y:80px">60px</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:168px">h6{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 20px</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:168px">--r{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} {% if include.lang == "fr" %}vide{% else %}empty{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:220px">border-bottom:0</span>
+<span class="zlab" data-l="h6" style="--x:200px;--y:220px">{% if include.lang == "fr" %}bas de html{% else %}bottom of html{% endif %}</span>
+<span class="zlab" data-l="l6" style="--x:135px;--y:224px">10px</span>
+<span class="zlab" data-l="r6" style="--x:265px;--y:224px">10px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ffb13d"></i>body</span><span><i style="--c:#5cc8ff"></i>h6</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;h6&gt;</span>&lt;style&gt;*{<span data-on="6">background:#4C3AB3</span>;<span data-on="1">margin:30 100</span>;<span data-on="2">border:4.2ex solid</span><span data-on="6" data-tone="2">#E79D</span>;*{*{<span data-on="4">--r:</span>}<span data-on="1">margin:10 10-30</span>}<span data-on="5">+*{border-bottom:0}</span>border-radius:<span data-on="3 4">9in 9in</span> <span data-on="3 4" data-tone="2">var(--r,0 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois boîtes"><h3>1. Trois boîtes</h3><p>html est à 30px du haut et du bas, et à 100px des côtés. body est à l'intérieur, et un h6 vide est dans body.</p></div>
+<div class="cap" data-t="9" data-step="Une bordure"><h3>2. Une bordure, deux largeurs</h3><p><code>4.2ex</code> dépend de la police. Cela fait 30px sur html et sur body. La police de h6 est plus petite : 20px. h6 n'a ni hauteur ni intérieur, sa bordure le remplit.</p></div>
+<div class="cap" data-t="18" data-step="Arrondi en haut"><h3>3. Arrondi en haut</h3><p><code>9in</code> est bien trop grand, le navigateur le réduit donc à la moitié de la largeur de chaque boîte. La valeur de repli de <code>var()</code>, <code>0 0</code>, garde des angles droits en bas.</p></div>
+<div class="cap" data-t="28" data-step="Une variable vide"><h3>4. Une variable vide</h3><p>Sur h6, <code>--r</code> existe mais ne contient rien. Le <code>0 0</code> disparaît. <code>9in 9in</code> seul arrondit les quatre coins : h6 est un disque.</p></div>
+<div class="cap" data-t="38" data-step="body s'ouvre"><h3>5. body s'ouvre</h3><p><code>+*</code> vise body, la seule boîte affichée qui suit un autre élément. body perd sa bordure du bas et devient une arche.</p></div>
+<div class="cap" data-t="46" data-step="body cache le bas de html"><h3>6. body cache le bas de html</h3><p>Sans son fond, body laisserait voir la bordure du bas de html, et les deux roses translucides s'ajouteraient. Avec lui, il n'en reste que 10px de chaque côté.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="147 caractères · 100 % identique"><h3>7. Résultat : 147 caractères</h3><p>Deux arches et un disque, avec la même bordure et le même rayon.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three boxes"><h3>1. Three boxes</h3><p>html is 30px from the top and the bottom, and 100px from the sides. body sits inside it, and an empty h6 sits inside body.</p></div>
+<div class="cap" data-t="9" data-step="One border"><h3>2. One border, two widths</h3><p><code>4.2ex</code> depends on the font. It makes 30px on html and on body. The font of h6 is smaller: 20px. h6 has no height and no inside, its border fills it.</p></div>
+<div class="cap" data-t="18" data-step="Round at the top"><h3>3. Round at the top</h3><p><code>9in</code> is far too big, so the browser shrinks it to half the width of each box. The fallback of <code>var()</code>, <code>0 0</code>, keeps the bottom corners square.</p></div>
+<div class="cap" data-t="28" data-step="An empty variable"><h3>4. An empty variable</h3><p>On h6, <code>--r</code> exists but holds nothing. The <code>0 0</code> goes away. <code>9in 9in</code> alone rounds the four corners: h6 is a disc.</p></div>
+<div class="cap" data-t="38" data-step="body opens"><h3>5. body opens</h3><p><code>+*</code> targets body, the only displayed box that follows another element. It loses its bottom border, and becomes an arch.</p></div>
+<div class="cap" data-t="46" data-step="body hides the bottom of html"><h3>6. body hides the bottom of html</h3><p>Without its background, body would show the bottom border of html, and the two see-through pinks would add up. With it, only 10px of that border show on each side.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="147 characters · 100% match"><h3>7. Result: 147 characters</h3><p>Two arches and a disc, from the same border and the same radius.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0415 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s), live = fig.querySelector('.live');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')], under = [...fig.querySelectorAll('.scene [data-u]')];
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const names = ['html', 'body', 'h6'];
+  const S = Object.fromEntries(names.map((n) => [n, $(`[data-b="${n}"]`)])), F = Object.fromEntries(names.map((n) => [n, $(`[data-f="${n}"]`)]));
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b, alpha) => `rgb(${a.map((v, i) => (v * k + b[i] * (1 - k)).toFixed(1)).join(' ')} / ${alpha})`;
+  const BG = [76, 58, 179], PINK = [238, 119, 153], A = 221 / 255;
+  const TEACH = { html: [69, 196, 134], body: [255, 177, 61], h6: [92, 200, 255] };
+  const W = { h1: [1, 9], b1: [2.4, 9], s1: [3.8, 9], h2: [12, 18], b2: [12, 18], s2: [12, 18], h3: [21.4, 28], b3: [21.4, 28], s3: [21.4, 28], s4: [29, 38], b5: [39.4, 46], h6: [48.6, 54], l6: [56, 61], r6: [56, 61] };
+  return (t) => {
+    const end = 1 - pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? end : 0;
+    const w = pr(t, 9.8, 11.8), r = pr(t, 18.8, 21.2), q = pr(t, 29.4, 31.4), open = 1 - pr(t, 39.8, 41.8);
+    const clear = pr(t, 47, 48.4) * (1 - pr(t, 54, 55.4));
+    const size = { html: 30, body: 30, h6: 20 }, R = { html: 100, body: 60, h6: 20 };
+    names.forEach((n, i) => {
+      const s = S[n].style, b = size[n] * w, seen = pr(t, 0.4 + i * 1.4, 1.2 + i * 1.4);
+      s.borderWidth = `${b}px ${b}px ${n === 'body' ? b * open : b}px`;
+      s.borderColor = mix(teach, TEACH[n], PINK, A);
+      s.borderRadius = `${R[n] * r}px ${R[n] * r}px ${n === 'h6' ? R.h6 * q + 'px ' + R.h6 * q + 'px' : '0 0'}`;
+      s.opacity = seen;
+      F[n].style.opacity = Math.min(seen, 1 - pr(t, 21.4, 22.4));
+    });
+    /* html paints the canvas; body gets a light tint in teaching colors */
+    S.body.style.background = mix(teach * 0.22, TEACH.body, BG, 1 - clear);
+    S.h6.style.background = mix(0, BG, BG, 1);
+    /* same-color patches: no hairline where html and body share an edge */
+    under.forEach((u, i) => { u.style.opacity = Math.max(1 - end, i === 2 && fig.dataset.teach !== '1' && open === 0 ? 1 - clear : 0); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const px = (v) => v.toFixed(0) + 'px';
+    live.textContent = t < 9 ? 'html' + c + '400 − 2 × 100 = 200px · 300 − 2 × 30 = 240px'
+      : t < 18 ? 'html, body' + c + px(30 * w) + ' · h6' + c + px(20 * w)
+      : t < 28 ? 'html' + c + px(100 * r) + ' · body' + c + px(60 * r) + ' · h6' + c + px(20 * r)
+      : t < 38 ? (fr ? 'h6, coins du bas' : 'h6, bottom corners') + c + px(20 * q)
+      : t < 46 ? (fr ? 'bas de body' : 'bottom of body') + c + px(30 * open)
+      : t < 61 ? (clear > 0.5 ? (fr ? 'body sans son fond' : 'body without its background') : (fr ? 'body avec son fond' : 'body with its background'))
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
