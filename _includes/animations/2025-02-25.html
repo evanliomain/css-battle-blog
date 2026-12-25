@@ -1,0 +1,104 @@
+<figure class="anim t0225" data-duration="67" data-scene="t0225" data-wide="-50 -25 500 610" data-off-label="-46 554" style="--bg:#f1eba7">
+<style>
+.t0225 .scene [data-s]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t0225 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:25px solid #3f4869;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0225 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0225 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0225 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, deux larges bandes bleu foncé en haut et en bas, et au centre un cadre épais avec un rectangle plein à l'intérieur{% else %}On a pale yellow background, two wide dark blue bands at the top and at the bottom, and in the center a thick frame with a solid rectangle inside{% endif %}"><div class="scene">
+<div data-s></div>
+<div data-b="html"></div><div data-b="body"></div><div data-b="p1"></div><div data-b="p2"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:12px">html</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:38px">body</span>
+<span class="zlab" data-l="p1" style="--x:200px;--y:75px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="q1" style="--x:200px;--y:125px">second p</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:86px">{% if include.lang == "fr" %}html&nbsp;: 180px{% else %}html: 180px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:136px">{% if include.lang == "fr" %}body&nbsp;: 90px{% else %}body: 90px{% endif %}</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:175px">360px</span>
+<span class="zlab" data-l="q4" style="--x:200px;--y:225px">360px</span>
+<span class="zlab" data-l="p5" style="--x:310px;--y:275px">y&nbsp;=&nbsp;250</span>
+<span class="zlab" data-l="q5" style="--x:200px;--y:425px">y&nbsp;=&nbsp;400</span>
+<span class="zlab" data-l="q6" style="--x:200px;--y:25px">{% if include.lang == "fr" %}second p&nbsp;: y&nbsp;=&nbsp;0{% else %}second p: y&nbsp;=&nbsp;0{% endif %}</span>
+<span class="zlab" data-l="h6" style="--x:200px;--y:87px">180 × 150px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:150px">90 × 50px</span>
+<span class="zlab" data-l="p6" style="--x:310px;--y:275px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="c7" style="--x:55px;--y:150px">#f1eba7</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e68"></i>html</span><span><i style="--c:#ee6a55"></i>body</span><span><i style="--c:#8f74f2"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#2b93da"></i>second p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;p></span>&lt;style>*{<span data-on="1">border:solid 27q#3F4869</span>;<span data-on="2">margin:75 110</span>;*{<span data-on="7" data-tone="2">background:#dc26</span>;<span data-on="3">margin:25 20</span>;*{margin:<span data-on="5">100</span><span data-on="4">-160</span><span data-on="6">-400</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure, quatre boîtes"><h3>1. Une bordure, quatre boîtes</h3><p>html, body et les deux p ont tous la même bordure de 25px. Les p sont vides&nbsp;: ce ne sont que deux bordures collées, de 50px de haut. Ici, toutes les marges sont encore à 0.</p></div>
+<div class="cap" data-t="9" data-step="Les marges de html"><h3>2. Les marges de html</h3><p><code>75 110</code>&nbsp;: html commence à x&nbsp;=&nbsp;110 et y&nbsp;=&nbsp;75, et il fait 180px de large. Pour l'instant, son contenu l'étire vers le bas.</p></div>
+<div class="cap" data-t="17" data-step="Les marges de body"><h3>3. Les marges de body</h3><p><code>25 20</code>&nbsp;: body s'écarte de la bordure de html. Il fait 90px de large. Il ne reste que 40px à l'intérieur pour les p.</p></div>
+<div class="cap" data-t="25" data-step="Les p débordent"><h3>4. Les p débordent</h3><p><code>-160</code> élargit les p de 160px de chaque côté. Ils passent à 360px, de x&nbsp;=&nbsp;20 à x&nbsp;=&nbsp;380.</p></div>
+<div class="cap" data-t="33" data-step="100px plus bas"><h3>5. 100px plus bas</h3><p>Avec 100px au-dessus, le premier p est à sa place, en bas du canevas. Le second est trop loin, à y&nbsp;=&nbsp;400. body et html s'étirent avec eux.</p></div>
+<div class="cap" data-t="42" data-step="Le second p remonte"><h3>6. Le second p remonte</h3><p><code>-400</code> et <code>100</code> se combinent en -300px. Le second p part de y&nbsp;=&nbsp;300 et arrive à y&nbsp;=&nbsp;0. body n'a plus de contenu à entourer&nbsp;: ses bordures se touchent.</p></div>
+<div class="cap" data-t="53" data-step="Un jaune transparent"><h3>7. Un jaune transparent</h3><p><code>#dc26</code> est un jaune opaque à 40&nbsp;%. Le fond de body passe au canevas, sur du blanc, et donne un jaune pâle.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="105 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 105 caractères</h3><p>Quatre boîtes, quatre formes, une seule bordure.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One border, four boxes"><h3>1. One border, four boxes</h3><p>html, body and the two p all have the same 25px border. The p are empty: they are just two borders stuck together, 50px high. Here, all the margins are still 0.</p></div>
+<div class="cap" data-t="9" data-step="The margins of html"><h3>2. The margins of html</h3><p><code>75 110</code>: html starts at x&nbsp;=&nbsp;110 and y&nbsp;=&nbsp;75, and it is 180px wide. For now, its content stretches it downwards.</p></div>
+<div class="cap" data-t="17" data-step="The margins of body"><h3>3. The margins of body</h3><p><code>25 20</code>: body moves away from the border of html. It is 90px wide. Only 40px are left inside for the p.</p></div>
+<div class="cap" data-t="25" data-step="The p stick out"><h3>4. The p stick out</h3><p><code>-160</code> makes the p 160px wider on each side. They are now 360px wide, from x&nbsp;=&nbsp;20 to x&nbsp;=&nbsp;380.</p></div>
+<div class="cap" data-t="33" data-step="100px lower"><h3>5. 100px lower</h3><p>With 100px above it, the first p is in place, at the bottom of the canvas. The second one is too far, at y&nbsp;=&nbsp;400. body and html stretch with them.</p></div>
+<div class="cap" data-t="42" data-step="The second p goes back up"><h3>6. The second p goes back up</h3><p><code>-400</code> and <code>100</code> combine into -300px. The second p starts from y&nbsp;=&nbsp;300 and lands at y&nbsp;=&nbsp;0. body has no content left to go around: its borders touch.</p></div>
+<div class="cap" data-t="53" data-step="A see-through yellow"><h3>7. A see-through yellow</h3><p><code>#dc26</code> is a yellow with 40% opacity. The background of body goes to the canvas, over white, and gives a pale yellow.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="105 characters · 100% match"><h3>8. Result: 105 characters</h3><p>Four boxes, four shapes, a single border.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0225 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), sheet = fig.querySelector('[data-s]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ', op = fr ? '40\u00a0%' : '40%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#3f4869', TONE = { html: '#2f9e68', body: '#ee6a55', p1: '#8f74f2', p2: '#2b93da' };
+  /* boxes [left, top, right, bottom], measured in Chrome with the margins added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [110, 75, 290, 275], [110, 75, 290, 325], [110, 75, 290, 325], [110, 75, 290, 525], [110, 75, 290, 225]],
+    body: [[25, 25, 375, 275], [135, 100, 265, 250], [155, 125, 245, 275], [155, 125, 245, 275], [155, 125, 245, 475], [155, 125, 245, 175]],
+    p1: [[50, 50, 350, 100], [160, 125, 240, 175], [180, 150, 230, 200], [20, 150, 380, 200], [20, 250, 380, 300], [20, 250, 380, 300]],
+    p2: [[50, 100, 350, 150], [160, 175, 240, 225], [180, 200, 230, 250], [20, 200, 380, 250], [20, 400, 380, 450], [20, 0, 380, 50]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.2, 9], b1: [2.4, 9], p1: [3.6, 9], q1: [4.8, 9], h2: [12, 25], b3: [20, 25], p4: [28, 33], q4: [28, 33], p5: [36.4, 42], q5: [36.4, 42], q6: [46.6, 53], h6: [47.2, 53], b6: [47.2, 53], p6: [46.6, 53], c7: [56.4, 61] };
+  const start = { html: 0.4, body: 1.6, p1: 2.8, p2: 4 };
+  return (t) => {
+    const k = [pr(t, 9.8, 11.8), pr(t, 17.8, 19.8), pr(t, 25.8, 27.8), pr(t, 34, 36.2), pr(t, 43, 46.4)];
+    const back = 1 - pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? back : 0;
+    Object.entries(E).forEach(([n, e]) => {
+      put(e, at(S[n], k));
+      e.style.borderColor = mix(teach, TONE[n], INK);
+      e.style.outlineColor = `rgb(255 255 255 / ${back.toFixed(3)})`;
+      e.style.opacity = pr(t, start[n], start[n] + 0.8);
+    });
+    sheet.style.opacity = 1 - pr(t, 53.8, 56);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '27q = 25' + (fr ? ',' : '.') + '5px → 25px'
+      : t < 17 ? 'html' + c + '400 − 2 × 110 = 180px'
+      : t < 25 ? 'body' + c + '180 − 2 × 25 − 2 × 20 = 90px'
+      : t < 33 ? '40 + 2 × 160 = 360px'
+      : t < 42 ? '150 + 100 = 250 · 300 + 100 = 400'
+      : t < 53 ? '100 − 400 = -300 · 300 − 300 = 0'
+      : t < 61 ? (fr ? 'blanc' : 'white') + ' + ' + op + ' #ddcc22 = #f1eba7'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
