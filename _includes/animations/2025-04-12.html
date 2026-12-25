@@ -1,0 +1,113 @@
+<figure class="anim t0412" data-duration="72" data-scene="t0412" data-wide="-75 -160 550 560" data-off-label="-71 366" style="--bg:#fff">
+<style>
+.t0412 .scene [data-b],.t0412 .scene [data-f]{position:absolute;box-sizing:border-box}
+.t0412 .scene [data-b="html"],.t0412 .scene [data-f="html"]{left:50px;top:40px;width:300px;height:220px}
+.t0412 .scene [data-b="body"],.t0412 .scene [data-f="body"]{left:130px;top:50px;width:140px;height:20px}
+.t0412 .scene [data-b]{outline:calc(1.5px * var(--k, 1)) solid #1b2036}
+.t0412 .scene [data-f]{border:calc(1.5px * var(--k, 1)) dashed #1b2036;border-radius:151.181px/20px;opacity:0;z-index:55}
+.t0412 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:54}
+.t0412 .scene path{fill:none;stroke:#1b2036;stroke-width:calc(1.5px * var(--k, 1));opacity:0}
+.t0412 .scene [data-p="up"],.t0412 .scene [data-p="low"]{stroke-width:calc(3.5px * var(--k, 1))}
+.t0412 .scene [data-p="low"]{stroke:#d0246f}
+.t0412 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0412 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0412 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond beige, un grand cylindre brun rosé vu légèrement d'en haut : le dessus est une ellipse blanche, avec une ellipse brun foncé plus petite au milieu{% else %}On a beige background, a large brownish-pink cylinder seen from slightly above: its top is a white ellipse, with a smaller dark brown ellipse in the middle{% endif %}"><div class="scene">
+<div data-u style="left:0;top:0;width:400px;height:300px;opacity:0;clip-path:polygon(0 65px,54px 65px,54px 120px,346px 120px,346px 65px,400px 65px,400px 300px,0 300px)"></div>
+<div data-b="html"></div><div data-b="body"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-p="rh" d="M50 59.84V40H200"/><path data-p="rb" d="M130 59.26V50H200"/><path data-p="up" d="M50 59.84A150 19.84 0 0 1 350 59.84"/><path data-p="low" d="M50 60.16A150 19.84 0 0 0 350 60.16"/></svg>
+<div data-f="html"></div><div data-f="body"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:160px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 300 × 220px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:88px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 140 × 20px</span>
+<span class="zlab" data-l="h2" style="--x:125px;--y:22px">{% if include.lang == "fr" %}150 × 19,8px{% else %}150 × 19.8px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:88px">{% if include.lang == "fr" %}70 × 9,3px{% else %}70 × 9.3px{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:-40px">{% if include.lang == "fr" %}la forme de l'ombre{% else %}the shape of the shadow{% endif %}</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:160px">{% if include.lang == "fr" %}l'ombre{% else %}the shadow{% endif %}</span>
+<span class="zlab" data-l="u4" style="--x:200px;--y:22px">{% if include.lang == "fr" %}haut de html{% else %}top of html{% endif %}</span>
+<span class="zlab" data-l="l4" style="--x:200px;--y:98px">{% if include.lang == "fr" %}bas de la forme remontée{% else %}bottom of the raised shape{% endif %}</span>
+<span class="zlab" data-l="w5" style="--x:-21px;--y:150px">96px</span>
+<span class="zlab" data-l="v5" style="--x:200px;--y:-20px">96px</span>
+<span class="zlab" data-l="x6" style="--x:200px;--y:118px">{% if include.lang == "fr" %}2e ombre de body{% else %}2nd shadow of body{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:92px">body</span>
+<span class="zlab" data-l="c7" style="--x:200px;--y:-94px">{% if include.lang == "fr" %}la forme de l'ombre{% else %}the shape of the shadow{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}1re ombre{% else %}1st shadow{% endif %} (inset)</span><span><i style="--c:#8db4ff"></i>{% if include.lang == "fr" %}2e ombre{% else %}2nd shadow{% endif %}</span><span><i style="--c:#ff9a3d"></i>{% if include.lang == "fr" %}ombre avec{% else %}shadow with{% endif %} --s</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:40 50</span>;<span data-on="2">border-radius:4cm/5vw</span>;*{<span data-on="1">margin:10 80 190</span>;<span data-on="7" data-tone="2">--s:#6C3232</span>}box-shadow:<span data-on="3 4 7">inset 0-45vw</span> <span data-on="6 7">var(--s,</span><span data-on="3 6">#995757</span><span data-on="5 6" data-tone="2">,0 0 0 1in#E3CC9E</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>Il n'y a que html et body. Les marges de html laissent 300 × 220px. Celles de body laissent une bande de 140 × 20px, près du haut.</p></div>
+<div class="cap" data-t="9" data-step="Des bouts elliptiques"><h3>2. Des bouts elliptiques</h3><p>4cm de rayon horizontal, c'est trop large pour les deux boîtes. Le navigateur réduit les rayons. Chaque coin prend alors exactement la moitié de la largeur.</p></div>
+<div class="cap" data-t="19" data-step="Une ombre dans html"><h3>3. Une ombre dans html</h3><p>L'ombre <code>inset</code> part de la forme de html (en tirets), et la remonte de 180px. Tout ce qui n'est plus sous cette forme est peint.</p></div>
+<div class="cap" data-t="29" data-step="Il reste une ellipse"><h3>4. Il reste une ellipse</h3><p>Le blanc est ce que l'ombre ne peint pas. Son bord du haut est celui de html. Son bord du bas est celui de la forme remontée.</p></div>
+<div class="cap" data-t="38" data-step="Une virgule, une 2e ombre"><h3>5. Une virgule, une 2e ombre</h3><p>La valeur de repli de <code>var()</code> contient une virgule. Elle ajoute une ombre extérieure de 96px, qui couvre tout le canevas autour de html.</p></div>
+<div class="cap" data-t="48" data-step="Et sur body ?"><h3>6. Et sur body&nbsp;?</h3><p>body a la même règle. Sans <code>--s</code>, il aurait aussi les deux ombres, et la deuxième cacherait le haut du cylindre.</p></div>
+<div class="cap" data-t="57" data-step="--s remplace les deux"><h3>7. --s remplace les deux</h3><p>Avec <code>--s</code> sur body, le repli ne sert plus. Il reste une seule ombre, brun foncé. Remontée de 180px, sa forme sort de body, qui est peint en entier.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="131 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 131 caractères</h3><p>html fait le cylindre et le fond, body fait le trou. Le blanc, c'est la page.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>There are only html and body. The margins of html leave 300 × 220px. Those of body leave a strip of 140 × 20px, near the top.</p></div>
+<div class="cap" data-t="9" data-step="Elliptical ends"><h3>2. Elliptical ends</h3><p>A horizontal radius of 4cm is too wide for both boxes. The browser shrinks the radii. Each corner then takes exactly half of the width.</p></div>
+<div class="cap" data-t="19" data-step="A shadow inside html"><h3>3. A shadow inside html</h3><p>The <code>inset</code> shadow starts from the shape of html (dashed), and moves it up by 180px. All that is no longer under this shape gets painted.</p></div>
+<div class="cap" data-t="29" data-step="An ellipse is left"><h3>4. An ellipse is left</h3><p>The white is what the shadow doesn't paint. Its top edge is the one of html. Its bottom edge is the one of the raised shape.</p></div>
+<div class="cap" data-t="38" data-step="One comma, a 2nd shadow"><h3>5. One comma, a 2nd shadow</h3><p>The fallback of <code>var()</code> has a comma in it. It adds an outer shadow of 96px, which covers the whole canvas around html.</p></div>
+<div class="cap" data-t="48" data-step="And on body?"><h3>6. And on body?</h3><p>body has the same rule. Without <code>--s</code>, it would get both shadows too, and the second one would hide the top of the cylinder.</p></div>
+<div class="cap" data-t="57" data-step="--s replaces both"><h3>7. --s replaces both</h3><p>With <code>--s</code> on body, the fallback is not used. One shadow is left, in dark brown. Moved up by 180px, its shape leaves body, which is painted all over.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="131 characters · 100% match"><h3>8. Result: 131 characters</h3><p>html makes the cylinder and the background, body makes the hole. The white is the page.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0412 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s), $$ = (s) => [...fig.querySelectorAll('.scene ' + s)];
+  const live = fig.querySelector('.live'), labels = $$('[data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const html = $('[data-b="html"]'), body = $('[data-b="body"]'), fh = $('[data-f="html"]'), fb = $('[data-f="body"]');
+  const under = $('[data-u]');
+  const P = Object.fromEntries($$('[data-p]').map((e) => [e.dataset.p, e]));
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => `rgb(${a.map((v, i) => (v * k + b[i] * (1 - k)).toFixed(1)).join(' ')})`;
+  const ROSE = [153, 87, 87], BEIGE = [227, 204, 158], DARK = [108, 50, 50], GREEN = [69, 196, 134], BLUE = [141, 180, 255], ORANGE = [255, 154, 61];
+  const W = { h1: [1, 9], b1: [2.4, 9], h2: [12.4, 19], b2: [12.8, 19], c3: [23.6, 29], s3: [23.6, 29], u4: [30.6, 38], l4: [32.4, 38], w5: [42, 48], v5: [42, 48], x6: [52.6, 57], b7: [61.8, 67], c7: [61.8, 67] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 67.4, 68.6) : 0;
+    const rad = pr(t, 9.8, 12), up = 180 * pr(t, 20.6, 23.4), out = 96 * pr(t, 39.4, 41.8);
+    /* body: first with the two shadows of the fallback, then with the only one of --s */
+    const own = t >= 57.6, bu = 180 * (own ? pr(t, 59.2, 61.6) : pr(t, 49, 50.6)), ring = own ? 0 : 96 * pr(t, 50.6, 52.4);
+    const r = `${151.181 * rad}px/${20 * rad}px`, green = mix(teach, GREEN, ROSE), blue = mix(teach, BLUE, BEIGE);
+    /* last frame: the ellipses of the target, 300 × 40px and 140 × 20px */
+    const done = t >= 68.6;
+    html.style.borderRadius = done ? '150px/20px' : r; body.style.borderRadius = done ? '70px/10px' : r;
+    html.style.boxShadow = `inset 0 ${-up}px ${green},0 0 0 ${out}px ${blue}`;
+    body.style.boxShadow = `inset 0 ${-bu}px ${own ? mix(teach, ORANGE, DARK) : green}${ring ? `,0 0 0 ${ring}px ${blue}` : ''}`;
+    /* once the outer shadow is there, its color also goes under the painted part of html: no white seam along the edges */
+    const full = t >= 41.8;
+    under.style.background = blue; under.style.opacity = full ? 1 : 0;
+    const line = (1 - pr(t, 67.2, 68)).toFixed(3);
+    html.style.outlineColor = `rgb(27 32 54 / ${line * pr(t, 0.2, 1)})`;
+    body.style.outlineColor = `rgb(27 32 54 / ${line * pr(t, 1.6, 2.4)})`;
+    fh.style.transform = `translateY(${-up}px)`; fh.style.opacity = win(t, 19.6, 38);
+    fb.style.transform = `translateY(${-bu}px)`; fb.style.opacity = own ? win(t, 58.4, 67) : 0;
+    P.rh.style.opacity = win(t, 12, 19); P.rb.style.opacity = win(t, 12.4, 19);
+    P.up.style.opacity = win(t, 30, 38); P.low.style.opacity = win(t, 31.8, 38);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '300 − 2 × 40 = 220px · 220 − 10 − 190 = 20px'
+      : t < 19 ? (fr ? '4cm = 151,2px · 2 × 151,2 = 302,4px > 300px' : '4cm = 151.2px · 2 × 151.2 = 302.4px > 300px')
+      : t < 29 ? '45vw = ' + (fr ? '45\u00a0%' : '45%') + ' × 400 = 180px'
+      : t < 38 ? '260 − 180 = 80px · 80 − 40 = 40px'
+      : t < 48 ? '1in = 96px · 50 − 96 = -46px · 40 − 96 = -56px'
+      : t < 57 ? 'body' + c + (fr ? '2 ombres sans --s' : '2 shadows without --s')
+      : t < 67 ? '50 − 180 = -130px · 70 − 180 = -110px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
