@@ -1,0 +1,123 @@
+<figure class="anim t0418" data-duration="67" data-scene="t0418" data-wide="-190 -50 790 420" data-off-label="-184 328" style="--bg:#2d3464">
+<style>
+.t0418 .scene [data-g],.t0418 .scene [data-b],.t0418 .scene [data-r]{position:absolute;box-sizing:border-box}
+.t0418 .scene [data-g]{opacity:0;outline:calc(1.5px * var(--k, 1)) dashed #fff}
+.t0418 .scene [data-g="b1"],.t0418 .scene [data-g="b2"]{top:8px;width:384px;height:284px}
+.t0418 .scene [data-g="h1"],.t0418 .scene [data-g="h2"]{top:0;width:400px;height:300px}
+.t0418 .scene [data-g="h1"]{left:-208px}
+.t0418 .scene [data-g="h2"]{left:192px}
+.t0418 .scene [data-b="html"]{left:0;top:0;width:400px;height:300px}
+.t0418 .scene [data-b="body"]{left:8px;top:8px;width:384px;height:284px}
+.t0418 .scene [data-r]{left:0;top:0;width:400px;height:300px}
+.t0418 .scene [data-f]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t0418 .scene [data-f="html"]{left:0;top:0;width:400px;height:300px}
+.t0418 .scene [data-f="body"]{left:8px;top:8px;width:384px;height:284px}
+.t0418 .scene [data-e]{position:absolute;top:0;width:0;height:300px;border-left:calc(2px * var(--k, 1)) dashed #fff;transform:translateX(-50%);opacity:0}
+.t0418 .scene [data-c]{position:absolute;box-sizing:border-box;top:70px;width:160px;height:160px;border-radius:50%;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0418 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0418 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0418 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu nuit, la moitié gauche d'un anneau, avec une bande extérieure bleu-violet et une bande intérieure gris clair, coupée net à la verticale au centre du canevas{% else %}On a midnight blue background, the left half of a ring, with a blue-violet outer band and a light gray inner band, cut by a vertical line at the center of the canvas{% endif %}"><div class="scene">
+<div data-g="b1"></div><div data-g="b2"></div><div data-g="h1"></div><div data-g="h2"></div>
+<div data-b="html"></div><div data-r></div><div data-b="body"></div>
+<div data-f="html"></div><div data-f="body"></div>
+<div data-c="b1"></div><div data-c="b2"></div><div data-c="h"></div>
+<div data-e="b"></div><div data-e="h"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:-22px">html{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 400 × 300px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 384 × 284px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">40 · 60 · 80px</span>
+<span class="zlab" data-l="w3" style="--x:170px;--y:48px">4in = 384px</span>
+<span class="zlab" data-l="n3" style="--x:496px;--y:48px">{% if include.lang == "fr" %}pas peint{% else %}not painted{% endif %}</span>
+<span class="zlab" data-l="s4" style="--x:296px;--y:48px">2in = 192px</span>
+<span class="zlab" data-l="t4" style="--x:-90px;--y:150px">{% if include.lang == "fr" %}copie{% else %}copy{% endif %}</span>
+<span class="zlab" data-l="u4" style="--x:300px;--y:150px">{% if include.lang == "fr" %}carreau{% else %}tile{% endif %}</span>
+<span class="zlab" data-l="e4" style="--x:200px;--y:-22px">x = 200</span>
+<span class="zlab" data-l="e5" style="--x:192px;--y:-22px">x = 192</span>
+<span class="zlab" data-l="h5" style="--x:300px;--y:150px">{% if include.lang == "fr" %}html seul{% else %}html alone{% endif %}</span>
+<span class="zlab" data-l="h6" style="--x:60px;--y:42px">html</span>
+<span class="zlab" data-l="b6" style="--x:270px;--y:150px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 5 6">*</span>{background:radial-gradient(<span data-on="2">1q</span> <span data-on="3">at 4in</span>,<span data-on="2" data-tone="2">#2D3464 5ch,#D9D9D9 0 60px,#646DAB 0+5em,#2D3464</span>)<span data-on="4">2in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p><code>*</code> donne le même fond à html et à body. html fait la taille du canevas. body a une marge de 8px de chaque côté. Je regarde d'abord body seul.</p></div>
+<div class="cap" data-t="9" data-step="Des cercles nets"><h3>2. Des cercles nets</h3><p>Le dégradé passe du bleu nuit au gris à 40px du centre, du gris au bleu-violet à 60px, et revient au bleu nuit à 80px. Le rayon de <code>1q</code> est si petit que ce dernier bord est net, lui aussi.</p></div>
+<div class="cap" data-t="19" data-step="Un centre au bord de body"><h3>3. Un centre au bord de body</h3><p><code>4in</code> fait 384px, toute la largeur de body. Le centre tombe pile sur son bord droit. Le dégradé remplit un carreau de la taille de body&nbsp;: la moitié droite de l'anneau en sort, elle n'est pas peinte.</p></div>
+<div class="cap" data-t="28" data-step="Le carreau glisse"><h3>4. Le carreau glisse</h3><p><code>2in</code> décale le carreau de 192px vers la droite, la moitié de sa largeur. Le fond se répète&nbsp;: une copie entre par la gauche, avec son demi-anneau. Elle s'arrête à 8 + 192 = 200px.</p></div>
+<div class="cap" data-t="40" data-step="L'anneau de html"><h3>5. L'anneau de html</h3><p>Sans body, on voit le fond de html. Son carreau fait 400px de large&nbsp;: le centre est à 16px du bord, et la coupe tombe à x = 192. Ce n'est pas l'image de la cible.</p></div>
+<div class="cap" data-t="50" data-step="body le cache"><h3>6. body le cache</h3><p>body est peint par-dessus html, et son fond est opaque. Il cache tout l'anneau de html. Il ne reste de html qu'un cadre de 8px, de la même couleur que le fond.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="98 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 98 caractères</h3><p>Un seul dégradé, peint deux fois. On ne voit que l'anneau de body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p><code>*</code> gives the same background to html and to body. html is as big as the canvas. body has a margin of 8px on each side. I look at body alone first.</p></div>
+<div class="cap" data-t="9" data-step="Sharp circles"><h3>2. Sharp circles</h3><p>The gradient goes from midnight blue to gray at 40px from the center, from gray to blue-violet at 60px, and back to midnight blue at 80px. The <code>1q</code> radius is so small that this last edge is sharp too.</p></div>
+<div class="cap" data-t="19" data-step="A center on the edge of body"><h3>3. A center on the edge of body</h3><p><code>4in</code> is 384px, the full width of body. The center falls right on its right edge. The gradient fills a tile as big as body: the right half of the ring is outside, so it is not painted.</p></div>
+<div class="cap" data-t="28" data-step="The tile slides"><h3>4. The tile slides</h3><p><code>2in</code> moves the tile 192px to the right, half of its width. The background repeats: a copy comes in from the left, with its half ring. It stops at 8 + 192 = 200px.</p></div>
+<div class="cap" data-t="40" data-step="The ring of html"><h3>5. The ring of html</h3><p>Without body, the background of html shows. Its tile is 400px wide: the center is 16px away from the edge, and the cut falls at x = 192. This is not the picture of the target.</p></div>
+<div class="cap" data-t="50" data-step="body hides it"><h3>6. body hides it</h3><p>body is painted over html, and its background is opaque. It hides the whole ring of html. All that is left of html is an 8px frame, in the same color as the background.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="98 characters · 100% match"><h3>7. Result: 98 characters</h3><p>One gradient, painted twice. Only the ring of body shows.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0418 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s), live = fig.querySelector('.live');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const html = $('[data-b="html"]'), body = $('[data-b="body"]'), ring = $('[data-r]');
+  const G = Object.fromEntries(['b1', 'b2', 'h1', 'h2'].map((n) => [n, $(`[data-g="${n}"]`)]));
+  const C = Object.fromEntries(['b1', 'b2', 'h'].map((n) => [n, $(`[data-c="${n}"]`)]));
+  const F = { html: $('[data-f="html"]'), body: $('[data-f="body"]') }, E = { b: $('[data-e="b"]'), h: $('[data-e="h"]') };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NIGHT = '#2d3464', GRAY = '#d9d9d9', BLUE = '#646dab', GREEN = '#45c486', RED = '#ff7a66';
+  /* the gradient of the official code, in px: center at 384px, three radii */
+  const grad = (bg, inner, outer, r) => `radial-gradient(1px at 384px 50%, ${bg} ${r[0]}px, ${inner} 0 ${r[1]}px, ${outer} 0 ${r[2]}px, ${bg} 0)`;
+  const W = { h1: [1, 9], b1: [3.4, 9], c2: [15.4, 19], w3: [20.4, 28], n3: [22.4, 28], s4: [32.6, 40], t4: [33.4, 40], u4: [33.4, 40], e4: [34.4, 40], e5: [44, 50], h5: [42.4, 50], h6: [52, 57], b6: [52.6, 61] };
+  return (t) => {
+    const end = 1 - pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? end : 0;
+    const r1 = 40 * pr(t, 9.8, 11.2), r2 = r1 + 20 * pr(t, 11.6, 13), r3 = r2 + 20 * pr(t, 13.4, 14.8), r = [r1, r2, r3];
+    const x = 192 * pr(t, 29, 32.4);
+    const bb = mix(teach * 0.32, RED, NIGHT), hb = mix(teach * 0.38, GREEN, NIGHT);
+    const bg = grad(bb, GRAY, BLUE, r);
+    const hg = grad(hb, mix(teach * 0.7, '#c9f7df', GRAY), mix(teach * 0.8, GREEN, BLUE), [40, 60, 80]);
+    /* body goes away in step 5, comes back half see-through, then opaque */
+    const see = Math.min(1, 1 - pr(t, 40.6, 41.8) + 0.66 * pr(t, 50.6, 51.6) + 0.34 * pr(t, 56.4, 57.6));
+    html.style.backgroundColor = hb;
+    ring.style.background = hg; ring.style.backgroundPosition = '192px 0';
+    ring.style.opacity = t >= 40 && t < 62.6 ? 1 : 0;
+    body.style.background = bg; body.style.backgroundPosition = x + 'px 0';
+    body.style.opacity = see * pr(t, 2, 3);
+    const slide = Math.min(pr(t, 28.2, 28.9), 1 - pr(t, 40.2, 40.9)), one = Math.min(pr(t, 19.4, 20.2), 1 - pr(t, 40.2, 40.9));
+    G.b1.style.left = 8 + x - 384 + 'px'; G.b2.style.left = 8 + x + 'px';
+    G.b1.style.background = G.b2.style.background = bg;
+    G.b1.style.opacity = G.b2.style.opacity = slide;
+    G.h1.style.background = G.h2.style.background = hg;
+    G.h1.style.opacity = G.h2.style.opacity = win(t, 42, 50.4);
+    C.b1.style.left = 8 + x - 80 + 'px'; C.b2.style.left = 392 + x - 80 + 'px'; C.h.style.left = '96px';
+    C.b1.style.opacity = slide; C.b2.style.opacity = one; C.h.style.opacity = win(t, 42.6, 50.4);
+    E.b.style.left = 8 + x + 'px'; E.b.style.opacity = slide;
+    E.h.style.left = '192px'; E.h.style.opacity = win(t, 42.6, 50.4);
+    F.html.style.opacity = pr(t, 0.4, 1.2) * end; F.body.style.opacity = pr(t, 2.4, 3.2) * end;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 8 = 384px · 300 − 2 × 8 = 284px'
+      : t < 19 ? '5ch = 40px · 60px · 5em = 80px'
+      : t < 28 ? (fr ? 'centre' : 'center') + c + 'x = 8 + 384 = 392'
+      : t < 40 ? (fr ? 'décalage' : 'shift') + c + x.toFixed(0) + 'px · ' + (fr ? 'coupe' : 'cut') + c + 'x = ' + (8 + x).toFixed(0)
+      : t < 50 ? (fr ? 'centre' : 'center') + c + 'x = 192 − 16 = 176'
+      : t < 61 ? (fr ? 'anneau de html, x' : 'ring of html, x') + c + '96 → 192'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
