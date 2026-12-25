@@ -1,0 +1,117 @@
+<figure class="anim t0319" data-duration="68" data-scene="t0319" data-wide="-75 -62 550 690" data-off-label="-68 604" style="--bg:#66dbb8">
+<style>
+.t0319 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:30px solid #1a353c;opacity:0}
+.t0319 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0319 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0319 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0319 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert menthe, deux anneaux bleu pétrole foncé reliés par une barre horizontale&nbsp;; du haut et du bas de chaque anneau, une barre verticale va jusqu'au bord du canevas{% else %}On a mint green background, two dark petrol blue rings joined by a horizontal bar; from the top and the bottom of each ring, a vertical bar goes to the edge of the canvas{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="i1"></div><div data-b="i2"></div>
+<div data-d style="left:270px;top:120px;width:60px;height:60px;border-radius:50%"></div><div data-d style="left:70px;top:120px;width:60px;height:60px;border-radius:50%"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:60px">html</span>
+<span class="zlab" data-l="b1" style="--x:42px;--y:150px">85px</span>
+<span class="zlab" data-l="c1" style="--x:358px;--y:150px">85px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:195px">body</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:66px">137px</span>
+<span class="zlab" data-l="a3" style="--x:350px;--y:225px">img 1</span>
+<span class="zlab" data-l="b3" style="--x:350px;--y:345px">img 2</span>
+<span class="zlab" data-l="a4" style="--x:300px;--y:72px">img 1</span>
+<span class="zlab" data-l="b4" style="--x:300px;--y:273px">img 2</span>
+<span class="zlab" data-l="c4" style="--x:178px;--y:190px">125px</span>
+<span class="zlab" data-l="a5" style="--x:300px;--y:72px">img 1</span>
+<span class="zlab" data-l="b5" style="--x:100px;--y:72px">img 2</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:112px">200px</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:238px">153px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:378px">body</span>
+<span class="zlab" data-l="a7" style="--x:300px;--y:72px">img 1</span>
+<span class="zlab" data-l="b7" style="--x:100px;--y:72px">img 2</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#d8572a"></i>html</span><span><i style="--c:#7a4fd0"></i>body</span><span><i style="--c:#1f6fd6"></i>img 1</span><span><i style="--c:#d6337c"></i>img 2</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;img>&lt;img></span>&lt;style>*{<span data-on="7" data-tone="2">background:#66DBB8</span>;<span data-on="1">border:solid 32q#1A353C;margin:-8%85</span>;*{<span data-on="2">margin:137-30</span>;*{<span data-on="3">padding:30;border-radius:1in</span>;margin:<span data-on="4">-75</span><span data-on="5">-445</span> <span data-on="6">90%</span><span data-on="4">125</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait deux barres"><h3>1. html fait deux barres</h3><p>Le premier <code>*</code> donne une bordure de 30px à toutes les boîtes. Sur html, 85px de marge de chaque côté placent les deux barres verticales. <code>-8%</code> fait -32px&nbsp;: la bordure du haut sort du canevas.</p></div>
+<div class="cap" data-t="9.5" data-step="body fait la troisième"><h3>2. body fait la troisième</h3><p>-30px sur les côtés posent body juste sur les bordures de html. Les 137px placent sa bordure du haut à <code>y&nbsp;=&nbsp;135</code>&nbsp;: c'est la barre horizontale. Pour l'instant, sa bordure du bas se voit aussi.</p></div>
+<div class="cap" data-t="19" data-step="Deux img vides"><h3>3. Deux img vides</h3><p>Sans image, un img fait 0&nbsp;×&nbsp;0px. Avec la bordure et 30px de padding, il fait 120&nbsp;×&nbsp;120px. <code>1in</code> l'arrondit en anneau. Il n'y a de la place que pour un seul par ligne.</p></div>
+<div class="cap" data-t="30" data-step="Le premier est en place"><h3>4. Le premier est en place</h3><p>125px à gauche et -75px en haut placent le premier anneau. Le second a les mêmes marges, mais il est encore à la ligne suivante, 45px plus bas.</p></div>
+<div class="cap" data-t="39" data-step="Le second recule"><h3>5. Le second recule</h3><p>Avec -445px à droite, le premier img prend -200px sur la ligne. Le second tient donc sur la même ligne, et il commence 200px plus à gauche.</p></div>
+<div class="cap" data-t="48.5" data-step="body s'allonge"><h3>6. body s'allonge</h3><p>La bordure du bas de body fait encore une barre de trop. <code>90%</code> de marge sous les img font 153px. body s'allonge, et cette bordure passe sous le canevas.</p></div>
+<div class="cap" data-t="56.5" data-step="Deux trous verts"><h3>7. Deux trous verts</h3><p>Les img sont peints après html et body. Leur fond a la couleur du canevas&nbsp;: il cache les barres dans les deux trous (en pointillés).</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="143 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 143 caractères</h3><p>Une seule bordure pour quatre boîtes&nbsp;: html et body font les barres, les deux img font les anneaux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes two bars"><h3>1. html makes two bars</h3><p>The first <code>*</code> gives a 30px border to every box. On html, a margin of 85px on each side places the two vertical bars. <code>-8%</code> is -32px: the top border leaves the canvas.</p></div>
+<div class="cap" data-t="9.5" data-step="body makes the third one"><h3>2. body makes the third one</h3><p>-30px on the sides put body right over the borders of html. The 137px place its top border at <code>y&nbsp;=&nbsp;135</code>: this is the horizontal bar. For now, its bottom border shows too.</p></div>
+<div class="cap" data-t="19" data-step="Two empty img"><h3>3. Two empty img</h3><p>Without a picture, an img is 0&nbsp;×&nbsp;0px. With the border and 30px of padding, it is 120&nbsp;×&nbsp;120px. <code>1in</code> rounds it into a ring. There is only room for one per line.</p></div>
+<div class="cap" data-t="30" data-step="The first one is in place"><h3>4. The first one is in place</h3><p>125px on the left and -75px at the top place the first ring. The second one has the same margins, but it is still on the next line, 45px lower.</p></div>
+<div class="cap" data-t="39" data-step="The second one goes back"><h3>5. The second one goes back</h3><p>With -445px on the right, the first img takes -200px on the line. So the second one fits on the same line, and it starts 200px further left.</p></div>
+<div class="cap" data-t="48.5" data-step="body gets longer"><h3>6. body gets longer</h3><p>The bottom border of body still makes one bar too many. <code>90%</code> of margin under the img is 153px. body gets longer, and this border goes below the canvas.</p></div>
+<div class="cap" data-t="56.5" data-step="Two green holes"><h3>7. Two green holes</h3><p>The img are painted after html and body. Their background has the color of the canvas: it hides the bars inside the two holes (dashed).</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="143 characters · 100% match"><h3>8. Result: 143 characters</h3><p>One border for four boxes: html and body make the bars, the two img make the rings.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0319 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', pc = fr ? '\u00a0%' : '%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#66dbb8', INK = '#1a353c';
+  const TONE = { html: '#d8572a', body: '#7a4fd0', i1: '#1f6fd6', i2: '#d6337c' };
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations of the img added one at a time:
+     nothing, padding, margin -75 0 0 125, then -445 on the right, then 90% at the bottom */
+  const S = {
+    html: [[85, -32, 315, 422], [85, -32, 315, 602], [85, -32, 315, 452], [85, -32, 315, 407], [85, -32, 315, 560]],
+    body: [[85, 135, 315, 255], [85, 135, 315, 435], [85, 135, 315, 285], [85, 135, 315, 240], [85, 135, 315, 393]],
+    i1: [[115, 165, 175, 225], [115, 165, 235, 285], [240, 90, 360, 210], [240, 90, 360, 210], [240, 90, 360, 210]],
+    i2: [[175, 165, 235, 225], [115, 285, 235, 405], [240, 135, 360, 255], [40, 90, 160, 210], [40, 90, 160, 210]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { a1: [1.6, 9.5], b1: [2.6, 9.5], c1: [2.6, 9.5], a2: [11.4, 19], b2: [12.4, 19], a3: [25.4, 30], b3: [25.4, 30], a4: [33, 39], b4: [33, 39], c4: [33.6, 39], a5: [42.6, 48.5], b5: [42.6, 48.5], c5: [43.4, 48.5], a6: [51.8, 56.5], b6: [51.8, 56.5], a7: [57.8, 63], b7: [57.8, 63] };
+  return (t) => {
+    const k = [pr(t, 22.4, 24.6), pr(t, 30.8, 32.8), pr(t, 40, 42.4), pr(t, 49.4, 51.6)];
+    const line = 1 - pr(t, 63.4, 64.6), teach = fig.dataset.teach === '1' ? line : 0;
+    const see = win(t, 57.2, 63); /* the bars show through the holes */
+    const done = t >= 64.6;
+    for (const n in E) {
+      const e = E[n];
+      put(e, at(S[n], k));
+      e.style.borderColor = mix(teach, TONE[n], INK);
+      if (n !== 'html') e.style.backgroundColor = mix(teach * (n === 'body' ? 0.18 : 0.35), TONE[n], BG);
+    }
+    for (const n of ['i1', 'i2']) {
+      E[n].style.borderRadius = 60 * pr(t, 24.4, 25.6) + 'px';
+      E[n].style.backgroundColor = `color-mix(in srgb, ${mix(teach * 0.35, TONE[n], BG)} ${(100 - 65 * see).toFixed(1)}%, transparent)`;
+    }
+    E.html.style.opacity = pr(t, 0.4, 1.4); E.body.style.opacity = pr(t, 10, 11);
+    E.i1.style.opacity = pr(t, 19.6, 20.6); E.i2.style.opacity = pr(t, 20.4, 21.4);
+    /* in the final colors, the sides of body are cut: they lie exactly over those of html, no double edge */
+    E.body.style.clipPath = done ? 'inset(0 29px)' : 'none';
+    dash.forEach((d) => { d.style.opacity = see; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9.5 ? '-8' + pc + ' × 400 = -32px · 400 − 2 × 85 = 230px'
+      : t < 19 ? '-32 + 30 + 137 = 135'
+      : t < 30 ? '0 + 2 × 30 + 2 × 30 = 120px'
+      : t < 39 ? '115 + 125 = 240 · 165 − 75 = 90'
+      : t < 48.5 ? '125 + 120 − 445 = -200px · 240 − 200 = 40'
+      : t < 56.5 ? '90' + pc + ' × 170 = 153px · 210 + 153 = 363'
+      : t < 63 ? '120 − 2 × 30 = 60px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
