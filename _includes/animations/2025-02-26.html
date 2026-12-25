@@ -1,0 +1,115 @@
+<figure class="anim t0226" data-duration="64" data-scene="t0226" data-wide="-45 -50 490 420" data-off-label="-41 -47" style="--bg:#46ba67">
+<style>
+.t0226 .scene [data-s]{position:absolute;left:0;top:0;width:0;height:0;opacity:0}
+.t0226 .scene [data-s^="d"]{border-radius:50%}
+.t0226 .scene [data-w]{position:absolute;left:-100px;top:-100px;width:600px;height:500px}
+.t0226 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0;z-index:20}
+.t0226 .scene [data-g="box"]{border-style:solid}
+.t0226 .scene [data-g="box"],.t0226 .scene [data-g="bor"]{box-sizing:content-box;margin:calc(-1.5px * var(--k, 1))}
+.t0226 .scene [data-g="hid"]{border-color:#10231a}
+.t0226 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0226 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#142a1c;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 42 28 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0226 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond vert, à gauche et à droite, un disque crème au-dessus d'un rectangle violet foncé qui descend jusqu'en bas&nbsp;; au milieu, un disque violet foncé sous un rectangle crème qui descend du haut{% else %}On a green background, on the left and on the right, a cream disc above a dark purple rectangle that goes down to the bottom; in the middle, a dark purple disc under a cream rectangle that comes down from the top{% endif %}"><div class="scene">
+<div data-s="d1"></div><div data-s="d2"></div>
+<div data-w><div data-s="s1"></div><div data-s="s2"></div><div data-s="s3"></div></div>
+<div data-s="dot"></div>
+<div data-g="t1" style="left:0;top:0;width:200px;height:300px"></div><div data-g="t2" style="left:200px;top:0;width:200px;height:300px"></div>
+<div data-g="box"></div><div data-g="bor" style="left:180px;top:130px;width:40px;height:40px"></div>
+<div data-g="hid" style="left:180px;top:130px;width:40px;height:18.8px"></div>
+<span class="zlab" data-l="t" style="--x:100px;--y:235px">200 × 300px</span>
+<span class="zlab" data-l="r" style="--x:100px;--y:112px">{% if include.lang == "fr" %}rayon&nbsp;: 20px{% else %}radius: 20px{% endif %}</span>
+<span class="zlab" data-l="u1" style="--x:100px;--y:235px">image</span>
+<span class="zlab" data-l="u2" style="--x:300px;--y:235px">{% if include.lang == "fr" %}la même image{% else %}the same image{% endif %}</span>
+<span class="zlab" data-l="mt" style="--x:200px;--y:65px">130px</span>
+<span class="zlab" data-l="ml" style="--x:90px;--y:215px">180px</span>
+<span class="zlab" data-l="mr" style="--x:310px;--y:215px">180px</span>
+<span class="zlab" data-l="b" style="--x:200px;--y:255px">{% if include.lang == "fr" %}body&nbsp;: 40 × 170px{% else %}body: 40 × 170px{% endif %}</span>
+<span class="zlab" data-l="o" style="--x:200px;--y:112px">{% if include.lang == "fr" %}bordure&nbsp;: 40 × 40px{% else %}border: 40 × 40px{% endif %}</span>
+<span class="zlab" data-l="s1" style="--x:100px;--y:240px">-100px, 40px</span>
+<span class="zlab" data-l="s2" style="--x:300px;--y:240px">100px, 40px</span>
+<span class="zlab" data-l="s3" style="--x:200px;--y:55px">{% if include.lang == "fr" %}0, -151,2px{% else %}0, -151.2px{% endif %}</span>
+<span class="zlab" data-l="h" style="--x:200px;--y:192px">{% if include.lang == "fr" %}pas peint{% else %}not painted{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffd23f"></i>{% if include.lang == "fr" %}fond de html{% else %}background of html{% endif %}</span><span><i style="--c:#e5432d"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span><span><i style="--c:#3b5bdb"></i>{% if include.lang == "fr" %}ombres 1 et 2{% else %}shadows 1 and 2{% endif %}</span><span><i style="--c:#cf7be0"></i>{% if include.lang == "fr" %}ombre 3{% else %}shadow 3{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{*{<span data-on="3">margin:130 45%0</span>;<span data-on="4 5" data-tone="2">color:4C4C6B</span>;<span data-on="4">border-top:dotted 5ch</span>;box-shadow:<span data-on="5">-25vw 5ch,25vw 5ch</span>,<span data-on="6">0-4cm#FAE29E</span>}background:<span data-on="1 2" data-tone="2">0/50%</span><span data-on="1">radial-gradient(1q,#FAE29E 5vw,#46BA67</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un disque dans une image"><h3>1. Un disque dans une image</h3><p>Le fond de html est une image de 200&nbsp;×&nbsp;300px, la moitié du canevas. Le dégradé y peint un disque crème de 20px de rayon, puis du vert, sans fondu.</p></div>
+<div class="cap" data-t="9" data-step="La même image à côté"><h3>2. La même image à côté</h3><p>Un fond se répète tout seul. La deuxième image remplit l'autre moitié. Les deux têtes sont en place, à <code>x&nbsp;=&nbsp;100</code> et <code>x&nbsp;=&nbsp;300</code>.</p></div>
+<div class="cap" data-t="17" data-step="Une boîte vide"><h3>3. Une boîte vide</h3><p>Les marges de body lui laissent 40px de large. Il va de <code>y&nbsp;=&nbsp;130</code> jusqu'en bas. Il n'a pas de fond, on ne voit donc rien pour l'instant.</p></div>
+<div class="cap" data-t="26" data-step="Une bordure d'un seul point"><h3>4. Une bordure d'un seul point</h3><p>La bordure du haut fait 40px d'épaisseur et 40px de long. En pointillés, elle n'a la place que pour un point rond&nbsp;: la tête du milieu.</p></div>
+<div class="cap" data-t="35" data-step="Deux ombres violettes"><h3>5. Deux ombres violettes</h3><p>Une ombre a la taille de toute la boîte, même vide&nbsp;: 40&nbsp;×&nbsp;170px. Ces deux-là partent de 100px sur les côtés et de 40px vers le bas. Sans couleur écrite, elles prennent celle de body.</p></div>
+<div class="cap" data-t="46" data-step="Une ombre crème en haut"><h3>6. Une ombre crème en haut</h3><p>La troisième ombre monte de 151,2px. Elle devrait descendre jusqu'à <code>y&nbsp;=&nbsp;148,8</code>. Mais une ombre n'est jamais peinte sous sa propre boîte&nbsp;: elle s'arrête à <code>y&nbsp;=&nbsp;130</code>.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="159 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 159 caractères</h3><p>html fait les deux têtes crème. body, une boîte vide, fait tout le reste.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One disc in an image"><h3>1. One disc in an image</h3><p>The background of html is an image of 200&nbsp;×&nbsp;300px, half of the canvas. The gradient paints a cream disc in it, with a radius of 20px, then green, with no fade.</p></div>
+<div class="cap" data-t="9" data-step="The same image next to it"><h3>2. The same image next to it</h3><p>A background repeats by itself. The second image fills the other half. The two heads are in place, at <code>x&nbsp;=&nbsp;100</code> and <code>x&nbsp;=&nbsp;300</code>.</p></div>
+<div class="cap" data-t="17" data-step="An empty box"><h3>3. An empty box</h3><p>The margins of body leave it a width of 40px. It goes from <code>y&nbsp;=&nbsp;130</code> to the bottom. It has no background, so there is nothing to see yet.</p></div>
+<div class="cap" data-t="26" data-step="A border of one dot"><h3>4. A border of one dot</h3><p>The top border is 40px thick and 40px long. It is dotted, and there is only room for one round dot: the head in the middle.</p></div>
+<div class="cap" data-t="35" data-step="Two purple shadows"><h3>5. Two purple shadows</h3><p>A shadow has the size of the whole box, even an empty one: 40&nbsp;×&nbsp;170px. These two move 100px to the sides and 40px down. No color is written, so they take the one of body.</p></div>
+<div class="cap" data-t="46" data-step="A cream shadow at the top"><h3>6. A cream shadow at the top</h3><p>The third shadow moves up by 151.2px. It should go down to <code>y&nbsp;=&nbsp;148.8</code>. But a shadow is never painted under its own box: it stops at <code>y&nbsp;=&nbsp;130</code>.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="159 characters · 100% match"><h3>7. Result: 159 characters</h3><p>html makes the two cream heads. body, an empty box, makes all the rest.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0226 = (fig) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const S = by('s'), G = by('g'), L = by('l'), wrap = fig.querySelector('.scene [data-w]'), live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.4, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const CREAM = '#fae29e', INK = '#4c4c6b', UP = 4 * 96 / 2.54;
+  const W = { t: [1, 9], r: [4.4, 9], u1: [11.6, 17], u2: [11.6, 17], mt: [19.8, 26], ml: [19.8, 26], mr: [19.8, 26], b: [19.8, 26], o: [27, 35], s1: [38.4, 46], s2: [38.4, 46], s3: [50, 58], h: [52, 58] };
+  const put = (e, x, y, w, h, o) => { Object.assign(e.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', opacity: o }); };
+  /* a shadow is never painted under its own box: a hole of 40 × 170px, at (180, 130) on the canvas */
+  const HOLE = 'polygon(evenodd,0 0,600px 0,600px 500px,0 500px,0 0,280px 230px,320px 230px,320px 400px,280px 400px,280px 230px)';
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 58.3, 59.8) : 0, done = t >= 58.2;
+    /* html: the disc, then the same image on the right */
+    const r = 20 * pr(t, 1.6, 4), slide = 200 * pr(t, 9.8, 11.4);
+    put(S.d1, 100 - r, 150 - r, 2 * r, 2 * r, r > 0 ? 1 : 0);
+    put(S.d2, 80 + slide, 130, 40, 40, slide > 0 ? 1 : 0);
+    S.d1.style.background = S.d2.style.background = mix(teach, '#ffd23f', CREAM);
+    G.t1.style.opacity = win(t, 0.5, 17);
+    G.t2.style.opacity = slide > 0 ? 1 - pr(t, 16.6, 17) : 0; G.t2.style.left = slide + 'px';
+    /* body: the empty box, its border, its dot */
+    const m = pr(t, 17.8, 19.6);
+    put(G.box, 180 * m, 130 * m, 400 - 360 * m, 300 - 130 * m, win(t, 17.2, 58));
+    G.bor.style.opacity = win(t, 26.6, 35);
+    const q = 20 * pr(t, 28.4, 30);
+    put(S.dot, 200 - q, 150 - q, 2 * q, 2 * q, q > 0 ? 1 : 0);
+    S.dot.style.background = mix(teach, '#e5432d', INK); S.dot.style.borderRadius = '50%';
+    /* the shadows leave the box; coordinates inside the wrapper are 100px further */
+    wrap.style.clipPath = done ? 'none' : HOLE;
+    const k = pr(t, 36, 38.2), u = pr(t, 47, 49.8) * UP;
+    put(S.s1, 280 - 100 * k, 230 + 40 * k, 40, 170, k > 0 ? 1 : 0);
+    put(S.s2, 280 + 100 * k, 230 + 40 * k, 40, 170, k > 0 ? 1 : 0);
+    put(S.s3, 280, 230 - u, 40, done ? u : 170, u > 0 ? 1 : 0);
+    S.s1.style.background = S.s2.style.background = mix(teach, '#3b5bdb', INK);
+    S.s3.style.background = mix(teach, '#cf7be0', CREAM);
+    G.hid.style.opacity = win(t, 50.6, 58);
+    for (const l in L) L[l].style.opacity = win(t, ...W[l]);
+    live.textContent = step === 0 ? n('50% × 400 = 200px · 5% × 400 = 20px')
+      : step === 1 ? '2 × 200 = 400px'
+      : step === 2 ? n('45% × 400 = 180px · 400 − 2 × 180 = 40px')
+      : step === 3 ? '5ch = 40px'
+      : step === 4 ? n('25% × 400 = 100px · 130 + 40 = 170')
+      : step === 5 ? n('4cm = 151.2px · 300 − 151.2 = 148.8')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
