@@ -1,0 +1,105 @@
+<figure class="anim t0215" data-duration="65" data-scene="t0215" data-wide="-40 -20 480 490" data-off-label="-34 440" style="--bg:#fade8b">
+<style>
+.t0215 .scene [data-b]{position:absolute;left:0;top:0;box-sizing:border-box}
+.t0215 .scene [data-o]{position:absolute;left:0;top:0;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0;z-index:30}
+.t0215 .scene [data-m]{position:absolute;background:#101528;opacity:0;z-index:30}
+.t0215 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0215 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0215 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, une tour verte sur une base plus large, avec une petite ouverture rectangulaire juste au-dessus de la base{% else %}On a pale yellow background, a green tower on a wider base, with a small rectangular opening just above the base{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-o="html"></div><div data-o="body"></div>
+<div data-m style="left:199.25px;top:0;width:1.5px;height:169px"></div><div data-m style="left:0;top:249.25px;width:180px;height:1.5px"></div><div data-m style="left:220px;top:249.25px;width:180px;height:1.5px"></div>
+<span class="zlab" data-l="t1" style="--x:200px;--y:85px">169px</span>
+<span class="zlab" data-l="l1" style="--x:90px;--y:250px">180px</span>
+<span class="zlab" data-l="r1" style="--x:310px;--y:250px">180px</span>
+<span class="zlab" data-l="h1" style="--x:252px;--y:184px">html</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="s2" style="--x:256px;--y:269px">200px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:392px">{% if include.lang == "fr" %}body&nbsp;: 80 × 0px{% else %}body: 80 × 0px{% endif %}</span>
+<span class="zlab" data-l="u3" style="--x:200px;--y:129px">80px</span>
+<span class="zlab" data-l="l3" style="--x:140px;--y:240px">80px</span>
+<span class="zlab" data-l="r3" style="--x:260px;--y:240px">80px</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:240px">html</span>
+<span class="zlab" data-l="y4" style="--x:200px;--y:36px">y = {% if include.lang == "fr" %}14,35{% else %}14.35{% endif %}</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:269px">html</span>
+<span class="zlab" data-l="w5" style="--x:200px;--y:244px">240 × 160px</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:392px">body</span>
+<span class="zlab" data-l="w6" style="--x:200px;--y:150px">40 × {% if include.lang == "fr" %}45,35px{% else %}45.35px{% endif %}</span>
+<span class="zlab" data-l="y6" style="--x:351px;--y:198px">y = {% if include.lang == "fr" %}214,35{% else %}214.35{% endif %}</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#5b8def"></i>ombre de html</span><span><i style="--c:#ff7a66"></i>ombre de body</span>{% else %}<span><i style="--c:#5b8def"></i>shadow of html</span><span><i style="--c:#ff7a66"></i>shadow of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="6" data-tone="2">background:#FADE8B</span>;<span data-on="1">margin:169 45%</span>;<span data-on="5">box-shadow:0<span data-on="4">-79q</span> 0 <span data-on="3">5em#61A74E</span></span>;*{<span data-on="2">margin:200-20</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte étroite"><h3>1. Une boîte étroite</h3><p>html commence à 169px du haut. 45&nbsp;% de marge de chaque côté, c'est 180px&nbsp;: il reste 40px de large. Pour l'instant, body a les mêmes marges.</p></div>
+<div class="cap" data-t="10" data-step="body passe sous le canevas"><h3>2. body passe sous le canevas</h3><p>Le deuxième <code>*</code> ne vise que body. Sa marge de 200px étire html à 200px de haut. Ses -20px l'élargissent à 80px. body est vide&nbsp;: sa hauteur est de 0.</p></div>
+<div class="cap" data-t="20" data-step="Une ombre avec un trou"><h3>3. Une ombre avec un trou</h3><p><code>5em</code> fait dépasser l'ombre de 80px de chaque côté de html. Une ombre extérieure n'est jamais peinte sous sa propre boîte&nbsp;: il reste un trou de 40px de large.</p></div>
+<div class="cap" data-t="30" data-step="L'ombre monte"><h3>4. L'ombre monte</h3><p><code>-79q</code> monte l'ombre de 74,65px. C'est la tour, de x&nbsp;=&nbsp;100 à x&nbsp;=&nbsp;300. Le trou ne bouge pas, il suit html&nbsp;: il descend jusqu'en bas du canevas.</p></div>
+<div class="cap" data-t="40" data-step="La même ombre pour body"><h3>5. La même ombre pour body</h3><p>body reçoit la même déclaration. 80px de plus de chaque côté donnent 240px de large&nbsp;: c'est la base. Elle est peinte par-dessus l'ombre de html, et ferme le bas du trou.</p></div>
+<div class="cap" data-t="50" data-step="Ce qui reste du trou"><h3>6. Ce qui reste du trou</h3><p>Le trou commence en haut de html, à y&nbsp;=&nbsp;169, et s'arrête à l'ombre de body. On y voit le fond du canevas. En pointillés&nbsp;: la boîte de html, qui continue sous la base.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="88 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 88 caractères</h3><p>Une ombre écrite une fois et peinte deux fois&nbsp;: la tour autour de html, la base autour de body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A narrow box"><h3>1. A narrow box</h3><p>html starts 169px from the top. A margin of 45% on each side is 180px: a width of 40px is left. For now, body has the same margins.</p></div>
+<div class="cap" data-t="10" data-step="body goes below the canvas"><h3>2. body goes below the canvas</h3><p>The second <code>*</code> only matches body. Its margin of 200px stretches html to a height of 200px. Its -20px make it 80px wide. body is empty: its height is 0.</p></div>
+<div class="cap" data-t="20" data-step="A shadow with a hole"><h3>3. A shadow with a hole</h3><p><code>5em</code> makes the shadow stick out by 80px on each side of html. An outer shadow is never painted under its own box: a hole 40px wide is left.</p></div>
+<div class="cap" data-t="30" data-step="The shadow goes up"><h3>4. The shadow goes up</h3><p><code>-79q</code> moves the shadow up by 74.65px. This is the tower, from x&nbsp;=&nbsp;100 to x&nbsp;=&nbsp;300. The hole does not move, it follows html: it goes down to the bottom of the canvas.</p></div>
+<div class="cap" data-t="40" data-step="The same shadow for body"><h3>5. The same shadow for body</h3><p>body gets the same declaration. 80px more on each side give a width of 240px: this is the base. It is painted over the shadow of html, and closes the bottom of the hole.</p></div>
+<div class="cap" data-t="50" data-step="What is left of the hole"><h3>6. What is left of the hole</h3><p>The hole starts at the top of html, at y&nbsp;=&nbsp;169, and stops at the shadow of body. The canvas shows through it. Dashed: the box of html, which goes on under the base.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="88 characters · 100% match"><h3>7. Result: 88 characters</h3><p>One shadow, written once and painted twice: the tower around html, the base around body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0215 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.dataset[a], e]));
+  const E = by('b'), O = by('o'), marks = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#61a74e', BLUE = '#5b8def', RED = '#ff7a66', UP = 79 * 96 / 101.6;
+  /* boxes [left, top, width, height], measured in Chrome: no margin, first rule alone, full code */
+  const S = { html: [[0, 0, 400, 300], [180, 169, 40, 169], [180, 169, 40, 200]], body: [[198, 338, 4, 0], [198, 338, 4, 0], [160, 369, 80, 0]] };
+  const W = { t1: [3.4, 10], l1: [3.4, 10], r1: [3.4, 10], h1: [3.4, 10], h2: [13.4, 20], s2: [13.4, 20], b2: [13.4, 20], u3: [23.6, 30], l3: [23.6, 30], r3: [23.6, 30], h3: [23.6, 30],
+    y4: [33.8, 40], h4: [33.8, 40], w5: [44.6, 50], b5: [44.6, 50], w6: [51.2, 60], y6: [51.2, 60] };
+  return (t) => {
+    const k1 = pr(t, 1, 3.2), k2 = pr(t, 11, 13.2), line = 1 - pr(t, 60.3, 61.2);
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 60.4, 61.8) : 0;
+    const see = win(t, 50.6, 60); /* the box of html shows through the base */
+    const sh = { html: [pr(t, 20.8, 23.2), pr(t, 31, 33.4), BLUE], body: [pr(t, 40.8, 42.6), pr(t, 42.8, 44.4), RED] };
+    for (const n of ['html', 'body']) {
+      const [x, y, w, h] = S[n][0].map((v, j) => v + (S[n][1][j] - v) * k1 + (S[n][2][j] - S[n][1][j]) * k2);
+      const [grow, up, col] = sh[n], e = E[n], o = O[n];
+      e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px';
+      const ink = mix(teach, col, INK);
+      e.style.boxShadow = grow > 0 ? `0 ${-UP * up}px 0 ${80 * grow}px ${n === 'body' && see > 0 ? `color-mix(in srgb, ${ink} ${(100 - 25 * see).toFixed(1)}%, transparent)` : ink}` : 'none';
+      o.style.left = x + 'px'; o.style.top = y + 'px'; o.style.width = w + 'px'; o.style.height = h + 'px';
+    }
+    O.html.style.opacity = line * pr(t, 0.2, 0.8);
+    O.body.style.opacity = line * pr(t, 10.2, 11);
+    marks.forEach((m) => { m.style.opacity = win(t, 3.2, 10); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 180 = 40px'
+      : t < 20 ? '169 + 200 = 369 · 40 + 2 × 20 = 80px'
+      : t < 30 ? '40 + 2 × 80 = 200px'
+      : t < 40 ? num('169 − 80 − 74.65 = 14.35')
+      : t < 50 ? num('80 + 2 × 80 = 240px · 369 − 80 − 74.65 = 214.35')
+      : t < 60 ? num('214.35 − 169 = 45.35px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
