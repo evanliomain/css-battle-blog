@@ -1,0 +1,119 @@
+<figure class="anim t0304" data-duration="70" data-scene="t0304" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#4a9a86">
+<style>
+.t0304 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0304 .scene [data-b="html"]{width:400px;height:300px;border:0 solid #0000;background:#4a9a86}
+.t0304 .scene [data-b="body"]{outline:0}
+.t0304 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0304 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;opacity:0}
+.t0304 .scene svg path{fill:none;stroke:#101528;stroke-width:calc(2.5px * var(--k, 1))}
+.t0304 .scene svg path.t0304-dash{stroke-width:calc(1.5px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(4px * var(--k, 1))}
+.t0304 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0304 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0304 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un nœud papillon vert sur un fond vert très pâle : deux triangles sur les côtés, une bande horizontale et un disque au milieu{% else %}A green bow tie on a very pale green background: two triangles on the sides, a horizontal band and a disc in the middle{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-g="in"></div><div data-g="body"></div>
+<svg data-v="miter" viewBox="0 0 400 300" aria-hidden="true"><path d="M0 0L77 100M400 0L323 100M0 300L77 200M400 300L323 200"/><path class="t0304-dash" d="M77 0V100H0"/></svg>
+<svg data-v="ray" viewBox="0 0 400 300" aria-hidden="true"><path d="M200 150H284M200 146V154"/></svg>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html{% if include.lang == "fr" %}&nbsp;: 400 × 300px{% else %}: 400 × 300px{% endif %}</span>
+<span class="zlab" data-l="s2l" style="--x:38px;--y:150px">77px</span>
+<span class="zlab" data-l="s2r" style="--x:362px;--y:150px">77px</span>
+<span class="zlab" data-l="s2t" style="--x:200px;--y:38px">77px</span>
+<span class="zlab" data-l="s2b" style="--x:200px;--y:262px">77px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">246 × 146px</span>
+<span class="zlab" data-l="b3t" style="--x:200px;--y:50px">100px</span>
+<span class="zlab" data-l="b3b" style="--x:200px;--y:250px">100px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:150px">246 × 100px</span>
+<span class="zlab" data-l="d4v" style="--x:104px;--y:50px">100px</span>
+<span class="zlab" data-l="d4h" style="--x:38px;--y:117px">77px</span>
+<span class="zlab" data-l="m5a" style="--x:200px;--y:150px">246 × 100px</span>
+<span class="zlab" data-l="m5b" style="--x:200px;--y:150px">314 × 168px</span>
+<span class="zlab" data-l="m5t" style="--x:200px;--y:83px">34px</span>
+<span class="zlab" data-l="m5l" style="--x:60px;--y:176px">34px</span>
+<span class="zlab" data-l="r6" style="--x:242px;--y:136px">84px</span>
+<span class="zlab" data-l="p7t" style="--x:200px;--y:83px">34px</span>
+<span class="zlab" data-l="p7u" style="--x:200px;--y:217px">34px</span>
+<span class="zlab" data-l="p7c" style="--x:200px;--y:150px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}bordures transparentes{% else %}transparent borders{% endif %}</span><span><i style="--c:#ffd166"></i>{% if include.lang == "fr" %}bordures du haut et du bas{% else %}top and bottom borders{% endif %}</span><span><i style="--c:#ff7a66"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1 7">*{background:#4a9a86}</span>&amp;{<span data-on="2 4">border:82Q solid#0000</span>;<span data-on="3 4" data-tone="2">border-block:25vw solid#ebf6f0</span>;*{<span data-on="5">margin:-34</span>;<span data-on="6">clip-path:circle(</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Tout est vert"><h3>1. Tout est vert</h3><p><code>*</code> donne un fond vert à html et à body. Celui de html va à tout le canevas. En mode quirks, html remplit la fenêtre&nbsp;: 400&nbsp;×&nbsp;300px.</p></div>
+<div class="cap" data-t="7" data-step="Des bordures invisibles"><h3>2. Des bordures invisibles</h3><p><code>82Q</code> font 77px une fois arrondis. <code>#0000</code> est transparent&nbsp;: le vert du canevas se voit à travers. Les bordures sont là, et elles prennent de la place.</p></div>
+<div class="cap" data-t="16" data-step="Du pâle en haut et en bas"><h3>3. Du pâle en haut et en bas</h3><p><code>border-block</code> remplace les bordures du haut et du bas. <code>25vw</code> font 100px. Il reste 100px au milieu&nbsp;: c'est la bande.</p></div>
+<div class="cap" data-t="26" data-step="Les coins font les biais"><h3>4. Les coins font les biais</h3><p>Dans chaque coin, les deux bordures s'arrêtent sur la même ligne. Elle avance de 77px pendant qu'elle descend de 100px. C'est un côté du nœud papillon.</p></div>
+<div class="cap" data-t="35" data-step="body dépasse"><h3>5. body dépasse</h3><p>Sans marge, body remplirait l'intérieur de html. Avec -34px, il gagne 34px de chaque côté. Il passe par-dessus les bordures.</p></div>
+<div class="cap" data-t="45" data-step="Un cercle non fermé"><h3>6. Un cercle non fermé</h3><p>La fin du code ferme la parenthèse. Sans rayon, le cercle va jusqu'au côté le plus proche&nbsp;: 84px, la moitié de la hauteur de body.</p></div>
+<div class="cap" data-t="54" data-step="Le disque couvre le pâle"><h3>7. Le disque couvre le pâle</h3><p>body est peint après html. Dans la bande (en pointillés), il est vert sur vert. Il ne se voit que là où il couvre les bordures pâles, sur 34px en haut et en bas.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 113 caractères</h3><p>Deux bordures pâles, deux bordures invisibles et un disque.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Everything is green"><h3>1. Everything is green</h3><p><code>*</code> gives html and body a green background. The one of html goes to the whole canvas. In quirks mode, html fills the window: 400&nbsp;×&nbsp;300px.</p></div>
+<div class="cap" data-t="7" data-step="Borders you can't see"><h3>2. Borders you can't see</h3><p><code>82Q</code> is 77px once rounded. <code>#0000</code> is transparent: the green of the canvas shows through. The borders are there, and they take up room.</p></div>
+<div class="cap" data-t="16" data-step="Pale at the top and bottom"><h3>3. Pale at the top and bottom</h3><p><code>border-block</code> replaces the top and bottom borders. <code>25vw</code> is 100px. 100px are left in the middle: this is the band.</p></div>
+<div class="cap" data-t="26" data-step="The corners make the slants"><h3>4. The corners make the slants</h3><p>In each corner, the two borders stop on the same line. It moves 77px sideways while it goes down 100px. This is one side of the bow tie.</p></div>
+<div class="cap" data-t="35" data-step="body sticks out"><h3>5. body sticks out</h3><p>With no margin, body would fill the inside of html. With -34px, it gains 34px on each side. It goes over the borders.</p></div>
+<div class="cap" data-t="45" data-step="A circle left open"><h3>6. A circle left open</h3><p>The end of the code closes the parenthesis. Without a radius, the circle goes to the closest side: 84px, half the height of body.</p></div>
+<div class="cap" data-t="54" data-step="The disc covers the pale parts"><h3>7. The disc covers the pale parts</h3><p>body is painted after html. Inside the band (dashed), it is green on green. It only shows where it covers the pale borders, over 34px at the top and at the bottom.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="113 characters · 100% match"><h3>8. Result: 113 characters</h3><p>Two pale borders, two invisible ones and a disc.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0304 = (fig) => {
+  const q = (s) => fig.querySelector(s);
+  const live = q('.live'), html = q('[data-b="html"]'), body = q('[data-b="body"]');
+  const gIn = q('[data-g="in"]'), gBody = q('[data-g="body"]'), miter = q('[data-v="miter"]'), ray = q('[data-v="ray"]');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const GREEN = '#4a9a86', PALE = '#ebf6f0', LILAC = '#a99bff', GOLD = '#ffd166', RED = '#ff7a66';
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { h1: [1, 7], s2l: [10, 16], s2r: [10, 16], s2t: [10, 16], s2b: [10, 16], c2: [10.6, 16], b3t: [20, 26], b3b: [20, 26], c3: [20.6, 26], d4v: [28.6, 35], d4h: [28.2, 35], m5a: [36.4, 38.6], m5b: [41.2, 45], m5t: [41.2, 45], m5l: [41.2, 45], r6: [50, 54], p7t: [57, 64], p7u: [57, 64], p7c: [56, 64] };
+  return (t) => {
+    /* sizes measured in Chrome: borders 77px, then 100px at the top and bottom; body 246 x 100px, then 314 x 168px */
+    const side = 77 * pr(t, 8, 9.8), tb = side + 23 * pr(t, 18, 19.6), pale = pr(t, 16.8, 17.8);
+    const real = pr(t, 64.4, 65.6), teach = fig.dataset.teach === '1' ? 1 - real : 0, line = 1 - real;
+    const m = 34 * pr(t, 39, 41), cut = pr(t, 46.6, 49);
+    const inline = mix(teach, LILAC, 'transparent');
+    const block = mix(pale, mix(teach, GOLD, PALE), inline);
+    html.style.opacity = 1;
+    html.style.borderWidth = `${tb}px ${side}px`;
+    html.style.borderColor = `${block} ${inline}`;
+    html.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    html.style.outlineStyle = line ? 'solid' : 'none';
+    put(gIn, side, tb, 400 - 2 * side, 300 - 2 * tb);
+    gIn.style.opacity = Math.max(Math.min(pr(t, 7.6, 8.2), 1 - pr(t, 35.4, 36)), win(t, 55, 64.4));
+    put(body, 77 - m, 100 - m, 246 + 2 * m, 100 + 2 * m);
+    body.style.opacity = pr(t, 35.6, 36.4);
+    body.style.backgroundColor = mix(teach, `color-mix(in srgb, ${RED} ${(100 - 35 * win(t, 55, 64.6)).toFixed(1)}%, transparent)`, GREEN);
+    /* the circle starts around the whole box (radius 178.1px) and closes to 84px */
+    body.style.clipPath = t < 46.6 ? 'none' : t >= 49 ? 'circle()' : `circle(${(178.1 - 94.1 * cut).toFixed(2)}px)`;
+    put(gBody, 77 - m, 100 - m, 246 + 2 * m, 100 + 2 * m);
+    gBody.style.opacity = win(t, 35.6, 54.4);
+    miter.style.opacity = win(t, 27, 35);
+    ray.style.opacity = win(t, 49.4, 54);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 7 ? '400 × 300px'
+      : t < 16 ? (fr ? '82Q = 77,48px → 77px · 400 − 2 × 77 = 246px' : '82Q = 77.48px → 77px · 400 − 2 × 77 = 246px')
+      : t < 26 ? (fr ? '25\u00a0%' : '25%') + ' × 400 = 100px · 300 − 2 × 100 = 100px'
+      : t < 35 ? (fr ? '(0 ; 0) → (77 ; 100)' : '(0, 0) → (77, 100)').replace(/ ;/g, '\u00a0;')
+      : t < 45 ? '246 + 2 × 34 = 314px · 100 + 2 × 34 = 168px'
+      : t < 54 ? '168 ÷ 2 = 84px'
+      : t < 64 ? '84 − 50 = 34px'
+      : (q('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
