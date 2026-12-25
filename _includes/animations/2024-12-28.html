@@ -1,0 +1,137 @@
+<figure class="anim t1228" data-duration="75" data-scene="t1228" data-wide="-50 -40 500 380" data-off-label="-45 -35" style="--bg:#3f4869">
+<style>
+.t1228 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t1228 .scene [data-b=page]{left:0;top:0;width:400px;height:300px}
+.t1228 .scene [data-c]{position:absolute;left:0;width:400px;overflow:hidden}
+.t1228 .scene [data-c=up]{top:0;height:120px}
+.t1228 .scene [data-c=down]{top:180px;height:120px}
+.t1228 .scene [data-c=bup]{top:0;height:121px}
+.t1228 .scene [data-c=bdown]{top:179px;height:121px}
+.t1228 .scene [data-c] i{position:absolute;left:110px;width:180px;height:60px;opacity:0}
+.t1228 .scene [data-c^=b] i{width:60px}
+.t1228 .scene [data-b=body]{left:110px;top:120px;width:60px;height:60px;background:#61a74f}
+.t1228 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) solid #fff;opacity:0}
+.t1228 .scene [data-o=body]{border-color:#0d2a14}
+.t1228 .scene [data-o^=b]:not([data-o=body]){border-style:dashed;border-color:#101528}
+.t1228 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;fill:none}
+.t1228 .scene svg *{stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke;opacity:0}
+.t1228 .scene svg [data-s=in],.t1228 .scene svg [data-s=out]{stroke-dasharray:4 3}
+.t1228 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1228 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t1228:not([data-view="wide"]) .scene [data-l=d2],.t1228:not([data-view="wide"]) .scene [data-l=d3]{--x:54px!important}
+@media (max-width:700px){.t1228 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, un C en trois couleurs&nbsp;: une barre orange en haut, un carré vert à gauche, une barre rouge en bas{% else %}On a slate blue background, a C in three colors: an orange bar at the top, a green square on the left, a red bar at the bottom{% endif %}"><div class="scene">
+<div data-b="page"></div>
+<div data-c="up"><i></i></div><div data-c="down"><i></i></div><div data-c="bup"><i></i></div><div data-c="bdown"><i></i></div>
+<div data-b="body"></div>
+<div data-o="html"></div><div data-o="bup"></div><div data-o="bdown"></div><div data-o="body"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><path data-s="m1" d="M200 0V120M194 0H206M194 120H206"/><path data-s="m2" d="M0 150H110.4M0 144V156M110.4 144V156"/><path data-s="m3" d="M169.55 150H289.6M169.55 144V156M289.6 144V156"/><path data-s="hs" d="M304 120V60.3M298 67L304 60.3L310 67M304 180V239.7M298 233L304 239.7L310 233"/><path data-s="bs"/><path data-s="in" d="M110.39 101.08a19.2 19.2 0 1 0 38.4 0a19.2 19.2 0 1 0 -38.4 0M110.39 198.92a19.2 19.2 0 1 0 38.4 0a19.2 19.2 0 1 0 -38.4 0"/><path data-s="out" d="M110.39 79.48a19.2 19.2 0 1 0 38.4 0a19.2 19.2 0 1 0 -38.4 0M110.39 220.52a19.2 19.2 0 1 0 38.4 0a19.2 19.2 0 1 0 -38.4 0"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:202px">{% if include.lang == "fr" %}html&nbsp;: 179,2 × 60px{% else %}html: 179.2 × 60px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:262px;--y:60px">{% if include.lang == "fr" %}30&nbsp;% = 120px{% else %}30% = 120px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:55px;--y:124px">{% if include.lang == "fr" %}138 → 110,4px{% else %}138 → 110.4px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:140px;--y:202px">{% if include.lang == "fr" %}body&nbsp;: 59,2 × 60px{% else %}body: 59.2 × 60px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:236px;--y:98px">{% if include.lang == "fr" %}67&nbsp;% = 120,1px{% else %}67% = 120.1px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:354px;--y:90px">{% if include.lang == "fr" %}↑ 59,7px{% else %}↑ 59.7px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:354px;--y:210px">{% if include.lang == "fr" %}↓ 59,7px{% else %}↓ 59.7px{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:42px">{% if include.lang == "fr" %}3ch → 19,2px{% else %}3ch → 19.2px{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:46px;--y:112px">{% if include.lang == "fr" %}coin vide{% else %}empty corner{% endif %}</span>
+<span class="zlab" data-l="d3" style="--x:46px;--y:188px">{% if include.lang == "fr" %}coin vide{% else %}empty corner{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:50px;--y:96px">{% if include.lang == "fr" %}↑ 47,8px{% else %}↑ 47.8px{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:50px;--y:204px">{% if include.lang == "fr" %}↓ 47,8px{% else %}↓ 47.8px{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:276px;--y:264px">{% if include.lang == "fr" %}un seul zoom&nbsp;: 59,7px{% else %}one zoom: 59.7px{% endif %}</span>
+<span class="zlab" data-l="f2" style="--x:276px;--y:264px">{% if include.lang == "fr" %}deux zooms&nbsp;: 47,8px{% else %}two zooms: 47.8px{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffe28a"></i>{% if include.lang == "fr" %}ombre orange de body{% else %}orange shadow of body{% endif %}</span><span><i style="--c:#ffa3bd"></i>{% if include.lang == "fr" %}ombre rouge de body{% else %}red shadow of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">margin:0 67%0 0;background:#61A74F</span>;<span data-on="1 5 6" data-tone="2">zoom:.8</span>;<span data-on="3 5 6">box-shadow:0-79q#EA9A52,0 79q#AA3440</span>}&amp;{<span data-on="1">margin:30%138;background:#3F4869</span>;<span data-on="4">border-radius:3ch</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html au milieu"><h3>1. html au milieu</h3><p><code>zoom:.8</code> réduit 138 à 110,4px, mais pas les 30&nbsp;%&nbsp;: ils restent à 120px. html fait 179,2 × 60px, et son bleu va à tout le canevas.</p></div>
+<div class="cap" data-t="11" data-step="body est le carré"><h3>2. body est le carré</h3><p>body prend toute la hauteur de html. Une marge de 67&nbsp;% à droite lui laisse 59,2px de large, à gauche.</p></div>
+<div class="cap" data-t="20" data-step="Deux copies de html"><h3>3. Deux copies de html</h3><p>Les deux ombres de html n'ont pas de flou. L'une monte de 59,7px, l'autre descend d'autant&nbsp;: la barre orange et la barre rouge.</p></div>
+<div class="cap" data-t="30" data-step="Trop de coins ronds"><h3>4. Trop de coins ronds</h3><p><code>border-radius:3ch</code> arrondit html, donc les quatre coins de chaque copie. Deux d'entre eux laissent un vide contre le carré vert.</p></div>
+<div class="cap" data-t="41" data-step="body a les mêmes ombres"><h3>5. body a les mêmes ombres</h3><p>La même liste, mais body est zoomé deux fois&nbsp;: ses copies ne bougent que de 47,8px. Leurs coins sont carrés, et elles remplissent les deux vides.</p></div>
+<div class="cap" data-t="53" data-step="Pourquoi plus court, c'est mieux"><h3>6. Pourquoi plus court, c'est mieux</h3><p>Avec un seul zoom, les copies de body iraient aussi à 59,7px, et rendraient carrés les coins extérieurs. Avec 47,8px, elles ne touchent que le tout dernier bout de la courbe.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="141 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 141 caractères</h3><p>Deux boîtes, une liste de deux ombres, et un zoom qui compte double sur body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html in the middle"><h3>1. html in the middle</h3><p><code>zoom:.8</code> shrinks 138 to 110.4px, but not the 30%: they stay 120px. html is 179.2 × 60px, and its blue goes to the whole canvas.</p></div>
+<div class="cap" data-t="11" data-step="body is the square"><h3>2. body is the square</h3><p>body takes the full height of html. A right margin of 67% leaves it 59.2px of width, on the left.</p></div>
+<div class="cap" data-t="20" data-step="Two copies of html"><h3>3. Two copies of html</h3><p>The two shadows of html have no blur. One goes up by 59.7px, the other goes down by as much: the orange bar and the red bar.</p></div>
+<div class="cap" data-t="30" data-step="Too many round corners"><h3>4. Too many round corners</h3><p><code>border-radius:3ch</code> rounds html, so it rounds the four corners of each copy. Two of them leave a gap next to the green square.</p></div>
+<div class="cap" data-t="41" data-step="body has the same shadows"><h3>5. body has the same shadows</h3><p>Same list, but body is zoomed twice: its copies only move by 47.8px. They have square corners, and they fill the two gaps.</p></div>
+<div class="cap" data-t="53" data-step="Why shorter is better"><h3>6. Why shorter is better</h3><p>With a single zoom, the copies of body would move by 59.7px too, and square the outer corners. With 47.8px, they only touch the very end of the curve.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="141 characters · 100% match"><h3>7. Result: 141 characters</h3><p>Two boxes, one list of two shadows, and a zoom that counts twice on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1228 = (fig) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const B = by('b'), C = by('c'), O = by('o'), S = by('s');
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const rgb = (a, b, k) => `rgb(${lerp(a, b, k).map((v) => v.toFixed(1)).join(' ')})`;
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* shadow offsets: 79q zoomed once, then twice; 3ch zoomed once */
+  const Q = 79 * 96 / 101.6, D1 = Q * 0.8, D2 = Q * 0.64, R = 19.2;
+  const W = { a1: [4.8, 11], a2: [2.6, 11], a3: [3.6, 11], b1: [14, 20], b2: [12.2, 20], c1: [24, 30], c2: [24, 30], d1: [33, 41], d2: [34.6, 41], d3: [34.6, 41], e1: [45, 53], e2: [45, 53], f1: [56.4, 60.4], f2: [62, 67] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 67.2, 68.6) : 0;
+    const line = 1 - pr(t, 66.6, 67.4);
+    B.page.style.background = rgb([237, 240, 247], [63, 72, 105], pr(t, 0.2, 1.4));
+    const box = lerp([0, 0, 400, 300], [110, 120, 290, 180], pr(t, 1.6, 3.6));
+    put(O.html, box);
+    const rad = R * pr(t, 31, 33);
+    O.html.style.borderRadius = rad + 'px';
+    O.html.style.opacity = win(t, 0.4, 41);
+    const kb = pr(t, 12.4, 14);
+    B.body.style.width = 180 - 120 * kb + 'px';
+    B.body.style.opacity = pr(t, 11.2, 12);
+    O.body.style.transform = 'translate(110px,120px)'; O.body.style.width = 180 - 120 * kb + 'px'; O.body.style.height = '60px';
+    O.body.style.opacity = Math.max(win(t, 11.2, 20), win(t, 41.4, 53));
+    const h = D1 * pr(t, 21.4, 23.8);
+    const up = C.up.firstChild, down = C.down.firstChild, bup = C.bup.firstChild, bdown = C.bdown.firstChild;
+    up.style.top = 120 - h + 'px'; down.style.top = h - 60 + 'px';
+    up.style.background = '#ea9a52'; down.style.background = '#aa3440';
+    up.style.borderRadius = down.style.borderRadius = rad + 'px';
+    up.style.opacity = down.style.opacity = t > 21.4 ? 1 : 0;
+    /* body's copies: 47.8px, then 59.7px as if there were one zoom, then back */
+    const b = D2 * pr(t, 42.6, 44.8) + (D1 - D2) * (pr(t, 54.6, 56.2) - pr(t, 60.4, 62));
+    bup.style.top = 120 - b + 'px'; bdown.style.top = b - 59 + 'px';
+    bup.style.background = rgb([234, 154, 82], [255, 226, 138], teach);
+    bdown.style.background = rgb([170, 52, 64], [255, 163, 189], teach);
+    bup.style.opacity = bdown.style.opacity = t > 42.6 ? 1 : 0;
+    put(O.bup, [110, 120 - b, 170, 180 - b]); put(O.bdown, [110, 120 + b, 170, 180 + b]);
+    O.bup.style.opacity = O.bdown.style.opacity = win(t, 42.6, 53.4);
+    S.bs.setAttribute('d', `M100 120V${120 - b}M94 ${127 - b}L100 ${120 - b}L106 ${127 - b}M100 180V${180 + b}M94 ${173 + b}L100 ${180 + b}L106 ${173 + b}`);
+    S.m1.style.opacity = win(t, 2.6, 11); S.m2.style.opacity = win(t, 3.6, 11);
+    S.m3.style.opacity = win(t, 12.2, 20);
+    S.hs.style.opacity = win(t, 23.6, 30);
+    S.in.style.opacity = win(t, 33.4, 42.4);
+    S.bs.style.opacity = win(t, 44.4, 67) * line;
+    S.out.style.opacity = win(t, 54, 67) * line;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 11 ? '400 − 2 × 110.4 = 179.2px · 300 − 2 × 120 = 60px'
+      : t < 20 ? '179.22 − 120.06 = 59.16px'
+      : t < 30 ? '79q = 74.6px · 74.6 × 0.8 = 59.7px'
+      : t < 41 ? '3ch = 24px · 24 × 0.8 = 19.2px'
+      : t < 53 ? '74.6 × 0.8 × 0.8 = 47.8px'
+      : t < 67 ? (t > 54.6 && t < 60.4 ? '74.6 × 0.8 = 59.7px' : '74.6 × 0.64 = 47.8px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = t < 67 ? (fr ? text.replace(/(\d)\.(\d)/g, '$1,$2').replace('%', '\u00a0%') : text).split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ') : text;
+  };
+};
+</script>
+</figure>
