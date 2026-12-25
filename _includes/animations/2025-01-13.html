@@ -1,0 +1,135 @@
+<figure class="anim t0113" data-duration="62" data-scene="t0113" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#587795">
+<style>
+.t0113 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0113 .scene [data-b="tile"],.t0113 .scene [data-b="body"]{overflow:hidden}
+.t0113 .scene [data-b] i{position:absolute;border-radius:50%}
+.t0113 .scene [data-b="body"] b{position:absolute;width:59.53px;height:60px}
+.t0113 .scene [data-b="body"] b i{left:19.66px;top:19.81px;width:20.22px;height:20.38px}
+.t0113 .scene [data-o]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) solid #fff;opacity:0}
+.t0113 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(1px * var(--k, 1)) dashed #fff;opacity:0}
+.t0113 .scene [data-r]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;border-radius:50%;opacity:0}
+.t0113 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0113 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0113 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-bleu, un carré orange pâle percé de neuf trous ronds, en trois rangées de trois{% else %}On a gray-blue background, a pale orange square with nine round holes, in three rows of three{% endif %}"><div class="scene">
+<div data-b="canvas" style="left:0;top:0;width:400px;height:300px"></div>
+<div data-b="tile" style="left:170.24px;top:120px;width:59.53px;height:60px"><i></i></div>
+<div data-b="body" style="left:120px;top:70px;width:160px;height:160px"></div>
+<div data-b="grid" style="left:0;top:0;width:400px;height:300px;overflow:hidden"></div>
+<div data-b="nine" style="left:0;top:0;width:400px;height:300px"></div>
+<div data-o="html" style="left:60px;top:35px;width:280px;height:230px"></div>
+<div data-o="body" style="left:120px;top:70px;width:160px;height:160px"></div>
+<div data-o="tile" style="left:170.24px;top:120px;width:59.53px;height:60px"></div>
+<div data-r="disc"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:52px">html</span>
+<span class="zlab" data-l="h1s" style="--x:200px;--y:17px">280 × 230px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:110px">body</span>
+<span class="zlab" data-l="b1s" style="--x:200px;--y:150px">160 × 160px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:52px">{% if include.lang == "fr" %}html : 1,44px{% else %}html: 1.44px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body : 0,13px{% else %}body: 0.13px{% endif %}</span>
+<span class="zlab" data-l="t3" style="--x:200px;--y:200px">{% if include.lang == "fr" %}59,5 × 60px{% else %}59.5 × 60px{% endif %}</span>
+<span class="zlab" data-l="r3" style="--x:200px;--y:20px">{% if include.lang == "fr" %}rayon : 112px{% else %}radius: 112px{% endif %}</span>
+<span class="zlab" data-l="r4" style="--x:200px;--y:200px">{% if include.lang == "fr" %}rayon : 10px{% else %}radius: 10px{% endif %}</span>
+<span class="zlab" data-l="t5" style="--x:200px;--y:45px">{% if include.lang == "fr" %}59,5px{% else %}59.5px{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:145px;--y:256px">{% if include.lang == "fr" %}50,2px{% else %}50.2px{% endif %}</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#45c486"></i>bleu de html</span><span><i style="--c:#a99bff"></i>bleu de body</span><span><i style="--c:#ff7a66"></i>orange de body</span>{% else %}<span><i style="--c:#45c486"></i>blue of html</span><span><i style="--c:#a99bff"></i>blue of body</span><span><i style="--c:#ff7a66"></i>orange of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:35 60</span>;background:radial-gradient(<span data-on="3 4">#587795 78em</span>,<span data-on="4" data-tone="2">#E8AD6D 0</span>)<span data-on="5">50%</span>/<span data-on="3 5">63q 60px</span>;<span data-on="2">font:9%°</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux fois la même marge"><h3>1. Deux fois la même marge</h3><p><code>*</code> vise html et body. html laisse 35px en haut et en bas, et 60px sur les côtés. body fait pareil à l'intérieur : il reste un carré.</p></div>
+<div class="cap" data-t="10" data-step="9 % de 9 %"><h3>2. 9 % de 9 %</h3><p><code>9%</code> se compte sur la police du parent. html part des 16px du navigateur : 1,44px. body prend 9 % de ces 1,44px : 0,13px.</p></div>
+<div class="cap" data-t="20" data-step="html : tout bleu"><h3>3. html : tout bleu</h3><p>Sur html, <code>78em</code> fait 112px. Le disque bleu est bien plus grand que la tuile, et il la remplit. Les tuiles se répètent : tout le canevas est bleu.</p></div>
+<div class="cap" data-t="32" data-step="body : un petit disque"><h3>4. body : un petit disque</h3><p>Sur body, <code>78em</code> ne fait plus que 10px. La même tuile a maintenant un disque bleu au milieu, et de l'orange autour.</p></div>
+<div class="cap" data-t="42" data-step="Neuf tuiles, une entière"><h3>5. Neuf tuiles, une entière</h3><p><code>50%</code> met une tuile au centre. Les autres se répètent autour, et body les coupe. Leurs disques sont assez petits pour rester entiers.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="93 caractères · 100 % identique"><h3>6. Résultat&nbsp;: 93 caractères</h3><p>Une seule règle : html fait le fond bleu, et body fait le carré avec ses neuf trous.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The same margin twice"><h3>1. The same margin twice</h3><p><code>*</code> matches html and body. html leaves 35px at the top and at the bottom, and 60px on the sides. body does the same inside: a square is left.</p></div>
+<div class="cap" data-t="10" data-step="9% of 9%"><h3>2. 9% of 9%</h3><p><code>9%</code> is measured on the font of the parent. html starts from the 16px of the browser: 1.44px. body takes 9% of these 1.44px: 0.13px.</p></div>
+<div class="cap" data-t="20" data-step="html: all blue"><h3>3. html: all blue</h3><p>On html, <code>78em</code> is 112px. The blue disc is much bigger than the tile, and fills it. The tiles repeat: the whole canvas is blue.</p></div>
+<div class="cap" data-t="32" data-step="body: a small disc"><h3>4. body: a small disc</h3><p>On body, <code>78em</code> is only 10px. The same tile now has a blue disc in the middle, and orange around it.</p></div>
+<div class="cap" data-t="42" data-step="Nine tiles, one whole"><h3>5. Nine tiles, one whole</h3><p><code>50%</code> puts one tile in the center. The others repeat around it, and body cuts them. Their discs are small enough to stay whole.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="93 characters · 100% match"><h3>6. Result: 93 characters</h3><p>A single rule: html makes the blue background, and body makes the square with its nine holes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0113 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const pick = (a) => Object.fromEntries($$('.scene [data-' + a + ']').map((e) => [e.dataset[a], e]));
+  const E = pick('b'), O = pick('o'), R = pick('r').disc, labels = $$('.scene [data-l]');
+  const TW = 59.5276, TH = 60;
+  const box = (p, x, y) => { const g = document.createElement('div'); g.dataset.g = ''; g.style.cssText = `left:${x}px;top:${y}px;width:${TW}px;height:${TH}px`; p.append(g); return g; };
+  /* the tiles of html, over the whole canvas; then the nine tiles of body */
+  for (let j = -2; j <= 2; j++) for (let i = -3; i <= 3; i++) box(E.grid, 170.24 + i * TW, 120 + j * TH);
+  const grid = [...E.grid.children];
+  const nine = [];
+  for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) {
+    const b = document.createElement('b'), d = document.createElement('i');
+    b.append(d); E.body.append(b); nine.push({ i, j, b, d, g: box(E.nine, 0, 0) });
+  }
+  nine.sort((a, b) => (Math.abs(b.i) + Math.abs(b.j)) - (Math.abs(a.i) + Math.abs(a.j))).forEach((n) => E.body.append(n.b)); /* the center one stays on top */
+  const disc = E.tile.querySelector('i');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#587795', INK = '#e8ad6d';
+  const ring = (e, x, y, r) => { e.style.left = x - r + 'px'; e.style.top = y - r + 'px'; e.style.width = e.style.height = 2 * r + 'px'; };
+  const W = { h1: [2, 10], h1s: [2.4, 10], b1: [5, 10], b1s: [5.4, 10], h2: [11.6, 20], b2: [14.6, 20], t3: [21.4, 32], r3: [25, 32], r4: [36, 42], t5: [47.4, 55], c5: [48.4, 55] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.6, 57) : 0;
+    const hb = mix(teach, '#45c486', BLUE), bb = mix(teach, '#a99bff', BLUE), bo = mix(teach, '#ff7a66', INK);
+    /* html: the disc grows past its tile, then the tiles repeat */
+    const grow = pr(t, 22, 25), shrink = pr(t, 33, 35.6);
+    const r = 112.32 * grow + (10.11 - 112.32) * shrink;
+    E.tile.style.opacity = t < 32.4 ? 1 : 0;
+    disc.style.background = hb; ring(disc, TW / 2, TH / 2, 112.32 * grow);
+    E.canvas.style.background = hb; E.canvas.style.opacity = pr(t, 26.6, 28);
+    const g = win(t, 26.4, 32);
+    grid.forEach((e) => { e.style.opacity = 0.7 * g; });
+    R.style.opacity = Math.min(pr(t, 22, 22.4), 1 - pr(t, 41.6, 42)); ring(R, 200, 150, r);
+    R.style.borderColor = mix(pr(t, 35, 35.6), '#101528', '#fff');
+    /* body: the same tile with a small disc, then its copies */
+    const out = pr(t, 43.4, 46.6), done = t >= 46.6;
+    const fit = pr(t, 55.6, 57); /* the last half pixel: the discs of the target are 60px apart */
+    E.body.style.background = done ? bo : 'none';
+    nine.forEach(({ i, j, b, d, g }) => {
+      const mid = !i && !j, x = 50.236 + i * TW * out, y = 50 + j * TH * out;
+      b.style.transform = `translate(${x}px,${y}px)`;
+      b.style.background = done ? 'none' : bo;
+      b.style.opacity = mid ? pr(t, 32.6, 33.4) : t >= 43.4 ? 1 : 0;
+      d.style.background = bb;
+      const q = mid ? r / 10.11 : 1;
+      d.style.transform = q > 1.0001 ? `scale(${q})` : fit ? `translate(${(0.472 * i - 0.36) * fit}px,${-0.22 * fit}px) scale(${1 + 0.006 * fit},${1 - 0.002 * fit})` : 'none';
+      b.style.overflow = q > 1.0001 ? 'hidden' : 'visible';
+      g.style.transform = `translate(${120 + x}px,${70 + y}px)`;
+      g.style.borderColor = '#fff'; g.style.opacity = win(t, 43.4, 55.4);
+    });
+    /* outlines */
+    const end = 1 - pr(t, 55.2, 56);
+    O.html.style.opacity = Math.min(pr(t, 0.4, 1.4), 1 - pr(t, 26.4, 27.4));
+    O.body.style.opacity = Math.min(pr(t, 3.4, 4.4), 1 - 0.75 * win(t, 20.4, 32.4), end);
+    O.tile.style.opacity = Math.min(pr(t, 20.6, 21.2), 1 - pr(t, 43, 43.6));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 4 × 60 = 160px · 300 − 4 × 35 = 160px'
+      : t < 20 ? n('9% × 16 = 1.44px · 9% × 1.44 = 0.13px')
+      : t < 32 ? 'html' + c + n('78 × 1.44 = 112.3px')
+      : t < 42 ? 'body' + c + n('78 × 0.1296 = 10.1px')
+      : t < 55 ? n('(160 − 59.5) / 2 = 50.2px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
