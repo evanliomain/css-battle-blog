@@ -1,0 +1,115 @@
+<figure class="anim t0209" data-duration="71" data-scene="t0209" data-wide="-50 -40 500 380" data-off-label="-47 -37" style="--bg:#6592cf">
+<style>
+.t0209 .scene [data-b],.t0209 .scene [data-o]{position:absolute;box-sizing:border-box}
+.t0209 .scene [data-b=canvas],.t0209 .scene [data-b=tiles]{left:0;top:0;width:400px;height:300px}
+.t0209 .scene [data-b=tiles]{opacity:0}
+.t0209 .scene [data-b=html]{left:40px;top:75px;width:320px;height:150px}
+.t0209 .scene [data-b=body]{left:125px;top:14px;width:150px;height:272px;opacity:0}
+.t0209 .scene [data-o]{border:calc(2px * var(--k, 1)) solid #0d5c36;opacity:0}
+.t0209 .scene [data-o=body]{border-color:#4b1fa6}
+.t0209 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;fill:none;stroke:#d2491c;stroke-width:2.5;stroke-dasharray:6 5}
+.t0209 .scene svg *{vector-effect:non-scaling-stroke;opacity:0}
+.t0209 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0209 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0209 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu clair, une croix bleu marine percée d'un grand trou rond, avec un petit disque bleu marine au centre{% else %}On a light blue background, a navy cross with a large round hole, and a small navy disc in the center{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="tiles"></div><div data-b="html"></div><div data-b="body"></div><div data-o="html"></div><div data-o="body"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><circle cx="200" cy="150" r="120"/><circle cx="200" cy="150" r="25"/></svg>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 320 × 150px{% else %}html: 320 × 150px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:37px">75px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:263px">75px</span>
+<span class="zlab" data-l="a4" style="--x:20px;--y:150px">40px</span>
+<span class="zlab" data-l="a5" style="--x:380px;--y:150px">40px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:194px">25px</span>
+<span class="zlab" data-l="b2" style="--x:282px;--y:106px">120px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:54px">{% if include.lang == "fr" %}une seule tuile{% else %}only one tile{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:82px;--y:150px">85px</span>
+<span class="zlab" data-l="d2" style="--x:318px;--y:150px">85px</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:46px">61px</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:254px">61px</span>
+<span class="zlab" data-l="d5" style="--x:200px;--y:196px">{% if include.lang == "fr" %}body&nbsp;: 150 × 272px{% else %}body: 150 × 272px{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:54px">body</span>
+<span class="zlab" data-l="e2" style="--x:60px;--y:150px">html</span>
+<span class="zlab" data-l="e3" style="--x:340px;--y:150px">html</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:194px">{% if include.lang == "fr" %}même centre{% else %}same center{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:196px">{% if include.lang == "fr" %}disque de html{% else %}disc of html{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:196px">{% if include.lang == "fr" %}disque de body{% else %}disc of body{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e6e"></i>{% if include.lang == "fr" %}bleu marine de html{% else %}navy of html{% endif %}</span><span><i style="--c:#cdeedb"></i>{% if include.lang == "fr" %}bleu clair de html{% else %}light blue of html{% endif %}</span><span><i style="--c:#7a52cc"></i>{% if include.lang == "fr" %}bleu marine de body{% else %}navy of body{% endif %}</span><span><i style="--c:#e0d4fa"></i>{% if include.lang == "fr" %}bleu clair de body{% else %}light blue of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:75 40</span>;background:<span data-on="2 5">radial-gradient(</span><span data-on="2 5">1Q,</span><span data-on="2 5 6 7">#243d83 25px</span><span data-on="2 5">,</span><span data-on="2 5 6">#0000 0 30vw</span><span data-on="2 5">,#243d83)</span><span data-on="3" data-tone="2">space</span><span data-on="3 7">#6592cf</span>;<span data-on="4">*{margin:-61 85</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, couchée"><h3>1. html, couchée</h3><p><code>margin:75 40</code> retire 75px en haut et en bas, et 40px sur les côtés. html devient une boîte couchée.</p></div>
+<div class="cap" data-t="8" data-step="Le dégradé"><h3>2. Le dégradé</h3><p>Il part du centre de la boîte&nbsp;: un disque bleu marine jusqu'à 25px, rien jusqu'à 120px, puis du bleu marine. La boîte coupe le cercle en haut et en bas.</p></div>
+<div class="cap" data-t="17" data-step="Une seule tuile"><h3>3. Une seule tuile</h3><p>Le fond de html va à tout le canevas. Sans mot-clé, sa tuile s'y répéterait. Avec <code>space</code>, elle n'est peinte qu'une fois.</p></div>
+<div class="cap" data-t="28" data-step="body, debout"><h3>4. body, debout</h3><p>Dans html, body perd 85px de chaque côté. Sa marge de -61 le fait dépasser de 61px en haut et en bas. C'est une boîte debout.</p></div>
+<div class="cap" data-t="38" data-step="Le même fond"><h3>5. Le même fond</h3><p>body reçoit le même dégradé. Cette fois, la boîte coupe le cercle à gauche et à droite. Il reste du bleu marine en haut et en bas.</p></div>
+<div class="cap" data-t="46" data-step="Le même centre"><h3>6. Le même centre</h3><p>Les deux boîtes sont centrées au même point, et les rayons sont en px et en vw. Les cercles tombent donc l'un sur l'autre.</p></div>
+<div class="cap" data-t="55" data-step="Le disque, deux fois"><h3>7. Le disque, deux fois</h3><p>body est peint par-dessus le milieu de html et cache son disque. Il en dessine un autre, exactement au même endroit.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="114 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 114 caractères</h3><p>Une boîte couchée, une boîte debout, et un seul fond pour les deux.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, lying down"><h3>1. html, lying down</h3><p><code>margin:75 40</code> takes 75px off the top and the bottom, and 40px off the sides. html becomes a box lying down.</p></div>
+<div class="cap" data-t="8" data-step="The gradient"><h3>2. The gradient</h3><p>It starts at the center of the box: a navy disc up to 25px, nothing up to 120px, then navy. The box cuts the circle at the top and at the bottom.</p></div>
+<div class="cap" data-t="17" data-step="Only one tile"><h3>3. Only one tile</h3><p>The background of html goes to the whole canvas. With no keyword, its tile would repeat there. With <code>space</code>, it is painted only once.</p></div>
+<div class="cap" data-t="28" data-step="body, standing up"><h3>4. body, standing up</h3><p>Inside html, body loses 85px on each side. Its margin of -61 makes it stick out by 61px at the top and at the bottom. It is a box standing up.</p></div>
+<div class="cap" data-t="38" data-step="The same background"><h3>5. The same background</h3><p>body gets the same gradient. This time, the box cuts the circle on the left and on the right. Navy is left at the top and at the bottom.</p></div>
+<div class="cap" data-t="46" data-step="The same center"><h3>6. The same center</h3><p>Both boxes are centered on the same point, and the radii are in px and vw. So the circles fall on top of each other.</p></div>
+<div class="cap" data-t="55" data-step="The disc, twice"><h3>7. The disc, twice</h3><p>body is painted over the middle of html and hides its disc. It draws another one, in exactly the same place.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="114 characters · 100% match"><h3>8. Result: 114 characters</h3><p>One box lying down, one standing up, and a single background for both.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0209 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s), $$ = (s) => [...fig.querySelectorAll('.scene ' + s)];
+  const canvas = $('[data-b=canvas]'), tiles = $('[data-b=tiles]'), html = $('[data-b=html]'), body = $('[data-b=body]'), oh = $('[data-o=html]'), ob = $('[data-o=body]');
+  const rings = $$('svg circle'), live = fig.querySelector('.live'), labels = $$('[data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const NAVY = '#243d83', LIGHT = '#6592cf';
+  /* the real gradient; r: how far from the center it is painted */
+  const grad = (n, r) => `radial-gradient(circle,${n} ${Math.min(r, 25)}px,transparent 0 ${Math.min(r, 120)}px,${n} 0 ${r}px,transparent 0)`;
+  /* a box centered at (200, 150), from its half width and half height */
+  const box = (e, w, h) => { e.style.left = 200 - w + 'px'; e.style.width = 2 * w + 'px'; e.style.top = 150 - h + 'px'; e.style.height = 2 * h + 'px'; };
+  const grow = (t, a, b) => (t >= b ? 400 : 180 * Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const W = { a1: [3.4, 8], a2: [1.8, 8], a3: [1.8, 8], a4: [1.8, 8], a5: [1.8, 8], b1: [10.4, 17], b2: [13.4, 17], c1: [24.4, 28], d1: [30.2, 38], d2: [30.2, 38], d3: [32.6, 38], d4: [32.6, 38], d5: [33.4, 38], e1: [43, 46], e2: [43, 46], e3: [43, 46], f1: [47.4, 55], g1: [57.4, 60], g2: [61.4, 65] };
+  return (t) => {
+    const out = 1 - pr(t, 65.3, 66.4), teach = fig.dataset.teach === '1' ? out : 0;
+    const hn = mix(teach, '#2f9e6e', NAVY), hl = mix(teach, '#cdeedb', LIGHT);
+    canvas.style.background = hl;
+    html.style.backgroundImage = grad(hn, grow(t, 8.6, 15));
+    tiles.style.background = `${grad(hn, 400)} 40px 75px / 320px 150px`;
+    tiles.style.opacity = win(t, 18, 24);
+    body.style.background = `${grad(mix(teach, '#7a52cc', NAVY), grow(t, 39.4, 43))} ${mix(teach, '#e0d4fa', LIGHT)}`;
+    /* step 7: body steps aside for a moment, and the disc of html shows */
+    body.style.opacity = pr(t, 38.3, 39.2) * (1 - pr(t, 56.2, 57.2) + pr(t, 60, 61));
+    /* the outlines: from the canvas to html, then from html to body */
+    const h = pr(t, 0.8, 2), a = pr(t, 29.2, 30.4), b = pr(t, 31.4, 32.8);
+    box(oh, 200 - 40 * h, 150 - 75 * h); oh.style.opacity = pr(t, 0.1, 0.7) * out;
+    box(ob, 160 - 85 * a, 75 + 61 * b); ob.style.opacity = pr(t, 28.3, 29) * out;
+    rings.forEach((c) => { c.style.opacity = win(t, 46.6, 55); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 8 ? '400 − 2 × 40 = 320px · 300 − 2 × 75 = 150px'
+      : t < 17 ? '30vw = 120px'
+      : t < 28 ? 'x = 40 → 360 · y = 75 → 225'
+      : t < 38 ? '320 − 2 × 85 = 150px · 150 + 2 × 61 = 272px'
+      : t < 46 ? 'x = 125 → 275 · y = 14 → 286'
+      : t < 55 ? '40 + 320 / 2 = 125 + 150 / 2 = 200 · 75 + 150 / 2 = 14 + 272 / 2 = 150'
+      : t < 65 ? 'x = 175 → 225 · y = 125 → 175'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
