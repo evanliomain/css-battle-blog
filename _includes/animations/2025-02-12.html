@@ -1,0 +1,103 @@
+<figure class="anim t0212" data-duration="66" data-scene="t0212" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#343d42">
+<style>
+.t0212 .scene [data-b],.t0212 .scene [data-o],.t0212 .scene [data-r]{position:absolute;box-sizing:border-box}
+.t0212 .scene [data-b=html],.t0212 .scene [data-o=html]{left:90px;top:40px;width:220px;height:170px}
+.t0212 .scene [data-b=html]{border:0 solid #7c87d1}
+.t0212 .scene [data-b=body],.t0212 .scene [data-o=body]{left:180px;top:75px;width:40px;height:95px}
+.t0212 .scene [data-o]{border:calc(1.5px * var(--k, 1)) dashed #fff}
+.t0212 .scene [data-r]{left:200px;top:148px;width:110px;height:4px;background:#fff}
+.t0212 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0212 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0212 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-bleu très sombre, un demi-disque bleu lavande percé d'une porte rectangulaire, au-dessus d'une barre de la même couleur{% else %}On a very dark blue-gray background, a lavender blue half disc with a rectangular door cut into it, above a bar of the same color{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-o="html"></div><div data-o="body"></div><div data-r></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:125px">220 × 170px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:20px">40px</span>
+<span class="zlab" data-l="a3" style="--x:45px;--y:125px">90px</span>
+<span class="zlab" data-l="a4" style="--x:355px;--y:125px">90px</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:255px">90px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:125px">{% if include.lang == "fr" %}3px sur chaque côté{% else %}3px on every side{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:95px">110px</span>
+<span class="zlab" data-l="c2" style="--x:340px;--y:160px">20px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:190px">40px</span>
+<span class="zlab" data-l="d1" style="--x:200px;--y:95px">{% if include.lang == "fr" %}rayon&nbsp;: 110px{% else %}radius: 110px{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:125px">{% if include.lang == "fr" %}body&nbsp;: 40 × 20px{% else %}body: 40 × 20px{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:256px;--y:112px">75px</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:191px">{% if include.lang == "fr" %}body&nbsp;: 40 × 95px{% else %}body: 40 × 95px{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:256px;--y:112px">body</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:17px">{% if include.lang == "fr" %}fond de html{% else %}background of html{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>{% if include.lang == "fr" %}bordures de html{% else %}borders of html{% endif %}</span><span><i style="--c:#ff9a55"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="7" data-tone="2">background:#343D42</span>;margin:<span data-on="6" data-tone="2">-75</span> <span data-on="5" data-tone="2">90</span> 0}&amp;{<span data-on="4">border-radius:9in 9in 0 0</span>;<span data-on="2">border:solid#7C87D1</span>;<span data-on="3">border-width:110 0 40</span>;<span data-on="1">margin:40 90 90</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p>40px en haut, 90px sur les côtés, 90px en bas. html fait 220px de large. En mode quirks, il remplit la hauteur qui reste&nbsp;: 170px.</p></div>
+<div class="cap" data-t="8" data-step="Une bordure simple"><h3>2. Une bordure simple</h3><p><code>border:solid#7C87D1</code> donne le style et la couleur, sans épaisseur. Chrome prend alors 3px, sur les quatre côtés.</p></div>
+<div class="cap" data-t="16" data-step="Trois épaisseurs"><h3>3. Trois épaisseurs</h3><p><code>110 0 40</code>&nbsp;: 110px en haut, rien sur les côtés, 40px en bas. Il reste 20px à l'intérieur&nbsp;: c'est l'espace vide sous le dôme.</p></div>
+<div class="cap" data-t="25" data-step="Les coins du haut"><h3>4. Les coins du haut</h3><p><code>9in</code> fait 864px, bien trop pour 220px de large. Chrome réduit chaque rayon à 110px. La bordure du haut devient un demi-disque, plat en bas.</p></div>
+<div class="cap" data-t="35" data-step="body, entre les bordures"><h3>5. body, entre les bordures</h3><p>body est dans les 20px qui restent. Avec 90px de chaque côté, il fait 40px de large. Ici, sa marge du haut est encore à 0.</p></div>
+<div class="cap" data-t="43" data-step="body monte"><h3>6. body monte</h3><p>La marge de -75px tire le haut de body jusqu'à y&nbsp;=&nbsp;75. Le bas reste à y&nbsp;=&nbsp;170. body passe par-dessus la bordure de html.</p></div>
+<div class="cap" data-t="52" data-step="Le même fond pour les deux"><h3>7. Le même fond pour les deux</h3><p>Le fond de html va à tout le canevas. body a la même couleur&nbsp;: là où il couvre le dôme, on voit une porte.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="129 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 129 caractères</h3><p>Les bordures de html font le dôme et la barre. body, vide, fait la porte.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p>40px at the top, 90px on the sides, 90px at the bottom. html is 220px wide. In quirks mode, it fills the height that is left: 170px.</p></div>
+<div class="cap" data-t="8" data-step="A plain border"><h3>2. A plain border</h3><p><code>border:solid#7C87D1</code> gives the style and the color, but no width. Chrome then uses 3px, on all four sides.</p></div>
+<div class="cap" data-t="16" data-step="Three widths"><h3>3. Three widths</h3><p><code>110 0 40</code>: 110px at the top, nothing on the sides, 40px at the bottom. 20px are left inside: that is the gap under the dome.</p></div>
+<div class="cap" data-t="25" data-step="The top corners"><h3>4. The top corners</h3><p><code>9in</code> is 864px, far too much for a width of 220px. Chrome reduces each radius to 110px. The top border becomes a half disc, flat at the bottom.</p></div>
+<div class="cap" data-t="35" data-step="body, between the borders"><h3>5. body, between the borders</h3><p>body sits in the 20px that are left. With 90px on each side, it is 40px wide. Here, its top margin is still 0.</p></div>
+<div class="cap" data-t="43" data-step="body climbs"><h3>6. body climbs</h3><p>The margin of -75px pulls the top of body up to y&nbsp;=&nbsp;75. The bottom stays at y&nbsp;=&nbsp;170. body goes over the border of html.</p></div>
+<div class="cap" data-t="52" data-step="One background for both"><h3>7. One background for both</h3><p>The background of html goes to the whole canvas. body has the same color: where it covers the dome, it looks like a door.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="129 characters · 100% match"><h3>8. Result: 129 characters</h3><p>The borders of html make the dome and the bar. body, empty, makes the door.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0212 = (fig) => {
+  const $ = (s) => fig.querySelector('.scene ' + s);
+  const html = $('[data-b=html]'), body = $('[data-b=body]'), oh = $('[data-o=html]'), ob = $('[data-o=body]'), rad = $('[data-r]');
+  const live = fig.querySelector('.live'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#343d42', INK = '#7c87d1', GREEN = '#45c486', ORANGE = '#ff9a55';
+  const W = { a1: [2, 8], a2: [3, 8], a3: [3, 8], a4: [3, 8], a5: [3, 8], b1: [10, 16], c1: [19.4, 25], c2: [20.2, 25], c3: [19.4, 25], d1: [29, 35], e1: [37, 43], f1: [46.6, 52], f2: [46.6, 52], g1: [54.6, 60], g2: [54.6, 60] };
+  return (t) => {
+    const out = 1 - pr(t, 60.4, 61.6), teach = fig.dataset.teach === '1' ? out : 0;
+    /* border widths: 0, then 3px everywhere, then 110 / 0 / 40 */
+    const a = pr(t, 8.8, 9.6), b = pr(t, 16.8, 19), mid = 3 * a;
+    html.style.borderWidth = `${mid + (110 - mid) * b}px ${mid * (1 - b)}px ${mid + (40 - mid) * b}px`;
+    html.style.borderColor = mix(teach, GREEN, INK);
+    const r = 110 * pr(t, 26, 28.6);
+    html.style.borderRadius = `${r}px ${r}px 0 0`;
+    const top = 150 - 75 * pr(t, 43.8, 46.2);
+    body.style.top = ob.style.top = top + 'px';
+    body.style.height = ob.style.height = 170 - top + 'px';
+    body.style.background = mix(teach * (1 - pr(t, 52.8, 54.2)), ORANGE, BG);
+    body.style.opacity = ob.style.opacity = pr(t, 35.6, 36.8);
+    ob.style.opacity *= out;
+    oh.style.opacity = pr(t, 0.6, 1.6) * out;
+    rad.style.opacity = win(t, 28.4, 35);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 8 ? '400 − 2 × 90 = 220px · 300 − 40 − 90 = 170px'
+      : t < 16 ? 'border:solid → 3px'
+      : t < 25 ? '170 − 110 − 40 = 20px'
+      : t < 35 ? '9in = 864px · 2 × 864 > 220 · 220 ÷ 2 = 110px'
+      : t < 43 ? '220 − 2 × 90 = 40px'
+      : t < 52 ? '150 − 75 = 75 · 20 + 75 = 95px'
+      : t < 60 ? '#343D42'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
