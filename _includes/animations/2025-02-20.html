@@ -1,0 +1,112 @@
+<figure class="anim t0220" data-duration="66" data-scene="t0220" data-wide="-40 -20 480 420" data-off-label="-34 -14" style="--bg:#3f4869">
+<style>
+.t0220 .scene [data-b],.t0220 .scene [data-o],.t0220 .scene [data-d]{position:absolute;box-sizing:border-box}
+.t0220 .scene [data-o]{border:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t0220 .scene [data-d]{border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0220 .scene [data-m]{position:absolute;left:335px;width:calc(2px * var(--k, 1));background:#fff;opacity:0}
+.t0220 .cap code{white-space:nowrap}
+.t0220 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0220 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0220 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ardoise, un cylindre vu d'en haut, qui sort par le bas&nbsp;: un anneau elliptique jaune pâle, un trou bleu ardoise plus près du haut de l'anneau, et une paroi olive dessous{% else %}On a slate blue background, a cylinder seen from above that goes out through the bottom: a pale yellow elliptical ring, a slate blue hole closer to the top of the ring, and an olive side below{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-d style="left:80px;top:180px;width:240px;height:30px"></div><div data-b="body"></div>
+<div data-o="html"></div><div data-o="body"></div>
+<div data-m style="top:90px;height:85px"></div><div data-m style="top:205px;height:5px"></div>
+<span class="zlab" data-w="1.2 9" style="--x:200px;--y:110px">{% if include.lang == "fr" %}html&nbsp;: 240 × 120px{% else %}html: 240 × 120px{% endif %}</span>
+<span class="zlab" data-w="4.6 9" style="--x:200px;--y:158px">{% if include.lang == "fr" %}body&nbsp;: 60 × 30px{% else %}body: 60 × 30px{% endif %}</span>
+<span class="zlab" data-w="9.6 19" style="--x:200px;--y:110px">html</span>
+<span class="zlab" data-w="13 19" style="--x:200px;--y:252px">{% if include.lang == "fr" %}ombre de html&nbsp;: +90px{% else %}shadow of html: +90px{% endif %}</span>
+<span class="zlab" data-w="14.6 19" style="--x:273px;--y:195px">{% if include.lang == "fr" %}pas peint{% else %}not drawn{% endif %}</span>
+<span class="zlab" data-w="22 27" style="--x:200px;--y:155px">{% if include.lang == "fr" %}body&nbsp;: 50%{% else %}body: 50%{% endif %}</span>
+<span class="zlab" data-w="30 32" style="--x:200px;--y:148px">80 × 50px</span>
+<span class="zlab" data-w="34 37" style="--x:200px;--y:148px">{% if include.lang == "fr" %}+6,6px{% else %}+6.6px{% endif %}</span>
+<span class="zlab" data-w="43.4 46" style="--x:200px;--y:137px">240 × 100px</span>
+<span class="zlab" data-w="43.4 46" style="--x:200px;--y:190px">180 × 60px</span>
+<span class="zlab" data-w="48.4 53" style="--x:200px;--y:186px">{% if include.lang == "fr" %}body transparent{% else %}see-through body{% endif %}</span>
+<span class="zlab" data-w="54 61" style="--x:200px;--y:50px">{% if include.lang == "fr" %}body sans texte{% else %}no text in body{% endif %}</span>
+<span class="zlab" data-w="55 61" style="--x:362px;--y:132px">85px</span>
+<span class="zlab" data-w="56.8 61" style="--x:362px;--y:248px">85px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff9d45"></i>{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span><span><i style="--c:#a99bff"></i>body</span><span><i style="--c:#ff7a9c"></i>{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="7">&nbsp;</span>&lt;style>*{<span data-on="6">background:#3F4869</span>;<span data-on="1 7">margin:90 80</span>;*{<span data-on="1 7">margin:85 90 5</span>;<span data-on="5">scale:3 2</span>;<span data-on="3">border-radius:50%</span>;<span data-on="4">--s:7q 0 10px#FBE374</span>}<span data-on="2 4" data-tone="2">box-shadow:0 var(--s,</span><span data-on="2">5lh#ca2a</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>La page a deux boîtes, sans largeur ni hauteur dans le code. Leurs marges décident de tout&nbsp;: 240 × 120px pour html, 60 × 30px pour body.</p></div>
+<div class="cap" data-t="9" data-step="La valeur de secours"><h3>2. La valeur de secours</h3><p>html n'a pas de <code>--s</code>. Son ombre prend donc la valeur de secours, <code>5lh#ca2a</code>. Elle descend de 90px. Une ombre n'est jamais peinte sous sa propre boîte&nbsp;: les 30px du haut manquent.</p></div>
+<div class="cap" data-t="19" data-step="body devient une ellipse"><h3>3. body devient une ellipse</h3><p><code>border-radius:50%</code> arrondit body, et lui seul. Il est de la couleur du canevas&nbsp;: ce sera le trou.</p></div>
+<div class="cap" data-t="27" data-step="La variable"><h3>4. La variable</h3><p>Sur body, <code>--s</code> existe, et la valeur de secours ne sert pas. L'ombre dépasse de 10px de chaque côté, puis descend de 6,6px.</p></div>
+<div class="cap" data-t="37" data-step="Trois fois, deux fois"><h3>5. Trois fois, deux fois</h3><p><code>scale:3 2</code> étire body et son ombre&nbsp;: trois fois en largeur, deux fois en hauteur. L'ellipse jaune descend de 13,2px en tout, et le trou n'est plus au milieu.</p></div>
+<div class="cap" data-t="46" data-step="Pourquoi body a un fond"><h3>6. Pourquoi body a un fond</h3><p>Le jaune n'est pas peint sous body. Mais l'ombre de html y passe, à partir de y&nbsp;=&nbsp;210. Avec un body transparent, elle se voit au bas du trou. Le fond de body la cache.</p></div>
+<div class="cap" data-t="53" data-step="Sans l'espace insécable"><h3>7. Sans l'espace insécable</h3><p>Sans texte, body est vide&nbsp;: ses marges du haut et du bas fusionnent. Il y a alors 85px sous body, au lieu de 5px. html grandit de 80px, et son ombre ne commence qu'à y&nbsp;=&nbsp;290.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="137 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 137 caractères</h3><p>L'espace revient, et html reprend sa taille. Deux boîtes, une seule ligne d'ombre.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>The page has two boxes, with no width or height in the code. Their margins decide everything: 240 × 120px for html, 60 × 30px for body.</p></div>
+<div class="cap" data-t="9" data-step="The fallback"><h3>2. The fallback</h3><p>html has no <code>--s</code>. So its shadow takes the fallback, <code>5lh#ca2a</code>. It moves down by 90px. A shadow is never drawn under its own box: the top 30px are missing.</p></div>
+<div class="cap" data-t="19" data-step="body becomes an ellipse"><h3>3. body becomes an ellipse</h3><p><code>border-radius:50%</code> rounds body, and only body. It has the color of the canvas: it will be the hole.</p></div>
+<div class="cap" data-t="27" data-step="The variable"><h3>4. The variable</h3><p>On body, <code>--s</code> exists, and the fallback is not used. The shadow sticks out by 10px on every side, then moves down by 6.6px.</p></div>
+<div class="cap" data-t="37" data-step="Three times, two times"><h3>5. Three times, two times</h3><p><code>scale:3 2</code> stretches body and its shadow: three times wider, two times taller. The yellow ellipse is now 13.2px lower, and the hole is no longer in the middle.</p></div>
+<div class="cap" data-t="46" data-step="Why body has a background"><h3>6. Why body has a background</h3><p>The yellow is not drawn under body. But the shadow of html goes there, from y&nbsp;=&nbsp;210. With a see-through body, it shows at the bottom of the hole. The background of body hides it.</p></div>
+<div class="cap" data-t="53" data-step="Without the no-break space"><h3>7. Without the no-break space</h3><p>With no text, body is empty: its top and bottom margins merge. There are now 85px under body, not 5px. html gets 80px taller, and its shadow only starts at y&nbsp;=&nbsp;290.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="137 characters · 100% match"><h3>8. Result: 137 characters</h3><p>With the space back, html has its size again. Two boxes, and one line for both shadows.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0220 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (a) => Object.fromEntries($$(`.scene [data-${a}]`).map((e) => [e.dataset[a], e]));
+  const { html, body } = by('b'), line = by('o');
+  const hid = fig.querySelector('.scene [data-d]'), marks = $$('.scene [data-m]'), timed = $$('.scene [data-w]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const BG = '#3f4869', SIDE = '#9d893a', RING = '#fbe374', GREEN = '#45c486', ORANGE = '#ff9d45', LILAC = '#a99bff', PINK = '#ff7a9c';
+  const Q7 = 7 * 96 / 101.6;
+  put(body, 170, 175, 60, 30);
+  return (t) => {
+    const end = 1 - pr(t, 61.2, 62.6), teach = fig.dataset.teach === '1' ? end : 0;
+    const grow = 80 * (pr(t, 55.2, 57) - pr(t, 61.2, 62.6)); /* html without the no-break space: 200px high */
+    const drop = 90 * pr(t, 10.2, 12.8), round = pr(t, 19.8, 21.8), spread = 10 * pr(t, 28, 29.8), down = Q7 * pr(t, 32, 33.8);
+    const sx = 1 + 2 * pr(t, 38, 40.4), sy = 1 + pr(t, 40.8, 43.2), see = pr(t, 47, 48.4) - pr(t, 52.4, 53);
+    /* real box shadows: the browser does the cutting under each box */
+    put(html, 80, 90, 240, 120 + grow);
+    html.style.boxShadow = drop > 0 ? `0 ${drop}px ${mix(teach, ORANGE, SIDE)}` : 'none';
+    html.style.background = `color-mix(in srgb, ${GREEN} ${(teach * 18 * pr(t, 0.3, 1.1)).toFixed(1)}%, transparent)`;
+    body.style.background = `color-mix(in srgb, ${mix(teach, LILAC, BG)} ${(100 * (1 - see) * pr(t, 3.4, 4.4)).toFixed(1)}%, transparent)`;
+    body.style.borderRadius = `${50 * round}%`;
+    body.style.boxShadow = spread > 0 ? `0 ${down}px 0 ${spread}px ${mix(teach, PINK, RING)}` : 'none';
+    body.style.scale = `${sx} ${sy}`;
+    put(line.html, 80, 90, 240, 120 + grow);
+    line.html.style.borderColor = mix(teach, GREEN, '#fff');
+    line.html.style.opacity = pr(t, 0.3, 1.1) * end;
+    put(line.body, 200 - 30 * sx, 190 - 15 * sy, 60 * sx, 30 * sy);
+    line.body.style.borderRadius = `${50 * round}%`;
+    line.body.style.opacity = pr(t, 3.4, 4.4) * end;
+    hid.style.opacity = win(t, 13.6, 19);
+    marks[1].style.height = 5 + grow + 'px';
+    marks.forEach((m) => { m.style.opacity = win(t, 54.6, 61); });
+    timed.forEach((e) => { const [a, b] = e.dataset.w.split(' ').map(Number); e.style.opacity = win(t, a, b); });
+    live.textContent = t < 9 ? '120 − 85 − 5 = 30px'
+      : t < 19 ? '5 × 18 = 90px · 210 − 180 = 30px'
+      : t < 27 ? '60 × 30px'
+      : t < 37 ? n('7q = 6.6px · 60 + 2 × 10 = 80px · 30 + 2 × 10 = 50px')
+      : t < 46 ? n('80 × 3 = 240px · 50 × 2 = 100px · 6.6 × 2 = 13.2px')
+      : t < 53 ? '220 − 210 = 10px'
+      : t < 61 ? '85 + 30 + 85 = 200px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
