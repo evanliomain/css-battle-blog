@@ -1,0 +1,117 @@
+<figure class="anim t0416" data-duration="70" data-scene="t0416" data-wide="-130 -95 560 545" data-off-label="-126 420" style="--bg:#4fc1ad">
+<style>
+.t0416 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0;border:0 solid #4c455b;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t0416 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0416 .scene [data-a]{position:absolute;height:calc(3px * var(--k, 1));margin-top:calc(-1.5px * var(--k, 1));background:#101528;box-shadow:0 0 0 calc(1px * var(--k, 1)) #fff;opacity:0}
+.t0416 .scene [data-a]::after{content:"";position:absolute;top:50%;right:calc(-1px * var(--k, 1));width:calc(11px * var(--k, 1));height:calc(13px * var(--k, 1));background:#101528;transform:translateY(-50%);clip-path:polygon(0 0,100% 50%,0 100%)}
+.t0416 .scene [data-a="back"]::after{right:auto;left:calc(-1px * var(--k, 1));clip-path:polygon(100% 0,0 50%,100% 100%)}
+.t0416 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0416 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0416 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond turquoise, un cadre violet sombre traversé par deux barres verticales qui partent du haut de l'image, avec un carré turquoise à chaque croisement en haut du cadre{% else %}On a turquoise background, a dark purple frame crossed by two vertical bars that start at the top of the image, with a turquoise square where each bar crosses the top of the frame{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="one"></div><div data-b="two"></div>
+<div data-d style="left:60px;top:90px;width:280px;height:120px"></div>
+<div data-a="go" style="top:150px"></div><div data-a="back" style="top:180px"></div><div data-a="again" style="top:150px"></div>
+<span class="zlab" data-l="b1" style="--x:200px;--y:70px">body</span>
+<span class="zlab" data-l="b1s" style="--x:200px;--y:150px">360 × 200px</span>
+<span class="zlab" data-l="i2" style="--x:190px;--y:110px">40 × 40px</span>
+<span class="zlab" data-l="t3" style="--x:280px;--y:150px">120px</span>
+<span class="zlab" data-l="m3" style="--x:280px;--y:230px">40px</span>
+<span class="zlab" data-l="u3" style="--x:280px;--y:310px">120px</span>
+<span class="zlab" data-l="h4" style="--x:160px;--y:230px">280 − 160 = 120px</span>
+<span class="zlab" data-l="g5" style="--x:160px;--y:132px">200px</span>
+<span class="zlab" data-l="r6" style="--x:180px;--y:198px">-400px</span>
+<span class="zlab" data-l="x6" style="--x:-70px;--y:160px">x = -100</span>
+<span class="zlab" data-l="g7" style="--x:50px;--y:132px">200px</span>
+<span class="zlab" data-l="w7" style="--x:200px;--y:110px">160px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#4656b8"></i>body</span><span><i style="--c:#e4572e"></i>première image</span><span><i style="--c:#ffd166"></i>seconde image</span>{% else %}<span><i style="--c:#4656b8"></i>body</span><span><i style="--c:#e4572e"></i>first image</span><span><i style="--c:#ffd166"></i>second image</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2 7">&lt;img>&lt;img></span>&lt;style>* *{<span data-on="1 2">background:#4FC1AD</span>;<span data-on="1">border:5ch solid#4C455B;margin:50 20</span>;*{<span data-on="3">border-width:120 0</span>;<span data-on="2">padding:20</span>;margin:<span data-on="4">-160</span><span data-on="6" data-tone="2">-400</span> 0 <span data-on="5 7">200</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Le cadre"><h3>1. Le cadre</h3><p><code>* *</code> vise body, mais pas html. Une bordure de 40px et des marges de 50px et 20px en font le cadre. Son fond va aussi à tout le canevas.</p></div>
+<div class="cap" data-t="9" data-step="Une image vide"><h3>2. Une image vide</h3><p>Sans <code>src</code>, l'image fait 0 × 0. <code>padding:20</code> en fait un carré de 40px, rempli par le fond. Ses marges de côté sont déjà là, on les verra plus loin.</p></div>
+<div class="cap" data-t="19" data-step="Deux grosses bordures"><h3>3. Deux grosses bordures</h3><p>120px en haut et en bas, rien sur les côtés : l'image est une barre de 280px avec un carré au milieu. Elle est trop haute, et le cadre s'étire.</p></div>
+<div class="cap" data-t="29" data-step="La barre remonte"><h3>4. La barre remonte</h3><p>Avec -160px en haut, l'image ne compte plus que pour 120px, juste l'intérieur du cadre. Il reprend sa taille, et le carré arrive sur le côté du haut.</p></div>
+<div class="cap" data-t="39" data-step="200px en avant"><h3>5. 200px en avant</h3><p>La ligne commence à x = 60, à l'intérieur du cadre. La marge de gauche ajoute 200px : la première image va de x = 260 à x = 300.</p></div>
+<div class="cap" data-t="47" data-step="400px en arrière"><h3>6. 400px en arrière</h3><p>La marge de droite est négative. La suite de la ligne ne part pas de x = 300, mais de x = -100, à gauche du canevas.</p></div>
+<div class="cap" data-t="55" data-step="La seconde image"><h3>7. La seconde image</h3><p>Elle a les mêmes marges. Elle avance de 200px elle aussi, et se pose à x = 100, soit 160px à gauche de la première.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="130 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 130 caractères</h3><p>body fait le cadre, et chaque image fait une barre et son carré. Le bord du canevas coupe les barres en haut.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The frame"><h3>1. The frame</h3><p><code>* *</code> matches body, but not html. A 40px border and margins of 50px and 20px make it the frame. Its background goes to the whole canvas too.</p></div>
+<div class="cap" data-t="9" data-step="An empty image"><h3>2. An empty image</h3><p>Without <code>src</code>, the image is 0 × 0. <code>padding:20</code> turns it into a 40px square, filled by the background. Its side margins are already there, more on them later.</p></div>
+<div class="cap" data-t="19" data-step="Two thick borders"><h3>3. Two thick borders</h3><p>120px at the top and at the bottom, nothing on the sides: the image is a 280px bar with a square in the middle. It is too tall, and the frame stretches.</p></div>
+<div class="cap" data-t="29" data-step="The bar moves up"><h3>4. The bar moves up</h3><p>With -160px at the top, the image only counts for 120px, exactly the inside of the frame. The frame gets its size back, and the square lands on its top side.</p></div>
+<div class="cap" data-t="39" data-step="200px forward"><h3>5. 200px forward</h3><p>The line starts at x = 60, inside the frame. The left margin adds 200px: the first image goes from x = 260 to x = 300.</p></div>
+<div class="cap" data-t="47" data-step="400px back"><h3>6. 400px back</h3><p>The right margin is negative. The line does not go on from x = 300, but from x = -100, to the left of the canvas.</p></div>
+<div class="cap" data-t="55" data-step="The second image"><h3>7. The second image</h3><p>It has the same margins. It moves forward by 200px too, and lands at x = 100, which is 160px to the left of the first one.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="130 characters · 100% match"><h3>8. Result: 130 characters</h3><p>body makes the frame, and each image makes a bar and its square. The edge of the canvas cuts the bars at the top.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0416 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const A = Object.fromEntries($$('.scene [data-a]').map((e) => [e.dataset.a, e]));
+  const dash = fig.querySelector('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#4fc1ad', INK = '#4c455b', BLUE = '#4656b8', RED = '#e4572e', GOLD = '#ffd166';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { b1: [4.6, 9], b1s: [5, 9], i2: [13.6, 19], t3: [24, 29], m3: [24.3, 29], u3: [24.6, 29], h4: [33.4, 39], g5: [42, 47], r6: [50, 55], x6: [51, 55], g7: [57.4, 64], w7: [61, 64] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 65.6) : 0;
+    const white = `rgb(255 255 255 / ${(1 - pr(t, 64.4, 65.6)).toFixed(3)})`;
+    const done = t >= 65.6;
+    const { body, one, two } = E;
+    /* boxes measured in Chrome with the declarations added one at a time */
+    const m = pr(t, 2.4, 4.4), pad = 20 * pr(t, 11, 13), bw = 120 * pr(t, 20.4, 23.4), up = 160 * pr(t, 30.4, 33);
+    const tall = 2 * pad + 2 * bw; /* height of the first image */
+    put(body, 20 * m, 50 * m, 400 - 20 * m, m < 1 ? 300 - 50 * m : 50 + 80 + Math.max(120, tall - up));
+    body.style.borderWidth = '40px';
+    body.style.borderColor = mix(teach, BLUE, INK);
+    body.style.backgroundColor = mix(teach * 0.25, BLUE, BG);
+    body.style.opacity = pr(t, 0.4, 1.4);
+    const image = (e, color, x, p, b, top, o) => {
+      const over = done ? 2 : 0; /* the last frame overlaps the frame of body by 2px: no seam between two dark parts */
+      put(e, x, top, x + 2 * p, top + 2 * p + 2 * b + over);
+      e.style.borderWidth = `${b}px 0 ${b + over}px`;
+      e.style.borderColor = mix(teach, color, INK);
+      e.style.backgroundColor = mix(teach * 0.4, color, BG);
+      e.style.backgroundClip = done ? 'padding-box' : 'border-box';
+      e.style.opacity = o;
+    };
+    image(one, RED, 260, pad, bw, 90 - up, pr(t, 10.4, 11));
+    image(two, GOLD, 100, 20, 120, -70, pr(t, 58.6, 59.8));
+    body.style.outlineColor = one.style.outlineColor = two.style.outlineColor = white;
+    dash.style.opacity = win(t, 33, 39);
+    const arrow = (e, x, w, o) => { e.style.left = x + 'px'; e.style.width = w + 'px'; e.style.opacity = o; };
+    const g = pr(t, 40.2, 42), b = pr(t, 48, 50.4), h = pr(t, 56, 58);
+    arrow(A.go, 60, 200 * g, g > 0.03 ? win(t, 40, 47) : 0);
+    arrow(A.back, 300 - 400 * b, 400 * b, b > 0.03 ? win(t, 47.8, 55) : 0);
+    arrow(A.again, -100, 200 * h, h > 0.03 ? win(t, 55.8, 64) : 0);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '5ch = 40px · 400 − 2 × 20 = 360px'
+      : t < 19 ? '0 + 2 × 20 = 40px'
+      : t < 29 ? '120 + 40 + 120 = 280px'
+      : t < 39 ? '280 − 160 = 120px'
+      : t < 47 ? '60 + 200 = 260'
+      : t < 55 ? '300 − 400 = -100'
+      : t < 64 ? '-100 + 200 = 100 · 200 + 40 − 400 = -160'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
