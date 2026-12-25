@@ -1,0 +1,115 @@
+<figure class="anim t0318" data-duration="63" data-scene="t0318" data-wide="-50 -100 500 500" data-off-label="-44 -95" style="--bg:#eac049">
+<style>
+.t0318 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:20px solid #51a499;opacity:0}
+.t0318 .scene [data-d],.t0318 .scene [data-c]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t0318 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0318 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0318 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune doré, un grand cadre carré turquoise, avec un cadre carré plus petit sur chacun de ses quatre coins{% else %}On a golden yellow background, a large teal square frame, with a smaller square frame on each of its four corners{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="html"></div><div data-b="cover"></div><div data-b="i1"></div><div data-b="i2"></div><div data-b="i3"></div><div data-b="i4"></div>
+<div data-c style="left:0;top:-50px;width:200px;height:200px"></div><div data-c style="left:200px;top:-50px;width:200px;height:200px"></div><div data-c style="left:0;top:150px;width:200px;height:200px"></div><div data-c style="left:200px;top:150px;width:200px;height:200px"></div>
+<div data-d style="left:110px;top:60px;width:20px;height:20px"></div><div data-d style="left:270px;top:60px;width:20px;height:20px"></div><div data-d style="left:110px;top:220px;width:20px;height:20px"></div><div data-d style="left:270px;top:220px;width:20px;height:20px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="b1" style="--x:55px;--y:150px">110px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:30px">60px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:-60px">body</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:20px">-150px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:-60px">body</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="a4" style="--x:120px;--y:30px">4 img</span>
+<span class="zlab" data-l="b4" style="--x:306px;--y:-20px">60 × 60px</span>
+<span class="zlab" data-l="a5" style="--x:60px;--y:102px">img 1</span>
+<span class="zlab" data-l="b5" style="--x:340px;--y:102px">img 2</span>
+<span class="zlab" data-l="c5" style="--x:60px;--y:200px">img 3</span>
+<span class="zlab" data-l="d5" style="--x:340px;--y:200px">img 4</span>
+<span class="zlab" data-l="e5" style="--x:166px;--y:36px">200px</span>
+<span class="zlab" data-l="f5" style="--x:234px;--y:36px">200px</span>
+<span class="zlab" data-l="a6" style="--x:172px;--y:104px">20 × 20px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#d0402b"></i>html</span><span><i style="--c:#7a4fd0"></i>body</span><span><i style="--c:#1f6fd6"></i>img</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;img>&lt;img>&lt;img>&lt;img></span>&lt;style>*{<span data-on="1">border:5vw solid#51A499;margin:60 110</span>;*{<span data-on="3" data-tone="2">background:#EAC049</span>;<span data-on="2 5">margin:-150</span>;*{<span data-on="4">padding:10</span>;<span data-on="5">margin:70</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait le grand cadre"><h3>1. html fait le grand cadre</h3><p>Le premier <code>*</code> donne une bordure de 20px à toutes les boîtes. Avec 60px de marge en haut et en bas, et 110px sur les côtés, html fait 180&nbsp;×&nbsp;180px.</p></div>
+<div class="cap" data-t="9.5" data-step="body sort du canevas"><h3>2. body sort du canevas</h3><p>body est dans html. Avec <code>-150</code> de chaque côté, il s'agrandit dans tous les sens. Sa bordure finit hors du canevas, et son intérieur fait 400px de large.</p></div>
+<div class="cap" data-t="19.5" data-step="Le jaune va au canevas"><h3>3. Le jaune va au canevas</h3><p>Peint sur body, le jaune cacherait le cadre de html. Mais html n'a pas de fond, et le navigateur donne donc celui de body à tout le canevas. Le cadre reste visible.</p></div>
+<div class="cap" data-t="30" data-step="Quatre img vides"><h3>4. Quatre img vides</h3><p>Sans image, un img fait 0&nbsp;×&nbsp;0px. La bordure le fait passer à 40px de côté, et 10px de padding ouvrent un trou de 20px. Sans marge, les quatre img tiennent sur une ligne, en haut.</p></div>
+<div class="cap" data-t="39.5" data-step="Deux img par ligne"><h3>5. Deux img par ligne</h3><p>Avec 70px de marge autour, chaque img prend 200&nbsp;×&nbsp;200px (en pointillés). La ligne en fait 400&nbsp;: deux img la remplissent, et les deux autres vont à la ligne suivante.</p></div>
+<div class="cap" data-t="50" data-step="Un coin sur chaque coin"><h3>6. Un coin sur chaque coin</h3><p>Chaque petit cadre recouvre un coin du grand, sur 20&nbsp;×&nbsp;20px (en pointillés). Les deux bordures ont la même couleur&nbsp;: rien ne se voit.</p></div>
+<div class="cap" data-t="57.5" data-step="Résultat" data-live="122 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 122 caractères</h3><p>Une seule bordure pour les cinq cadres&nbsp;: celui de html, et ceux des quatre img.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes the big frame"><h3>1. html makes the big frame</h3><p>The first <code>*</code> gives a 20px border to every box. With a margin of 60px at the top and bottom, and 110px on the sides, html is 180&nbsp;×&nbsp;180px.</p></div>
+<div class="cap" data-t="9.5" data-step="body leaves the canvas"><h3>2. body leaves the canvas</h3><p>body is inside html. With <code>-150</code> on every side, it grows in all directions. Its border ends up outside the canvas, and its inside is 400px wide.</p></div>
+<div class="cap" data-t="19.5" data-step="The yellow goes to the canvas"><h3>3. The yellow goes to the canvas</h3><p>Painted on body, the yellow would hide the frame of html. But html has no background, so the browser gives the one of body to the whole canvas. The frame stays visible.</p></div>
+<div class="cap" data-t="30" data-step="Four empty img"><h3>4. Four empty img</h3><p>Without a picture, an img is 0&nbsp;×&nbsp;0px. The border makes it 40px wide and high, and 10px of padding open a 20px hole. Without a margin, the four img fit on one line, at the top.</p></div>
+<div class="cap" data-t="39.5" data-step="Two img per line"><h3>5. Two img per line</h3><p>With a 70px margin all around, each img takes 200&nbsp;×&nbsp;200px (dashed). The line is 400px wide: two img fill it, and the two others go to the next line.</p></div>
+<div class="cap" data-t="50" data-step="A corner on each corner"><h3>6. A corner on each corner</h3><p>Each small frame covers a corner of the big one, over 20&nbsp;×&nbsp;20px (dashed). Both borders have the same color: nothing shows.</p></div>
+<div class="cap" data-t="57.5" data-step="Result" data-live="122 characters · 100% match"><h3>7. Result: 122 characters</h3><p>One border for the five frames: the one of html, and those of the four img.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0318 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), cells = $$('.scene [data-c]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', pc = fr ? '\u00a0%' : '%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#eac049', INK = '#51a499', IMG = '#1f6fd6';
+  const TONE = { html: '#d0402b', body: '#7a4fd0', cover: '#7a4fd0', i1: IMG, i2: IMG, i3: IMG, i4: IMG };
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time:
+     body with a margin of 0, then -150; img with the border only, then padding, then margin */
+  const S = {
+    html: [[110, 60, 290, 240]],
+    body: [[130, 80, 270, 220], [-20, -70, 420, 370]],
+    i1: [[0, -50, 40, -10], [0, -50, 60, 10], [70, 20, 130, 80]],
+    i2: [[40, -50, 80, -10], [60, -50, 120, 10], [270, 20, 330, 80]],
+    i3: [[80, -50, 120, -10], [120, -50, 180, 10], [70, 220, 130, 280]],
+    i4: [[120, -50, 160, -10], [180, -50, 240, 10], [270, 220, 330, 280]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.slice(0, list.length - 1).forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { a1: [1.6, 9.5], b1: [2.6, 9.5], c1: [2.6, 9.5], a2: [14, 19.5], b2: [14.6, 19.5], a3: [20, 30], b3: [26, 30], a4: [31.6, 39.5], b4: [35.2, 39.5], a5: [43.4, 50], b5: [43.4, 50], c5: [43.4, 50], d5: [43.4, 50], e5: [44.4, 50], f5: [44.4, 50], a6: [51.6, 57.5] };
+  return (t) => {
+    const kb = [pr(t, 11.4, 14)], ki = [pr(t, 33, 34.8), pr(t, 40.4, 43)];
+    const line = 1 - pr(t, 57.9, 59.1), teach = fig.dataset.teach === '1' ? line : 0;
+    const see = win(t, 50.6, 57.5); /* the corners of the big frame, under the img */
+    const cover = Math.min(pr(t, 20.4, 21.4), 1 - pr(t, 24.4, 25.8)); /* what the yellow would do on body */
+    for (const n in S) {
+      put(E[n], at(S[n], n === 'body' ? kb : n === 'html' ? [] : ki));
+      E[n].style.borderColor = mix(teach, TONE[n], INK);
+      if (n[0] === 'i') {
+        E[n].style.opacity = pr(t, 30.6, 31.6);
+      }
+    }
+    put(E.cover, S.body[1]);
+    E.cover.style.borderColor = mix(teach, TONE.body, INK);
+    E.cover.style.backgroundColor = mix(teach * 0.25, TONE.body, BG);
+    E.cover.style.opacity = cover;
+    E.html.style.opacity = pr(t, 0.4, 1.4); E.body.style.opacity = pr(t, 10, 11);
+    dash.forEach((d) => { d.style.opacity = see; d.style.backgroundColor = `rgb(208 64 43 / ${(0.75 * teach).toFixed(3)})`; });
+    cells.forEach((d) => { d.style.opacity = win(t, 43, 50); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9.5 ? '5vw = 5' + pc + ' × 400 = 20px · 400 − 2 × 110 = 180px'
+      : t < 19.5 ? '180 − 2 × 20 + 2 × 150 = 440px'
+      : t < 30 ? (t < 25 ? (fr ? 'jaune sur body' : 'yellow on body') : (fr ? 'jaune sur le canevas' : 'yellow on the canvas'))
+      : t < 39.5 ? '0 + 2 × 20 = 40px · 40 + 2 × 10 = 60px'
+      : t < 50 ? '70 + 60 + 70 = 200px · 2 × 200 = 400px'
+      : t < 57.5 ? '130 − 110 = 20px · 80 − 60 = 20px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
