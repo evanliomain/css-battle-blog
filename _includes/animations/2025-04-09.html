@@ -1,0 +1,117 @@
+<figure class="anim t0409" data-duration="59" data-scene="t0409" data-wide="-90 -45 580 390" data-off-label="-86 -41" style="--bg:#fff">
+<style>
+.t0409 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #f58220}
+.t0409 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0409 .scene [data-o=disc]{left:110px;top:60px;width:180px;height:180px;border-radius:50%}
+.t0409 .scene [data-o=ray]{left:200px;top:150px;width:90px;height:0;border-width:calc(2px * var(--k, 1)) 0 0;transform-origin:0 0;transform:rotate(45deg)}
+.t0409 .scene [data-j]{position:absolute;top:140px;width:12px;height:20px;background:#fff;opacity:0}
+.t0409 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0409 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0409 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange, un E blanc à gauche et son reflet à droite, reliés par leur longue barre centrale, avec les bras du haut et du bas coupés en arc{% else %}On an orange background, a white E on the left and its mirror image on the right, joined by their long middle bar, with the top and bottom arms cut along an arc{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="cut"></div><div data-b="full"></div><div data-b="mask"></div><div data-j style="left:64px"></div><div data-j style="left:324px"></div>
+<div data-o="body"></div><div data-o="disc"></div><div data-o="ray"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:40px">html</span>
+<span class="zlab" data-l="t1" style="--x:200px;--y:100px">140px</span>
+<span class="zlab" data-l="l1" style="--x:70px;--y:150px">140px</span>
+<span class="zlab" data-l="s1" style="--x:200px;--y:182px">120 × 20px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:40px">html</span>
+<span class="zlab" data-l="l2" style="--x:-35px;--y:150px">-70px</span>
+<span class="zlab" data-l="r2" style="--x:435px;--y:150px">-70px</span>
+<span class="zlab" data-l="s2" style="--x:200px;--y:182px">260 × 20px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:238px">{% if include.lang == "fr" %}body&nbsp;: 300 × 140px{% else %}body: 300 × 140px{% endif %}</span>
+<span class="zlab" data-l="t3" style="--x:200px;--y:110px">60px</span>
+<span class="zlab" data-l="u3" style="--x:200px;--y:190px">60px</span>
+<span class="zlab" data-l="l3" style="--x:22px;--y:150px">20px</span>
+<span class="zlab" data-l="r3" style="--x:378px;--y:150px">20px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:238px">body</span>
+<span class="zlab" data-l="t4" style="--x:200px;--y:62px">20px</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:120px">{% if include.lang == "fr" %}transparent{% else %}see-through{% endif %}</span>
+<span class="zlab" data-l="m5" style="--x:200px;--y:110px">transparent</span>
+<span class="zlab" data-l="o5" style="--x:84px;--y:120px">opaque</span>
+<span class="zlab" data-l="r5" style="--x:292px;--y:238px">5lh = 90px</span>
+<span class="zlab" data-l="t6" style="--x:200px;--y:90px">html</span>
+<span class="zlab" data-l="u6" style="--x:200px;--y:210px">html</span>
+<span class="zlab" data-l="c6" style="--x:200px;--y:150px">{% if include.lang == "fr" %}canevas{% else %}canvas{% endif %}</span>
+<span class="zlab" data-l="b6" style="--x:84px;--y:120px">body</span>
+<span class="zlab" data-l="d6" style="--x:316px;--y:120px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2bb3a3"></i>html</span><span><i style="--c:#ffd24d"></i>body</span><span><i style="--c:#8f7bff"></i>{% if include.lang == "fr" %}masque{% else %}mask{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="1">border:solid+149q#F58220</span>;<span data-on="2">margin:0-70</span>;*{<span data-on="4">border:solid+22q#FFF</span>;<span data-on="3">margin:-60-20</span>;<span data-on="5 6" data-tone="2">mask:radial-gradient(1q,#0000,5lh,red</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une bordure très épaisse"><h3>1. Une bordure très épaisse</h3><p><code>&amp;</code> vise html. <code>149q</code> donne une bordure de 140px, peinte vers l'intérieur. Au milieu, il ne reste qu'une fente de 120 × 20px.</p></div>
+<div class="cap" data-t="8" data-step="La fente s'allonge"><h3>2. La fente s'allonge</h3><p>Avec -70 de chaque côté, html passe à 540px de large et sort du canevas. La fente fait 260px. Rien n'y est peint&nbsp;: on voit le blanc du canevas.</p></div>
+<div class="cap" data-t="17" data-step="body sort de la fente"><h3>3. body sort de la fente</h3><p>body devrait tenir dans la fente. Ses marges négatives le font dépasser de 60px en haut et en bas, et de 20px sur les côtés.</p></div>
+<div class="cap" data-t="26" data-step="Un cadre blanc"><h3>4. Un cadre blanc</h3><p><code>22q</code> donne une bordure de 20px, peinte par-dessus celle de html. L'intérieur de body reste transparent.</p></div>
+<div class="cap" data-t="35" data-step="Un masque à trou rond"><h3>5. Un masque à trou rond</h3><p>Le masque part de transparent. <code>5lh</code> repousse <code>red</code> à 90px, sans fondu. Là où il est transparent, body disparaît.</p></div>
+<div class="cap" data-t="45" data-step="Le disque coupe le cadre"><h3>6. Le disque coupe le cadre</h3><p>Les bras du haut et du bas perdent leur milieu&nbsp;: on revoit la bordure de html. La barre centrale n'est pas dans body, le masque n'y touche pas.</p></div>
+<div class="cap" data-t="54" data-step="Résultat" data-live="120 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 120 caractères</h3><p>Les deux E viennent de body, et leur barre commune est la fente de html.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A very thick border"><h3>1. A very thick border</h3><p><code>&amp;</code> matches html. <code>149q</code> gives a 140px border, painted inward. In the middle, only a slit of 120 × 20px is left.</p></div>
+<div class="cap" data-t="8" data-step="The slit gets longer"><h3>2. The slit gets longer</h3><p>With -70 on each side, html grows to 540px and leaves the canvas. The slit is 260px long. Nothing is painted in it: the white of the canvas shows.</p></div>
+<div class="cap" data-t="17" data-step="body leaves the slit"><h3>3. body leaves the slit</h3><p>body should fit in the slit. Its negative margins make it stick out by 60px at the top and bottom, and by 20px on the sides.</p></div>
+<div class="cap" data-t="26" data-step="A white frame"><h3>4. A white frame</h3><p><code>22q</code> gives a 20px border, painted over the one of html. The inside of body stays see-through.</p></div>
+<div class="cap" data-t="35" data-step="A mask with a round hole"><h3>5. A mask with a round hole</h3><p>The mask starts transparent. <code>5lh</code> pushes <code>red</code> out to 90px, with no fade. Where it is transparent, body disappears.</p></div>
+<div class="cap" data-t="45" data-step="The disc cuts the frame"><h3>6. The disc cuts the frame</h3><p>The top and bottom arms lose their middle: the border of html shows again. The middle bar is not in body, so the mask leaves it alone.</p></div>
+<div class="cap" data-t="54" data-step="Result" data-live="120 characters · 100% match"><h3>7. Result: 120 characters</h3><p>The two Es come from body, and the bar they share is the slit in html.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0409 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const O = Object.fromEntries($$('.scene [data-o]').map((e) => [e.dataset.o, e]));
+  const joins = $$('.scene [data-j]');
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const hole = (e, r) => { const g = `radial-gradient(circle, #0000 ${r}px, red ${r}px)`; e.style.webkitMaskImage = g; e.style.maskImage = g; };
+  const W = { h1: [2.6, 8], t1: [2.6, 8], l1: [2.6, 8], s1: [3.2, 8], h2: [11.4, 17], l2: [11.4, 17], r2: [11.4, 17], s2: [11.8, 17], b3: [21, 26], t3: [21.4, 26], u3: [21.4, 26], l3: [21.8, 26], r3: [21.8, 26], b4: [28.6, 35], t4: [29, 35], s4: [29.6, 35], m5: [40, 45], o5: [40, 45], r5: [40.4, 45], t6: [48.4, 54], u6: [48.4, 54], c6: [49.4, 54], b6: [48.8, 54], d6: [48.8, 54] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 54.4, 55.6) : 0;
+    const k = pr(t, 8.8, 11), kb = pr(t, 18, 20.6), kw = pr(t, 26.8, 28.4), km = pr(t, 36.4, 39.6), kc = pr(t, 45.8, 48);
+    const { html, cut, full, mask } = E;
+    put(html, -70 * k, 0, 400 + 140 * k, 300);
+    html.style.borderWidth = 140 * pr(t, 0.6, 2.4) + 'px';
+    html.style.borderColor = mix(teach, '#2bb3a3', '#f58220');
+    /* body: 260 × 20px in the slit, then 300 × 140px */
+    const b = [70 - 20 * kb, 140 - 60 * kb, 260 + 40 * kb, 20 + 120 * kb];
+    [cut, full, mask].forEach((e) => put(e, 50, 80, 300, 140));
+    [cut, full].forEach((e) => { e.style.borderWidth = 20 * kw + 'px'; e.style.borderColor = mix(teach, '#ffd24d', '#fff'); });
+    hole(cut, 90); full.style.opacity = 1 - kc; full.style.visibility = kc >= 1 ? 'hidden' : 'visible';
+    hole(mask, 1 + 89 * km);
+    mask.style.background = '#8f7bff';
+    mask.style.opacity = 0.75 * Math.min(1, teach) * Math.min(pr(t, 35.3, 36.2), 1 - kc);
+    /* in the real colors, the bar and the frame overlap a little: no seam where they meet */
+    joins.forEach((j) => { j.style.opacity = teach <= 0 && kw >= 1 ? 1 : 0; });
+    put(O.body, ...b);
+    O.body.style.opacity = Math.min(pr(t, 17.2, 17.9), 1 - pr(t, 53.4, 54));
+    O.disc.style.opacity = Math.min(pr(t, 39.6, 40.2), 1 - pr(t, 53.4, 54));
+    O.ray.style.opacity = win(t, 40, 45);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 140 = 120px · 300 − 2 × 140 = 20px'
+      : t < 17 ? '400 + 2 × 70 = 540px · 540 − 2 × 140 = 260px'
+      : t < 26 ? '260 + 2 × 20 = 300px · 20 + 2 × 60 = 140px'
+      : t < 35 ? (fr ? '22q = 20,79px, arrondi à 20px' : '22q = 20.79px, rounded to 20px')
+      : t < 45 ? '5lh = 5 × 18 = 90px'
+      : t < 54 ? (fr ? 'pixels masqués' : 'masked pixels') + c + (fr ? '5\u00a0336' : '5,336')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
