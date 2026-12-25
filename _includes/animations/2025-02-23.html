@@ -1,0 +1,120 @@
+<figure class="anim t0223" data-duration="71" data-scene="t0223" data-wide="-695 -825 1790 1950" style="--bg:#51a499">
+<style>
+.t0223 .scene [data-r]{position:absolute;box-sizing:border-box;border:0 solid #eac049}
+.t0223 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #fff;opacity:0}
+.t0223 .scene [data-d="bg"]{background:#51a499}
+.t0223 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0223 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#20282c;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 40 42 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0223 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune moutarde, cinq bandes vertes horizontales de même largeur, l'une au-dessus de l'autre au centre&nbsp;: épaisse, fine, épaisse, fine, épaisse{% else %}On a mustard yellow background, five green horizontal bands of the same width, one above the other in the center: thick, thin, thick, thin, thick{% endif %}"><div class="scene">
+<div data-r="h1"></div><div data-r="h2"></div>
+<div data-d="bg"></div>
+<div data-r="b1"></div><div data-r="b2"></div>
+<div data-d="html"></div><div data-d="body"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 400 × 200px{% else %}html: 400 × 200px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:25px">50px</span>
+<span class="zlab" data-l="a3" style="--x:290px;--y:275px">50px</span>
+<span class="zlab" data-l="b1" style="--x:125px;--y:62.5px">25px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:87.5px">25px</span>
+<span class="zlab" data-l="b3" style="--x:275px;--y:112.5px">25px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:150px">250 × 50px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:-650px">{% if include.lang == "fr" %}body&nbsp;: 1690 × 1850px{% else %}body: 1690 × 1850px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:-519px;--y:440px">252px</span>
+<span class="zlab" data-l="c3" style="--x:-267.5px;--y:440px">251px</span>
+<span class="zlab" data-l="c4" style="--x:-16px;--y:440px">252px</span>
+<span class="zlab" data-l="d1" style="--x:55px;--y:150px">110px</span>
+<span class="zlab" data-l="d2" style="--x:345px;--y:150px">110px</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:-42px">y&nbsp;=&nbsp;-20</span>
+<span class="zlab" data-l="d4" style="--x:200px;--y:342px">y&nbsp;=&nbsp;320</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:25px">180 × 50px</span>
+<span class="zlab" data-l="e2" style="--x:200px;--y:87.5px">180 × 25px</span>
+<span class="zlab" data-l="e3" style="--x:200px;--y:150px">180 × 50px</span>
+<span class="zlab" data-l="e4" style="--x:200px;--y:212.5px">180 × 25px</span>
+<span class="zlab" data-l="e5" style="--x:200px;--y:263px">180 × 50px</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}si html avait un fond aussi{% else %}if html had a background too{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#7a4fd0"></i>{% if include.lang == "fr" %}bordure de html{% else %}border of html{% endif %}</span><span><i style="--c:#e2556f"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="2 3">border:double#EAC049 8q</span>;<span data-on="1">margin:5 0</span>;<span data-on="1 2 3">zoom:10</span>;*{<span data-on="6" data-tone="2">background:#51A499</span>;<span data-on="4 5">margin:-9-7.2</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, grossi 10 fois"><h3>1. html, grossi 10 fois</h3><p><code>zoom:10</code> multiplie par 10 toutes les longueurs de html. Sa marge de 5 devient 50px en haut et en bas. Il lui reste 200px de haut, sur toute la largeur.</p></div>
+<div class="cap" data-t="11" data-step="Une bordure double"><h3>2. Une bordure double</h3><p>Avec le zoom, <code>8q</code> donne 75px. Une bordure <code>double</code> se partage en trois&nbsp;: une ligne, un vide, une ligne, de 25px chacun. Le vide laisse voir le vert.</p></div>
+<div class="cap" data-t="22" data-step="body, grossi 100 fois"><h3>3. body, grossi 100 fois</h3><p>body est dans html, et il a <code>zoom:10</code> aussi. Les deux zooms se multiplient&nbsp;: 10 × 10 = 100. La même bordure fait maintenant 755px, avec des lignes de 252px.</p></div>
+<div class="cap" data-t="34" data-step="Seule la ligne intérieure se voit"><h3>4. Seule la ligne intérieure se voit</h3><p>Les marges négatives poussent body loin du canevas. À gauche et à droite, sa ligne intérieure couvre 110px. En haut et en bas, elle s'arrête juste avant le canevas.</p></div>
+<div class="cap" data-t="45" data-step="Cinq bandes"><h3>5. Cinq bandes</h3><p>body est peint par-dessus html, il cache donc les côtés de sa bordure. Au milieu, il reste quatre lignes de 25px. Entre elles, on voit cinq bandes vertes.</p></div>
+<div class="cap" data-t="54" data-step="Un fond qui part au canevas"><h3>6. Un fond qui part au canevas</h3><p>html n'a pas de fond, celui de body va donc au canevas, derrière tout le reste. Si html avait un fond aussi, body garderait le sien, et il cacherait les quatre lignes.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="86 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 86 caractères</h3><p>Tout le jaune est de la bordure, et le vert est le fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, zoomed by 10"><h3>1. html, zoomed by 10</h3><p><code>zoom:10</code> multiplies every length of html by 10. Its margin of 5 becomes 50px at the top and at the bottom. It is left with a height of 200px, over the full width.</p></div>
+<div class="cap" data-t="11" data-step="A double border"><h3>2. A double border</h3><p>With the zoom, <code>8q</code> gives 75px. A <code>double</code> border is split in three: a line, a gap, a line, 25px each. The green shows through the gap.</p></div>
+<div class="cap" data-t="22" data-step="body, zoomed by 100"><h3>3. body, zoomed by 100</h3><p>body is inside html, and it has <code>zoom:10</code> too. The two zooms multiply: 10 × 10 = 100. The same border is now 755px thick, with lines of 252px.</p></div>
+<div class="cap" data-t="34" data-step="Only the inner line shows"><h3>4. Only the inner line shows</h3><p>The negative margins push body far out of the canvas. On the left and on the right, its inner line covers 110px. At the top and at the bottom, it stops just before the canvas.</p></div>
+<div class="cap" data-t="45" data-step="Five bands"><h3>5. Five bands</h3><p>body is painted over html, so it hides the sides of its border. In the middle, four lines of 25px are left. Between them, five green bands show.</p></div>
+<div class="cap" data-t="54" data-step="A background for the canvas"><h3>6. A background for the canvas</h3><p>html has no background, so the one of body goes to the canvas, behind everything else. If html had one too, body would keep its own, and it would hide the four lines.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="86 characters · 100% match"><h3>7. Result: 86 characters</h3><p>All the yellow is border, and the green is the background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0223 = (fig, refresh) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const R = by('r'), D = by('d'), L = by('l'), live = fig.querySelector('.live');
+  const stage = fig.querySelector('.stage'), scene = fig.querySelector('.scene');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/(\d),(\d{3}) p/, '$1\u00a0$2 p') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.4, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const YEL = '#eac049';
+  const W = { a1: [3, 11], a2: [3.8, 11], a3: [3.8, 11], b1: [14.4, 22], b2: [15.2, 22], b3: [16, 22], b4: [17, 22], c1: [25.4, 34], c2: [28.6, 34], c3: [29.2, 34], c4: [29.8, 34], d1: [38, 45], d2: [38, 45], d3: [39.4, 45], d4: [39.4, 45], e1: [47.4, 54], e2: [47.9, 54], e3: [48.4, 54], e4: [48.9, 54], e5: [49.4, 54], f1: [58, 63] };
+  /* a rectangle seen from its outer edges, with a border drawn inside */
+  const put = (e, x, y, x2, y2, b) => { Object.assign(e.style, { left: x + 'px', top: y + 'px', width: x2 - x + 'px', height: y2 - y + 'px' }); if (b !== undefined) e.style.borderWidth = b + 'px'; };
+  /* the wide view starts close to the canvas, and moves back to show the whole of body */
+  const FAR = [-695, -825, 1790, 1950], NEAR = [-80, -155, 560, 560 * 1950 / 1790];
+  /* the player frames the stage again when it is resized: redraw after it */
+  new ResizeObserver(() => requestAnimationFrame(refresh)).observe(stage);
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 66.3, 67.8) : 0;
+    const far = Math.min(pr(t, 22.4, 24.8), 1 - pr(t, 34.6, 37));
+    if (fig.dataset.view === 'wide' && stage.clientWidth) {
+      const [x, y, w, h] = NEAR.map((v, i) => v + (FAR[i] - v) * far), k = w / stage.clientWidth;
+      scene.style.transform = `scale(${1 / k}) translate(${-x}px, ${-y}px)`;
+      scene.style.setProperty('--k', k);
+      scene.querySelectorAll('.off-lab').forEach((e) => {
+        if (e.classList.contains('in-canvas')) e.style.opacity = 1 - Math.min(1, far * 3);
+        else { e.style.left = x + 6 * k + 'px'; e.style.top = y + h - 20 * k + 'px'; }
+      });
+    }
+    /* html: 0 to 400, 50 to 250; the border grows from 0 to 75px, in three equal parts */
+    const b = 25 * pr(t, 12, 14.2);
+    put(R.h1, 0, 50, 400, 250, b); put(R.h2, 2 * b, 50 + 2 * b, 400 - 2 * b, 250 - 2 * b, b);
+    /* body: -645 to 1045, -775 to 1075; 252 + 251 + 252 = 755px */
+    const g = pr(t, 26, 28.4), s = 503 * g;
+    put(R.b1, -645, -775, 1045, 1075, 252 * g); put(R.b2, -645 + s, -775 + s, 1045 - s, 1075 - s, 252 * g);
+    const see = win(t, 37, 46.6); /* the sides of html show through body */
+    R.h1.style.borderColor = R.h2.style.borderColor = mix(teach, '#7a4fd0', YEL);
+    R.b1.style.borderColor = R.b2.style.borderColor = `color-mix(in srgb, ${mix(teach, '#e2556f', YEL)} ${(100 - 35 * see * teach).toFixed(1)}%, transparent)`;
+    put(D.html, 0, 50, 400, 250); D.html.style.opacity = Math.min(pr(t, 1.4, 2.4), 1 - pr(t, 21.6, 22.4));
+    put(D.body, -645, -775, 1045, 1075); D.body.style.opacity = win(t, 24.8, 36.6);
+    put(D.bg, 110, -20, 290, 320); D.bg.style.opacity = win(t, 57.2, 63.4);
+    for (const k in L) L[k].style.opacity = win(t, ...W[k]);
+    live.textContent = step === 0 ? '10 × 5 = 50px · 300 − 2 × 50 = 200px'
+      : step === 1 ? n('10 × 7.559 = 75.59 → 75px · 75 ÷ 3 = 25px')
+      : step === 2 ? n('100 × 7.559 = 755.9 → 755px')
+      : step === 3 ? '75 − 720 + 755 = 110 · 125 − 900 + 755 = -20'
+      : step === 4 ? '400 − 2 × 110 = 180px'
+      : step === 5 ? n('4 × 180 × 25 = 18,000 pixels')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
