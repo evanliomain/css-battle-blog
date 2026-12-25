@@ -1,0 +1,131 @@
+<figure class="anim t0315" data-duration="67" data-scene="t0315" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#fff">
+<style>
+.t0315 .scene [data-b],.t0315 .scene [data-p],.t0315 .scene [data-m],.t0315 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t0315 .scene [data-b="full"],.t0315 .scene [data-b="html"]{width:400px;height:300px}
+.t0315 .scene [data-b="full"] i,.t0315 .scene [data-p] i{position:absolute;display:block}
+.t0315 .scene .t0315-out{left:0;top:0;width:400px;height:300px;background:var(--t0315-blue)}
+.t0315 .scene .t0315-ring{left:100px;top:50px;width:200px;height:200px;background:radial-gradient(circle,var(--t0315-ring) 95.95px,transparent 96.5px)}
+.t0315 .scene .t0315-disc{left:132px;top:82px;width:136px;height:136px;background:radial-gradient(circle,var(--t0315-blue) 63.95px,transparent 64.5px)}
+.t0315 .scene [data-p]{overflow:hidden}
+.t0315 .scene [data-b="hole"]{left:72px;top:214px;width:256px;height:32px;background:#fff}
+.t0315 .scene [data-b="edge"]{left:72px;top:214px;width:256px;height:32px;outline:calc(2px * var(--k, 1)) dashed #1b2036;outline-offset:calc(-1px * var(--k, 1))}
+.t0315 .scene [data-b="html"]{outline:calc(2px * var(--k, 1)) dashed #1b2036;outline-offset:calc(-2px * var(--k, 1))}
+.t0315 .scene [data-b="rim"]{left:104px;top:54px;width:192px;height:192px;border-radius:50%;border:calc(1.5px * var(--k, 1)) dashed #1b2036}
+.t0315 .scene [data-m],.t0315 .scene [data-d]{background:#1b2036}
+.t0315 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0315 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0315 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu vif, un grand anneau blanc posé sur une barre horizontale blanche plus large{% else %}On a bright blue background, a large white ring standing on a wider white horizontal bar{% endif %}"><div class="scene">
+<div data-b="full"><i class="t0315-out"></i><i class="t0315-ring"></i><i class="t0315-disc"></i></div>
+<div data-p="0 0 72 214"></div><div data-p="72 0 256 214"></div><div data-p="328 0 72 214"></div><div data-p="328 214 72 32"></div><div data-p="328 246 72 54"></div><div data-p="72 246 256 54"></div><div data-p="0 246 72 54"></div><div data-p="0 214 72 32"></div>
+<div data-b="hole"></div><div data-b="html"></div><div data-b="rim"></div>
+<div data-m="c1" data-r="0 214 400 0"></div><div data-m="c2" data-r="0 246 400 0"></div><div data-m="c3" data-r="72 0 0 300"></div><div data-m="c4" data-r="328 0 0 300"></div><div data-b="edge"></div>
+<div data-d="a2" data-r="200 150 64 0"></div><div data-d="a3" data-r="104 150 96 0"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 400 × 300px{% else %}html: 400 × 300px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:232px;--y:134px">64px</span>
+<span class="zlab" data-l="a3" style="--x:154px;--y:134px">96px</span>
+<span class="zlab" data-l="b3" style="--x:280px;--y:172px">32px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:28px">{% if include.lang == "fr" %}bleu dès 96px{% else %}blue from 96px on{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:150px">#2255ff, opaque</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:150px">{% if include.lang == "fr" %}à 80&nbsp;% sur du blanc{% else %}80% over white{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:36px;--y:107px">214px</span>
+<span class="zlab" data-l="b6" style="--x:36px;--y:230px">72px</span>
+<span class="zlab" data-l="c6" style="--x:364px;--y:230px">72px</span>
+<span class="zlab" data-l="d6" style="--x:256px;--y:273px">54px</span>
+<span class="zlab" data-l="e6" style="--x:200px;--y:230px">256 × 32px</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:230px">{% if include.lang == "fr" %}pas peint{% else %}not painted{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#4e77ff"></i>{% if include.lang == "fr" %}bleu du dégradé{% else %}blue of the gradient{% endif %}</span><span><i style="--c:#f2a73b"></i>{% if include.lang == "fr" %}blanc du dégradé{% else %}white of the gradient{% endif %}</span><span><i style="--c:#fff"></i>{% if include.lang == "fr" %}canevas nu{% else %}bare canvas{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1">&amp;</span>{<span data-on="7">border-image</span>:radial-gradient(<span data-on="4" data-tone="2">1q</span>,<span data-on="2 5">#25fc</span><span data-on="2"> 4em</span>,<span data-on="3">#fff 0 1in</span>,<span data-on="4 5">#25fc</span>)<span data-on="6">214 72 54</span><span data-on="7">/auto</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une page blanche"><h3>1. Une page blanche</h3><p><code>&amp;</code> vise html. Sans doctype, html remplit toute la fenêtre. Il n'a pas de fond&nbsp;: le canevas est blanc.</p></div>
+<div class="cap" data-t="6" data-step="Un disque bleu"><h3>2. Un disque bleu</h3><p>Le dégradé part du centre. Il est bleu jusqu'à <code>4em</code>, soit 64px.</p></div>
+<div class="cap" data-t="14" data-step="Un anneau blanc"><h3>3. Un anneau blanc</h3><p>Le <code>0</code> fait démarrer le blanc là où le bleu s'arrête, d'un coup. Il va jusqu'à <code>1in</code>, soit 96px.</p></div>
+<div class="cap" data-t="22" data-step="Du bleu autour, sans fondu"><h3>4. Du bleu autour, sans fondu</h3><p>Le dernier bleu n'a pas de position&nbsp;: il est au bord d'un cercle de <code>1q</code>. C'est bien avant 96px, il est donc repoussé à 96px. Le bord est net, et tout le reste est bleu.</p></div>
+<div class="cap" data-t="32" data-step="Un bleu à 80 %"><h3>5. Un bleu à 80&nbsp;%</h3><p>Le <code>c</code> de <code>#25fc</code> règle l'opacité&nbsp;: 80&nbsp;%. Le blanc du canevas passe à travers et éclaircit le bleu.</p></div>
+<div class="cap" data-t="42" data-step="Quatre coupes"><h3>6. Quatre coupes</h3><p>L'image est coupée à 214px du haut, 72px des côtés et 54px du bas. Cela fait neuf morceaux. Celui du milieu mesure 256&nbsp;×&nbsp;32px.</p></div>
+<div class="cap" data-t="51" data-step="Huit morceaux sur neuf"><h3>7. Huit morceaux sur neuf</h3><p>Avec <code>auto</code>, chaque morceau garde sa taille et sa place. Une image de bordure ne peint pas son milieu&nbsp;: on y voit le canevas blanc. C'est la barre.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="82 caractères · 100 % identique"><h3>8. Résultat&nbsp;: 82 caractères</h3><p>L'anneau est peint, la barre est un trou. Les deux sont du même blanc.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A white page"><h3>1. A white page</h3><p><code>&amp;</code> matches html. With no doctype, html fills the whole window. It has no background: the canvas is white.</p></div>
+<div class="cap" data-t="6" data-step="A blue disc"><h3>2. A blue disc</h3><p>The gradient starts from the center. It is blue up to <code>4em</code>, or 64px.</p></div>
+<div class="cap" data-t="14" data-step="A white ring"><h3>3. A white ring</h3><p>The <code>0</code> makes the white start right where the blue stops, all at once. It goes up to <code>1in</code>, or 96px.</p></div>
+<div class="cap" data-t="22" data-step="Blue around it, no fade"><h3>4. Blue around it, no fade</h3><p>The last blue has no position: it is at the edge of a <code>1q</code> circle. That is well before 96px, so it is pushed to 96px. The edge is sharp, and all the rest is blue.</p></div>
+<div class="cap" data-t="32" data-step="A blue at 80%"><h3>5. A blue at 80%</h3><p>The <code>c</code> of <code>#25fc</code> sets the opacity: 80%. The white of the canvas shows through and makes the blue lighter.</p></div>
+<div class="cap" data-t="42" data-step="Four cuts"><h3>6. Four cuts</h3><p>The image is cut 214px from the top, 72px from the sides and 54px from the bottom. That makes nine pieces. The middle one is 256&nbsp;×&nbsp;32px.</p></div>
+<div class="cap" data-t="51" data-step="Eight pieces out of nine"><h3>7. Eight pieces out of nine</h3><p>With <code>auto</code>, each piece keeps its size and its place. A border image does not paint its middle: the white canvas shows there. That is the bar.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="82 characters · 100% match"><h3>8. Result: 82 characters</h3><p>The ring is painted, the bar is a hole. Both are the same white.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0315 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), scene = fig.querySelector('.scene');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const out = E.full.children[0], ring = E.full.children[1], disc = E.full.children[2];
+  const parts = $$('.scene [data-p]'), cuts = $$('.scene [data-m]'), dims = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PX = 'calc(1.5px * var(--k, 1))';
+  /* each piece shows its own part of the same picture, at its real size */
+  parts.forEach((e) => {
+    const [x, y, w, h] = e.dataset.p.split(' ').map(Number);
+    Object.assign(e.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+    [['t0315-out', 0, 0], ['t0315-ring', 100, 50], ['t0315-disc', 132, 82]].forEach(([c, a, b]) => {
+      const i = document.createElement('i'); i.className = c; i.style.left = a - x + 'px'; i.style.top = b - y + 'px'; e.append(i);
+    });
+  });
+  [...cuts, ...dims].forEach((e) => {
+    const [x, y, w, h] = e.dataset.r.split(' ').map(Number);
+    e.style.left = w ? x + 'px' : `calc(${x}px - ${PX} / 2)`; e.style.top = h ? y + 'px' : `calc(${y}px - ${PX} / 2)`;
+    e.style.width = w ? w + 'px' : PX; e.style.height = h ? h + 'px' : PX;
+  });
+  const W = { a1: [1, 6], a2: [8.6, 14], a3: [16.6, 22], b3: [17.4, 22], a4: [27, 32], a5: [33.8, 36.6], b5: [38.6, 42], a6: [43, 50.7], b6: [43.8, 50.7], c6: [43.8, 50.7], d6: [44.6, 50.7], e6: [46, 50.7], a7: [57.6, 61] };
+  return (t) => {
+    const end = pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    scene.style.setProperty('--t0315-ring', mix(teach, '#f2a73b', '#fff'));
+    scene.style.setProperty('--t0315-blue', mix(pr(t, 32.6, 33.6) * (1 - pr(t, 36.8, 38.4)), '#2255ff', '#4e77ff'));
+    /* the gradient, from the center outwards */
+    const circle = (e, r, c) => { e.style.clipPath = r >= c ? 'none' : `circle(${r}px at 50% 50%)`; };
+    circle(disc, 64 * pr(t, 6.6, 8.4), 64);
+    circle(ring, 64 + 32 * pr(t, 14.6, 16.4), 96); ring.style.visibility = t < 14.6 ? 'hidden' : 'visible';
+    if (t >= 58.4) ring.style.clipPath = 'inset(0 0 20px)'; /* its bottom is in the hole: no soft edge under the bar */
+    circle(out, 96 + 156 * pr(t, 23, 26.4), 252); out.style.visibility = t < 23 ? 'hidden' : 'visible';
+    /* step 7: the canvas is bare again, then eight pieces come back */
+    const wiped = t >= 51.4 && t < 58.4;
+    E.full.style.opacity = wiped ? 1 - pr(t, 51.4, 52.2) : 1;
+    parts.forEach((e, i) => { e.style.opacity = wiped ? pr(t, 52.6 + i * 0.55, 53.2 + i * 0.55) : 0; });
+    E.hole.style.opacity = t >= 58.4 ? 1 : 0;
+    E.html.style.opacity = 1 - pr(t, 25, 27);
+    E.rim.style.opacity = pr(t, 16, 16.8) * (1 - pr(t, 24, 25));
+    const k = 1 - pr(t, 58.6, 59.4);
+    cuts.forEach((e, i) => { e.style.opacity = pr(t, [42.6, 44.2, 43.4, 43.4][i], [43.2, 44.8, 44, 44][i]) * k; });
+    E.edge.style.opacity = pr(t, 57.2, 57.8) * (1 - pr(t, 61, 61.6));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    dims.forEach((e) => { e.style.opacity = win(t, ...W[e.dataset.d]); });
+    const txt = t < 6 ? (fr ? 'html : 400 × 300px' : 'html: 400 × 300px')
+      : t < 14 ? '4 × 16 = 64px'
+      : t < 22 ? '1in = 96px · 96 − 64 = 32px'
+      : t < 32 ? (fr ? '1q = 0,945px · 0,945px < 96px' : '1q = 0.945px · 0.945px < 96px')
+      : t < 42 ? (fr ? 'rouge : 34 × 0,8 + 255 × 0,2 = 78,2' : 'red: 34 × 0.8 + 255 × 0.2 = 78.2')
+      : t < 51 ? '400 − 2 × 72 = 256px · 300 − 214 − 54 = 32px'
+      : t < 61 ? (fr ? '8 morceaux peints · 1 trou' : '8 pieces painted · 1 hole')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    live.textContent = txt.split(' · ').map((x) => x.replace(/ /g, '\u00a0')).join(' · '); /* wrap between two parts only */
+  };
+};
+</script>
+</figure>
