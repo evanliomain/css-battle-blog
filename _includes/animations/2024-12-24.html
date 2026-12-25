@@ -1,0 +1,115 @@
+<figure class="anim t1224" data-duration="60" data-scene="t1224" data-wide="-30 -24 460 348" data-off-label="-27 -21" style="--bg:#6d62ba">
+<style>
+.t1224 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1224 .scene svg [data-b]{fill:none;stroke-width:calc(2px * var(--k, 1));stroke-dasharray:calc(6px * var(--k, 1)) calc(6px * var(--k, 1));opacity:0}
+.t1224 .scene svg [data-b$="d"]{stroke:#101528}
+.t1224 .scene svg [data-b$="w"]{stroke:#fff;stroke-dashoffset:calc(6px * var(--k, 1))}
+.t1224 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1224 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1224 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, un disque turquoise clair entre quatre barres&nbsp;: couchées en haut et en bas, debout à gauche et à droite{% else %}On a purple background, a light turquoise disc between four bars: lying down at the top and at the bottom, standing on the left and on the right{% endif %}"><div class="scene">
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<path data-s/><path data-s/><path data-s/><path data-s/>
+<path data-f fill-rule="evenodd"/>
+<circle data-d cx="200" cy="150" r="45"/>
+<path data-b="box-d"/><path data-b="box-w"/>
+<path data-b="four-d"/><path data-b="four-w"/>
+<path data-b="top-d"/><path data-b="top-w"/>
+</svg>
+<span class="zlab" data-l="t1" style="--x:200px;--y:52px">105px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:248px">105px</span>
+<span class="zlab" data-l="l1" style="--x:78px;--y:150px">155px</span>
+<span class="zlab" data-l="r1" style="--x:322px;--y:150px">155px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">90 × 90px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">90px</span>
+<span class="zlab" data-l="u3" style="--x:200px;--y:60px">0-64q</span>
+<span class="zlab" data-l="r3" style="--x:275px;--y:150px">64q+0</span>
+<span class="zlab" data-l="l3" style="--x:125px;--y:150px">-64q+0</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:240px">0+64q</span>
+<span class="zlab" data-l="c4" style="--x:200px;--y:120px">{% if include.lang == "fr" %}29,53px{% else %}29.53px{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:200px;--y:90px">{% if include.lang == "fr" %}30,24px{% else %}30.24px{% endif %}</span>
+<span class="zlab" data-l="d5" style="--x:200px;--y:210px">{% if include.lang == "fr" %}30,24px{% else %}30.24px{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:120px">1</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:90px">2</span>
+<span class="zlab" data-l="c6" style="--x:200px;--y:60px">3</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ffcf4a"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span><span><i style="--c:#ff8f6b"></i>{% if include.lang == "fr" %}quatre ombres turquoise{% else %}four turquoise shadows{% endif %}</span><span><i style="--c:#2c2466"></i>{% if include.lang == "fr" %}ombre violette{% else %}purple shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;body <span data-on="2 3">text=A1E6E4</span> <span data-on="1">bgColor=6D62BA</span> style=<span data-on="1">margin:105+155</span>;box-shadow:<span data-on="5 6" data-tone="2">0+0+0+32q#6D62BA</span>,<span data-on="3 4 6">0-64q</span>,<span data-on="3 4">64q+0</span>,<span data-on="3 4">-64q+0</span>,<span data-on="3 4">0+64q</span>;<span data-on="2">border-top:dotted+96q</span>></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un carré vide"><h3>1. Un carré vide</h3><p><code>105+155</code> se lit 105, puis +155. Les marges laissent à body un carré de 90px, au centre. Son fond violet va à tout le canevas.</p></div>
+<div class="cap" data-t="8" data-step="Un seul point"><h3>2. Un seul point</h3><p>La bordure du haut fait 90px d'épaisseur, autant que la largeur de body. Il y a la place pour un seul point&nbsp;: c'est le disque.</p></div>
+<div class="cap" data-t="16" data-step="Quatre copies"><h3>3. Quatre copies</h3><p>Une ombre est une copie de la boîte. Quatre copies s'éloignent de 60,47px. Sans couleur écrite, elles prennent celle du texte, comme le point.</p></div>
+<div class="cap" data-t="26" data-step="Rien sous body"><h3>4. Rien sous body</h3><p>Chaque copie est encore sous body sur 29,53px. Une ombre n'est jamais peinte sous sa boîte&nbsp;: les coins autour du point restent violets.</p></div>
+<div class="cap" data-t="35" data-step="Une ombre violette"><h3>5. Une ombre violette</h3><p>La première ombre de la liste ne bouge pas, elle s'élargit de 30,24px. Elle passe par-dessus les quatre copies et cache ce qui touche body.</p></div>
+<div class="cap" data-t="44" data-step="Trois tiers"><h3>6. Trois tiers</h3><p>Voici la copie du haut en entier (en pointillés). Le premier tiers (1) est sous body, le deuxième (2) sous l'ombre violette. Le dernier (3) est la barre.</p></div>
+<div class="cap" data-t="53" data-step="Résultat" data-live="129 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 129 caractères</h3><p>Une bordure pour le disque, quatre ombres pour les barres, et une cinquième, invisible, pour les rogner.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="An empty square"><h3>1. An empty square</h3><p><code>105+155</code> is read as 105, then +155. The margins leave body a square of 90px, in the center. Its purple background goes to the whole canvas.</p></div>
+<div class="cap" data-t="8" data-step="A single dot"><h3>2. A single dot</h3><p>The top border is 90px thick, as much as the width of body. There is room for a single dot: that is the disc.</p></div>
+<div class="cap" data-t="16" data-step="Four copies"><h3>3. Four copies</h3><p>A shadow is a copy of the box. Four copies move away by 60.47px. No color is written, so they take the one of the text, like the dot.</p></div>
+<div class="cap" data-t="26" data-step="Nothing under body"><h3>4. Nothing under body</h3><p>29.53px of each copy are still under body. A shadow is never painted under its own box: the corners around the dot stay purple.</p></div>
+<div class="cap" data-t="35" data-step="A purple shadow"><h3>5. A purple shadow</h3><p>The first shadow of the list doesn't move, it grows by 30.24px. It goes over the four copies and hides what touches body.</p></div>
+<div class="cap" data-t="44" data-step="Three thirds"><h3>6. Three thirds</h3><p>Here is the whole top copy (dashed). The first third (1) is under body, the second one (2) under the purple shadow. The last one (3) is the bar.</p></div>
+<div class="cap" data-t="53" data-step="Result" data-live="129 characters · 100% match"><h3>7. Result: 129 characters</h3><p>One border for the disc, four shadows for the bars, and a fifth one, invisible, to trim them.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1224 = (fig) => {
+  const $ = (s) => fig.querySelector(s), svg = $('.scene svg'), live = $('.live');
+  const sh = [...svg.querySelectorAll('[data-s]')], frame = svg.querySelector('[data-f]'), dot = svg.querySelector('[data-d]');
+  const line = (n) => [...svg.querySelectorAll(`[data-b^="${n}-"]`)], BOX = line('box'), FOUR = line('four'), TOP = line('top');
+  const labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const Q = 96 / 101.6; /* 1q, in px */
+  const INK = '#a1e6e4', BG = '#6d62ba', GOLD = '#ffcf4a', CORAL = '#ff8f6b', DARK = '#2c2466';
+  const rect = (x, y, x2, y2) => `M${x} ${y}H${x2}V${y2}H${x}Z`;
+  const put = (list, d, o) => list.forEach((e) => { e.setAttribute('d', d); e.style.opacity = o; });
+  const W = { t1: [2.8, 8], b1: [2.8, 8], l1: [2.8, 8], r1: [2.8, 8], c1: [3.4, 8], c2: [11, 16], u3: [20, 26], r3: [20, 26], l3: [20, 26], d3: [20, 26], c4: [28, 35], c5: [38.6, 44], d5: [38.6, 44], a6: [45.6, 53], b6: [46.8, 53], c6: [48, 53] };
+  return (t) => {
+    const end = 1 - pr(t, 53.4, 54.8), teach = fig.dataset.teach === '1' ? end : 0;
+    const m = pr(t, 0.9, 2.7);
+    put(BOX, rect(155 * m, 105 * m, 400 - 155 * m, 300 - 105 * m), end * pr(t, 0.2, 0.8));
+    const k = pr(t, 8.8, 10.6);
+    dot.setAttribute('r', 45 * k); dot.style.opacity = k > 0 ? 1 : 0;
+    /* the last step settles on the edges of the target, less than 0.5px away */
+    const q = (64 * Q + (60 - 64 * Q) * (1 - end)) * pr(t, 17, 19.6), g = (32 * Q + (30 - 32 * Q) * (1 - end)) * pr(t, 36, 38.2);
+    /* what a copy shows outside the box; once the frame is there, it starts under the frame */
+    const i = t > 38.2 ? 15 : 0;
+    sh.forEach((e, j) => {
+      e.setAttribute('d', [rect(155, 105 - q, 245, 105 - i), rect(245 + i, 105, 245 + q, 195), rect(155 - q, 105, 155 - i, 195), rect(155, 195 + i, 245, 195 + q)][j]);
+      e.style.opacity = q < 0.01 ? 0 : 1; e.style.fill = mix(teach, CORAL, INK);
+    });
+    frame.setAttribute('d', rect(155 - g, 105 - g, 245 + g, 195 + g) + rect(155, 105, 245, 195));
+    frame.style.opacity = g < 0.01 ? 0 : 1; frame.style.fill = mix(teach, DARK, BG);
+    dot.style.fill = mix(teach, GOLD, INK);
+    put(FOUR, rect(155, 105 - q, 245, 195 - q) + rect(155 + q, 105, 245 + q, 195) + rect(155 - q, 105, 245 - q, 195) + rect(155, 105 + q, 245, 195 + q), win(t, 26.6, 35));
+    put(TOP, rect(155, 105 - q, 245, 195 - q), win(t, 44.6, 53.6));
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = n(t < 8 ? '400 − 2 × 155 = 90px · 300 − 2 × 105 = 90px'
+      : t < 16 ? '96q = 90.71px → 90px'
+      : t < 26 ? '64q = 64 × 96 ÷ 101.6 = 60.47px'
+      : t < 35 ? '90 − 60.47 = 29.53px'
+      : t < 44 ? '32q = 30.24px · 90 + 2 × 30.24 = 150.47px'
+      : t < 53 ? '29.53 + 30.24 + 30.24 = 90px'
+      : ($('.caps .cap:last-child').dataset.live || ''));
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
