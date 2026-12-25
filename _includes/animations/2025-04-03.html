@@ -1,0 +1,102 @@
+<figure class="anim t0403" data-duration="68" data-scene="t0403" data-wide="-40 -20 860 370" data-off-label="280 312" style="--bg:#f5e3b5">
+<style>
+.t0403 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t0403 .scene [data-b] i{position:absolute;inset:0;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #1b2036;border-radius:inherit}
+.t0403[data-view="canvas"] .scene :is([data-l="h1"],[data-l="b2"],[data-l="b5"]){--x:322px!important}
+.t0403[data-view="canvas"] .scene [data-l="x3"]{display:none}
+.t0403 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0403 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0403 .scene .zlab{font-size:9.5px;padding:0 3px}}
+@media (min-width:701px){.t0403{container-type:inline-size}.t0403 .anim-col{grid-template-columns:minmax(0,1fr)}.t0403[data-view="wide"] .stage{width:100cqw}.t0403[data-view="wide"] .anim-side{margin-top:calc(100cqw * 370 / 860 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, un bloc bleu avec une bosse ronde à gauche. À droite, une encoche ronde contient le bout rond d'une barre bleue qui va jusqu'au bord du canevas{% else %}On a cream background, a blue block with a round bump on the left. On the right, a round notch holds the round end of a blue bar that runs to the edge of the canvas{% endif %}"><div class="scene">
+<div data-b="html"><i></i></div><div data-b="body"><i></i></div><div data-b="p"><i></i></div>
+<span class="zlab" data-l="h1" style="--x:460px;--y:150px">html 360 × 120px</span>
+<span class="zlab" data-l="x1" style="--x:280px;--y:70px">x = 280</span>
+<span class="zlab" data-l="h2" style="--x:600px;--y:70px">html</span>
+<span class="zlab" data-l="b2" style="--x:460px;--y:150px">body 440 × 80px</span>
+<span class="zlab" data-l="x2" style="--x:240px;--y:70px">x = 240</span>
+<span class="zlab" data-l="b3" style="--x:330px;--y:150px">body</span>
+<span class="zlab" data-l="p3" style="--x:600px;--y:150px">p 360 × 40px</span>
+<span class="zlab" data-l="x3" style="--x:420px;--y:70px">x = 420</span>
+<span class="zlab" data-l="s4" style="--x:200px;--y:150px">{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span>
+<span class="zlab" data-l="h4" style="--x:600px;--y:70px">html</span>
+<span class="zlab" data-l="s5" style="--x:160px;--y:150px">{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:470px;--y:150px">{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span>
+<span class="zlab" data-l="s6" style="--x:335px;--y:150px">{% if include.lang == "fr" %}ombre de p{% else %}shadow of p{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:600px;--y:150px">p</span>
+<span class="zlab" data-l="r7" style="--x:62px;--y:98px">40px</span>
+<span class="zlab" data-l="q7" style="--x:330px;--y:150px">20px</span>
+<span class="zlab" data-l="h7" style="--x:240px;--y:70px">{% if include.lang == "fr" %}html&nbsp;: coins carrés{% else %}html: square corners{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#e4604e"></i>{% if include.lang == "fr" %}ombre de html{% else %}shadow of html{% endif %}</span><span><i style="--c:#3f9d63"></i>{% if include.lang == "fr" %}ombre de body{% else %}shadow of body{% endif %}</span><span><i style="--c:#8464dc"></i>{% if include.lang == "fr" %}ombre de p{% else %}shadow of p{% endif %}</span><span><i style="--c:#ffd257"></i>{% if include.lang == "fr" %}fonds de body et p{% else %}backgrounds of body and p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span>&lt;style><span data-on="1">&amp;{margin:90 280}</span>*{<span data-on="1 2 3">padding:20 180</span>;<span data-on="5" data-tone="2">background:#F5E3B5</span>;<span data-on="4 5 6">box-shadow:-10em 0#469DBA</span>;<span data-on="2">+*{margin:0-220}</span><span data-on="7">*{border-radius:9cm</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, tout en padding"><h3>1. html, tout en padding</h3><p>Les marges de html prennent 280px de chaque côté, plus que les 400px du canevas. Il ne lui reste aucune largeur. Le padding fait donc toute la boîte&nbsp;: 2 × 180 = 360px de large. Elle commence à x&nbsp;=&nbsp;280.</p></div>
+<div class="cap" data-t="9" data-step="body s'élargit"><h3>2. body s'élargit</h3><p>Sans marges, body commencerait à x&nbsp;=&nbsp;460. Ses marges de -220px l'élargissent des deux côtés&nbsp;: il commence à x&nbsp;=&nbsp;240, 40px avant html. En hauteur, il tient dans le padding de html&nbsp;: 80px.</p></div>
+<div class="cap" data-t="19" data-step="p est hors du canevas"><h3>3. p est hors du canevas</h3><p>p est vide, lui aussi tout en padding&nbsp;: 360 × 40px. Il commence à x&nbsp;=&nbsp;420, 20px après le bord droit du canevas. On ne le verra jamais.</p></div>
+<div class="cap" data-t="27" data-step="L'ombre de html"><h3>4. L'ombre de html</h3><p>Chaque boîte a la même ombre, décalée de 160px vers la gauche. Une ombre n'est jamais peinte sous sa propre boîte&nbsp;: celle de html s'arrête donc à x&nbsp;=&nbsp;280. Il reste un bloc de 160px de large.</p></div>
+<div class="cap" data-t="36" data-step="Le fond et l'ombre de body"><h3>5. Le fond et l'ombre de body</h3><p>body passe devant l'ombre de html. Son fond, de la couleur du canevas, cache un morceau du bloc. Son ombre dépasse à gauche, jusqu'à x&nbsp;=&nbsp;80.</p></div>
+<div class="cap" data-t="46" data-step="L'ombre de p"><h3>6. L'ombre de p</h3><p>L'ombre de p commence à x&nbsp;=&nbsp;420 − 160 = 260. Elle passe devant le fond de body, et continue au-delà du bord du canevas&nbsp;: c'est la barre.</p></div>
+<div class="cap" data-t="54" data-step="Des coins ronds, sauf pour html"><h3>7. Des coins ronds, sauf pour html</h3><p><code>9cm</code>, c'est bien plus que la moitié de la hauteur&nbsp;: le navigateur réduit le rayon à 40px pour body et 20px pour p. Le fond de body devient un anneau autour du bout de la barre. html n'est dans aucune autre boîte&nbsp;: ses coins restent carrés.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="123 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 123 caractères</h3><p>Trois boîtes, trois ombres. body et p sont ronds, html est carré, et p dessine la barre sans jamais entrer dans le canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, all padding"><h3>1. html, all padding</h3><p>The margins of html take 280px on each side, more than the 400px of the canvas. It has no width left. So the padding makes the whole box: 2 × 180 = 360px wide. It starts at x&nbsp;=&nbsp;280.</p></div>
+<div class="cap" data-t="9" data-step="body gets wider"><h3>2. body gets wider</h3><p>Without margins, body would start at x&nbsp;=&nbsp;460. Its margins of -220px make it wider on both sides: it starts at x&nbsp;=&nbsp;240, 40px before html. Its height fits inside the padding of html: 80px.</p></div>
+<div class="cap" data-t="19" data-step="p is off the canvas"><h3>3. p is off the canvas</h3><p>p is empty, and all padding too: 360 × 40px. It starts at x&nbsp;=&nbsp;420, 20px after the right edge of the canvas. It will never be seen.</p></div>
+<div class="cap" data-t="27" data-step="The shadow of html"><h3>4. The shadow of html</h3><p>Each box has the same shadow, 160px to the left. A shadow is never painted under its own box, so the one of html stops at x&nbsp;=&nbsp;280. A block is left, 160px wide.</p></div>
+<div class="cap" data-t="36" data-step="The background and shadow of body"><h3>5. The background and shadow of body</h3><p>body goes in front of the shadow of html. Its background has the color of the canvas, and hides a piece of the block. Its shadow sticks out on the left, as far as x&nbsp;=&nbsp;80.</p></div>
+<div class="cap" data-t="46" data-step="The shadow of p"><h3>6. The shadow of p</h3><p>The shadow of p starts at x&nbsp;=&nbsp;420 − 160 = 260. It goes in front of the background of body, and runs past the edge of the canvas: this is the bar.</p></div>
+<div class="cap" data-t="54" data-step="Round corners, but not for html"><h3>7. Round corners, but not for html</h3><p><code>9cm</code> is much more than half of the height: the browser cuts the radius down to 40px for body and 20px for p. The background of body becomes a ring around the end of the bar. html is not inside any other box: its corners stay square.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="123 characters · 100% match"><h3>8. Result: 123 characters</h3><p>Three boxes, three shadows. body and p are round, html is square, and p draws the bar without ever entering the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0403 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), labels = $$('.scene [data-l]');
+  const [html, body, p] = $$('.scene [data-b]');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#f5e3b5', INK = '#469dba';
+  /* boxes [left, top, right, bottom], measured in Chrome: without margins, then with them */
+  const put = (e, a, b, k) => { const v = a.map((x, i) => x + (b[i] - x) * k); e.style.left = v[0] + 'px'; e.style.top = v[1] + 'px'; e.style.width = v[2] - v[0] + 'px'; e.style.height = v[3] - v[1] + 'px'; };
+  const W = { h1: [4.2, 9], x1: [4.8, 9], h2: [10, 19], b2: [14.6, 19], x2: [15.2, 19], b3: [19.6, 27], p3: [21, 27], x3: [21.6, 27], s4: [30.4, 36], h4: [27.6, 36], b5: [39, 46], s5: [42.6, 46], p6: [47.4, 54], s6: [50, 54], r7: [58, 63], q7: [58.6, 63], h7: [59.2, 63] };
+  return (t) => {
+    const line = 1 - pr(t, 63.4, 64.8), teach = fig.dataset.teach === '1' ? line : 0;
+    put(html, [0, 0, 400, 300], [280, 90, 640, 210], pr(t, 1.6, 4));
+    put(body, [460, 110, 820, 190], [240, 110, 680, 190], pr(t, 11.6, 14.2));
+    put(p, [420, 130, 780, 170], [420, 130, 780, 170], 1);
+    html.style.opacity = pr(t, 0.2, 1); body.style.opacity = pr(t, 9.6, 10.6); p.style.opacity = pr(t, 19.6, 20.8);
+    const shade = (e, k, c) => { e.style.boxShadow = k > 0 ? `${-160 * k}px 0 ${mix(teach, c, INK)}` : 'none'; };
+    shade(html, pr(t, 28, 30.4), '#e4604e'); shade(body, pr(t, 40, 42.4), '#3f9d63'); shade(p, pr(t, 47.4, 49.8), '#8464dc');
+    const fill = (e, k) => { e.style.backgroundColor = k <= 0 ? 'transparent' : `color-mix(in srgb, ${mix(teach, '#ffd257', BG)} ${(k * 100).toFixed(1)}%, transparent)`; };
+    fill(body, pr(t, 37, 38.4)); fill(p, pr(t, 46.4, 47.2));
+    const r = pr(t, 55, 57.6); body.style.borderRadius = 40 * r + 'px'; p.style.borderRadius = 20 * r + 'px';
+    [html, body, p].forEach((e) => { e.firstElementChild.style.opacity = line; });
+    /* in the final colors, the parts that only repeat the canvas color are cut: no thin line along their edges */
+    html.style.clipPath = line <= 0 ? 'inset(-5px 360px -5px -170px)' : 'none'; body.style.clipPath = line <= 0 ? 'inset(-5px 400px -5px -170px)' : 'none'; p.style.clipPath = line <= 0 ? 'inset(-5px 340px -5px -170px)' : 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '280 + 280 = 560px > 400px · 300 − 2 × 90 = 120px'
+      : t < 19 ? '460 − 220 = 240 · 120 − 2 × 20 = 80px'
+      : t < 27 ? '240 + 180 = 420 · 2 × 20 = 40px'
+      : t < 36 ? '10em = 160px · 280 − 160 = 120'
+      : t < 46 ? '240 − 160 = 80'
+      : t < 54 ? '420 − 160 = 260'
+      : t < 63 ? '80 / 2 = 40px · 40 / 2 = 20px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
