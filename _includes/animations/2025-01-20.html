@@ -1,0 +1,98 @@
+<figure class="anim t0120" data-duration="66" data-scene="t0120" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#594c94">
+<style>
+.t0120 .scene [data-b]{position:absolute;opacity:0}
+.t0120 .scene [data-s]{position:absolute;inset:0 -2px;background:#f9ddc6}
+.t0120 .scene [data-g]{position:absolute;left:-1px;top:50px;right:25px;bottom:50px;background:#594c94;opacity:0}
+.t0120 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t0120 .scene [data-d=cut]{border-color:#101528}
+.t0120 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0120 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t0120 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, un bloc crème coupé par trois fentes horizontales, ouvertes à gauche, puis à droite, puis à gauche : un ruban qui serpente{% else %}On a purple background, a cream block cut by three horizontal slits, open on the left, then on the right, then on the left: a winding ribbon{% endif %}"><div class="scene">
+<div data-b="html"><div data-s></div></div><div data-b="body"><div data-g></div><div data-s></div></div>
+<div data-d="slit" style="left:90px;top:61px;width:194px;height:26px"></div><div data-d="slit" style="left:90px;top:213px;width:194px;height:26px"></div><div data-d="cut" style="left:284px;top:137px;width:26px;height:26px"></div>
+<span class="zlab" data-w="4.2 10" style="--x:200px;--y:36px">{% if include.lang == "fr" %}html : 220 × 278px{% else %}html: 220 × 278px{% endif %}</span>
+<span class="zlab" data-w="4.2 10" style="--x:187px;--y:150px">194 × 178px</span>
+<span class="zlab" data-w="12.8 20" style="--x:187px;--y:112px">{% if include.lang == "fr" %}body : 194 × 126px{% else %}body: 194 × 126px{% endif %}</span>
+<span class="zlab" data-w="23 30" style="--x:200px;--y:112px">{% if include.lang == "fr" %}body : 220 × 126px{% else %}body: 220 × 126px{% endif %}</span>
+<span class="zlab" data-w="23 30" style="--x:200px;--y:36px">{% if include.lang == "fr" %}html : 220px{% else %}html: 220px{% endif %}</span>
+<span class="zlab" data-w="40.6 48" style="--x:187px;--y:74px">26px</span>
+<span class="zlab" data-w="40.6 48" style="--x:187px;--y:226px">26px</span>
+<span class="zlab" data-w="48.6 53" style="--x:232px;--y:150px">{% if include.lang == "fr" %}côté de html{% else %}side of html{% endif %}</span>
+<span class="zlab" data-w="55.4 60" style="--x:200px;--y:150px">194 × 26px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#35b983"></i>html</span><span><i style="--c:#f07a5c"></i>body</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:11 90</span>;<span data-on="1 2">border:solid#F9DDC6</span>;<span data-on="1 2">border-width:50 26 50 0</span>;<span data-on="6" data-tone="2">background:#594C94</span>;<span data-on="2" data-tone="2">*</span>{<span data-on="4">scale:-1</span>;margin:<span data-on="2 5">26</span><span data-on="3">-26</span> <span data-on="2 5">26</span> 0</pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, ouvert à gauche"><h3>1. html, ouvert à gauche</h3><p>Les marges <code>11 90</code> laissent une boîte de 220 × 278px. Sa bordure fait 50px en haut et en bas, 26px à droite, et rien à gauche.</p></div>
+<div class="cap" data-t="10" data-step="body, 26px plus bas"><h3>2. body, 26px plus bas</h3><p>body a la même bordure. Ses marges laissent 26px au-dessus et 26px en dessous. Ici, sans le -26, et sans son fond.</p></div>
+<div class="cap" data-t="20" data-step="-26 par-dessus le côté"><h3>3. -26 par-dessus le côté</h3><p>La marge de droite est négative. body passe par-dessus le côté droit de html : 194 + 26 = 220px. Il est maintenant aussi large que html.</p></div>
+<div class="cap" data-t="30" data-step="Un demi-tour"><h3>4. Un demi-tour</h3><p><code>scale:-1</code> retourne body autour de son centre. Sa place ne change pas, mais son côté fermé passe de droite à gauche.</p></div>
+<div class="cap" data-t="39" data-step="Deux fentes autour de body"><h3>5. Deux fentes autour de body</h3><p>Ce sont les marges de 26px, en haut et en bas. On y voit le canevas. Le côté droit de html les ferme.</p></div>
+<div class="cap" data-t="48" data-step="Une fente dedans"><h3>6. Une fente dedans</h3><p>Entre les bordures de body, il reste 26px. Mais le côté de html passe encore par là. Le fond de body le cache.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="113 caractères · 100 % identique"><h3>7. Résultat : 113 caractères</h3><p>Deux boîtes ouvertes chacune d'un côté, et trois fentes de 26px.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, open on the left"><h3>1. html, open on the left</h3><p>The margins <code>11 90</code> leave a box of 220 × 278px. Its border is 50px at the top and at the bottom, 26px on the right, and nothing on the left.</p></div>
+<div class="cap" data-t="10" data-step="body, 26px lower"><h3>2. body, 26px lower</h3><p>body has the same border. Its margins leave 26px above it and 26px below it. Here, without the -26, and without its background.</p></div>
+<div class="cap" data-t="20" data-step="-26 over the side"><h3>3. -26 over the side</h3><p>The right margin is negative. body goes over the right side of html: 194 + 26 = 220px. It is now as wide as html.</p></div>
+<div class="cap" data-t="30" data-step="Half a turn"><h3>4. Half a turn</h3><p><code>scale:-1</code> turns body around its center. Its place does not change, but its closed side goes from the right to the left.</p></div>
+<div class="cap" data-t="39" data-step="Two slits around body"><h3>5. Two slits around body</h3><p>They are the 26px margins, at the top and at the bottom. The canvas shows there. The right side of html closes them.</p></div>
+<div class="cap" data-t="48" data-step="One slit inside"><h3>6. One slit inside</h3><p>Between the borders of body, 26px are left. But the side of html still runs through them. The background of body hides it.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="113 characters · 100% match"><h3>7. Result: 113 characters</h3><p>Two boxes, each one open on one side, and three slits of 26px.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0120 = (fig) => {
+  const $ = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live'), html = $('.scene [data-b=html]'), body = $('.scene [data-b=body]'), ground = $('.scene [data-g]');
+  const [hs, bs] = [html, body].map((e) => e.querySelector('[data-s]'));
+  const slits = $$('.scene [data-d=slit]'), cut = $('.scene [data-d=cut]');
+  const labels = $$('.scene [data-w]').map((e) => [e, ...e.dataset.w.split(' ').map(Number)]);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#594c94', INK = '#f9ddc6', GREEN = '#35b983', RED = '#f07a5c', LILAC = '#a99bff';
+  const put = (e, x, y, x2, y2) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* the border: a C open on the left, 50px at the top and bottom, 26px on the right; l and r move its two ends */
+  const shape = (e, w, h, l = 0, r = 0) => {
+    const a = 2 + l, z = 2 + w + r, i = 2 + w - 26;
+    e.style.clipPath = 'polygon(' + [[a, 0], [z, 0], [z, h], [a, h], [a, h - 50], [i, h - 50], [i, 50], [a, 50]].map((p) => p.map((v) => v.toFixed(2) + 'px').join(' ')).join(',') + ')';
+  };
+  return (t) => {
+    const m = pr(t, 1.8, 4), w = pr(t, 20.8, 22.8), teach = fig.dataset.teach === '1' ? 1 - pr(t, 60.4, 61.6) : 0;
+    const turn = pr(t, 31, 34.4), real = 1 - teach;
+    /* boxes measured in Chrome; in the real colors, body ends 1px under or inside the side of html, so that no thin line shows */
+    put(html, 90 * m, 11 * m, 400 - 90 * m, 300 - 11 * m);
+    put(body, 90, 87, 284 + 26 * w, 213);
+    shape(hs, 400 - 180 * m, 300 - 22 * m);
+    shape(bs, 194 + 26 * w, 126, real * turn, real * (1 - turn) * (1 - 2 * w));
+    body.style.transform = turn < 1 ? `rotate(${180 * turn}deg)` : 'scale(-1)';
+    hs.style.backgroundColor = mix(teach, GREEN, INK);
+    bs.style.backgroundColor = mix(teach, RED, INK);
+    ground.style.backgroundColor = mix(teach, LILAC, BG);
+    html.style.opacity = pr(t, 0.3, 1.2); body.style.opacity = pr(t, 11, 12.4); ground.style.opacity = pr(t, 53, 55);
+    slits.forEach((d) => { d.style.opacity = win(t, 40, 48); });
+    cut.style.opacity = win(t, 48.6, 60);
+    labels.forEach(([e, a, b]) => { e.style.opacity = win(t, a, b); });
+    live.textContent = t < 10 ? '400 − 2 × 90 = 220px · 300 − 2 × 11 = 278px'
+      : t < 20 ? '178 − 2 × 26 = 126px'
+      : t < 30 ? '194 + 26 = 220px'
+      : t < 39 ? 'scale:-1'
+      : t < 48 ? '61 + 26 = 87 · 213 + 26 = 239'
+      : t < 60 ? '126 − 2 × 50 = 26px'
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
