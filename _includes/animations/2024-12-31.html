@@ -1,0 +1,154 @@
+<figure class="anim t1231" data-duration="72" data-scene="t1231" data-wide="-70 -75 540 450" data-off-label="-66 -71" style="--bg:#328fc1">
+<style>
+.t1231 .scene [data-a]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t1231 .t1231-plate{width:400px;height:300px;background:#fff}
+.t1231 .t1231-half{background:radial-gradient(30% 50% at 50% var(--t1231-y),var(--t1231-in) calc(100% - .4px * var(--k, 1)),var(--t1231-out) calc(100% + .4px * var(--k, 1)))}
+.t1231 .t1231-row{background:linear-gradient(90deg,var(--t1231-out) 20%,var(--t1231-in) 0 80%,var(--t1231-out) 0)}
+.t1231 .t1231-frame{border:calc(2px * var(--k, 1)) dashed #1b2036}
+.t1231 .t1231-oval{border:calc(1.5px * var(--k, 1)) solid #1b2036;border-radius:50%}
+.t1231 .t1231-ray{background:#1b2036}
+.t1231 .t1231-side{border:calc(1.5px * var(--k, 1)) solid #1b2036}
+.t1231 .t1231-real{width:400px;height:300px;background:#328fc1;border-image:radial-gradient(6% 5%,#fade8b,150px,#328fc1)200 500/0 93% 70%/53q}
+.t1231 .t1231-real i{position:absolute;background:#fade8b}
+.t1231 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1231 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1231 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, deux barres jaune pâle qui descendent du bord haut et se terminent par un demi-disque{% else %}On a blue background, two pale yellow bars that hang from the top edge and end in a half disc{% endif %}"><div class="scene">
+<div data-a="plate" class="t1231-plate"></div>
+<div data-a="top" class="t1231-half" style="--t1231-y:100%"></div>
+<div data-a="low" class="t1231-half" style="--t1231-y:0%"></div>
+<div data-a="row" class="t1231-row"></div>
+<div data-a="lowL" class="t1231-half" style="--t1231-y:0%"></div><div data-a="lowR" class="t1231-half" style="--t1231-y:0%"></div>
+<div data-a="rowL" class="t1231-row"></div><div data-a="rowR" class="t1231-row"></div>
+<div data-a="real" class="t1231-real" ><i style="left:0;top:198px;width:150px;height:4px"></i><i style="left:250px;top:198px;width:150px;height:4px"></i></div>
+<div data-a="oval" class="t1231-oval"></div><div data-a="ray1" class="t1231-ray"></div><div data-a="ray2" class="t1231-ray"></div>
+<div data-a="sideL" class="t1231-side"></div><div data-a="sideR" class="t1231-side"></div><div data-a="base" class="t1231-side"></div>
+<div data-a="frame" class="t1231-frame"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">html{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}400 × 300px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:325px">{% if include.lang == "fr" %}500,16 × 400,16px{% else %}500.16 × 400.16px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:112px">{% if include.lang == "fr" %}rayons&nbsp;: 30 et 20px{% else %}radii: 30 and 20px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:275px;--y:150px">150px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:205px">100px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:40px">200px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:225px">200px</span>
+<span class="zlab" data-l="c3" style="--x:330px;--y:150px">{% if include.lang == "fr" %}0,16px{% else %}0.16px{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:75px;--y:40px">93{% if include.lang == "fr" %}&nbsp;%&nbsp;: 465,1px{% else %}%: 465.1px{% endif %}</span>
+<span class="zlab" data-l="d2" style="--x:325px;--y:40px">93{% if include.lang == "fr" %}&nbsp;%&nbsp;: 465,1px{% else %}%: 465.1px{% endif %}</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:255px">70{% if include.lang == "fr" %}&nbsp;%&nbsp;: 280,1px{% else %}%: 280.1px{% endif %}</span>
+<span class="zlab" data-l="d4" style="--x:75px;--y:40px">250px</span>
+<span class="zlab" data-l="d5" style="--x:325px;--y:40px">250px</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:255px">{% if include.lang == "fr" %}150,6px{% else %}150.6px{% endif %}</span>
+<span class="zlab" data-l="e1" style="--x:75px;--y:180px">250 × 150px</span>
+<span class="zlab" data-l="e2" style="--x:325px;--y:180px">250 × 150px</span>
+<span class="zlab" data-l="e3" style="--x:75px;--y:235px">{% if include.lang == "fr" %}rayon{% else %}radius{% endif %} 75px</span>
+<span class="zlab" data-l="e4" style="--x:325px;--y:235px">{% if include.lang == "fr" %}rayon{% else %}radius{% endif %} 75px</span>
+<span class="zlab" data-l="f1" style="--x:75px;--y:90px">250px</span>
+<span class="zlab" data-l="f2" style="--x:325px;--y:90px">250px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#b8a5ea"></i>moitié haute (jamais peinte)</span><span><i style="--c:#ff7a66"></i>rangée du milieu</span><span><i style="--c:#2fae7d"></i>moitié basse</span>{% else %}<span><i style="--c:#b8a5ea"></i>top half (never painted)</span><span><i style="--c:#ff7a66"></i>row in the middle</span><span><i style="--c:#2fae7d"></i>bottom half</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1">&amp;</span>{border-image:<span data-on="2">radial-gradient(6%5%,#FADE8B,50vh,#328FC1)</span><span data-on="3 5 6">200 500</span>/<span data-on="4">0 93%70%</span>/<span data-on="1 6" data-tone="2">53q</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre plus grand que html"><h3>1. Un cadre plus grand que html</h3><p><code>&amp;</code> vise html, qui remplit le canevas. <code>53q</code> agrandit la zone de l'image de bordure de 50,08px de chaque côté.</p></div>
+<div class="cap" data-t="9" data-step="Une ellipse au bord net"><h3>2. Une ellipse au bord net</h3><p>L'ellipse écrite est petite&nbsp;: ses rayons font 30 et 20px. <code>50vh</code> repousse le bleu à 150px. En hauteur, cela fait 100px, car l'ellipse garde ses proportions.</p></div>
+<div class="cap" data-t="20" data-step="Deux moitiés, moins un rien"><h3>3. Deux moitiés, moins un rien</h3><p>200px sont coupés en haut, et 200px en bas. L'image fait 400,16px de haut&nbsp;: il reste une rangée de 0,16px, dessinée ici plus épaisse.</p></div>
+<div class="cap" data-t="31" data-step="Trop large, donc réduit"><h3>4. Trop large, donc réduit</h3><p>0 en haut&nbsp;: la moitié haute n'est pas peinte. Les deux côtés font 93&nbsp;% chacun&nbsp;: c'est trop. Le navigateur réduit tout du même facteur, 0,54.</p></div>
+<div class="cap" data-t="42" data-step="La moitié basse, deux fois"><h3>5. La moitié basse, deux fois</h3><p>500 est toute la largeur de l'image. Chaque coin montre donc la moitié basse entière, resserrée à 250 × 150px. L'ellipse y devient un cercle.</p></div>
+<div class="cap" data-t="53" data-step="La rangée devient deux barres"><h3>6. La rangée devient deux barres</h3><p>La rangée de 0,16px est étirée sur 250px, à gauche et à droite. Avec <code>50px</code> à la place de <code>53q</code>, il n'y a plus de rangée, et plus de barres.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="84 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 84 caractères</h3><p>Une seule règle, sur html. Un dégradé fait les barres, les demi-disques et le fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A frame larger than html"><h3>1. A frame larger than html</h3><p><code>&amp;</code> matches html, which fills the canvas. <code>53q</code> makes the area of the border image 50.08px larger on every side.</p></div>
+<div class="cap" data-t="9" data-step="An ellipse with a sharp edge"><h3>2. An ellipse with a sharp edge</h3><p>The ellipse in the code is small: its radii are 30 and 20px. <code>50vh</code> pushes the blue out to 150px. Down, that makes 100px, as the ellipse keeps its proportions.</p></div>
+<div class="cap" data-t="20" data-step="Two halves, minus a trace"><h3>3. Two halves, minus a trace</h3><p>200px are cut at the top, and 200px at the bottom. The image is 400.16px high: a row of 0.16px is left, drawn thicker here.</p></div>
+<div class="cap" data-t="31" data-step="Too wide, so shrunk"><h3>4. Too wide, so shrunk</h3><p>0 at the top: the top half is not painted. The two sides are 93% each, which is too much. The browser shrinks everything by the same factor, 0.54.</p></div>
+<div class="cap" data-t="42" data-step="The bottom half, twice"><h3>5. The bottom half, twice</h3><p>500 is the full width of the image. So each corner shows the whole bottom half, squeezed to 250 × 150px. There, the ellipse becomes a circle.</p></div>
+<div class="cap" data-t="53" data-step="The row becomes two bars"><h3>6. The row becomes two bars</h3><p>The row of 0.16px is stretched over 250px, on the left and on the right. With <code>50px</code> in place of <code>53q</code>, there is no row, and there are no bars.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="84 characters · 100% match"><h3>7. Result: 84 characters</h3><p>A single rule, on html. One gradient makes the bars, the half discs and the background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1231 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const A = Object.fromEntries($$('.scene [data-a]').map((e) => [e.dataset.a, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const YEL = '#fade8b', BLUE = '#328fc1';
+  const TINT = { top: ['#b8a5ea', '#e9e2fa'], low: ['#2fae7d', '#c9ecdc'], row: ['#ff7a66', '#ffd8d1'] };
+  const put = (e, [x, y, w, h]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const paint = (e, c, k) => { e.style.setProperty('--t1231-in', mix(k, c[0], YEL)); e.style.setProperty('--t1231-out', mix(k, c[1], BLUE)); };
+  const oval = (e, rx, ry) => put(e, [200 - rx, 150 - ry, 2 * rx, 2 * ry]);
+  const W = { a1: [0.8, 9], a2: [3.6, 9], b1: [10.8, 20], b2: [15.2, 20], b3: [15.2, 20], c1: [23, 31], c2: [23, 31], c3: [24.2, 31],
+    d1: [33.4, 36.8], d2: [33.4, 36.8], d3: [34.4, 36.8], d4: [38.8, 42], d5: [38.8, 42], d6: [38.8, 42],
+    e1: [47.6, 53], e2: [47.6, 53], e3: [48.6, 53], e4: [48.6, 53], f1: [59.6, 66], f2: [59.6, 66] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 : 0;
+    const tint = teach * pr(t, 21.6, 22.8) * (1 - pr(t, 66.4, 67.6));
+    /* 1. html, then the area with its outset */
+    const o = 50 * pr(t, 1.8, 3.4);
+    A.plate.style.opacity = 1;
+    put(A.frame, [-o, -o, 400 + 2 * o, 300 + 2 * o]);
+    A.frame.style.opacity = pr(t, 0.4, 1) * (1 - pr(t, 66.2, 67));
+    /* 2 and 3. the image, whole, then cut in two halves and a row */
+    const shown = pr(t, 9.3, 10.3), cut = 14 * pr(t, 21.6, 23), rx = 30 + 120 * pr(t, 12.8, 15);
+    const ghost = 1 - 0.8 * pr(t, 31.3, 32.6), split = pr(t, 21.6, 22.2);
+    /* one whole image until the cut: no seam between the halves */
+    const whole = t < 21.6;
+    put(A.top, [-50, -50 - cut, 500, whole ? 400 : 200]); put(A.low, [-50, 150 + cut, 500, 200]);
+    A.top.style.backgroundImage = whole ? `radial-gradient(${rx}px ${rx / 1.5}px at 50% 50%,var(--t1231-in) 99.8%,var(--t1231-out))` : '';
+    paint(A.top, TINT.top, tint); paint(A.low, TINT.low, tint); paint(A.row, TINT.row, tint);
+    A.top.style.opacity = shown * (t < 31.3 ? 1 : 0.2 * (1 - pr(t, 32.8, 33.6)) + 0.8 * (1 - pr(t, 31.3, 32.6)));
+    A.low.style.opacity = whole ? 0 : (t < 42 ? ghost : (1 - pr(t, 42.4, 43.4)) * 0.2);
+    put(A.row, [-50, 148.5, 500, 3]);
+    A.row.style.opacity = split * (t < 42 ? ghost : (1 - pr(t, 42.4, 43.4)) * 0.2);
+    oval(A.oval, 30, 20); A.oval.style.opacity = win(t, 10.4, 20);
+    put(A.ray1, [200, 149.4, 150, 1.2]); put(A.ray2, [199.4, 150, 1.2, 100]);
+    A.ray1.style.opacity = A.ray2.style.opacity = win(t, 14.8, 20);
+    /* 4. the widths: 93% on both sides, 70% at the bottom, then all of them × 0.5376 */
+    const q = pr(t, 36.8, 38.6), X = 465.1 + (250 - 465.1) * q, H = 280.1 + (150 - 280.1) * q;
+    put(A.sideL, [-50, -50, X, 400]); put(A.sideR, [450 - X, -50, X, 400]); put(A.base, [-50, 350 - H, 500, H]);
+    A.sideL.style.backgroundColor = A.sideR.style.backgroundColor = 'rgb(27 32 54 / .14)';
+    A.base.style.backgroundColor = 'rgb(27 32 54 / .1)';
+    A.sideL.style.opacity = win(t, 32.8, 66); A.sideR.style.opacity = win(t, 33.2, 66); A.base.style.opacity = win(t, 34, 66);
+    if (t > 42) for (const e of [A.sideL, A.sideR, A.base]) e.style.backgroundColor = 'transparent';
+    /* 5. the bottom half, twice */
+    const k1 = pr(t, 44, 47);
+    [[A.lowL, -50], [A.lowR, 200]].forEach(([e, x]) => {
+      put(e, lerp([-50, 150, 500, 200], [x, 200, 250, 150], k1)); paint(e, TINT.low, tint);
+      e.style.opacity = pr(t, 42.6, 43.6);
+    });
+    /* 6. the row, twice */
+    const k2 = pr(t, 54.8, 56.2), k3 = pr(t, 56.6, 59.2);
+    [[A.rowL, -50], [A.rowR, 200]].forEach(([e, x]) => {
+      put(e, lerp(lerp([-50, 148.5, 500, 3], [x, 148.5, 250, 3], k2), [x, -50, 250, 250], k3)); paint(e, TINT.row, tint);
+      e.style.opacity = pr(t, 53.4, 54.2);
+    });
+    /* 7. one clean layer on top in the real colors: no seam between the pieces */
+    A.real.style.opacity = pr(t, 67, 68);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = n(t < 9 ? '53q = 50.08px · 400 + 2 × 50.08 = 500.16px'
+      : t < 20 ? '50vh = 150px · 150 × 20 / 30 = 100px'
+      : t < 31 ? '400.16 − 2 × 200 = 0.16px'
+      : t < 42 ? '500.16 / (2 × 465.1) = 0.5376'
+      : t < 53 ? '150 × 250 / 500 = 75px · 100 × 150 / 200 = 75px'
+      : t < 66 ? '0.16px → 250px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+  };
+};
+</script>
+</figure>
