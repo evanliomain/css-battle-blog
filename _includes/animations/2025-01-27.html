@@ -1,0 +1,125 @@
+<figure class="anim t0127" data-duration="62" data-scene="t0127" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#469dba">
+<style>
+.t0127 .scene [data-r]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #f5e3b5}
+.t0127 .scene [data-body]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t0127 .scene [data-z]{position:absolute;left:0;top:0;height:30px;overflow:hidden;white-space:nowrap;font-family:Times,"Times New Roman",serif;line-height:30px;opacity:0}
+.t0127 .scene [data-z] i{display:inline-block;width:.5em;text-align:center;font-style:normal}
+.t0127 .caps code{white-space:nowrap}
+.t0127 .legend i{box-shadow:0 0 0 1px currentColor}
+.t0127 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t0127[data-view="canvas"] .scene [data-l="s1"]{--x:24px!important}
+.t0127[data-view="canvas"] .scene [data-l="s2"]{--x:376px!important}
+.t0127[data-view="canvas"] .scene [data-l="g0"]{--y:11px!important}
+@media (max-width:700px){.t0127 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, cinq rangées de deux barres beiges collées aux bords gauche et droit, tour à tour courtes et longues{% else %}On a blue background, five rows of two beige bars stuck to the left and right edges, short and long in turn{% endif %}"><div class="scene">
+<div data-r="0"></div><div data-r="1"></div><div data-r="2"></div><div data-r="3"></div><div data-r="4"></div>
+<div data-z="0"><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i></div><div data-z="1"><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i></div><div data-z="2"><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i></div><div data-z="3"><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i></div><div data-z="4"><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i><i>0</i></div>
+<div data-body></div>
+<span class="zlab" data-n="0">p</span><span class="zlab" data-n="1">h1</span><span class="zlab" data-n="2">h4</span><span class="zlab" data-n="3">h1</span><span class="zlab" data-n="4">h4</span>
+<span class="zlab" data-l="b1" style="--x:350px;--y:285px">body</span>
+<span class="zlab" data-l="g0" style="--x:290px;--y:7px">15px</span>
+<span class="zlab" data-l="g1" style="--x:290px;--y:60px">30px</span>
+<span class="zlab" data-l="g2" style="--x:290px;--y:120px">30px</span>
+<span class="zlab" data-l="g3" style="--x:290px;--y:180px">30px</span>
+<span class="zlab" data-l="g4" style="--x:290px;--y:240px">30px</span>
+<span class="zlab" data-l="s1" style="--x:-22px;--y:120px">8px</span>
+<span class="zlab" data-l="s2" style="--x:422px;--y:120px">8px</span>
+<span class="zlab" data-l="w0" style="--x:370px;--y:30px">60px</span>
+<span class="zlab" data-l="w2" style="--x:370px;--y:150px">60px</span>
+<span class="zlab" data-l="w4" style="--x:370px;--y:270px">60px</span>
+<span class="zlab" data-l="w1" style="--x:340px;--y:90px">120px</span>
+<span class="zlab" data-l="w3" style="--x:340px;--y:210px">120px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff8a73"></i>p</span><span><i style="--c:#1f3a68"></i>h1</span><span><i style="--c:#c9b8ff"></i>h4</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 4">&lt;p></span><span data-on="1 5">&lt;h1></span><span data-on="1 4">&lt;h4></span><span data-on="1 5">&lt;h1></span><span data-on="1 4 6">&lt;h4></span>&lt;style>* *{<span data-on="7" data-tone="2">background:#469DBA</span>;*{<span data-on="2 3">margin:15-8 30</span>;<span data-on="1">height:30</span>;<span data-on="4 5">border-inline:7.5ch solid#F5E3B5</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Cinq boîtes vides"><h3>1. Cinq boîtes vides</h3><p>Chaque titre ferme la balise d'avant. Les cinq boîtes se suivent donc de haut en bas dans body (en pointillés). Avec <code>height:30</code>, elles font 30px de haut. Les marges sont encore celles du navigateur.</p></div>
+<div class="cap" data-t="9" data-step="Une rangée tous les 60px"><h3>2. Une rangée tous les 60px</h3><p>15px en haut, 30px en bas. Entre deux rangées, les deux marges fusionnent et la plus grande gagne : 30px. La première rangée commence à y&nbsp;=&nbsp;15.</p></div>
+<div class="cap" data-t="18" data-step="Jusqu'aux bords"><h3>3. Jusqu'aux bords</h3><p>body a une marge de 8px par défaut. Le <code>-8</code> la rattrape à gauche et à droite : chaque rangée fait maintenant 400px de large.</p></div>
+<div class="cap" data-t="26" data-step="Sept zéros et demi"><h3>4. Sept zéros et demi</h3><p><code>1ch</code> est la largeur d'un 0. p et h4 ont un texte de 16px, et le 0 y fait 8px dans mon Chrome. La bordure fait donc 60px à gauche et à droite.</p></div>
+<div class="cap" data-t="35" data-step="Le h1 double la mise"><h3>5. Le h1 double la mise</h3><p>h1 a la même bordure. Mais le navigateur lui donne un texte de 32px. Le 0 est deux fois plus large, et les barres aussi : 120px.</p></div>
+<div class="cap" data-t="44" data-step="Et avec un p à la fin&nbsp;?"><h3>6. Et avec un p à la fin&nbsp;?</h3><p>Un p ne ferme pas le h1 : il se place dedans. Il prend sa taille de texte, bouche le milieu de la rangée 4, et la rangée 5 disparaît. Le h4, lui, ferme le h1.</p></div>
+<div class="cap" data-t="57" data-step="Résultat" data-live="108 caractères · 100 % identique"><h3>7. Résultat&nbsp;: 108 caractères</h3><p>Cinq balises, une seule bordure, dix barres. Le milieu des rangées a le même bleu que le canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Five empty boxes"><h3>1. Five empty boxes</h3><p>Each heading closes the tag before it. So the five boxes follow each other from top to bottom in body (dashed). With <code>height:30</code>, they are 30px high. The margins are still those of the browser.</p></div>
+<div class="cap" data-t="9" data-step="One row every 60px"><h3>2. One row every 60px</h3><p>15px at the top, 30px at the bottom. Between two rows, the two margins merge and the larger one wins: 30px. The first row starts at y&nbsp;=&nbsp;15.</p></div>
+<div class="cap" data-t="18" data-step="Up to the edges"><h3>3. Up to the edges</h3><p>body has a margin of 8px by default. The <code>-8</code> makes up for it on the left and on the right: each row is now 400px wide.</p></div>
+<div class="cap" data-t="26" data-step="Seven and a half zeros"><h3>4. Seven and a half zeros</h3><p><code>1ch</code> is the width of a 0. p and h4 have a 16px text, and there the 0 is 8px wide in my Chrome. So the border is 60px wide on the left and on the right.</p></div>
+<div class="cap" data-t="35" data-step="The h1 counts double"><h3>5. The h1 counts double</h3><p>h1 has the same border. But the browser gives it a 32px text. The 0 is twice as wide, and so are the bars: 120px.</p></div>
+<div class="cap" data-t="44" data-step="What if a p came last?"><h3>6. What if a p came last?</h3><p>A p does not close the h1: it goes inside. It takes its text size, fills the middle of row 4, and row 5 is gone. The h4 does close the h1.</p></div>
+<div class="cap" data-t="57" data-step="Result" data-live="108 characters · 100% match"><h3>7. Result: 108 characters</h3><p>Five tags, a single border, ten bars. The middle of the rows has the same blue as the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t0127 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const rows = $$('.scene [data-r]'), zeros = $$('.scene [data-z]'), names = $$('.scene [data-n]'), labels = $$('.scene [data-l]');
+  const body = fig.querySelector('.scene [data-body]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#469dba', INK = '#f5e3b5', P = '#ff8a73', H1 = '#1f3a68', H4 = '#c9b8ff';
+  const TINT = [P, H1, H4, H1, H4];
+  /* tops of the rows, measured in Chrome with the declarations added one at a time */
+  const Y0 = [8, 8, 8, 8, 8], Y1 = [8, 59.44, 110.88, 162.31, 213.75], Y2 = [15, 75, 135, 195, 255];
+  const go = (a, b, k) => a + (b - a) * k;
+  const W = { b1: [2, 9], g0: [12.6, 18], g1: [12.8, 18], g2: [13, 18], g3: [13.2, 18], g4: [13.4, 18], s1: [21.4, 26], s2: [21.4, 26], w0: [30.4, 35], w2: [30.4, 35], w4: [30.4, 35], w1: [40.4, 44], w3: [40.4, 44] };
+  return (t) => {
+    const a = pr(t, 2.6, 4.6), b = pr(t, 9.8, 12.2), c = pr(t, 19, 21), d = pr(t, 27.2, 29.8), e = pr(t, 36, 37.2), f = pr(t, 38, 40);
+    const isP = t >= 46 && t < 54, inside = pr(t, 47.4, 49.4) * (1 - pr(t, 54.2, 55.8));
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 57.4, 58.6) : 0;
+    const seen = 1 - pr(t, 57.4, 58.6);
+    rows.forEach((r, i) => {
+      const long = i === 1 || i === 3;
+      let x = go(8, 0, c), x2 = 400 - x, y = go(go(Y0[i], Y1[i], a), Y2[i], b), w = long ? go(60 * e, 120, f) : 60 * d;
+      const h = go(1, 30, a);
+      if (i === 4) { x = go(x, 112, inside); x2 = go(x2, 352, inside); y = go(y, 195, inside); w = go(w, 120, inside); }
+      const tint = i === 4 && isP ? P : TINT[i];
+      r.style.transform = `translate(${x}px,${y}px)`;
+      r.style.width = x2 - x + 'px'; r.style.height = h + 'px';
+      r.style.borderWidth = `0 ${w}px`;
+      r.style.borderColor = mix(teach, tint, INK);
+      r.style.backgroundColor = mix(teach * (a < 1 ? 1 - 0.65 * a : 0.35), tint, BG);
+      /* once p fills the middle of row 4, same-color backgrounds avoid seams */
+      if (inside === 1 && (i === 4 || (i === 3 && !teach))) r.style.backgroundColor = r.style.borderColor;
+      const z = zeros[i];
+      z.style.transform = `translate(${x}px,${y}px)`;
+      z.style.fontSize = (long ? go(16, 32, f) : 16) + 'px';
+      z.style.width = (long ? w : Math.min(w, 60)) + 'px';
+      z.style.color = long && teach > 0.5 ? '#ffffff' : '#1b2036';
+      z.style.opacity = long ? win(t, 36.4, 44.6) : win(t, 27.6, 44.6);
+      const n = names[i];
+      if (i === 4) n.textContent = isP ? 'p' : 'h4';
+      n.style.setProperty('--x', (i === 4 ? go(200, 232, inside) : i === 3 ? go(200, 56, inside) : 200) + 'px');
+      n.style.setProperty('--y', y + h / 2 + 'px');
+      n.style.opacity = Math.min(pr(t, 3.6, 4.6), seen);
+    });
+    body.style.left = '8px'; body.style.width = '384px';
+    const top = go(8, 15, b), bottom = go(go(292, 278.73, a), 285, b);
+    body.style.top = top + 'px'; body.style.height = bottom - top + 'px';
+    body.style.opacity = win(t, 0.6, 26);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? 'p, h1, h4, h1, h4' + (fr ? '\u00a0: ' : ': ') + '5 × 30px'
+      : t < 18 ? '30 + max(30, 15) = 60px'.replace(', ', fr ? '\u00a0; ' : ', ')
+      : t < 26 ? '400 − 2 × 8 + 2 × 8 = 400px'
+      : t < 35 ? (fr ? '7,5' : '7.5') + ' × 8 = 60px'
+      : t < 44 ? (fr ? '7,5' : '7.5') + ' × 16 = 120px'
+      : t < 47.4 || t >= 55.8 ? (t < 57 ? (fr ? '5 balises, 5 rangées' : '5 tags, 5 rows') : fig.querySelector('.caps .cap:last-child').dataset.live || '')
+      : (fr ? '5 balises, 4 rangées' : '5 tags, 4 rows');
+  };
+};
+</script>
+</figure>
