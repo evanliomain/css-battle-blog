@@ -1,0 +1,142 @@
+<figure class="anim t1225" data-duration="50" data-scene="t1225" data-wide="-40 -40 480 380" data-off-label="-34 -34" style="--bg:#dce8e4">
+<style>
+.t1225{--t1225-veil:#ffe066;--t1225-hi:#1c7ed6;--t1225-bi:#d6336c}
+.t1225 .t1225-lay{position:absolute;left:0;top:0;width:400px;height:300px}
+.t1225 .t1225-white{background:#fff}
+.t1225 .t1225-copy{left:8px;top:8px;width:384px;height:284px;opacity:0}
+.t1225 .t1225-hb,.t1225 .t1225-bb{box-sizing:border-box;border:2px dashed var(--t1225-hi);opacity:0}
+.t1225 .t1225-bb{left:8px;top:8px;width:384px;height:284px;border-color:var(--t1225-bi)}
+.t1225 .t1225-dot{position:absolute;left:196px;top:146px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px #e8590c;opacity:0}
+.t1225 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1225 .zlab i{display:inline-block;width:.8em;height:.8em;margin-right:.35em;vertical-align:-.08em;border:1px solid #fff}
+.t1225 .t1225-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : un dégradé conique peint un secteur bleu nuit de 45 degrés, puis un rouge ; ce quart de tour se répète quatre fois et remplit le canevas de huit secteurs ; un dégradé radial ajoute un disque bleu nuit, un anneau clair autour, et une couleur claire au-delà de 110px ; un voile à 13 % décale les deux couleurs des secteurs ; le body peint la même roue sur html, avec le même centre.{% else %}Animation: a conic gradient paints a navy sector of 45 degrees, then a red one; this quarter turn repeats four times and fills the canvas with eight sectors; a radial gradient adds a navy disc, a light ring around it, and a light color outside 110px; a veil at 13% shifts the two colors of the sectors; the body paints the same wheel over html, with the same center.{% endif %}">
+<div class="scene">
+<div class="t1225-lay t1225-white"></div>
+<div class="t1225-lay t1225-con"></div>
+<div class="t1225-lay t1225-rad"></div>
+<div class="t1225-lay t1225-copy"></div>
+<div class="t1225-lay t1225-hb"></div>
+<div class="t1225-lay t1225-bb"></div>
+<div class="t1225-dot"></div>
+<span class="zlab t1225-l-a" style="left:10px;top:10px"></span>
+<span class="zlab t1225-l-b" style="left:10px;top:36px"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1225-veil)"></i>{% if include.lang == "fr" %}le voile (presque transparent en vrai){% else %}the veil (almost transparent in reality){% endif %}</span><span><i style="--c:var(--t1225-hi)"></i>html</span><span><i style="--c:var(--t1225-bi)"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="6" data-tone="2">*</span>{background:<span data-on="3 4">radial-gradient(1q,</span><span data-on="3">#2B3A67,<span class="t1225-k t1225-k-vw">5</span>vw,#DCE8E4 0 <span class="t1225-k t1225-k-q">53</span>q</span>,<span data-on="4 5" data-tone="2">#660<span class="t1225-k t1225-k-al">2</span></span><span data-on="4"> 0 <span class="t1225-k t1225-k-ex">15</span>ex,#DCE8E4</span>),<span data-on="1 2">repeating-conic-gradient(</span><span data-on="1 5">#237</span>,<span data-on="1"><span class="t1225-k t1225-k-deg">45</span>deg</span>,<span data-on="1 5">#fd4c3f</span><span data-on="1 2"> 0 <span class="t1225-k t1225-k-pc">25</span>%</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une tuile : 90°"><h3>1. Une tuile de 90°</h3><p><code>repeating-conic-gradient</code> tourne depuis le haut, dans le sens des aiguilles d'une montre. <code>#237</code> va jusqu'à <code>45deg</code>. <code>#fd4c3f 0 25%</code> prend la suite et s'arrête au quart de tour, 90°.</p></div>
+<div class="cap" data-t="8" data-step="Quatre tuiles"><h3>2. Quatre tuiles</h3><p>Le motif s'arrête à 25 %, donc il se répète : quatre fois dans un tour complet. Cela fait huit secteurs de 45°. Pour l'instant, ils remplissent tout le canevas.</p></div>
+<div class="cap" data-t="14" data-step="Le moyeu"><h3>3. Le moyeu</h3><p>Le dégradé radial est peint par-dessus. <code>#2B3A67</code> va jusqu'à <code>5vw</code>, soit 20px. <code>#DCE8E4 0 53q</code> prend la suite et va jusqu'à 50,1px.</p></div>
+<div class="cap" data-t="22" data-step="L'anneau ouvert"><h3>4. L'anneau ouvert</h3><p>Entre <code>53q</code> et <code>15ex</code>, la couleur est <code>#6602</code>, presque transparente : on voit les secteurs au travers. Après <code>15ex</code>, la couleur claire revient et couvre le reste.</p></div>
+<div class="cap" data-t="30" data-step="Le voile"><h3>5. Le voile</h3><p><code>#6602</code> est un vert olive opaque à 13 %. Il décale les deux couleurs du dessous : <code>#237</code> devient <code>#2b3a67</code>, et <code>#fd4c3f</code> devient <code>#e94f37</code>, les couleurs de la cible.</p></div>
+<div class="cap" data-t="39" data-step="html et le body"><h3>6. html et le body</h3><p><code>*</code> donne aussi ce fond au <code>body</code> : 384 × 284, en (8, 8). Il a le même centre que <code>html</code> : la seconde roue tombe pile sur la première.</p></div>
+<div class="cap" data-t="46" data-step="Résultat" data-live="136 caractères · 100 % identique"><h3>7. Résultat : 136 caractères</h3><p>Deux dégradés, une déclaration, et aucune boîte à placer.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One tile: 90°"><h3>1. A tile of 90°</h3><p><code>repeating-conic-gradient</code> turns clockwise from the top. <code>#237</code> runs up to <code>45deg</code>. <code>#fd4c3f 0 25%</code> takes over there and stops at a quarter turn, 90°.</p></div>
+<div class="cap" data-t="8" data-step="Four tiles"><h3>2. Four tiles</h3><p>The pattern stops at 25%, so it repeats: four times in a full turn. That makes eight sectors of 45°. For now they fill the whole canvas.</p></div>
+<div class="cap" data-t="14" data-step="The hub"><h3>3. The hub</h3><p>The radial gradient is painted on top. <code>#2B3A67</code> runs up to <code>5vw</code>, 20px. <code>#DCE8E4 0 53q</code> takes over and runs up to 50.1px.</p></div>
+<div class="cap" data-t="22" data-step="The open ring"><h3>4. The open ring</h3><p>Between <code>53q</code> and <code>15ex</code>, the color is <code>#6602</code>, almost transparent: the sectors show through. After <code>15ex</code>, the light color comes back and covers the rest.</p></div>
+<div class="cap" data-t="30" data-step="The veil"><h3>5. The veil</h3><p><code>#6602</code> is an olive at 13% opacity. It shifts the two colors under it: <code>#237</code> becomes <code>#2b3a67</code>, and <code>#fd4c3f</code> becomes <code>#e94f37</code>, the colors of the target.</p></div>
+<div class="cap" data-t="39" data-step="html and the body"><h3>6. html and the body</h3><p><code>*</code> also gives this background to the <code>body</code>: 384 × 284, at (8, 8). It has the same center as <code>html</code>, so the second wheel lands exactly on the first.</p></div>
+<div class="cap" data-t="46" data-step="Result" data-live="136 characters · 100% match"><h3>7. Result: 136 characters</h3><p>Two gradients, one declaration, and no box to place.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1225 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const E = (k) => fig.querySelector(`.t1225-${k}`);
+  const live = fig.querySelector('.live');
+  // radii in px: 5vw = 20, 53q = 50.079, 15ex = 110 on the target (107.7 with my local font)
+  const R1 = 20, R2 = 50.079, R3 = 110, FAR = 252;
+  const T = { a: [0.8, 3.4], b: [3.8, 6.6], rep: [8.6, 12.6], hub: [14.8, 16.8], light: [17.4, 20.4], close: [23, 27.4], veil: [31, 36.4], in: [40, 43], fin: [46, 46.6] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const dec = (v, n) => { const s = v.toFixed(n); return fr ? s.replace('.', ',') : s; };
+  const hex = (c) => '#' + c.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('');
+  const A = [34, 51, 119], B = [253, 76, 63], O = [102, 102, 0];
+  const mix = (c, a) => c.map((v, i) => v * (1 - a) + O[i] * a);
+  const REP = 'repeating-conic-gradient(#237 0 45deg,#fd4c3f 0 90deg)';
+  const num = (k, v) => { E(`k-${k}`).textContent = v; };
+  const lab = (k, html, o, x, y) => { const l = E(`l-${k}`); l.innerHTML = html; l.style.opacity = o; l.style.left = `${x}px`; l.style.top = `${y}px`; };
+  const sw = (c) => `<i style="background:${c}"></i>${c}`;
+  E('copy').style.background = `radial-gradient(1px,#2b3a67 ${R1}px,#dce8e4 0 ${R2}px,#6602 0 ${R3}px,#dce8e4 0),${REP}`;
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    // 1 and 2: the conic, one tile then four
+    const a = 45 * pr(t, T.a), b = 45 * pr(t, T.b), full = 90 + 270 * pr(t, T.rep);
+    const con = E('con');
+    if (t < T.rep[0]) con.style.background = `conic-gradient(#237 0 ${a}deg,#fd4c3f 0 ${a + b}deg,transparent 0)`;
+    else con.style.background = REP;
+    const m = t >= T.rep[0] && full < 360 ? `conic-gradient(#000 0 ${full}deg,transparent 0)` : 'none';
+    con.style.maskImage = m; con.style.webkitMaskImage = m;
+    // 3 and 4: the radial on top
+    const r1 = R1 * pr(t, T.hub), r2 = r1 + (R2 - R1) * pr(t, T.light), r3 = FAR + (R3 - FAR) * pr(t, T.close);
+    // 5: the veil
+    const v = pr(t, T.veil), al = (2 / 15) * v;
+    let veil = `rgb(102 102 0 / ${al})`;
+    if (teach && t < 31) veil = `rgb(255 224 102 / ${0.6 * Math.min(pr(t, [22.3, 23]), 1 - pr(t, [30, 30.9]))})`;
+    const rad = E('rad');
+    rad.style.opacity = t < T.hub[0] ? 0 : 1;
+    rad.style.background = `radial-gradient(1px,#2b3a67 ${r1}px,#dce8e4 0 ${r2}px,${veil} 0 ${r3}px,#dce8e4 0)`;
+    // 6: the body's copy
+    const p = pr(t, T.in), copy = E('copy');
+    const dx = 90 * (1 - p), dy = 50 * (1 - p);
+    copy.style.transform = E('bb').style.transform = `translate(${dx}px,${dy}px)`;
+    copy.style.opacity = t < 39.2 ? 0 : t >= T.fin[0] ? 0 : pr(t, [39.2, 39.9]);
+    const o = teach ? win(t, 39.1, 46) : 0;
+    E('hb').style.opacity = o; E('bb').style.opacity = o;
+    E('dot').style.opacity = win(t, 43.1, 46);
+    // numbers in the code
+    const R = Math.round;
+    num('deg', step === 1 ? R(a) : 45);
+    num('pc', step === 1 ? R((a + b) / 3.6) : 25);
+    num('vw', step === 3 ? R(r1 / 4) : 5);
+    num('q', step === 3 ? R(r2 / 0.944882) : 53);
+    num('ex', step === 4 ? R((r3 / R3) * 15) : 15);
+    num('al', step === 5 ? R(2 * v) : 2);
+    // labels and live line
+    lab('a', '', 0, 10, 10); lab('b', '', 0, 10, 36);
+    const deg = (x) => `${R(x)}°`;
+    let txt;
+    if (step === 1) {
+      lab('a', `#237 · ${deg(a)}`, win(t, 0.4, 7.9), 214, 8);
+      lab('b', `#fd4c3f · ${deg(b)}`, win(t, 3.7, 7.9), 262, 118);
+      txt = t < T.b[0] ? `#237: 0° → ${deg(a)}` : `#fd4c3f: 45° → ${deg(a + b)} = ${dec((a + b) / 3.6, 0)}${fr ? '\u00a0' : ''}%`;
+    } else if (step === 2) {
+      const n = Math.min(4, Math.floor(full / 90 + 0.001));
+      lab('a', `${n} × 90°`, win(t, 8.2, 13.9), 10, 10);
+      txt = `${deg(full)} / 360°`;
+    } else if (step === 3) {
+      lab('a', `5vw → ${dec(r1, 1)}px`, win(t, 14.4, 21.9), 226, 104);
+      lab('b', `53q → ${dec(r2, 1)}px`, win(t, 17.3, 21.9), 246, 172);
+      txt = t < T.light[0] ? `r = ${dec(r1, 1)}px` : `r = ${dec(r2, 1)}px`;
+    } else if (step === 4) {
+      lab('a', `15ex → ${dec(r3, 0)}px`, win(t, 22.6, 29.9), 10, 10);
+      txt = `${fr ? 'anneau' : 'ring'}: ${dec(R2, 1)}px → ${dec(r3, 0)}px`;
+    } else if (step === 5) {
+      lab('a', sw(hex(mix(A, al))), win(t, 30.3, 38.9), 8, 8);
+      lab('b', sw(hex(mix(B, al))), win(t, 30.3, 38.9), 8, 34);
+      txt = `#660 · ${dec(al * 100, 1)}${fr ? '\u00a0' : ''}%`;
+    } else if (step === 6) {
+      lab('a', 'html · 400 × 300', win(t, 39.1, 45.9), 10, 10);
+      lab('b', 'body · 384 × 284', win(t, 39.5, 45.9), 212 + dx, 262 + dy);
+      txt = `body: x ${dec(8 + dx, 0)}, y ${dec(8 + dy, 0)}`;
+    } else txt = fig.querySelectorAll('.caps .cap')[6].dataset.live || '';
+    live.textContent = fr ? txt.replace(/([^\s]): /, '$1\u00a0: ') : txt;
+  };
+};
+</script>
+</figure>
