@@ -1,0 +1,136 @@
+<figure class="anim t1226" data-duration="50" data-scene="t1226" data-wide="-50 -40 500 380" data-off-label="0 312" style="--bg:#dde7f1">
+<style>
+.t1226{--t1226-hi:#1c7ed6;--t1226-bi:#e8590c}
+.t1226 .t1226-svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible}
+.t1226 .t1226-page{fill:#fff}
+.t1226 .t1226-bg{fill:#dde7f1}
+.t1226 .t1226-navy,.t1226 .t1226-s0{fill:#1d3557}
+.t1226 .t1226-s1{fill:#e63976}
+.t1226 .t1226-h{fill:rgb(28 126 214 / .14);stroke:var(--t1226-hi);stroke-width:2;stroke-dasharray:7 5}
+.t1226 .t1226-b{fill:rgb(232 89 12 / .14);stroke:var(--t1226-bi);stroke-width:2;stroke-dasharray:7 5}
+.t1226 .t1226-o{fill:none;stroke-width:1.5;stroke-dasharray:4 4;opacity:0}
+.t1226 .t1226-o0{stroke:#1d3557}
+.t1226 .t1226-o1{stroke:#e63976}
+.t1226 .t1226-m{stroke:#2b8a3e;stroke-width:2;fill:none;opacity:0}
+.t1226 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1226 .t1226-l-h{background:#1864ab}
+.t1226 .t1226-l-b{background:#a83e00}
+.t1226 .t1226-l-m0,.t1226 .t1226-l-m1{background:#2b6a36}
+.t1226 .t1226-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : les marges font de html une bande de 317 × 124 ; un zoom de 3,32 en fait un carré de 124 et réduit le body à un carré de 71 ; le bleu marine du body envahit le canevas, puis le fond de html le ramène au carré central ; deux ombres décalées en sens opposés dépassent de html et dessinent les deux équerres, une marine en haut à gauche, une rose en bas à droite.{% else %}Animation: the margins make html a band of 317 × 124; a zoom of 3.32 turns it into a square of 124 and shrinks the body to a square of 71; the navy of the body floods the canvas, then the background of html brings it back to the central square; two shadows moved in opposite directions stick out of html and draw the two corners, a navy one at the top left and a pink one at the bottom right.{% endif %}">
+<div class="scene">
+<svg class="t1226-svg" viewBox="0 0 400 300" aria-hidden="true"><defs><clipPath id="t1226-c"><path clip-rule="evenodd" d="M-900-900H1900V1900H-900ZM138 88h124v124h-124z"/></clipPath></defs><rect class="t1226-page" width="400" height="300"/><rect class="t1226-bg" width="400" height="300"/><g clip-path="url(#t1226-c)"><rect class="t1226-s1"/><rect class="t1226-s0"/></g><rect class="t1226-navy"/><rect class="t1226-h"/><rect class="t1226-b"/><rect class="t1226-o t1226-o0"/><rect class="t1226-o t1226-o1"/><path class="t1226-m t1226-m0"/><path class="t1226-m t1226-m1"/></svg>
+<span class="zlab t1226-l-h"></span>
+<span class="zlab t1226-l-b"></span>
+<span class="zlab t1226-l-m0"></span>
+<span class="zlab t1226-l-m1"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1226-hi)"></i>html</span><span><i style="--c:var(--t1226-bi)"></i>body</span><span><i style="--c:#2b8a3e"></i>{% if include.lang == "fr" %}mesures{% else %}measures{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;body <span data-on="3">bgcolor=1d3557</span>>&lt;style><span data-on="1 2 4 5 6" data-tone="2">&amp;</span>{<span data-on="2">zoom:<span class="t1226-k t1226-k-z">3.32</span></span>;<span data-on="1">margin:<span class="t1226-k t1226-k-v">22</span>%<span class="t1226-k t1226-k-u">44</span>q</span>;<span data-on="4">background:#58b3</span>;box-shadow:<span data-on="5">-<span class="t1226-k t1226-k-x0">8</span>q -<span class="t1226-k t1226-k-y0">8</span>q 0 <span class="t1226-k t1226-k-s0">1</span>q#1d3557</span>,<span data-on="6"><span class="t1226-k t1226-k-x1">8</span>q <span class="t1226-k t1226-k-y1">8</span>q 0 <span class="t1226-k t1226-k-s1">1</span>q#e63976</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p><code>&amp;</code> vise <code>html</code>. <code>22%</code> se compte sur la largeur : 88px en haut et en bas. Il reste 124 de haut. Sur les côtés, <code>44q</code> ne valent que 41,6px pour l'instant. Le <code>body</code> est dedans, avec sa marge de 8px par défaut.</p></div>
+<div class="cap" data-t="9" data-step="zoom:3.32"><h3>2. zoom:3.32</h3><p>Le zoom agrandit <code>44q</code> et les 8px du <code>body</code>, mais pas la marge en %. La hauteur ne bouge pas, la largeur descend à 124 : <code>html</code> devient un carré, et le <code>body</code> un carré de 71.</p></div>
+<div class="cap" data-t="17" data-step="Le marine du body"><h3>3. Le marine du body</h3><p><code>bgcolor</code> peint le <code>body</code> en marine. Tant que <code>html</code> n'a pas de fond, le navigateur donne cette couleur au canevas entier.</p></div>
+<div class="cap" data-t="23" data-step="Le fond de html"><h3>4. Le fond de html</h3><p><code>#58b3</code> est un bleu opaque à 20 %. Le canevas prend maintenant le fond de <code>html</code> : bleu très clair sur la page blanche. Le marine revient dans le <code>body</code> : c'est le carré du centre.</p></div>
+<div class="cap" data-t="30" data-step="L'équerre marine"><h3>5. L'équerre marine</h3><p>L'ombre part de 25,1px vers le haut et la gauche. Une ombre n'est jamais peinte sous sa boîte : il n'en reste qu'un L. L'étalement <code>1q</code> l'épaissit de 3,1px, et allonge ses bouts d'autant.</p></div>
+<div class="cap" data-t="39" data-step="L'équerre rose"><h3>6. L'équerre rose</h3><p>La seconde ombre part à l'opposé, avec les mêmes nombres sans le signe moins. Les deux ombres ne se croisent que sous <code>html</code>, là où rien n'est peint.</p></div>
+<div class="cap" data-t="46" data-step="Résultat" data-live="119 caractères · 100 % identique"><h3>7. Résultat : 119 caractères</h3><p>Le <code>body</code> fait le carré, les ombres de <code>html</code> font les deux équerres. L'espace clair entre eux, c'est <code>html</code>.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p><code>&amp;</code> targets <code>html</code>. <code>22%</code> is taken from the width: 88px at the top and at the bottom. That leaves 124 of height. On the sides, <code>44q</code> is only 41.6px for now. The <code>body</code> is inside, with its default margin of 8px.</p></div>
+<div class="cap" data-t="9" data-step="zoom:3.32"><h3>2. zoom:3.32</h3><p>The zoom enlarges <code>44q</code> and the 8px of the <code>body</code>, but not the margin in %. The height does not move, the width goes down to 124: <code>html</code> becomes a square, and the <code>body</code> a square of 71.</p></div>
+<div class="cap" data-t="17" data-step="The navy of the body"><h3>3. The navy of the body</h3><p><code>bgcolor</code> paints the <code>body</code> navy. As long as <code>html</code> has no background, the browser gives this color to the whole canvas.</p></div>
+<div class="cap" data-t="23" data-step="The background of html"><h3>4. The background of html</h3><p><code>#58b3</code> is a blue at 20% opacity. The canvas now takes the background of <code>html</code>: a very light blue over the white page. The navy goes back into the <code>body</code>: this is the central square.</p></div>
+<div class="cap" data-t="30" data-step="The navy corner"><h3>5. The navy corner</h3><p>The shadow moves 25.1px up and to the left. A shadow is never painted under its own box: only an L is left. The spread, <code>1q</code>, makes it 3.1px thicker, and its ends as much longer.</p></div>
+<div class="cap" data-t="39" data-step="The pink corner"><h3>6. The pink corner</h3><p>The second shadow goes the other way, with the same numbers, without the minus signs. The two shadows only cross under <code>html</code>, where nothing is painted.</p></div>
+<div class="cap" data-t="46" data-step="Result" data-live="119 characters · 100% match"><h3>7. Result: 119 characters</h3><p>The <code>body</code> makes the square, the shadows of <code>html</code> make the two corners. The light gap between them is <code>html</code>.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1226 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const E = (k) => fig.querySelector(`.t1226-${k}`);
+  const live = fig.querySelector('.live');
+  // measured in Chrome: html 316.875 × 124 without the zoom, (138.016, 88) 123.97 × 124 with it;
+  // body = html minus a margin of 8px × zoom, painted from 165 to 235; shadows 7.55905px and 0.944882px × 3.32
+  const Z = 3.32, Q = 0.944882, SIDE = 41.5748, OFF = 8 * Q * Z, SPR = Q * Z;
+  const T = { v: [0.8, 2.8], u: [3.4, 5.2], body: [6, 6.6], z: [10, 14], flood: [17.8, 20], bg: [24, 26.6], d0: [31, 33.4], s0: [35.2, 36.8], d1: [39.8, 41.8], s1: [43, 44.4], fin: [45.4, 46] };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const mix = (a, b, p) => a + (b - a) * p;
+  const dec = (v, n) => { const s = v.toFixed(n).replace('-', '−'); return fr ? s.replace('.', ',') : s; };
+  const box = (e, x, y, w, h) => { e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('width', Math.max(0, w)); e.setAttribute('height', Math.max(0, h)); };
+  const lab = (k, txt, o, x, y) => { const l = E(`l-${k}`); l.textContent = txt; l.style.opacity = o; if (x !== undefined) { l.style.left = `${x}px`; l.style.top = `${y}px`; } };
+  const num = (k, v) => { E(`k-${k}`).textContent = v; };
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1';
+    const on = teach ? 1 - pr(t, T.fin) : 0;
+    const R = Math.round;
+    // html and the body, from the margins and the zoom
+    const v = pr(t, T.v), u = pr(t, T.u), z = mix(1, Z, pr(t, T.z)), done = t >= T.z[1];
+    const sd = SIDE * u * z, tp = 88 * v, bm = 8 * z;
+    const H = done ? [138, 88, 124, 124] : [sd, tp, 400 - 2 * sd, 300 - 2 * tp];
+    const B = done ? [165, 115, 70, 70] : [H[0] + bm, H[1] + bm, H[2] - 2 * bm, H[3] - 2 * bm];
+    box(E('h'), ...H); box(E('b'), ...B);
+    E('h').style.opacity = on;
+    E('b').style.opacity = on * pr(t, T.body);
+    // the navy: from the body to the whole canvas, then back
+    const f = pr(t, T.flood) - pr(t, T.bg), C = [0, 0, 400, 300];
+    box(E('navy'), ...B.map((b, i) => mix(b, C[i], f)));
+    E('navy').style.opacity = pr(t, [17.2, 17.8]);
+    E('bg').style.opacity = t >= T.bg[0] ? 1 : 0;
+    // the shadows: 123.97 × 124 squares, moved then spread, cut by the html box
+    [[-1, T.d0, T.s0], [1, T.d1, T.s1]].forEach(([k, a, b], i) => {
+      const d = OFF * pr(t, a), s = SPR * pr(t, b), vis = t >= a[0] ? '' : 'none';
+      const r = [138.0156 + k * d - s, 88 + k * d - s, 123.9688 + 2 * s, 124 + 2 * s];
+      box(E(`s${i}`), ...r); box(E(`o${i}`), ...r);
+      E(`s${i}`).style.display = vis;
+      E(`o${i}`).style.opacity = on * (i ? win(t, 39.8, 45.8) : win(t, 31, 38.9));
+      // thickness of the bar (d + s) and gap at its end (d − s)
+      const o = on * (i ? win(t, 41.2, 45.8) : win(t, 32.6, 38.9));
+      const m = E(`m${i}`), l = `l-m${i}`;
+      m.style.opacity = o;
+      if (i) m.setAttribute('d', `M262 ${r[1] + r[3] + 8}H${r[0] + r[2]}M262 ${r[1] + r[3] + 4}v8M${r[0] + r[2]} ${r[1] + r[3] + 4}v8`);
+      else m.setAttribute('d', `M${r[0]} ${r[1] - 8}H138M${r[0]} ${r[1] - 12}v8M138 ${r[1] - 12}v8`);
+      E(l).textContent = `${dec(d, 1)} + ${dec(s, 1)} = ${dec(d + s, 1)}px`;
+      E(l).style.opacity = o;
+      E(l).style.left = i ? '200px' : '106px';
+      E(l).style.top = i ? '256px' : '22px';
+    });
+    // numbers in the code
+    num('v', step === 1 ? R(22 * v) : 22); num('u', step === 1 ? R(44 * u) : 44); num('z', step === 2 ? z.toFixed(2) : '3.32');
+    [[5, T.d0, T.s0], [6, T.d1, T.s1]].forEach(([n, a, b], i) => {
+      const d = step === n ? R(8 * pr(t, a)) : 8;
+      num(`x${i}`, d); num(`y${i}`, d); num(`s${i}`, step === n ? R(10 * pr(t, b)) / 10 : 1);
+    });
+    // labels
+    const size = (b) => `${R(b[2])} × ${R(b[3])}`;
+    const lo = on * win(t, 0.2, 16.9);
+    lab('h', `html · ${size(H)}`, lo, H[0] + 2, Math.max(6, H[1] - 24));
+    lab('b', `body · ${size(done ? [0, 0, 70.9, 70.9] : B)}`, on * win(t, 6.2, 16.9), H[0] + 2, H[1] + H[3] + 6);
+    // live line
+    let txt;
+    if (step === 1) txt = `400 − 2 × ${dec(sd, 1)} = ${R(H[2])} · 300 − 2 × ${R(tp)} = ${R(H[3])}`;
+    else if (step === 2) txt = `zoom ${dec(z, 2)} · 44q → ${dec(sd, 1)}px · 8px → ${dec(bm, 1)}px · 22% → 88px`.replace('22%', fr ? '22 %' : '22%');
+    else if (step === 3) txt = fr ? 'html sans fond : le canevas prend #1d3557' : 'html without a background: the canvas takes #1d3557';
+    else if (step === 4) txt = fr ? '#5588bb à 20 % sur blanc = #dde7f1' : '#5588bb at 20% over white = #dde7f1';
+    else if (step === 5 || step === 6) {
+      const i = step - 5, d = OFF * pr(t, i ? T.d1 : T.d0), s = SPR * pr(t, i ? T.s1 : T.s0);
+      txt = fr ? `barre ${dec(d + s, 1)}px · retrait du bout ${dec(d - s, 1)}px` : `bar ${dec(d + s, 1)}px · end stops ${dec(d - s, 1)}px short`;
+    } else txt = fig.querySelectorAll('.caps .cap')[6].dataset.live || '';
+    live.textContent = txt;
+  };
+};
+</script>
+</figure>
