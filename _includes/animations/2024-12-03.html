@@ -1,0 +1,111 @@
+<figure class="anim t1203" data-duration="62" data-scene="t1203" data-wide="-316 -66 746 432" data-off-label="-310 -60" style="--bg:#5dbcf9">
+<style>
+.t1203 .scene [data-b],.t1203 .scene [data-g]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1203 .scene [data-o]{position:absolute;box-sizing:border-box;left:0;top:0;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1203 .scene [data-g]{visibility:hidden}
+.t1203 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1203 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1203 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu ciel, une barre verticale blanche traversée par deux barres horizontales qui partent du bord gauche, et un rectangle blanc debout, seul, à droite{% else %}On a sky blue background, a white vertical bar crossed by two horizontal bars that start at the left edge, and a white standing rectangle, alone, on the right{% endif %}"><div class="scene">
+<div data-b="html1"></div><div data-b="html2"></div><div data-g="html"></div>
+<div data-b="body1"></div><div data-b="body2"></div><div data-g="body"></div>
+<div data-o="html"></div><div data-o="body"></div>
+<span class="zlab" data-l="h1" style="--x:210px;--y:150px">{% if include.lang == "fr" %}html&nbsp;: 61 × 324px{% else %}html: 61 × 324px{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:210px;--y:120px">{% if include.lang == "fr" %}+40px partout{% else %}+40px all around{% endif %}</span>
+<span class="zlab" data-l="m2" style="--x:210px;--y:180px">← 100px</span>
+<span class="zlab" data-l="g3" style="--x:244px;--y:120px">{% if include.lang == "fr" %}-10,39px partout{% else %}-10.39px all around{% endif %}</span>
+<span class="zlab" data-l="m3" style="--x:244px;--y:180px">{% if include.lang == "fr" %}50,08px →{% else %}50.08px →{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:240px;--y:246px">{% if include.lang == "fr" %}body&nbsp;: 341 × 140px{% else %}body: 341 × 140px{% endif %}</span>
+<span class="zlab" data-l="g5" style="--x:270px;--y:26px">{% if include.lang == "fr" %}+40px partout{% else %}+40px all around{% endif %}</span>
+<span class="zlab" data-l="m5" style="--x:290px;--y:150px">← 100px</span>
+<span class="zlab" data-l="t5" style="--x:250px;--y:60px">{% if include.lang == "fr" %}40px en haut{% else %}40px at the top{% endif %}</span>
+<span class="zlab" data-l="u5" style="--x:250px;--y:240px">{% if include.lang == "fr" %}40px en bas{% else %}40px at the bottom{% endif %}</span>
+<span class="zlab" data-l="g6" style="--x:270px;--y:30px">{% if include.lang == "fr" %}-10,39px partout{% else %}-10.39px all around{% endif %}</span>
+<span class="zlab" data-l="m6" style="--x:312px;--y:150px">{% if include.lang == "fr" %}50,08px →{% else %}50.08px →{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:transparent"></i>{% if include.lang == "fr" %}boîte{% else %}box{% endif %}</span><span><i style="--c:#ffb03b"></i>{% if include.lang == "fr" %}première ombre, agrandie{% else %}first shadow, grown{% endif %}</span><span><i style="--c:#d6407a"></i>{% if include.lang == "fr" %}seconde ombre, rétrécie{% else %}second shadow, shrunk{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;stylE>*{<span data-on="1">margin:-3%360-12-21</span>;<span data-on="2 3 5 6">bOx-shadow:</span><span data-on="2 5">-25vw 0 0 5ch#fff</span>,<span data-on="3 6" data-tone="2">53q 0 0-11q#fff</span>;*{<span data-on="7">background:#5DBCF9</span>;<span data-on="4">margin:92-140</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, au bord gauche"><h3>1. html, au bord gauche</h3><p>Il reste 61px de large, dont 21 hors du canevas. html dépasse aussi de 12px en haut et en bas. Il n'a pas de fond&nbsp;: on ne le voit pas.</p></div>
+<div class="cap" data-t="8" data-step="L'ombre qui grandit"><h3>2. L'ombre qui grandit</h3><p>La première ombre gagne <code>5ch</code>, 40px, de chaque côté. Puis elle part de <code>25vw</code>, 100px, à gauche. Elle finit tout entière hors du canevas.</p></div>
+<div class="cap" data-t="17" data-step="L'ombre qui rétrécit"><h3>3. L'ombre qui rétrécit</h3><p>La seconde perd <code>11q</code>, 10,39px, de chaque côté, et part à droite de <code>53q</code>, 50,08px. Elle sort de html et fait la barre verticale.</p></div>
+<div class="cap" data-t="27" data-step="body, large et moins haut"><h3>4. body, large et moins haut</h3><p>Avec -140px de chaque côté, body passe à 341px de large. Avec 92px en haut et en bas, il lui reste 140px de haut. La barre se voit à travers.</p></div>
+<div class="cap" data-t="36" data-step="La première ombre, sur body"><h3>5. La première ombre, sur body</h3><p>Elle dépasse de 40px en haut et en bas. Une ombre ne se peint pas sous sa propre boîte&nbsp;: son milieu manque, et il reste deux barres.</p></div>
+<div class="cap" data-t="46.5" data-step="La seconde ombre, sur body"><h3>6. La seconde ombre, sur body</h3><p>Plus petite que body, elle ne dépasse ni en haut ni en bas. Elle ne sort qu'à droite&nbsp;: c'est le rectangle seul.</p></div>
+<div class="cap" data-t="56.5" data-step="Résultat" data-live="108 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 108 caractères</h3><p>Deux boîtes vides, et tout ce qui est blanc dépasse de l'une ou de l'autre. Le fond de body donne le bleu du canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, at the left edge"><h3>1. html, at the left edge</h3><p>A width of 61px is left, and 21 of them are off the canvas. html also sticks out by 12px at the top and at the bottom. It has no background, so it doesn't show.</p></div>
+<div class="cap" data-t="8" data-step="The shadow that grows"><h3>2. The shadow that grows</h3><p>The first shadow gains <code>5ch</code>, 40px, on every side. Then it goes <code>25vw</code>, 100px, to the left. All of it ends up off the canvas.</p></div>
+<div class="cap" data-t="17" data-step="The shadow that shrinks"><h3>3. The shadow that shrinks</h3><p>The second one loses <code>11q</code>, 10.39px, on every side, and goes <code>53q</code>, 50.08px, to the right. It comes out of html and makes the vertical bar.</p></div>
+<div class="cap" data-t="27" data-step="body, wide and less high"><h3>4. body, wide and less high</h3><p>With -140px on each side, body becomes 341px wide. With 92px at the top and at the bottom, it is 140px high. The bar shows through it.</p></div>
+<div class="cap" data-t="36" data-step="The first shadow, on body"><h3>5. The first shadow, on body</h3><p>It sticks out by 40px at the top and at the bottom. A shadow is not painted under its own box: its middle is missing, and two bars are left.</p></div>
+<div class="cap" data-t="46.5" data-step="The second shadow, on body"><h3>6. The second shadow, on body</h3><p>Smaller than body, it sticks out neither at the top nor at the bottom. It only comes out on the right: this is the lone rectangle.</p></div>
+<div class="cap" data-t="56.5" data-step="Result" data-live="108 characters · 100% match"><h3>7. Result: 108 characters</h3><p>Two empty boxes, and all the white sticks out of one or the other. The background of body gives the canvas its blue.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1203 = (fig) => {
+  const pick = (k) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${k}]`)].map((e) => [e.dataset[k], e]));
+  const live = fig.querySelector('.live'), B = pick('b'), G = pick('g'), O = pick('o'), labels = [...fig.querySelectorAll('.scene [data-l]')];
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const INK = '#ffffff', AMBER = '#ffb03b', ROSE = '#d6407a';
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const HTML = [-21, -12, 40, 312], BODY = [-161, 80, 180, 220];
+  /* each shadow: its box, when it changes size, when it moves, when the part under the box goes away */
+  const S = [
+    { on: 'html', n: 1, size: [9.4, 11], move: [11.8, 14], cut: [14, 14.2] },
+    { on: 'html', n: 2, size: [18.4, 20], move: [20.8, 23], cut: [23.6, 24.6] },
+    { on: 'body', n: 1, size: [37.4, 39], move: [39.8, 42], cut: [42.6, 43.8] },
+    { on: 'body', n: 2, size: [47.9, 49.5], move: [50.3, 52.5], cut: [53.1, 54.1] },
+  ];
+  const W = { h1: [3.2, 8], g2: [9.6, 17], m2: [12.2, 17], g3: [18.6, 27], m3: [21.2, 27], b4: [30.6, 36], g5: [37.6, 42.6], m5: [40.2, 42.6], t5: [43.6, 46.5], u5: [43.6, 46.5], g6: [48.1, 56.5], m6: [50.7, 56.5] };
+  return (t) => {
+    const end = 1 - pr(t, 56.9, 58.2), teach = fig.dataset.teach === '1' ? end : 0;
+    const box = { html: lerp([0, 0, 400, 300], HTML, pr(t, 0.9, 2.9)), body: lerp(HTML, BODY, pr(t, 28, 30.2)) };
+    put(O.html, box.html); put(O.body, box.body);
+    O.html.style.opacity = end * pr(t, 0.2, 0.8) * (1 - 0.6 * pr(t, 27.2, 28)); O.body.style.opacity = end * pr(t, 27.2, 27.8);
+    G.html.style.visibility = G.body.style.visibility = 'hidden';
+    /* the second shadow ends on the edges of the target: 50px and -10px */
+    const dx = 50 + 0.0787 * end, small = 10 + 0.3937 * end;
+    for (const s of S) {
+      const e = B[s.on + s.n], b = box[s.on], g = pr(t, ...s.size), m = pr(t, ...s.move), on = t >= s.size[0] - 0.8;
+      const spread = (s.n === 1 ? 40 : -small) * g, x = (s.n === 1 ? -100 : dx) * m;
+      const color = mix(teach, s.n === 1 ? AMBER : ROSE, INK);
+      put(e, b); e.style.boxShadow = on ? `${x}px 0 0 ${spread}px ${color}` : 'none';
+      e.style.opacity = pr(t, s.size[0] - 0.8, s.size[0] - 0.2);
+      /* the whole copy, with the part under its own box, until that part fades out */
+      if (on && t < s.cut[1]) {
+        const f = G[s.on]; put(f, [b[0] - spread + x, b[1] - spread, b[2] + spread + x, b[3] + spread]);
+        f.style.visibility = 'visible'; f.style.background = color; f.style.opacity = pr(t, s.size[0] - 0.8, s.size[0] - 0.2) * (1 - pr(t, ...s.cut));
+      }
+    }
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const right = fr ? 'bord droit' : 'right edge', c = fr ? '\u00a0: ' : ': ';
+    const text = n(t < 8 ? '400 − 360 + 21 = 61px · 300 + 12 + 12 = 324px'
+      : t < 17 ? right + c + '40 + 40 − 100 = -20px'
+      : t < 27 ? right + c + '40 − 10.39 + 50.08 = 79.69px'
+      : t < 36 ? '61 + 2 × 140 = 341px · 324 − 2 × 92 = 140px'
+      : t < 46.5 ? right + c + '180 + 40 − 100 = 120px'
+      : t < 56.5 ? right + c + '180 − 10.39 + 50.08 = 219.69px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || ''));
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
