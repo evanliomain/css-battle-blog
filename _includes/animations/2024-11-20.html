@@ -1,0 +1,140 @@
+<figure class="anim t1120" data-duration="68" data-scene="t1120" data-wide="-60 -70 520 440" data-off-label="-56 -66" style="--bg:#fade8b">
+<style>
+.t1120 .scene [data-b]{box-sizing:border-box;left:0;top:0;outline:0 solid #000;outline-width:calc(2px * var(--k, 1))}
+.t1120 .scene .t1120-win{left:100px;top:50px;width:200px;height:200px;overflow:hidden}
+.t1120 .scene .t1120-ghost{left:100px;top:50px;width:200px;height:200px;opacity:0;z-index:51}
+.t1120 .t1120-win i,.t1120 .t1120-ghost i{position:absolute;left:0;top:0;width:200px;height:200px}
+.t1120 .t1120-ghost i{outline:calc(1.5px * var(--k, 1)) dashed #101528}
+.t1120 .scene .t1120-join{left:100px;top:50px;width:200px;height:200px;background:#61a74e;clip-path:polygon(0 0,200px 0,200px 100px,198px 101px,101px 101px,101px 198px,100px 200px,0 200px)}
+.t1120 .scene svg{left:0;top:0;width:400px;height:300px;overflow:visible;z-index:52}
+.t1120 .scene svg *{fill:none;stroke:#101528;stroke-width:calc(2px * var(--k, 1));opacity:0}
+.t1120 .scene svg .t1120-side{stroke:#fff;stroke-width:calc(4px * var(--k, 1));stroke-linecap:round}
+.t1120 .scene svg .t1120-dot{fill:#101528;stroke:#fff;stroke-width:calc(1.5px * var(--k, 1));r:calc(4px * var(--k, 1))}
+.t1120 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1120 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1120 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, un carré vert dont le coin inférieur droit est replié : le pli est un triangle vert foncé{% else %}On a pale yellow background, a green square with its bottom right corner folded: the fold is a dark green triangle{% endif %}"><div class="scene">
+<div class="t1120-join"></div>
+<div class="t1120-win"><i data-tile="b"></i><i data-tile="a"></i></div>
+<div class="t1120-ghost"><i data-tile="b"></i><i data-tile="a"></i></div>
+<div data-b="html"></div><div data-b="body"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<polygon data-s="target" points="200,150 300,150 200,250" stroke-dasharray="6 4"></polygon>
+<line data-s="drop" x1="200" y1="150" x2="200" y2="150"></line>
+<line data-s="hand" x1="0" y1="0" x2="0" y2="-100"></line>
+<line class="t1120-side" data-s="s1" x1="200" y1="250" x2="200" y2="150"></line>
+<line class="t1120-side" data-s="s2" x1="200" y1="250" x2="300" y2="150"></line>
+<line class="t1120-side" data-s="s3" x1="200" y1="150" x2="300" y2="150"></line>
+<circle class="t1120-dot" data-s="dot" cx="0" cy="0" r="4"></circle>
+</svg>
+<span class="zlab" data-l="h1" style="--x:200px;--y:38px">html{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}: 300 × 250px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">body{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}: 200 × 200px</span>
+<span class="zlab" data-l="a0" style="--x:200px;--y:38px">0</span>
+<span class="zlab" data-l="a1" style="--x:318px;--y:38px">{% if include.lang == "fr" %}12,5&nbsp;%{% else %}12.5%{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:322px;--y:150px">{% if include.lang == "fr" %}25&nbsp;%{% else %}25%{% endif %}</span>
+<span class="zlab" data-l="t3" style="--x:250px;--y:263px">{% if include.lang == "fr" %}sur la cible{% else %}on the target{% endif %}</span>
+<span class="zlab" data-l="f4" style="--x:200px;--y:75px">from 90deg</span>
+<span class="zlab" data-l="t4" style="--x:250px;--y:263px">{% if include.lang == "fr" %}sur la cible{% else %}on the target{% endif %}</span>
+<span class="zlab" data-l="d5" style="--x:165px;--y:200px">100px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:-25px">{% if include.lang == "fr" %}la copie du dessus{% else %}the copy above{% endif %}</span>
+<span class="zlab" data-l="g6" style="--x:200px;--y:100px">200 × 100px</span>
+<span class="zlab" data-l="c6" style="--x:200px;--y:325px">{% if include.lang == "fr" %}la tuile descendue{% else %}the moved tile{% endif %}</span>
+<span class="zlab" data-l="s1" style="--x:178px;--y:205px">0</span>
+<span class="zlab" data-l="s2" style="--x:297px;--y:216px">{% if include.lang == "fr" %}12,5&nbsp;%{% else %}12.5%{% endif %}</span>
+<span class="zlab" data-l="s3" style="--x:250px;--y:134px">{% if include.lang == "fr" %}bord de la tuile{% else %}edge of the tile{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f6fde"></i>html</span><span><i style="--c:#c2188f"></i>body</span><span><i style="--c:#e4572e"></i>{% if include.lang == "fr" %}vert foncé{% else %}dark green{% endif %}</span><span><i style="--c:#b48bea"></i>transparent</span><span><i style="--c:#61a74e"></i>{% if include.lang == "fr" %}vert clair{% else %}light green{% endif %}</span><span><i style="--c:#2a9d9d"></i>{% if include.lang == "fr" %}vert clair, copie du dessus{% else %}light green, copy above{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:#FADE8B;<span data-on="1">margin:25 50</span>;*{background:<span data-on="2 4">conic-gradient(</span><span data-on="2 3 7">#3F7331 12.5%</span>,<span data-on="2" data-tone="2">#0000 0 25%</span>,<span data-on="2 6">#61A74E 0</span>)<span data-on="5 6 7" data-tone="2">0 25vw</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux fois les mêmes marges"><h3>1. Deux fois les mêmes marges</h3><p>html et body ont tous les deux 25px de marge en haut et en bas, et 50px sur les côtés. body fait 200 × 200px, la taille de la feuille.</p></div>
+<div class="cap" data-t="9" data-step="Un tour de couleurs"><h3>2. Un tour de couleurs</h3><p>Le dégradé conique part du haut et tourne autour du centre. Vert foncé pendant 45°, transparent jusqu'à 90°, puis vert clair pour tout le reste.</p></div>
+<div class="cap" data-t="19" data-step="Le triangle est trop haut"><h3>3. Le triangle est trop haut</h3><p>Le triangle foncé a déjà la bonne forme et la bonne taille. Mais il est dans le quart en haut à droite. La cible le veut 100px plus bas (en pointillés).</p></div>
+<div class="cap" data-t="28" data-step="Tourner ne suffit pas"><h3>4. Tourner ne suffit pas</h3><p>Un essai, qui n'est pas dans le code&nbsp;: un quart de tour de plus. Le triangle arrive dans le bon quart, mais sa diagonale part du centre. Celle de la cible coupe le coin.</p></div>
+<div class="cap" data-t="38" data-step="100px plus bas"><h3>5. 100px plus bas</h3><p><code>0 25vw</code> descend l'image de 100px, la moitié de sa hauteur. Le centre du dégradé arrive sur le bord du bas de body.</p></div>
+<div class="cap" data-t="47" data-step="La copie du dessus"><h3>6. La copie du dessus</h3><p>Un fond se répète. Ce qui sort en bas revient en haut&nbsp;: la moitié basse de la copie du dessus, toute en vert clair, remplit le haut de body.</p></div>
+<div class="cap" data-t="55" data-step="Trois côtés"><h3>7. Trois côtés</h3><p>Le début du dégradé fait le côté gauche du triangle. L'arrêt à 12,5&nbsp;% fait la diagonale. Le troisième côté est le bord de la tuile.</p></div>
+<div class="cap" data-t="63" data-step="Résultat" data-live="111 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 111 caractères</h3><p>Un seul dégradé dans body, descendu de 100px. Le jaune du coin est celui de html, vu à travers la partie transparente.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The same margins, twice"><h3>1. The same margins, twice</h3><p>html and body both get 25px of margin at the top and bottom, and 50px on the sides. body is 200 × 200px, the size of the sheet.</p></div>
+<div class="cap" data-t="9" data-step="One turn of colors"><h3>2. One turn of colors</h3><p>The conic gradient starts at the top and turns around the center. Dark green for 45°, transparent up to 90°, then light green for all the rest.</p></div>
+<div class="cap" data-t="19" data-step="The triangle is too high"><h3>3. The triangle is too high</h3><p>The dark triangle already has the right shape and the right size. But it is in the top right quarter. The target wants it 100px lower (dashed).</p></div>
+<div class="cap" data-t="28" data-step="Turning is not enough"><h3>4. Turning is not enough</h3><p>A test, not in the code: a quarter turn more. The triangle lands in the right quarter, but its diagonal starts from the center. The one of the target cuts the corner off.</p></div>
+<div class="cap" data-t="38" data-step="100px lower"><h3>5. 100px lower</h3><p><code>0 25vw</code> moves the image 100px down, half its height. The center of the gradient lands on the bottom edge of body.</p></div>
+<div class="cap" data-t="47" data-step="The copy above"><h3>6. The copy above</h3><p>A background repeats. What leaves at the bottom comes back at the top: the lower half of the copy above, all light green, fills the top of body.</p></div>
+<div class="cap" data-t="55" data-step="Three sides"><h3>7. Three sides</h3><p>The start of the gradient makes the left side of the triangle. The stop at 12.5% makes the diagonal. The third side is the edge of the tile.</p></div>
+<div class="cap" data-t="63" data-step="Result" data-live="111 characters · 100% match"><h3>8. Result: 111 characters</h3><p>A single gradient in body, moved 100px down. The yellow of the corner is the one of html, seen through the transparent part.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1120 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), join = fig.querySelector('.t1120-join'), ghost = fig.querySelector('.t1120-ghost');
+  const B = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const S = Object.fromEntries($$('.scene [data-s]').map((e) => [e.dataset.s, e]));
+  const tiles = $$('.scene [data-tile]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = '\u00a0', c = fr ? n + ': ' : ': ', pc = fr ? n + '%' : '%';
+  const pt = (x, y) => (fr ? `(${x}${n};${n}${y})` : `(${x}, ${y})`);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const lin = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const pr = (t, a, b) => ease(lin(t, a, b));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  /* boxes [left, top, right, bottom], measured in Chrome on the official code */
+  const HTML = [50, 25, 350, 275], BODY = [100, 50, 300, 250], ALL = [0, 0, 400, 300];
+  const put = (e, a, b, k) => {
+    const [x, y, r, d] = a.map((v, j) => v + (b[j] - v) * k);
+    e.style.transform = `translate(${x}px,${y}px)`; e.style.width = r - x + 'px'; e.style.height = d - y + 'px';
+  };
+  const W = { h1: [2.6, 9], b1: [6, 9], a0: [10.4, 28], a1: [12, 28], a2: [13, 28], t3: [21.4, 28], f4: [30.6, 36], t4: [31.4, 37.6], d5: [41.6, 47], b6: [48, 55], g6: [49, 55], c6: [48, 55], s1: [56, 63], s2: [57.6, 63], s3: [59.2, 63] };
+  return (t) => {
+    const end = 1 - pr(t, 63.2, 64.4), teach = fig.dataset.teach === '1' ? end : 0;
+    const k1 = pr(t, 1, 2.6), k2 = pr(t, 4, 5.8);
+    put(B.html, ALL, HTML, k1);
+    put(B.body, k1 < 1 ? ALL.map((v, j) => v + (HTML[j] - v) * k1) : HTML, BODY, k2);
+    B.html.style.outlineColor = mix(teach, '#2f6fde', '#101528'); B.body.style.outlineColor = mix(teach, '#c2188f', '#101528');
+    B.html.style.opacity = end; B.body.style.opacity = pr(t, 3.2, 3.8) * end;
+    const sweep = 360 * lin(t, 10.4, 16.4);
+    const turn = 90 * (pr(t, 29.4, 31) - pr(t, 36.2, 37.6)), down = 100 * pr(t, 39.2, 41.4);
+    const FLAP = mix(teach, '#e4572e', '#3f7331'), SEE = `rgb(155 90 230 / ${(0.45 * teach).toFixed(3)})`;
+    const on = t > 10.4;
+    tiles.forEach((e) => {
+      const up = e.dataset.tile === 'b', rest = up ? mix(teach, '#2a9d9d', '#61a74e') : '#61a74e';
+      const a = Math.min(45, sweep), b = Math.min(90, sweep);
+      e.style.transform = `translateY(${down - (up ? 200 : 0)}px)`;
+      e.style.background = !on ? 'none' : `conic-gradient(from ${turn}deg, ${FLAP} ${a}deg, ${SEE} 0 ${b}deg, ${rest} 0 ${sweep}deg, #0000 0)`;
+    });
+    ghost.style.opacity = 0.4 * pr(t, 38.4, 39.2) * (1 - pr(t, 55, 56));
+    /* in the real colors, the light green is drawn as one shape under the dark triangle: no seam line when the stage is scaled */
+    const whole = t >= 41.4 && teach === 0;
+    join.style.opacity = whole ? 1 : 0;
+    tiles[0].style.visibility = whole ? 'hidden' : 'visible';
+    tiles[1].style.clipPath = whole ? 'polygon(100px 0,200px 0,200px 2px,102px 100px,100px 100px)' : 'none';
+    const cy = 150 + down;
+    S.dot.style.transform = `translate(200px,${cy}px)`; S.dot.style.opacity = pr(t, 9.4, 10.2) * end;
+    S.hand.style.transform = `translate(200px,150px) rotate(${sweep}deg)`; S.hand.style.opacity = win(t, 9.6, 17.4);
+    S.drop.setAttribute('y2', cy); S.drop.style.opacity = win(t, 39, 47);
+    S.target.style.opacity = win(t, 20.6, 41.8);
+    ['s1', 's2', 's3'].forEach((s, j) => { const e = S[s]; e.style.opacity = win(t, 55.8 + 1.6 * j, 63.6); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '300 − 2 × 25 − 2 × 25 = 200px'
+      : t < 19 ? `${Math.round(sweep)}° / 360°`
+      : t < 28 ? `${fr ? '12,5' : '12.5'}${pc} × 360° = 45°`
+      : t < 38 ? (fr ? 'un essai' : 'a test') + c + 'from 90deg'
+      : t < 47 ? `25vw = 25${pc} × 400 = 100px`
+      : t < 55 ? `y${c}-50 → 150 · 150 → 350`
+      : t < 63 ? [pt(200, 150), pt(300, 150), pt(200, 250)].join(' · ')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
