@@ -1,0 +1,153 @@
+<figure class="anim t1227" data-duration="56" data-scene="t1227" data-wide="-60 -56 520 412" data-off-label="-54 334" style="--bg:#dce8e4">
+<style>
+.t1227{--t1227-a:#1c7ed6;--t1227-b:#e8590c;--t1227-c:#c2255c;--t1227-d:#2b8a3e}
+.t1227 .t1227-box{position:absolute;left:8px;top:8px;width:384px;height:284px;transform-origin:192px 142px}
+.t1227 .t1227-fr{position:absolute;box-sizing:border-box;left:8px;top:8px;width:384px;height:284px;transform-origin:192px 142px;border:2px dashed;opacity:0}
+.t1227 .t1227-win{position:absolute;box-sizing:border-box;top:8px;height:284px;left:220px;width:40px;border:2px dotted #111;background:rgb(255 255 255 / .35);opacity:0}
+.t1227 .t1227-spot{position:absolute;box-sizing:border-box;width:52px;height:52px;border:3px solid #111;box-shadow:0 0 0 2px #fff,inset 0 0 0 2px #fff;border-radius:6px;opacity:0}
+.t1227 .t1227-dot{position:absolute;left:196px;top:146px;width:8px;height:8px;border-radius:50%;background:#111;box-shadow:0 0 0 2px #fff;opacity:0}
+.t1227 .zlab{color:#fff;background:rgb(10 10 30 / .88);padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0}
+.t1227 .t1227-k{color:inherit}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Animation : quatre boîtes de même taille se superposent ; une première forme découpe une pilule dans la boîte, une seconde y ouvre une fenêtre ; puis chaque boîte tourne d'un quart de tour de plus que la précédente ; la fenêtre de chaque pilule laisse voir la pilule du dessous, et la dernière pilule recouvre la fenêtre de la première : le dièse est tressé.{% else %}Animation: four boxes of the same size sit on top of each other; a first shape cuts a pill out of the box, a second one opens a window in it; then each box makes one more quarter turn than the one before; the window of each pill shows the pill below, and the last pill covers the window of the first: the hash sign is woven.{% endif %}">
+<div class="scene">
+<div class="t1227-box t1227-p0"></div>
+<div class="t1227-box t1227-p1"></div>
+<div class="t1227-box t1227-p2"></div>
+<div class="t1227-box t1227-p3"></div>
+<div class="t1227-fr t1227-f0" style="color:var(--t1227-a)"></div>
+<div class="t1227-fr t1227-f1" style="color:var(--t1227-b)"></div>
+<div class="t1227-fr t1227-f2" style="color:var(--t1227-c)"></div>
+<div class="t1227-fr t1227-f3" style="color:var(--t1227-d)"></div>
+<div class="t1227-win"></div>
+<div class="t1227-dot"></div>
+<div class="t1227-spot"></div>
+<span class="zlab t1227-l-a"></span>
+<span class="zlab t1227-l-b"></span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:var(--t1227-a)"></i>body</span><span><i style="--c:var(--t1227-b)"></i>{% if include.lang == "fr" %}1er dl{% else %}1st dl{% endif %}</span><span><i style="--c:var(--t1227-c)"></i>dt</span><span><i style="--c:var(--t1227-d)"></i>{% if include.lang == "fr" %}2e dl{% else %}2nd dl{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;dl>&lt;dt>&lt;dl></span>&lt;style><span data-on="5 7">dl{color:D4AF89}</span>&amp;{background:#0532;*{<span data-on="4 6">color:5B2A86</span>;<span data-on="1">height:<span class="t1227-k t1227-k-h">284</span></span>;<span data-on="4 5 6 7" data-tone="2">rotate:<span class="t1227-k t1227-k-r">90</span>deg</span>;border-shape:<span data-on="2">inset(<span class="t1227-k t1227-k-t">57</span>%<span class="t1227-k t1227-k-s">87</span>q <span class="t1227-k t1227-k-b">82</span>px round <span class="t1227-k t1227-k-c">22</span>q)</span><span data-on="3">inset(0 <span class="t1227-k t1227-k-w">33</span>vw 0 53vw</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Quatre boîtes"><h3>1. Quatre boîtes au même endroit</h3><p>Le <code>body</code> contient un <code>dl</code>, qui contient un <code>dt</code>, qui contient un <code>dl</code>. Sans hauteur, ces trois-là feraient 0. Avec <code>height:284</code>, les quatre boîtes font 384 × 284, en (8, 8). Ici, je les écarte un instant.</p></div>
+<div class="cap" data-t="9" data-step="La pilule"><h3>2. Première forme : la pilule</h3><p>Le premier <code>inset()</code> de <code>border-shape</code> rentre chaque bord de la boîte. Il reste une pilule de 219,6 × 40,1, sous le centre. Les rotations viendront après.</p></div>
+<div class="cap" data-t="16" data-step="La fenêtre"><h3>3. Seconde forme : la fenêtre</h3><p>Le second <code>inset()</code> est une colonne de 40 de large, aussi haute que la boîte. Avec deux formes, seule la première moins la seconde est peinte : la pilule a un trou.</p></div>
+<div class="cap" data-t="24" data-step="body : 90°"><h3>4. Le <code>body</code> tourne de 90°</h3><p>Il tourne autour de son centre, (200, 150). Sa pilule se retrouve debout, à gauche. Sa fenêtre est en bas : on y voit encore le fond.</p></div>
+<div class="cap" data-t="31" data-step="1er dl : 180°"><h3>5. Le premier <code>dl</code> : 180°</h3><p>Il est dans le <code>body</code>, il part donc de 90° et en ajoute 90. Il est peint par-dessus, mais sa fenêtre tombe sur la pilule du <code>body</code> et la laisse voir.</p></div>
+<div class="cap" data-t="38" data-step="dt : 270°"><h3>6. Le <code>dt</code> : 270°</h3><p>Un quart de tour de plus : la pilule est debout, à droite. Sa fenêtre laisse voir le premier <code>dl</code>.</p></div>
+<div class="cap" data-t="45" data-step="2e dl : 360°"><h3>7. Le second <code>dl</code> : 360°</h3><p>Le tour est complet. Sa fenêtre laisse voir le <code>dt</code>. Et l'autre bout de sa pilule recouvre la fenêtre du <code>body</code>, restée vide : la tresse se referme.</p></div>
+<div class="cap" data-t="52.5" data-step="Résultat" data-live="153 caractères · 100 % identique"><h3>8. Résultat : 153 caractères</h3><p>Une règle, deux formes, quatre quarts de tour.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Four boxes"><h3>1. Four boxes in one place</h3><p>The <code>body</code> holds a <code>dl</code>, which holds a <code>dt</code>, which holds a <code>dl</code>. With no height, those three would be 0 tall. With <code>height:284</code>, all four boxes are 384 × 284, at (8, 8). I pull them apart here for a moment.</p></div>
+<div class="cap" data-t="9" data-step="The pill"><h3>2. First shape: the pill</h3><p>The first <code>inset()</code> of <code>border-shape</code> moves each side of the box inwards. What is left is a pill of 219.6 × 40.1, below the center. The turns come later.</p></div>
+<div class="cap" data-t="16" data-step="The window"><h3>3. Second shape: the window</h3><p>The second <code>inset()</code> is a column 40 wide, as tall as the box. With two shapes, only the first minus the second is painted: the pill has a hole.</p></div>
+<div class="cap" data-t="24" data-step="body: 90°"><h3>4. The <code>body</code> turns by 90°</h3><p>It turns around its center, (200, 150). Its pill ends up standing, on the left. Its window is at the bottom, and for now it shows the background.</p></div>
+<div class="cap" data-t="31" data-step="1st dl: 180°"><h3>5. The first <code>dl</code>: 180°</h3><p>It is inside the <code>body</code>, so it starts at 90° and adds 90. It is painted on top, but its window falls on the pill of the <code>body</code> and lets it show.</p></div>
+<div class="cap" data-t="38" data-step="dt: 270°"><h3>6. The <code>dt</code>: 270°</h3><p>One more quarter turn: the pill stands on the right. Its window shows the first <code>dl</code>.</p></div>
+<div class="cap" data-t="45" data-step="2nd dl: 360°"><h3>7. The second <code>dl</code>: 360°</h3><p>The turn is complete. Its window shows the <code>dt</code>. And the other end of its pill covers the window of the <code>body</code>, still empty: the weave closes.</p></div>
+<div class="cap" data-t="52.5" data-step="Result" data-live="153 characters · 100% match"><h3>8. Result: 153 characters</h3><p>One rule, two shapes, four quarter turns.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1227 = (fig) => {
+  const fr = document.documentElement.lang === 'fr';
+  const E = (k) => fig.querySelector(`.t1227-${k}`);
+  const live = fig.querySelector('.live');
+  const Q = 96 / 101.6, W = 384, H = 284;
+  const REAL = ['#5b2a86', '#d4af89', '#5b2a86', '#d4af89'], TEACH = ['--t1227-a', '--t1227-b', '--t1227-c', '--t1227-d'];
+  const NAME = fr ? ['body', '1er dl', 'dt', '2e dl'] : ['body', '1st dl', 'dt', '2nd dl'];
+  // when each box turns, and the crossing its window falls on (center)
+  const TURN = [[25, 28.4], [32.2, 35.6], [39.2, 42.6], [46.2, 49.6]];
+  const CROSS = [[160, 190], [160, 110], [240, 110], [240, 190]];
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, [a, b]) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, [a, a + 0.5]), 1 - pr(t, [b - 0.4, b]));
+  const dec = (v, n) => { const s = v.toFixed(n); return fr ? s.replace('.', ',') : s; };
+  const num = (k, v) => { E(`k-${k}`).textContent = Math.round(v); };
+  const lab = (k, txt, o, x, y) => { const l = E(`l-${k}`); l.textContent = txt; l.style.opacity = o; l.style.left = `${x}px`; l.style.top = `${y}px`; };
+  // the pill (insets top, side, bottom, radius) minus the window (left to right edge), inside the 384 × 284 box
+  const shape = (p, w) => {
+    const x0 = 87 * Q * p, x1 = W - x0, y0 = 0.57 * H * p, y1 = H - 82 * p, r = Math.min(22 * Q * p, (y1 - y0) / 2);
+    let d = `M${x0 + r} ${y0}H${x1 - r}A${r} ${r} 0 0 1 ${x1} ${y0 + r}V${y1 - r}A${r} ${r} 0 0 1 ${x1 - r} ${y1}H${x0 + r}A${r} ${r} 0 0 1 ${x0} ${y1 - r}V${y0 + r}A${r} ${r} 0 0 1 ${x0 + r} ${y0}Z`;
+    if (w > 0) d += `M212 ${y0}H${212 + w}V${y1}H212Z`;
+    return `path(evenodd,"${d}")`;
+  };
+  return (t, st) => {
+    const step = st + 1;
+    const teach = fig.dataset.teach === '1' && step < 8;
+    const grow = pr(t, [1, 4]), apart = 1 - pr(t, [5.6, 7.6]);
+    const pill = pr(t, [9.8, 14]), hole = 40 * pr(t, [17.4, 20.6]);
+    let ang = 0;
+    for (let i = 0; i < 4; i++) {
+      const turn = 90 * pr(t, TURN[i]), start = 24 + 7 * i, a = 90 * i + turn;
+      if (step === 4 + i) ang = turn;
+      const tr = `rotate(${a}deg)`;
+      const p = E(`p${i}`), f = E(`f${i}`);
+      const seen = i === 0 ? t >= 9 : t >= start;
+      p.style.opacity = seen ? (i === 0 ? pr(t, [9, 9.6]) * (0.35 + 0.65 * pill) : pr(t, [start, start + 0.6])) : 0;
+      p.style.background = teach ? `var(${TEACH[i]})` : REAL[i];
+      p.style.transform = tr;
+      p.style.clipPath = shape(i === 0 ? pill : 1, i === 0 ? hole : 40);
+      // the box outlines: spread out in step 1, then only the box that is turning
+      const s1 = step === 1 || (i > 0 && t < 9.4);
+      f.style.height = s1 && i > 0 ? `${Math.max(4, H * grow)}px` : `${H}px`;
+      f.style.transform = s1 ? `translate(${14 * (i - 1.5) * apart}px,${12 * (i - 1.5) * apart}px)` : tr;
+      f.style.opacity = s1 ? pr(t, [0.1, 0.6]) * (1 - pr(t, i === 0 ? [99, 100] : [8.4, 8.9])) : i === 0 ? 1 - pr(t, [30.2, 30.8]) : win(t, start, start + 6.8);
+    }
+    // the window column, before any turn
+    const wn = E('win');
+    wn.style.width = `${Math.max(4, hole)}px`;
+    wn.style.opacity = win(t, 16.4, 23.8);
+    E('dot').style.opacity = win(t, 24.2, 52.2);
+    // the crossing to look at
+    const spot = E('spot');
+    let c = null, so = 0;
+    if (step >= 4 && step <= 7) { c = CROSS[step - 4]; so = win(t, TURN[step - 4][1], step === 7 ? 50.4 : 24 + 7 * (step - 4) + 6.8); }
+    if (step === 7 && t >= 50.4) { c = CROSS[0]; so = win(t, 50.4, 52.4); }
+    if (c) { spot.style.left = `${c[0] - 26}px`; spot.style.top = `${c[1] - 26}px`; }
+    spot.style.opacity = so;
+    // numbers in the code
+    num('h', step === 1 ? H * grow : 284);
+    num('t', step === 2 ? 57 * pill : 57); num('s', step === 2 ? 87 * pill : 87);
+    num('b', step === 2 ? 82 * pill : 82); num('c', step === 2 ? 22 * pill : 22);
+    num('w', step === 3 ? 43 - hole / 4 : 33);
+    num('r', step >= 4 && step <= 7 ? ang : 90);
+    // labels and live line
+    lab('a', '', 0, 0, 0); lab('b', '', 0, 0, 0);
+    let txt = '';
+    if (step === 1) {
+      const h = Math.round(H * grow);
+      lab('a', `4 × (384 × ${h})`, win(t, 0.6, 8.8), 130, 136);
+      txt = `dl, dt, dl: 384 × ${h}`;
+    } else if (step === 2) {
+      const w = W - 174 * Q * pill, h = H - (0.57 * H + 82) * pill;
+      lab('a', `${dec(w, 1)} × ${dec(h, 1)}`, win(t, 9.6, 15.8), 150, 120);
+      txt = `y: ${dec(8 + 0.57 * H * pill, 1)} → ${dec(292 - 82 * pill, 1)}`;
+    } else if (step === 3) {
+      lab('a', `x: 220 → ${Math.round(220 + hole)}`, win(t, 16.6, 23.8), 266, 60);
+      lab('b', fr ? 'pilule − colonne' : 'pill − column', win(t, 20.6, 23.8), 90, 222);
+      txt = `${fr ? 'fenêtre' : 'window'}: ${Math.round(hole)}px`;
+    } else if (step < 8) {
+      const i = step - 4, s = 24 + 7 * i, tot = Math.round(90 * i + ang);
+      lab('a', `${NAME[i]} · ${tot}°`, win(t, s + 0.2, i === 3 ? 52.2 : s + 6.8), 150, 8);
+      const msg = fr
+        ? ['sa fenêtre : le fond', 'sa fenêtre : le body', 'sa fenêtre : le 1er dl', t < 50.4 ? 'sa fenêtre : le dt' : 'fenêtre du body recouverte']
+        : ['its window: the background', 'its window: the body', 'its window: the 1st dl', t < 50.4 ? 'its window: the dt' : "the body's window, covered"];
+      const at = i === 3 && t >= 50.4 ? 0 : i;
+      lab('b', msg[i], so, [10, 10, 188, 214][at], [222, 64, 64, 222][at]);
+      txt = i ? `${90 * i}° + ${Math.round(ang)}° = ${tot}°` : `${tot}°`;
+    } else txt = fig.querySelectorAll('.caps .cap')[7].dataset.live || '';
+    live.textContent = fr ? txt.replace(/([^\s]): /, '$1\u00a0: ') : txt;
+    if (fr) for (const k of ['a', 'b']) { const l = E(`l-${k}`); l.textContent = l.textContent.replace(/([^\s]) ?: /, '$1\u00a0: '); }
+  };
+};
+</script>
+</figure>
