@@ -1,0 +1,115 @@
+<figure class="anim t1126" data-duration="66" data-scene="t1126" data-wide="-50 -30 500 400" data-off-label="-46 -26" style="--bg:#6255aa">
+<style>
+.t1126 .scene [data-b]{position:absolute;box-sizing:border-box;border:30px solid #de88af;background-clip:padding-box;outline:0 solid #1b2036;opacity:0}
+.t1126 .scene [data-m]{position:absolute;left:0;top:0;width:400px;height:300px;transform-origin:200px 150px;opacity:0}
+.t1126 .scene [data-m] [data-b]{opacity:1}
+.t1126 .scene [data-d]{position:absolute;box-sizing:border-box;border:0 dashed #fff;opacity:0;z-index:40}
+.t1126 .scene [data-d="dot"]{border-radius:50%;background:#fff;transform:translate(-50%,-50%) scale(var(--k, 1))}
+.t1126 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1126 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1126 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, deux anneaux roses dont le quart tourné vers le bas et le centre est carré, reliés par une barre courte, avec deux tiges qui descendent jusqu'au bord{% else %}On a purple background, two pink rings whose bottom inner quarter is square, joined by a short bar, with two stems that go down to the edge{% endif %}"><div class="scene">
+<div data-b="html" style="left:155px;top:180px;width:90px;height:150px"></div>
+<div data-m><div data-b="mbody" style="left:215px;top:150px;width:60px;height:60px"></div><div data-b="mp" style="left:215px;top:90px;width:120px;height:120px;border-radius:60px"></div></div>
+<div data-b="body" style="left:215px;top:150px;width:60px;height:60px"></div>
+<div data-b="p" style="left:215px;top:90px;width:120px;height:120px"></div>
+<div data-d="dot" style="left:275px;top:150px;width:9px;height:9px"></div>
+<div data-d="rad" style="left:275px;top:150px;width:60px;height:0"></div>
+<div data-d="hid" style="left:245px;top:150px;width:30px;height:30px"></div>
+<div data-d="axis" style="left:199.88px;top:72px;width:0;height:160px"></div>
+<div data-d="cor" style="left:125px;top:150px;width:60px;height:60px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:163px">html</span>
+<span class="zlab" data-l="i1" style="--x:200px;--y:348px">{% if include.lang == "fr" %}bordure du bas{% else %}bottom border{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:245px;--y:134px">body</span>
+<span class="zlab" data-l="c2" style="--x:334px;--y:180px">60 × 60px</span>
+<span class="zlab" data-l="p3" style="--x:275px;--y:74px">{% if include.lang == "fr" %}p&nbsp;: 120 × 120px{% else %}p: 120 × 120px{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:310px;--y:228px">{% if include.lang == "fr" %}centre (275&nbsp;; 150){% else %}center (275, 150){% endif %}</span>
+<span class="zlab" data-l="r4" style="--x:362px;--y:150px">60px</span>
+<span class="zlab" data-l="b4" style="--x:270px;--y:226px">body</span>
+<span class="zlab" data-l="h5" style="--x:300px;--y:228px">{% if include.lang == "fr" %}caché par p{% else %}hidden by p{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:200px;--y:56px">{% if include.lang == "fr" %}x = 199,88{% else %}x = 199.88{% endif %}</span>
+<span class="zlab" data-l="m6" style="--x:108px;--y:228px">{% if include.lang == "fr" %}reflet{% else %}mirror image{% endif %}</span>
+<span class="zlab" data-l="m7" style="--x:125px;--y:74px">{% if include.lang == "fr" %}reflet de p{% else %}mirror image of p{% endif %}</span>
+<span class="zlab" data-l="n7" style="--x:100px;--y:228px">{% if include.lang == "fr" %}reflet de body{% else %}mirror image of body{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ffb02e"></i>body</span><span><i style="--c:#4fd1ff"></i>p</span><span><i style="--c:#d9d2f7"></i>{% if include.lang == "fr" %}reflet{% else %}mirror image{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3">&lt;p></span>&lt;style>*{<span data-on="5" data-tone="2">background:#6255aa</span>;<span data-on="1 2 3">border:32Q solid#de88af</span>;<span data-on="1">margin:45%155</span>;*{<span data-on="2">margin:-60 30 90</span>;<span data-on="6 7">-webkit-box-reflect:left 32Q</span>;*{<span data-on="3">padding:30</span>;<span data-on="4">border-radius:1in</span>;<span data-on="3">margin:-90-30</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, un cadre"><h3>1. html, un cadre</h3><p><code>*</code> donne la même bordure de 30px à html, body et p. html fait 90px de large et commence à y&nbsp;=&nbsp;180. Sa bordure du bas est juste sous le canevas&nbsp;: il reste une barre et deux tiges.</p></div>
+<div class="cap" data-t="9" data-step="body, un carré plein"><h3>2. body, un carré plein</h3><p>body n'a pas de place à l'intérieur&nbsp;: 0&nbsp;×&nbsp;0px. Ses quatre bordures se touchent et font un carré rose de 60px. La marge de -60px le fait dépasser en haut de html.</p></div>
+<div class="cap" data-t="18" data-step="p, autour d'un coin"><h3>3. p, autour d'un coin</h3><p>p est vide. Son padding et ses bordures font 120px de côté. Ses marges négatives placent son centre juste sur le coin en haut à droite de body. Je montre son fond à l'étape 5.</p></div>
+<div class="cap" data-t="28" data-step="p devient un anneau"><h3>4. p devient un anneau</h3><p><code>1in</code> fait 96px, c'est trop&nbsp;: le rayon est ramené à 60px. body remplit exactement un quart de la place de p, et ce quart garde son coin carré.</p></div>
+<div class="cap" data-t="37" data-step="Le fond vide le trou"><h3>5. Le fond vide le trou</h3><p>body dépasse aussi dans le trou de l'anneau, sur un quart de disque. p est peint après body, et son fond violet cache ce morceau.</p></div>
+<div class="cap" data-t="45" data-step="Le reflet"><h3>6. Le reflet</h3><p>body reçoit un reflet sur sa gauche, à <code>32Q</code> de son bord. Le reflet contient aussi p. L'axe tombe presque au milieu du canevas.</p></div>
+<div class="cap" data-t="54" data-step="p a aussi son reflet"><h3>7. p a aussi son reflet</h3><p>La règle vise body et p. Les deux commencent à x&nbsp;=&nbsp;215, donc leurs reflets tombent au même endroit. Celui de p, seul, laisserait le coin rond&nbsp;: le carré vient du reflet de body.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="161 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 161 caractères</h3><p>Une bordure pour un cadre, un carré et un anneau, puis un reflet.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a frame"><h3>1. html, a frame</h3><p><code>*</code> gives the same 30px border to html, body and p. html is 90px wide and starts at y&nbsp;=&nbsp;180. Its bottom border is just below the canvas: a bar and two stems are left.</p></div>
+<div class="cap" data-t="9" data-step="body, a full square"><h3>2. body, a full square</h3><p>body has no room inside: 0&nbsp;×&nbsp;0px. Its four borders touch and make a pink square of 60px. The margin of -60px makes it stick out of the top of html.</p></div>
+<div class="cap" data-t="18" data-step="p, around a corner"><h3>3. p, around a corner</h3><p>p is empty. Its padding and its borders make it 120px wide and high. Its negative margins put its center right on the top right corner of body. I show its background in step 5.</p></div>
+<div class="cap" data-t="28" data-step="p becomes a ring"><h3>4. p becomes a ring</h3><p><code>1in</code> is 96px, too much: the radius is brought down to 60px. body fills exactly one quarter of the place of p, and this quarter keeps its square corner.</p></div>
+<div class="cap" data-t="37" data-step="The background clears the hole"><h3>5. The background clears the hole</h3><p>body also sticks into the hole of the ring, over a quarter disc. p is painted after body, and its purple background hides this piece.</p></div>
+<div class="cap" data-t="45" data-step="The mirror image"><h3>6. The mirror image</h3><p>body gets a mirror image on its left, <code>32Q</code> away from its edge. p is in the image too. The axis is almost in the middle of the canvas.</p></div>
+<div class="cap" data-t="54" data-step="p has a mirror image too"><h3>7. p has a mirror image too</h3><p>The rule matches body and p. Both start at x&nbsp;=&nbsp;215, so their images fall at the same place. The one of p, alone, would leave the corner round: the square comes from the image of body.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="161 characters · 100% match"><h3>8. Result: 161 characters</h3><p>One border for a frame, a square and a ring, then a mirror image.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1126 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), mirror = fig.querySelector('.scene [data-m]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#6255aa', INK = '#de88af', C = { html: '#45c486', body: '#ffb02e', p: '#4fd1ff', mbody: '#d9d2f7', mp: '#d9d2f7' };
+  /* boxes measured in Chrome with the official code; the mirror image is turned around x = 200, where the target has it */
+  const W = { h1: [1.6, 9], i1: [2.6, 9], b2: [10.4, 18], c2: [11, 18], p3: [19.6, 28], c3: [22, 28], r4: [31, 37], b4: [32, 37], h5: [40.4, 45], a6: [46, 54], m6: [49.4, 54], m7: [55.6, 62], n7: [59.2, 62] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 62.4, 63.6) : 0, line = 1 - pr(t, 62.4, 63.6);
+    for (const [n, e] of Object.entries(E)) {
+      e.style.borderColor = mix(teach, C[n], INK);
+      e.style.outlineWidth = line > 0 ? `calc(${(1.5 * line).toFixed(2)}px * var(--k, 1))` : '0';
+    }
+    E.html.style.opacity = pr(t, 0.4, 1.4);
+    E.body.style.opacity = pr(t, 9.4, 10.4);
+    E.p.style.opacity = pr(t, 18.6, 19.6);
+    E.p.style.borderRadius = 60 * pr(t, 28.8, 30.8) + 'px';
+    const hole = pr(t, 37.8, 39.6);
+    E.p.style.backgroundColor = hole <= 0 ? 'transparent' : hole >= 1 ? BG : `color-mix(in srgb, ${BG} ${(hole * 100).toFixed(1)}%, transparent)`;
+    E.mp.style.backgroundColor = BG;
+    mirror.style.opacity = pr(t, 46, 46.6);
+    mirror.style.transform = `scaleX(${1 - 2 * pr(t, 46.8, 49.2)})`;
+    E.mbody.style.opacity = 1 - win(t, 54.6, 59.2);
+    D.dot.style.opacity = win(t, 21.6, 37);
+    D.rad.style.cssText += `;border-top-width:calc(2px * var(--k, 1));opacity:${win(t, 30.8, 37)}`;
+    D.hid.style.cssText += `;border-width:calc(2px * var(--k, 1));opacity:${win(t, 39.8, 45)}`;
+    D.axis.style.cssText += `;border-left-width:calc(2px * var(--k, 1));opacity:${win(t, 45.6, 54)}`;
+    D.cor.style.cssText += `;border-width:calc(2px * var(--k, 1));opacity:${win(t, 55.4, 62)}`;
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 155 = 90px · 180 + 30 + 90 = 300'
+      : t < 18 ? '185 + 30 = 215 · 210 − 60 = 150'
+      : t < 28 ? '2 × 30 + 2 × 30 = 120px · 215 + 60 = 275'
+      : t < 37 ? '120 / 2 = 60px'
+      : t < 45 ? '60 / 2 = 30px'
+      : t < 54 ? (fr ? '215 − 30,24 = 184,76' : '215 − 30.24 = 184.76')
+      : t < 62 ? 'body' + (fr ? '\u00a0: ' : ': ') + 'x = 215 · p' + (fr ? '\u00a0: ' : ': ') + 'x = 215'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
