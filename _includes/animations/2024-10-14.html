@@ -1,0 +1,98 @@
+<figure class="anim t1014" data-duration="66" data-scene="t1014" data-wide="-50 -40 500 380" data-off-label="-46 308" style="--bg:#6592cf">
+<style>
+.t1014 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:20px solid #f7cb71;background-clip:padding-box;transform-origin:50% 50%}
+.t1014 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #101528;border-radius:50%;opacity:0}
+.t1014 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1014 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1014 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, un anneau jaune entoure une étoile à quatre branches faite de deux ellipses croisées{% else %}On a blue background, a yellow ring around a four-armed star made of two crossed ellipses{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div><div data-b="p"></div>
+<div data-d style="left:175px;top:60px;width:50px;height:180px"></div><div data-d style="left:110px;top:125px;width:180px;height:50px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html, 240 × 240px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}trou de 200px{% else %}200px hole{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:14px">body, 120 × 140px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:14px">body, 40 × 140px</span>
+<span class="zlab" data-l="p4" style="--x:296px;--y:286px">p, 40 × 40px</span>
+<span class="zlab" data-l="p5" style="--x:296px;--y:286px">p, 140 × 40px</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:14px">{% if include.lang == "fr" %}body, 51,1 × 178,8px{% else %}body, 51.1 × 178.8px{% endif %}</span>
+<span class="zlab" data-l="p6" style="--x:296px;--y:286px">{% if include.lang == "fr" %}p, 178,8 × 51,1px{% else %}p, 178.8 × 51.1px{% endif %}</span>
+<span class="zlab" data-l="t7" style="--x:200px;--y:14px">{% if include.lang == "fr" %}cible, 180 × 50px{% else %}target, 180 × 50px{% endif %}</span>
+<span class="zlab" data-l="s71" style="--x:296px;--y:286px">{% if include.lang == "fr" %}× 1,25{% else %}× 1.25{% endif %}</span>
+<span class="zlab" data-l="s72" style="--x:296px;--y:286px">{% if include.lang == "fr" %}× 1,286{% else %}× 1.286{% endif %}</span>
+<span class="zlab" data-l="s73" style="--x:296px;--y:286px">{% if include.lang == "fr" %}× 1,277{% else %}× 1.277{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#3ddc97"></i>html</span><span><i style="--c:#ff6b5e"></i>body</span><span><i style="--c:#5b2a86"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;p></span>&lt;style>*{background:#6592CF;<span data-on="2">border-radius:50%</span>;<span data-on="1 3">margin:30 80</span>;<span data-on="1 3" data-tone="2">border:5vw solid#F7CB71</span>;<span data-on="5 6">+*{scale:1.277</span>;<span data-on="4">p{margin:30-70</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un cadre de 20px"><h3>1. Un cadre de 20px</h3><p>html a 80px de marge à gauche et à droite, et 30px en haut et en bas. Il reste un carré de 240px. Sa bordure fait 20px d'épaisseur.</p></div>
+<div class="cap" data-t="8" data-step="Un anneau ouvert"><h3>2. Un anneau ouvert</h3><p><code>border-radius:50%</code> arrondit tout. Le cadre devient un anneau, avec un trou de 200px.</p></div>
+<div class="cap" data-t="16" data-step="body se referme"><h3>3. body se referme</h3><p>body a la même règle, dans le trou de html. Ici, ses marges de côté passent de 40 à 80px. Il ne lui reste que 40px de large, et ses deux bordures de 20px se touchent. L'anneau est devenu une ellipse pleine.</p></div>
+<div class="cap" data-t="28" data-step="p se couche"><h3>4. p se couche</h3><p>Avec les mêmes marges, p serait un disque de 40px, trop à droite. À&nbsp;-70px, il s'élargit jusqu'à 140px. Il est vide&nbsp;: ses bordures du haut et du bas se touchent. C'est une deuxième ellipse pleine.</p></div>
+<div class="cap" data-t="40" data-step="body grandit, p aussi"><h3>5. body grandit, p aussi</h3><p><code>+*</code> vise body, qui vient après head. Il est agrandi 1,277 fois autour de son centre. p est dans body, il grandit avec lui. html ne change pas.</p></div>
+<div class="cap" data-t="49" data-step="Un facteur pour deux tailles"><h3>6. Un facteur pour deux tailles</h3><p>En pointillés, les ellipses de la cible. À 1,25, la largeur est bonne, mais les pointes sont trop courtes. À 1,286, c'est l'inverse. 1,277 est entre les deux.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="115 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 115 caractères</h3><p>Une seule bordure de 20px&nbsp;: un anneau sur html, une ellipse pleine sur body et sur p.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A 20px frame"><h3>1. A 20px frame</h3><p>html has margins of 80px on the left and on the right, and 30px at the top and at the bottom. A square of 240px is left. Its border is 20px thick.</p></div>
+<div class="cap" data-t="8" data-step="One ring open"><h3>2. One ring open</h3><p><code>border-radius:50%</code> makes everything round. The frame becomes a ring, with a hole of 200px.</p></div>
+<div class="cap" data-t="16" data-step="body closes up"><h3>3. body closes up</h3><p>body has the same rule, inside the hole of html. Here, its side margins go from 40 to 80px. Only 40px of width are left, and its two borders of 20px touch. The ring is now a solid ellipse.</p></div>
+<div class="cap" data-t="28" data-step="p lies down"><h3>4. p lies down</h3><p>With the same margins, p would be a disc of 40px, too far to the right. With -70px, it stretches to 140px. It is empty, so its top and bottom borders touch. It is a second solid ellipse.</p></div>
+<div class="cap" data-t="40" data-step="body grows, and p too"><h3>5. body grows, and p too</h3><p><code>+*</code> matches body, which comes after head. It is scaled 1.277 times around its center. p is inside body, so it grows with it. html doesn't change.</p></div>
+<div class="cap" data-t="49" data-step="One factor for two sizes"><h3>6. One factor for two sizes</h3><p>The dashed lines are the ellipses of the target. With 1.25, the width is right, but the tips are too short. With 1.286, it is the other way round. 1.277 is in between.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="115 characters · 100% match"><h3>7. Result: 115 characters</h3><p>A single 20px border: a ring on html, a solid ellipse on body and on p.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1014 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { html, body, p } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f7cb71', GREEN = '#3ddc97', RED = '#ff6b5e', PURPLE = '#5b2a86';
+  /* boxes measured in Chrome, without the scale: left, top, width, height */
+  const put = (e, x, y, w, h, s, c, shut) => {
+    e.style.width = w + 'px'; e.style.height = h + 'px';
+    e.style.transform = `translate(${x}px,${y}px) scale(${s})`;
+    e.style.borderColor = c;
+    e.style.backgroundColor = shut ? c : 'transparent'; /* under the two borders that touch: no seam */
+  };
+  const W = { h1: [2, 8], h2: [11.4, 16], b3: [18, 20.4], b4: [24, 40], p4: [30, 32.6], p5: [35.8, 40], b6: [43.6, 49], p6: [43.6, 49], t7: [50, 61], s71: [51.4, 54], s72: [55, 57.4], s73: [58.4, 61] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const s = 1 + 0.277 * pr(t, 41, 43.4) - 0.027 * pr(t, 50, 51.2) + 0.036 * pr(t, 54, 55) - 0.009 * pr(t, 57.4, 58.4);
+    const scale = t >= 43.4 && (t <= 50 || t >= 58.4) ? 1.277 : s;
+    const kb = pr(t, 20.4, 23.6), side = 40 + 40 * kb;
+    const kp = pr(t, 32.6, 35.4), w = 40 + 100 * kp;
+    put(html, 80, 30, 240, 240, 1, mix(teach, GREEN, INK), false);
+    html.style.borderRadius = 120 * pr(t, 8.8, 11) + 'px';
+    put(body, 100 + side, 80, 200 - 2 * side, 140, scale, mix(teach, RED, INK), kb === 1);
+    put(p, 280 - 150 * kp, 130, w, 40, scale, mix(teach, PURPLE, INK), true);
+    body.style.borderRadius = p.style.borderRadius = '50%';
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = pr(t, 16.8, 17.8); p.style.opacity = pr(t, 28.8, 29.8);
+    dash.forEach((d) => { d.style.opacity = win(t, 49.4, 61); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 80 = 240px · 300 − 2 × 30 = 240px'
+      : t < 16 ? '240 − 2 × 20 = 200px'
+      : t < 28 ? '200 − 2 × 80 = 40px = 2 × 20px'
+      : t < 40 ? '0 + 2 × 70 = 140px'
+      : t < 49 ? n('140 × 1.277 = 178.8px · 40 × 1.277 = 51.1px')
+      : t < 61 ? n('180 ÷ 140 = 1.286 · 50 ÷ 40 = 1.25')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
