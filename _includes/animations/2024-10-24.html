@@ -1,0 +1,121 @@
+<figure class="anim t1024" data-duration="62" data-scene="t1024" data-wide="-60 -75 520 450" data-off-label="-56 -71" style="--bg:#f3ac3d">
+<style>
+.t1024 .scene [data-b],.t1024 .scene [data-c],.t1024 .scene [data-m]{position:absolute;box-sizing:border-box;left:0;top:0;opacity:0}
+.t1024 .scene [data-b]{outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1024 .scene [data-m]{background:#1b2036;z-index:50}
+.t1024 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1024 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1024 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, une croix jaune orangé qui touche les quatre bords, avec un escalier dans chacun de ses quatre angles{% else %}On a blue background, an orange-yellow cross that touches the four edges, with a staircase in each of its four angles{% endif %}"><div class="scene">
+<div data-b="html"></div>
+<div data-c="h"></div><div data-c="h"></div><div data-c="h"></div><div data-c="h"></div>
+<div data-b="body"></div>
+<div data-c="b"></div><div data-c="b"></div><div data-c="b"></div><div data-c="b"></div>
+<div data-m="5" style="left:226px;top:19px;width:174px;height:3px"></div><div data-m="5" style="left:176px;top:19px;width:48px;height:3px"></div>
+<div data-m="5" style="left:105px;top:76px;width:44px;height:3px"></div><div data-m="5" style="left:151px;top:76px;width:98px;height:3px"></div>
+<div data-m="6" style="left:148px;top:53px;width:29px;height:4px"></div><div data-m="6" style="left:148px;top:53px;width:4px;height:49px"></div>
+<div data-m="6" style="left:103px;top:98px;width:49px;height:4px"></div><div data-m="6" style="left:103px;top:98px;width:4px;height:29px"></div>
+<span class="zlab" data-l="a1" style="--x:75px;--y:75px">150px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">100px</span>
+<span class="zlab" data-l="a2" style="--x:87px;--y:60px">175px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:60px">50px</span>
+<span class="zlab" data-l="c2" style="--x:87px;--y:150px">50px</span>
+<span class="zlab" data-l="d2" style="--x:200px;--y:-28px">400 × 400px</span>
+<span class="zlab" data-l="a3" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="b3" style="--x:52px;--y:150px">105px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:226px">190 × 190px</span>
+<span class="zlab" data-l="a4" style="--x:127px;--y:39px">45px</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:77px">100px</span>
+<span class="zlab" data-l="a5" style="--x:313px;--y:39px">175px</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:39px">50px</span>
+<span class="zlab" data-l="c5" style="--x:127px;--y:39px">45px</span>
+<span class="zlab" data-l="d5" style="--x:200px;--y:93px">100px</span>
+<span class="zlab" data-l="a6" style="--x:156px;--y:37px">25px</span>
+<span class="zlab" data-l="b6" style="--x:180px;--y:78px">45px</span>
+<span class="zlab" data-l="c6" style="--x:136px;--y:117px">45px</span>
+<span class="zlab" data-l="d6" style="--x:76px;--y:112px">25px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#f3ac3d"></i>html</span><span><i style="--c:#45c486"></i>coins de html</span><span><i style="--c:#a99bff"></i>body</span><span><i style="--c:#ff7a66"></i>coins de body</span>{% else %}<span><i style="--c:#f3ac3d"></i>html</span><span><i style="--c:#45c486"></i>corners of html</span><span><i style="--c:#a99bff"></i>body</span><span><i style="--c:#ff7a66"></i>corners of body</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="2">margin:-50 0</span>;<span data-on="3" data-tone="2">background:#F3AC3D</span>;<span data-on="1 4">border-image:conic-gradient(#434B92 0 0)50%/</span><span data-on="1 4 5 6">186q</span>;*{<span data-on="3 5">margin:405</span>;<span data-on="3 4 5 6">zoom:.26</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Quatre coins bleus"><h3>1. Quatre coins bleus</h3><p>L'image de bordure de html ne peint que ses quatre coins. Ils devraient faire 175px. Sans marge, html n'a que 300px de haut&nbsp;: ils sont réduits à 150px et se touchent.</p></div>
+<div class="cap" data-t="9" data-step="html devient carré"><h3>2. html devient carré</h3><p>Avec -50px en haut et en bas, html fait 400px de côté. Les coins ont la place de faire 175px. Il reste une croix jaune, avec des bandes de 50px.</p></div>
+<div class="cap" data-t="18" data-step="body, plus petit"><h3>3. body, plus petit</h3><p><code>zoom:.26</code> ramène les marges de 405px à 105px. body est un carré jaune de 190px. Il cache un bout de chaque coin de html.</p></div>
+<div class="cap" data-t="28" data-step="Les coins de body"><h3>4. Les coins de body</h3><p>body a la même image de bordure. Le zoom compte aussi pour elle&nbsp;: les coins ne font plus que 45px. Entre eux, il reste des bandes de 100px.</p></div>
+<div class="cap" data-t="37" data-step="Plus petite, plus large"><h3>5. Boîte plus petite, bande plus large</h3><p>De html à body, la boîte passe de 400 à 190px. Les coins rétrécissent bien plus, de 175 à 45px. La bande passe donc de 50 à 100px.</p></div>
+<div class="cap" data-t="47" data-step="L'escalier"><h3>6. L'escalier</h3><p>Dans chaque angle de la croix, la fin du coin de html, le coin de body et le bord de body dessinent deux marches. L'escalier est le même dans les deux sens.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="111 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 111 caractères</h3><p>Une seule règle peint deux croix, l'une sur l'autre&nbsp;: la fine sur html, la large sur body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Four blue corners"><h3>1. Four blue corners</h3><p>The border image of html only paints its four corners. They should be 175px. Without a margin, html is only 300px high: they are reduced to 150px, and they touch.</p></div>
+<div class="cap" data-t="9" data-step="html becomes a square"><h3>2. html becomes a square</h3><p>With -50px at the top and at the bottom, html is 400px on each side. The corners have the room to be 175px. A yellow cross is left, with bands of 50px.</p></div>
+<div class="cap" data-t="18" data-step="body, smaller"><h3>3. body, smaller</h3><p><code>zoom:.26</code> brings the margins from 405px down to 105px. body is a yellow square of 190px. It hides a piece of each corner of html.</p></div>
+<div class="cap" data-t="28" data-step="The corners of body"><h3>4. The corners of body</h3><p>body has the same border image. The zoom counts for it too: the corners are only 45px. Between them, there are bands of 100px.</p></div>
+<div class="cap" data-t="37" data-step="Smaller box, wider band"><h3>5. Smaller box, wider band</h3><p>From html to body, the box goes from 400 to 190px. The corners shrink much more, from 175 to 45px. So the band goes from 50 to 100px.</p></div>
+<div class="cap" data-t="47" data-step="The staircase"><h3>6. The staircase</h3><p>In each angle of the cross, the end of html's corner, the corner of body and the edge of body draw two steps. The staircase is the same both ways.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="111 characters · 100% match"><h3>7. Result: 111 characters</h3><p>A single rule paints two crosses, one on top of the other: the thin one on html, the wide one on body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1024 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const [html, body] = $$('.scene [data-b]');
+  const hc = $$('.scene [data-c="h"]'), bc = $$('.scene [data-c="b"]'), bars = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#434b92', INK = '#f3ac3d', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  /* four squares of size s in the corners of a box; o: overlap outwards, over the same color */
+  const corners = (els, x, y, x2, y2, s, o) => {
+    put(els[0], x - o, y - o, x + s, y + s); put(els[1], x2 - s, y - o, x2 + o, y + s);
+    put(els[2], x - o, y2 - s, x + s, y2 + o); put(els[3], x2 - s, y2 - s, x2 + o, y2 + o);
+  };
+  const W = { a1: [3.4, 9], b1: [4, 9], a2: [12.8, 18], b2: [13.4, 18], c2: [13.4, 18], d2: [12.8, 18], a3: [24, 28], b3: [23.4, 28], c3: [24, 28], a4: [31.4, 37], b4: [32, 37], a5: [38, 47], b5: [38.6, 47], c5: [41, 47], d5: [41.6, 47], a6: [48.4, 56], b6: [49.2, 56], c6: [50, 56], d6: [50.8, 56] };
+  const M = [[37.8, 47], [38.4, 47], [40.8, 47], [41.4, 47], [48, 56], [48.8, 56], [49.6, 56], [50.4, 56]];
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 56.4, 57.6) : 0;
+    const line = 1 - pr(t, 56.4, 57.6), white = `rgb(255 255 255 / ${line.toFixed(3)})`;
+    const done = t >= 57.6;
+    /* html: the top and bottom margins go from 0 to -50px; the corners are at most half as high as the box */
+    const m = 50 * pr(t, 9.8, 12.4), top = -m, bot = 300 + m;
+    put(html, 0, top, 400, bot);
+    corners(hc, 0, top, 400, bot, Math.min(175, (bot - top) / 2) * pr(t, 1.2, 3), 0);
+    /* while the top and bottom corners touch, they overlap by up to 1px: no seam */
+    if (t > 3) hc.forEach((e) => { e.style.height = parseFloat(e.style.height) + Math.min(1, Math.max(0, 350 - bot + top)) + 'px'; });
+    html.style.opacity = pr(t, 0.2, 0.9);
+    html.style.background = INK; html.style.outlineColor = white;
+    hc.forEach((e) => { e.style.opacity = t > 1.2 ? 1 : 0; e.style.background = mix(teach, GREEN, BLUE); });
+    /* body: from the box of html to its own margins, 105px on each side */
+    const b = 105 * pr(t, 19.8, 22.4);
+    put(body, b, -50 + b, 400 - b, 350 - b);
+    body.style.opacity = pr(t, 18.5, 19.2);
+    body.style.outlineColor = white;
+    body.style.background = `color-mix(in srgb, ${mix(teach, LILAC, INK)} ${(100 * pr(t, 22.6, 23.4)).toFixed(1)}%, transparent)`;
+    corners(bc, b, -50 + b, 400 - b, 350 - b, 45 * pr(t, 29, 31), done ? 2 : 0);
+    bc.forEach((e) => { e.style.opacity = t > 29 ? 1 : 0; e.style.background = mix(teach, RED, BLUE); });
+    bars.forEach((e, i) => { e.style.opacity = win(t, ...M[i]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? n('2 × 175.7 = 351.5px > 300px')
+      : t < 18 ? '300 + 2 × 50 = 400px · 400 − 2 × 175 = 50px'
+      : t < 28 ? n('405 × .26 = 105.3px').replace('× ,26', '× 0,26')
+      : t < 37 ? n('175.7 × .26 = 45.7px').replace('× ,26', '× 0,26') + ' · 190 − 2 × 45 = 100px'
+      : t < 47 ? '400 − 2 × 175 = 50px · 190 − 2 × 45 = 100px'
+      : t < 56 ? 'x' + (fr ? '\u00a0: ' : ': ') + '175 → 150 → 105 · y' + (fr ? '\u00a0: ' : ': ') + '55 → 100 → 125'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
