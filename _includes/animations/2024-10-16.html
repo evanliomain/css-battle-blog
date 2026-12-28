@@ -1,0 +1,108 @@
+<figure class="anim t1016" data-duration="70" data-scene="t1016" data-wide="-100 -220 600 740" data-off-label="-96 -216" style="--bg:#325853">
+<style>
+.t1016 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #548c90;opacity:0}
+.t1016 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1016 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1016 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t1016[data-view="wide"] .scene [data-l="t6"],.t1016[data-view="wide"] .scene [data-l="u6"]{--x:374px!important}
+@media (max-width:700px){.t1016 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-vert, un carré vert foncé centré entre deux barres horizontales de la même couleur, une en haut et une en bas{% else %}On a teal background, a centered dark green square between two horizontal bars of the same color, one at the top and one at the bottom{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d style="left:100px;top:50px;width:200px;height:30px"></div><div data-d style="left:150px;top:100px;width:100px;height:100px"></div><div data-d style="left:100px;top:220px;width:200px;height:30px"></div>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">#325853</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:24px">{% if include.lang == "fr" %}html&nbsp;: 400 × 400px{% else %}html: 400 × 400px{% endif %}</span>
+<span class="zlab" data-l="s2" style="--x:50px;--y:150px">100px</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:150px">200 × 200px</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:60px">{% if include.lang == "fr" %}body&nbsp;: 400 × 700px{% else %}body: 400 × 700px{% endif %}</span>
+<span class="zlab" data-l="s3" style="--x:50px;--y:150px">100px</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:150px">200 × 500px</span>
+<span class="zlab" data-l="h4" style="--x:50px;--y:60px">html</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:60px">{% if include.lang == "fr" %}body&nbsp;: 200 × 700px{% else %}body: 200 × 700px{% endif %}</span>
+<span class="zlab" data-l="s4" style="--x:125px;--y:200px">50px</span>
+<span class="zlab" data-l="w4" style="--x:200px;--y:150px">100 × 500px</span>
+<span class="zlab" data-l="b5" style="--x:200px;--y:236px">{% if include.lang == "fr" %}body&nbsp;: 200 × 140px{% else %}body: 200 × 140px{% endif %}</span>
+<span class="zlab" data-l="t5" style="--x:200px;--y:88px">20px</span>
+<span class="zlab" data-l="s5" style="--x:123px;--y:197px">50px</span>
+<span class="zlab" data-l="w5" style="--x:200px;--y:150px">100 × 100px</span>
+<span class="zlab" data-l="t6" style="--x:350px;--y:65px">200 × 30px</span>
+<span class="zlab" data-l="m6" style="--x:200px;--y:150px">100 × 100px</span>
+<span class="zlab" data-l="u6" style="--x:350px;--y:235px">200 × 30px</span>
+<span class="zlab" data-l="a7" style="--x:50px;--y:150px">#8de</span>
+<span class="zlab" data-l="z7" style="--x:50px;--y:150px">#8de6</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#e6a93c"></i>html</span><span><i style="--c:#ee6f8e"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">background:#325853</span>;<span data-on="2 3">border:25vw solid</span><span data-on="7" data-tone="2">#8de6</span>;<span data-on="2">margin:-50 0</span>;*{<span data-on="4 5">scale:.5.2</span>;<span data-on="3">margin:-250-100</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Le foncé d'abord"><h3>1. Le foncé d'abord</h3><p>Le fond de html va à tout le canevas, et c'est la couleur des formes. Tout ce qui est clair va être peint par-dessus.</p></div>
+<div class="cap" data-t="8" data-step="html, un premier cadre"><h3>2. html, un premier cadre</h3><p>html fait d'abord 300px de haut. Ses marges de -50px en haut et en bas l'amènent à 400px. Sa bordure de 100px laisse une fenêtre foncée de 200&nbsp;×&nbsp;200px.</p></div>
+<div class="cap" data-t="19" data-step="body, trop grand"><h3>3. body, trop grand</h3><p>body a la même bordure de 100px. Ses marges négatives l'agrandissent&nbsp;: il fait 400&nbsp;×&nbsp;700px, et sa fenêtre 200&nbsp;×&nbsp;500px. Pour l'instant, il cache html.</p></div>
+<div class="cap" data-t="30" data-step="La moitié en largeur"><h3>4. La moitié en largeur</h3><p>Ici, je sépare les deux nombres de <code>scale</code>. Le premier, <code>.5</code>, divise les largeurs par deux. Les côtés de la bordure passent à 50px.</p></div>
+<div class="cap" data-t="39" data-step="Un cinquième en hauteur"><h3>5. Un cinquième en hauteur</h3><p>Le second, <code>.2</code>, divise les hauteurs par cinq. Le haut et le bas de la bordure passent à 20px. La fenêtre de 500px devient un carré.</p></div>
+<div class="cap" data-t="49" data-step="Ce qui reste foncé"><h3>6. Ce qui reste foncé</h3><p>body a la largeur de la fenêtre de html, mais pas sa hauteur. Il reste 30px en haut et 30px en bas&nbsp;: ce sont les deux barres. Le carré est la fenêtre de body.</p></div>
+<div class="cap" data-t="58" data-step="Un bleu clair à 40&nbsp;%"><h3>7. Un bleu clair à 40&nbsp;%</h3><p><code>#8de</code> est un bleu clair. Le <code>6</code> à la fin le rend semi-transparent&nbsp;: il n'en reste que 40&nbsp;%, sur le vert foncé. Le mélange est le bleu-vert de la cible.</p></div>
+<div class="cap" data-t="66" data-step="Résultat" data-live="92 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 92 caractères</h3><p>Deux cadres clairs sur une page foncée. Le carré et les deux barres sont ce qu'ils laissent.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The dark goes first"><h3>1. The dark goes first</h3><p>The background of html goes to the whole canvas, and it is the color of the shapes. Everything light will be painted on top.</p></div>
+<div class="cap" data-t="8" data-step="html, a first frame"><h3>2. html, a first frame</h3><p>html is 300px high at first. Its margins of -50px at the top and at the bottom take it to 400px. Its 100px border leaves a dark window of 200&nbsp;×&nbsp;200px.</p></div>
+<div class="cap" data-t="19" data-step="body, too big"><h3>3. body, too big</h3><p>body has the same 100px border. Its negative margins make it bigger: it is 400&nbsp;×&nbsp;700px, and its window is 200&nbsp;×&nbsp;500px. For now, it hides html.</p></div>
+<div class="cap" data-t="30" data-step="Half the width"><h3>4. Half the width</h3><p>Here, I split the two numbers of <code>scale</code>. The first one, <code>.5</code>, halves the widths. The sides of the border are now 50px.</p></div>
+<div class="cap" data-t="39" data-step="A fifth of the height"><h3>5. A fifth of the height</h3><p>The second one, <code>.2</code>, divides the heights by five. The top and the bottom of the border are now 20px. The 500px window becomes a square.</p></div>
+<div class="cap" data-t="49" data-step="What stays dark"><h3>6. What stays dark</h3><p>body is as wide as the window of html, but not as high. 30px are left at the top and 30px at the bottom: these are the two bars. The square is the window of body.</p></div>
+<div class="cap" data-t="58" data-step="A light blue at 40%"><h3>7. A light blue at 40%</h3><p><code>#8de</code> is a light blue. The <code>6</code> at the end makes it see-through: only 40% of it is left, over the dark green. The mix is the teal of the target.</p></div>
+<div class="cap" data-t="66" data-step="Result" data-live="92 characters · 100% match"><h3>8. Result: 92 characters</h3><p>Two light frames on a dark page. The square and the two bars are what they leave.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1016 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const html = fig.querySelector('[data-b=html]'), body = fig.querySelector('[data-b=body]');
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/(\d)\.(\d)/g, '$1,$2') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const DARK = '#325853', TEAL = '#548c90', BLUE = '#8de', AMBER = '#e6a93c', PINK = '#ee6f8e';
+  /* boxes measured in Chrome: html -50..350, body -200..500 before the scale, 100..300 × 80..220 after it */
+  const put = (e, x, y, w, h, bx, by) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.borderWidth = `${by}px ${bx}px`; };
+  const W = { c1: [1.2, 8], h2: [13, 19], s2: [10.4, 19], w2: [13, 19], b3: [23.6, 30], s3: [21.4, 30], w3: [23.6, 30], h4: [33.4, 39], b4: [33.4, 39], s4: [33.4, 39], w4: [33.4, 39], b5: [43.4, 49], t5: [43.4, 49], s5: [43.4, 49], w5: [43.4, 49], t6: [50.4, 58], m6: [50.4, 58], u6: [50.4, 58], a7: [59.4, 61.4], z7: [63.4, 66] };
+  return (t) => {
+    const m = pr(t, 10.8, 13), g = pr(t, 21.4, 23.6), sx = 1 - 0.5 * pr(t, 31, 33.4), sy = 1 - 0.8 * pr(t, 40, 43.2);
+    put(html, 0, -50 * m, 400, 300 + 100 * m, 100, 100);
+    /* body grows from the window of html, 200 × 200px, to 400 × 700px, then the scale works from its center (200, 150) */
+    /* in the real color, body goes 4px over the sides of html, so that no seam shows between them */
+    const w = (200 + 200 * g) * sx, h = (200 + 500 * g) * sy, o = t >= 59.4 || (t >= 43.2 && fig.dataset.teach !== '1') ? 4 : 0;
+    put(body, 200 - w / 2 - o, 150 - h / 2, w + 2 * o, h, 100 * sx + o, 100 * sy);
+    html.style.opacity = pr(t, 8.4, 9.4);
+    body.style.opacity = pr(t, 19.6, 20.6);
+    /* color: teaching color, then opaque blue, then 40% of it over the dark green */
+    const blue = pr(t, 58.4, 59.4), a = pr(t, 61.4, 63.4), teach = fig.dataset.teach === '1';
+    const ink = (c) => (t >= 63.4 ? TEAL : t >= 61.4 ? mix(1 - a, BLUE, TEAL) : mix(blue, BLUE, teach ? c : TEAL));
+    html.style.borderColor = ink(AMBER); body.style.borderColor = ink(PINK);
+    /* once in place, body no longer covers html: its background is not needed anymore */
+    body.style.backgroundColor = t >= 43.2 ? 'transparent' : DARK;
+    dash.forEach((d) => { d.style.opacity = win(t, 49.6, 58); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? 'html → #325853'
+      : t < 19 ? '300 + 2 × 50 = 400px · 400 − 2 × 100 = 200px'
+      : t < 30 ? '200 + 2 × 100 = 400px · 200 + 2 × 250 = 700px'
+      : t < 39 ? n('400 × 0.5 = 200px · 100 × 0.5 = 50px')
+      : t < 49 ? n('700 × 0.2 = 140px · 100 × 0.2 = 20px')
+      : t < 58 ? '(200 − 140) / 2 = 30px'
+      : t < 66 ? '#8de × 40' + (fr ? '\u00a0' : '') + '% + #325853 × 60' + (fr ? '\u00a0' : '') + '% → #548c90'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
