@@ -1,0 +1,112 @@
+<figure class="anim t1129" data-duration="66" data-scene="t1129" data-wide="-50 -98 500 496" data-off-label="-46 -94" style="--bg:#f3ac3c">
+<style>
+.t1129 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1129 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1129 .scene [data-b=frame],.t1129 .scene [data-b=over]{border-style:solid}
+.t1129 .scene [data-d=body]{border-color:#9fd0ff;border-style:solid}
+.t1129 .scene [data-d=room]{border-color:#9fd0ff}
+.t1129 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1129 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1129 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris foncé, une croix jaune-orange épaisse entre quatre carrés de la même couleur{% else %}On a dark gray background, a thick yellow-orange cross between four squares of the same color{% endif %}"><div class="scene">
+<div data-b="img"></div><div data-b="img"></div><div data-b="img"></div><div data-b="img"></div>
+<div data-b="frame"></div><div data-b="over"></div>
+<div data-d="html" style="left:100px;top:50px;width:200px;height:200px"></div>
+<div data-d="body"></div><div data-d="room" style="left:50px;top:0;width:300px;height:300px"></div>
+<div data-d="cell" style="left:50px;top:0;width:150px;height:150px"></div><div data-d="cell" style="left:200px;top:0;width:150px;height:150px"></div><div data-d="cell" style="left:50px;top:150px;width:150px;height:150px"></div><div data-d="cell" style="left:200px;top:150px;width:150px;height:150px"></div>
+<div data-d="full" style="left:94px;top:44px;width:62px;height:62px"></div><div data-d="full" style="left:244px;top:44px;width:62px;height:62px"></div><div data-d="full" style="left:94px;top:194px;width:62px;height:62px"></div><div data-d="full" style="left:244px;top:194px;width:62px;height:62px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}: 200 × 200px</span>
+<span class="zlab" data-l="o2" style="--x:200px;--y:-14px">128px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:-46px">body{% if include.lang == "fr" %}&nbsp;{% else %}{% endif %}: 362 × 362px</span>
+<span class="zlab" data-l="r3" style="--x:200px;--y:150px">300 × 300px</span>
+<span class="zlab" data-l="i4" style="--x:174px;--y:84px">4 × 62px = 248px</span>
+<span class="zlab" data-l="c5" style="--x:125px;--y:20px">150px</span>
+<span class="zlab" data-l="d5" style="--x:275px;--y:20px">150px</span>
+<span class="zlab" data-l="o6" style="--x:125px;--y:19px">16px</span>
+<span class="zlab" data-l="x6" style="--x:200px;--y:150px">56px</span>
+<span class="zlab" data-l="s7" style="--x:125px;--y:75px">56px</span>
+<span class="zlab" data-l="f7" style="--x:125px;--y:20px">62px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1d9a6c"></i>{% if include.lang == "fr" %}contour de html{% else %}outline of html{% endif %}</span><span><i style="--c:#9fd0ff"></i>body</span><span><i style="--c:#a99bff"></i>img</span><span><i style="--c:#d63a5e"></i>{% if include.lang == "fr" %}contour des img{% else %}outline of the img{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="4">&lt;img>&lt;img>&lt;img>&lt;img></span>&lt;style>*{<span data-on="1">background:#F3AC3C</span>;<span data-on="2 6 7">outline:solid+8em#35312F</span>;<span data-on="1">margin:50 100</span>;*{*{<span data-on="5">margin:44</span>}<span data-on="3 4">padding:31</span>;<span data-on="3">margin:-81</span>;<span data-on="6" data-tone="2">font:2px'</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Tout est jaune"><h3>1. Tout est jaune</h3><p>Les marges de html lui laissent 200&nbsp;×&nbsp;200px (en pointillés). Mais son fond va à toute la page. Pour l'instant, le canevas est jaune partout.</p></div>
+<div class="cap" data-t="8" data-step="Un contour de 128px"><h3>2. Un contour de 128px</h3><p>La police de html fait 16px, donc <code>8em</code> font 128px. Le contour couvre tout ce qui entoure html. Il reste un carré jaune.</p></div>
+<div class="cap" data-t="17" data-step="body déborde"><h3>3. body déborde</h3><p>Les -81px agrandissent body de chaque côté. Son padding de 31px laisse à l'intérieur une place de 300&nbsp;×&nbsp;300px (en pointillés). Je montre body en transparence.</p></div>
+<div class="cap" data-t="27" data-step="Quatre images vides"><h3>4. Quatre images vides</h3><p>Sans <code>src</code>, une img n'a aucun contenu. Son padding de 31px en fait une boîte de 62&nbsp;×&nbsp;62px. Sans marge, les quatre tiennent sur une ligne. Ici, je les montre au premier plan.</p></div>
+<div class="cap" data-t="36" data-step="Deux lignes de deux"><h3>5. Deux lignes de deux</h3><p>Avec 44px de marge, chaque img prend 44&nbsp;+&nbsp;62&nbsp;+&nbsp;44&nbsp;=&nbsp;150px. Deux img remplissent la ligne, les deux autres passent en dessous.</p></div>
+<div class="cap" data-t="45" data-step="Le même contour, en petit"><h3>6. Le même contour, en petit</h3><p>Sur les img, la police fait 2px, donc <code>8em</code> font 16px. Les quatre contours laissent entre eux une croix de 56px d'épaisseur.</p></div>
+<div class="cap" data-t="53" data-step="html passe par-dessus"><h3>7. html passe par-dessus</h3><p>Le contour de html est peint en dernier. Il coupe 6px sur deux côtés de chaque boîte&nbsp;: les carrés font 56px. Des contours des img, il ne reste que des L.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="132 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 132 caractères</h3><p>Quatre carrés, quatre L sombres, et une croix que personne n'a dessinée&nbsp;: c'est le fond de body, entre les L.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="All yellow"><h3>1. All yellow</h3><p>The margins of html leave it 200&nbsp;×&nbsp;200px (dashed). But its background goes to the whole page. For now, the canvas is yellow everywhere.</p></div>
+<div class="cap" data-t="8" data-step="A 128px outline"><h3>2. A 128px outline</h3><p>The font of html is 16px, so <code>8em</code> is 128px. The outline covers everything around html. A yellow square is left.</p></div>
+<div class="cap" data-t="17" data-step="body sticks out"><h3>3. body sticks out</h3><p>The -81px make body bigger on every side. Its 31px padding leaves a room of 300&nbsp;×&nbsp;300px inside (dashed). I show body see-through.</p></div>
+<div class="cap" data-t="27" data-step="Four empty images"><h3>4. Four empty images</h3><p>Without a <code>src</code>, an img has no content. Its 31px padding makes it a box of 62&nbsp;×&nbsp;62px. With no margin, all four fit on one line. Here, I show them in front.</p></div>
+<div class="cap" data-t="36" data-step="Two rows of two"><h3>5. Two rows of two</h3><p>With a 44px margin, each img takes 44&nbsp;+&nbsp;62&nbsp;+&nbsp;44&nbsp;=&nbsp;150px. Two img fill the line, and the two others go below.</p></div>
+<div class="cap" data-t="45" data-step="The same outline, small"><h3>6. The same outline, small</h3><p>On the img, the font is 2px, so <code>8em</code> is 16px. The four outlines leave a cross between them, 56px thick.</p></div>
+<div class="cap" data-t="53" data-step="html goes on top"><h3>7. html goes on top</h3><p>The outline of html is painted last. It cuts 6px off two sides of each box: the squares are 56px wide. Of the img outlines, only Ls are left.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="132 characters · 100% match"><h3>8. Result: 132 characters</h3><p>Four squares, four dark Ls, and a cross that nothing draws: it is the background of body, between the Ls.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1129 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const imgs = $$('.scene [data-b=img]'), frame = fig.querySelector('.scene [data-b=frame]'), over = fig.querySelector('.scene [data-b=over]');
+  const D = (n) => $$(`.scene [data-d=${n}]`), labels = $$('.scene [data-l]');
+  const html = D('html'), body = D('body')[0], room = D('room'), cell = D('cell'), full = D('full');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#f3ac3c', INK = '#35312f', GREEN = '#1d9a6c', RED = '#d63a5e', LILAC = '#a99bff';
+  /* left and top of the 62px boxes, measured in Chrome without, then with, their 44px margin */
+  const from = [[50, 0], [112, 0], [174, 0], [236, 0]], to = [[94, 44], [244, 44], [94, 194], [244, 194]];
+  const W = { h1: [1.6, 8], o2: [11.4, 17], h2: [11.4, 17], b3: [20, 27], r3: [22.6, 27], i4: [31, 36], c5: [39.6, 45], d5: [39.6, 45], o6: [48.2, 53], x6: [49, 53], s7: [57, 61], f7: [55.4, 61] };
+  return (t) => {
+    const end = 1 - pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? end : 0;
+    const w = 128 * pr(t, 9, 11.4), kb = pr(t, 17.8, 20), km = pr(t, 37, 39.4), ko = pr(t, 45.8, 48.2);
+    /* html: a frame that grows from the 200px square; its copy, painted over the img, comes at step 7 */
+    [frame, over].forEach((f) => { f.style.cssText = `left:${100 - w}px;top:${50 - w}px;width:${200 + 2 * w}px;height:${200 + 2 * w}px;border-width:${w}px;border-color:${mix(teach, GREEN, INK)}`; });
+    frame.style.zIndex = 1; over.style.zIndex = 4; over.style.opacity = pr(t, 53.8, 55.2);
+    const fill = mix(teach, LILAC, BG), edge = mix(teach, RED, INK);
+    imgs.forEach((e, i) => {
+      const x = from[i][0] + (to[i][0] - from[i][0]) * km, y = from[i][1] + (to[i][1] - from[i][1]) * km, o = 16 * ko;
+      e.style.cssText = `z-index:2;width:${62 + 2 * o}px;height:${62 + 2 * o}px;transform:translate(${x - o}px,${y - o}px);border:${o}px solid ${edge};background:linear-gradient(${fill},${fill}) padding-box,linear-gradient(${edge},${edge}) border-box`;
+      e.style.opacity = pr(t, 28 + i * 0.5, 28.6 + i * 0.5);
+      /* a thin line around each box, gone in the result */
+      e.style.boxShadow = ko > 0 ? 'none' : 'inset 0 0 0 calc(1.5px * var(--k, 1)) #101528';
+    });
+    html.forEach((d) => { d.style.opacity = win(t, 0.6, 27); d.style.zIndex = 5; d.style.borderColor = t < 8.4 ? '#101528' : '#fff'; });
+    const e = 81 * kb;
+    body.style.cssText = `left:${100 - e}px;top:${50 - e}px;width:${200 + 2 * e}px;height:${200 + 2 * e}px;z-index:5;background:rgb(159 208 255 / ${(0.4 * (1 - pr(t, 27, 28))).toFixed(3)})`;
+    body.style.opacity = win(t, 17.4, 53.4);
+    room.forEach((d) => { d.style.opacity = win(t, 21.4, 37.4); d.style.zIndex = 5; });
+    cell.forEach((d) => { d.style.opacity = win(t, 39, 46); d.style.zIndex = 5; d.style.borderColor = teach ? '#101528' : '#fff'; });
+    full.forEach((d) => { d.style.opacity = win(t, 54.6, 61.6); d.style.zIndex = 5; d.style.borderColor = '#fff'; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '400 − 2 × 100 = 200px · 300 − 2 × 50 = 200px'
+      : t < 17 ? 'html' + c + '8 × 16px = 128px'
+      : t < 27 ? '200 + 2 × 81 = 362px · 362 − 2 × 31 = 300px'
+      : t < 36 ? '2 × 31 = 62px'
+      : t < 45 ? '2 × 150 = 300px'
+      : t < 53 ? 'img' + c + '8 × 2px = 16px · 88 − 2 × 16 = 56px'
+      : t < 61 ? '100 − 94 = 6px · 62 − 6 = 56px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
