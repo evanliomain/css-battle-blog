@@ -1,0 +1,111 @@
+<figure class="anim t1008" data-duration="60" data-scene="t1008" data-wide="-50 -40 500 380" data-off-label="-46 -37" style="--bg:#8ab8b6">
+<style>
+.t1008 .scene [data-b],.t1008 .scene [data-c],.t1008 .scene [data-o],.t1008 .scene [data-r]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1008 .scene [data-c]{border-radius:50%}
+.t1008 .scene [data-o]{border:calc(1.5px * var(--k, 1)) dashed #1b2036;opacity:0}
+.t1008 .scene [data-o="html"]{border-style:solid;border-color:#fff}
+.t1008 .scene [data-o^="i"]{border:0;outline:calc(1.5px * var(--k, 1)) solid #fff}
+.t1008 .scene [data-r]{border:calc(2px * var(--k, 1)) dashed #1b2036;border-radius:50%;opacity:0}
+.t1008 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1008 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1008 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris-vert, une rangée de six formes : trois blocs crème au côté gauche arrondi, chacun suivi d'un disque rose{% else %}On a teal gray background, a row of six shapes: three cream blocks with a round left side, each followed by a pink disc{% endif %}"><div class="scene">
+<div data-o="html" style="left:12px;top:112px;width:376px;height:76px"></div><div data-o="body" style="left:20px;top:120px;width:360px;height:60px"></div>
+<div data-b="0"></div><div data-c="0"></div><div data-b="1"></div><div data-c="1"></div><div data-b="2"></div><div data-c="2"></div>
+<div data-o="i0"></div><div data-o="i1"></div><div data-o="i2"></div>
+<div data-r="0"></div><div data-r="1"></div>
+<span class="zlab" data-l="html" style="--x:200px;--y:98px">html</span>
+<span class="zlab" data-l="body" style="--x:200px;--y:150px">body{% if include.lang == "fr" %}&nbsp;: {% else %}: {% endif %}360px</span>
+<span class="zlab" data-l="line" style="--x:64px;--y:204px">3 img, 0 × 60px</span>
+<span class="zlab" data-l="s0" style="--x:50px;--y:106px">60px</span><span class="zlab" data-l="s1" style="--x:110px;--y:106px">60px</span><span class="zlab" data-l="s2" style="--x:170px;--y:106px">60px</span>
+<span class="zlab" data-l="d0" style="--x:50px;--y:106px">60px</span><span class="zlab" data-l="d1" style="--x:110px;--y:106px">60px</span>
+<span class="zlab" data-l="w0" style="--x:80px;--y:106px">120px</span><span class="zlab" data-l="w1" style="--x:200px;--y:106px">120px</span><span class="zlab" data-l="w2" style="--x:320px;--y:106px">120px</span>
+<span class="zlab" data-l="full" style="--x:200px;--y:196px">3 × 120 = 360px</span>
+<span class="zlab" data-l="big" style="--x:236px;--y:62px">1in = 96px</span>
+<span class="zlab" data-l="small" style="--x:50px;--y:196px">30px</span>
+<span class="zlab" data-l="z0" style="--x:380px;--y:107px">0</span><span class="zlab" data-l="z1" style="--x:380px;--y:193px">0</span>
+<span class="zlab" data-l="z2" style="--x:275px;--y:107px">30px</span><span class="zlab" data-l="z3" style="--x:275px;--y:193px">30px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#6246c9"></i>premier img</span><span><i style="--c:#ffb52e"></i>deuxième img</span><span><i style="--c:#c4265e"></i>troisième img</span>{% else %}<span><i style="--c:#6246c9"></i>first img</span><span><i style="--c:#ffb52e"></i>second img</span><span><i style="--c:#c4265e"></i>third img</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 4">&lt;img>&lt;img>&lt;img></span>&lt;style>&amp;{background:#8AB8B6;<span data-on="1 4" data-tone="2">margin:28%12</span>;img{<span data-on="1">height:60</span>;<span data-on="2">border-left:64q solid#F3EAD2</span>;<span data-on="3">border-right:64q dotted#D96C7B</span>;<span data-on="5 6">border-radius:1in 0 0 1in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois img sans largeur"><h3>1. Trois img sans largeur</h3><p>Les marges de html, plus les 8px de body, laissent une bande de 360px. Les img n'ont pas de fichier, donc pas de largeur. Sans leurs bordures, les trois sont au même endroit, à <span style="white-space:nowrap">x = 20</span>.</p></div>
+<div class="cap" data-t="9" data-step="Un côté plein"><h3>2. Un côté plein</h3><p>La bordure gauche est pleine, en crème. Dans mon Chrome, <code>64q</code> donne 60px. Chaque img fait maintenant 60px de large, et pousse le suivant.</p></div>
+<div class="cap" data-t="18" data-step="Un côté pointillé"><h3>3. Un côté pointillé</h3><p>La bordure droite est en pointillés, en rose. Un point est aussi large que la bordure, 60px. Le côté fait 60px de haut&nbsp;: il y a la place pour un seul point.</p></div>
+<div class="cap" data-t="28" data-step="Une ligne pleine"><h3>4. Une ligne pleine</h3><p>Chaque img fait 120px, ses deux bordures. Trois img remplissent les 360px de body, sans rien de trop. Avec 1px de plus par bordure, le troisième passe à la ligne.</p></div>
+<div class="cap" data-t="36" data-step="Un rayon trop grand"><h3>5. Un rayon trop grand</h3><p>Deux coins de 96px demandent 192px sur un côté de 60px. Le navigateur les réduit à 30px chacun. Les deux cercles n'en font plus qu'un, et le côté gauche devient un demi-disque.</p></div>
+<div class="cap" data-t="47" data-step="Deux zéros à droite"><h3>6. Deux zéros à droite</h3><p>Les deux <code>0</code> laissent carrés les coins de droite de chaque img. Cela ne se voit pas&nbsp;: autour du point, la bordure ne peint rien, et le canevas apparaît.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="155 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 155 caractères</h3><p>Trois img, deux bordures chacun, six formes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three img with no width"><h3>1. Three img with no width</h3><p>The margins of html, plus the 8px of body, leave a strip of 360px. The img have no file, so they have no width. Without their borders, all three are in the same place, at <span style="white-space:nowrap">x = 20</span>.</p></div>
+<div class="cap" data-t="9" data-step="A solid side"><h3>2. A solid side</h3><p>The left border is solid, in cream. In my Chrome, <code>64q</code> gives 60px. Each img is now 60px wide, and pushes the next one.</p></div>
+<div class="cap" data-t="18" data-step="A dotted side"><h3>3. A dotted side</h3><p>The right border is dotted, in pink. A dot is as wide as the border, 60px. The side is 60px high: there is room for a single dot.</p></div>
+<div class="cap" data-t="28" data-step="A full line"><h3>4. A full line</h3><p>Each img is 120px wide, its two borders. Three img fill the 360px of body, with nothing to spare. With 1px more per border, the third one goes to the next line.</p></div>
+<div class="cap" data-t="36" data-step="A radius too large"><h3>5. A radius too large</h3><p>Two corners of 96px ask for 192px on a side of 60px. The browser shrinks them to 30px each. The two circles become one, and the left side turns into a half disc.</p></div>
+<div class="cap" data-t="47" data-step="Two zeros on the right"><h3>6. Two zeros on the right</h3><p>The two <code>0</code> keep the right corners of each img square. It doesn't show: around the dot, the border paints nothing, and the canvas is visible.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="155 characters · 100% match"><h3>7. Result: 155 characters</h3><p>Three img, two borders each, six shapes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1008 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll('.scene ' + s)];
+  const live = fig.querySelector('.live');
+  const blocks = $$('[data-b]'), dots = $$('[data-c]'), rings = $$('[data-r]'), labels = $$('[data-l]');
+  const O = Object.fromEntries($$('[data-o]').map((e) => [e.dataset.o, e]));
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const CREAM = '#f3ead2', PINK = '#d96c7b', TEACH = ['#6246c9', '#ffb52e', '#c4265e'];
+  const put = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { html: [1.4, 9], body: [2, 9], line: [3.6, 9], s0: [12.6, 18], s1: [12.6, 18], s2: [12.6, 18], d0: [22.4, 28], d1: [22.4, 28], w0: [28.8, 36], w1: [28.8, 36], w2: [28.8, 36], full: [30, 36], big: [37.6, 41.4], small: [43.4, 47], z0: [48.6, 55], z1: [48.6, 55], z2: [49.4, 55], z3: [49.4, 55] };
+  return (t) => {
+    /* L, D: widths of the left and right borders. Positions measured in Chrome with the declarations added one at a time */
+    const L = 60 * pr(t, 9.8, 12), D = 60 * pr(t, 18.8, 21), step = L + D;
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.4, 56.6) : 0;
+    const line = 1 - pr(t, 55.4, 56.4);
+    const shrink = pr(t, 41, 43), round = 30 * pr(t, 43.2, 44.6);
+    blocks.forEach((b, i) => {
+      const x = 20 + i * step;
+      /* a small overlap while the blocks touch each other, so that no seam shows between them */
+      put(b, x, 120, L + (D < 1 && L > 1 && i < 2 ? 0.6 : 0), 60);
+      b.style.borderRadius = `${round}px 0 0 ${round}px`;
+      b.style.backgroundColor = mix(teach, TEACH[i], CREAM);
+      const c = dots[i], s = D / 60;
+      put(c, x + L, 120, 60, 60);
+      c.style.transform = s < 1 ? `scale(${s})` : 'none'; c.style.transformOrigin = '0 50%';
+      c.style.backgroundColor = mix(teach, TEACH[i], PINK);
+      const o = O['i' + i];
+      put(o, x, 120, step, 60);
+      o.style.opacity = pr(t, 2.8, 3.6) * line;
+      o.style.borderRadius = `${round}px 0 0 ${round}px`;
+    });
+    O.html.style.opacity = win(t, 0.6, 9);
+    O.body.style.opacity = Math.max(win(t, 1.4, 9), win(t, 28.4, 36));
+    /* the two corner circles of the first img: 96px, then 30px */
+    const r = 96 - 66 * shrink;
+    put(rings[0], 20, 120, 2 * r, 2 * r); put(rings[1], 20, 180 - 2 * r, 2 * r, 2 * r);
+    rings.forEach((e, i) => { e.style.opacity = win(t, 36.8 + i * 0.6, 47); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 12 − 2 × 8 = 360px'
+      : t < 18 ? (fr ? '64q = 60,47px → 60px' : '64q = 60.47px → 60px')
+      : t < 28 ? '60 + 60 = 120px'
+      : t < 36 ? '3 × 120 = 360px'
+      : t < 47 ? '96 + 96 = 192px → 30 + 30 = 60px'
+      : t < 55 ? '30px · 0 · 0 · 30px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
