@@ -1,0 +1,109 @@
+<figure class="anim t1123" data-duration="66" data-scene="t1123" data-wide="-30 -22 460 345" data-off-label="-27 -20" style="--bg:#eeb850">
+<style>
+.t1123 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #243d83;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-color:transparent}
+.t1123 .scene [data-g]{position:absolute;box-sizing:border-box;border:0 dashed #fff;opacity:0}
+.t1123[data-teach="1"] .scene [data-g]{border-color:#101528}
+.t1123 .scene [data-g$="6"]{border-left-width:calc(1.5px * var(--k, 1))}
+.t1123 .scene [data-g$="7"]{border-top-width:calc(1.5px * var(--k, 1))}
+.t1123 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1123 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1123 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune orangé, un bloc bleu foncé aux coins arrondis, avec deux fentes horizontales l'une au-dessus de l'autre en son centre{% else %}On a yellow-orange background, a dark blue block with rounded corners, with two horizontal slots, one above the other, in its center{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-g="x6" style="left:145px;top:120px;height:92px"></div><div data-g="z6" style="left:165px;top:88px;height:92px"></div>
+<div data-g="t7" style="left:235px;top:122.5px;width:90px"></div><div data-g="u7" style="left:235px;top:177.5px;width:90px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:78px">220px</span>
+<span class="zlab" data-l="y1" style="--x:342px;--y:150px">110px</span>
+<span class="zlab" data-l="l2" style="--x:127px;--y:226px">75px</span>
+<span class="zlab" data-l="r2" style="--x:273px;--y:226px">75px</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:78px">20px</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">70 × 70px</span>
+<span class="zlab" data-l="o3" style="--x:66px;--y:78px">{% if include.lang == "fr" %}19,84px{% else %}19.84px{% endif %}</span>
+<span class="zlab" data-l="i3" style="--x:200px;--y:226px">{% if include.lang == "fr" %}coins carrés{% else %}square corners{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:240px;--y:150px">body</span>
+<span class="zlab" data-l="w4" style="--x:240px;--y:228px">150px</span>
+<span class="zlab" data-l="s4" style="--x:344px;--y:150px">+5px</span>
+<span class="zlab" data-l="b5" style="--x:220px;--y:150px">body</span>
+<span class="zlab" data-l="m5" style="--x:155px;--y:226px">-20px</span>
+<span class="zlab" data-l="x6" style="--x:139px;--y:226px">x = 145</span>
+<span class="zlab" data-l="z6" style="--x:171px;--y:74px">x = 165</span>
+<span class="zlab" data-l="t7" style="--x:344px;--y:122px">15px</span>
+<span class="zlab" data-l="m7" style="--x:200px;--y:150px">40px</span>
+<span class="zlab" data-l="u7" style="--x:344px;--y:178px">15px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#9a7bff"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style><span data-on="1">*{margin:95 90</span>;background:#EEB850;<span data-on="2 4">border:solid#243D83;border-width:20 75</span>;<span data-on="3 6" data-tone="2">border-radius:21q</span>;<span data-on="5 7">*{margin:15-20</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Les marges de html"><h3>1. Les marges de html</h3><p><code>*</code> vise html et body. Voici d'abord html. Ses marges lui laissent 220px de large et 110px de haut.</p></div>
+<div class="cap" data-t="8" data-step="Des bordures épaisses"><h3>2. Des bordures épaisses</h3><p>20px en haut et en bas, 75px sur les côtés. Il reste un trou de 70&nbsp;×&nbsp;70px au milieu, où l'on voit le fond.</p></div>
+<div class="cap" data-t="17" data-step="Rond dehors, carré dedans"><h3>3. Rond dehors, carré dedans</h3><p><code>21q</code> fait 19,84px, un peu moins que la bordure la plus fine. Les coins du trou restent donc carrés.</p></div>
+<div class="cap" data-t="26" data-step="body n'est que bordure"><h3>4. body n'est que bordure</h3><p>body a les mêmes bordures&nbsp;: 150px de large, dans un trou de 70px. Sans marge sur les côtés, il part du bord gauche du trou. On y voit ses coins ronds, et il dépasse de 5px à droite.</p></div>
+<div class="cap" data-t="37" data-step="20px vers la gauche"><h3>5. 20px vers la gauche</h3><p>La marge de -20px décale body. Il va maintenant de <code>x&nbsp;=&nbsp;145</code> à <code>x&nbsp;=&nbsp;295</code>, et ne dépasse plus à droite.</p></div>
+<div class="cap" data-t="46" data-step="Des coins bien cachés"><h3>6. Des coins bien cachés</h3><p>L'arrondi de body finit juste avant <code>x&nbsp;=&nbsp;165</code>, le bord du trou. Ses quatre coins sont sur la bordure de html, bleu sur bleu.</p></div>
+<div class="cap" data-t="54" data-step="Deux fentes"><h3>7. Deux fentes</h3><p>Dans le trou, body ne prend que 40px de haut. Il reste 15px au-dessus et 15px en dessous.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="112 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 112 caractères</h3><p>html fait le bloc et son trou, body le coupe en deux fentes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="The margins of html"><h3>1. The margins of html</h3><p><code>*</code> matches html and body. Here is html first. Its margins leave it 220px in width and 110px in height.</p></div>
+<div class="cap" data-t="8" data-step="Thick borders"><h3>2. Thick borders</h3><p>20px at the top and bottom, 75px on the sides. A hole of 70&nbsp;×&nbsp;70px is left in the middle, and the background shows there.</p></div>
+<div class="cap" data-t="17" data-step="Round outside, square inside"><h3>3. Round outside, square inside</h3><p><code>21q</code> is 19.84px, a bit less than the thinnest border. So the corners of the hole stay square.</p></div>
+<div class="cap" data-t="26" data-step="body is all border"><h3>4. body is all border</h3><p>body has the same borders: 150px in width, in a hole of 70px. With no margin on the sides, it starts at the left edge of the hole. Its round corners show there, and it sticks out by 5px on the right.</p></div>
+<div class="cap" data-t="37" data-step="20px to the left"><h3>5. 20px to the left</h3><p>The margin of -20px moves body. It now goes from <code>x&nbsp;=&nbsp;145</code> to <code>x&nbsp;=&nbsp;295</code>, and no longer sticks out on the right.</p></div>
+<div class="cap" data-t="46" data-step="Hidden corners"><h3>6. Hidden corners</h3><p>The curve of body ends just before <code>x&nbsp;=&nbsp;165</code>, the edge of the hole. Its four corners are on the border of html, blue on blue.</p></div>
+<div class="cap" data-t="54" data-step="Two slots"><h3>7. Two slots</h3><p>In the hole, body only takes 40px in height. 15px are left above it, and 15px below.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="112 characters · 100% match"><h3>8. Result: 112 characters</h3><p>html makes the block and its hole, body cuts the hole into two slots.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1123 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const { html, body } = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]'), guides = $$('.scene [data-g]');
+  const fr = document.documentElement.lang === 'fr', n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#243d83', GREEN = '#45c486', LILAC = '#9a7bff', R = 19.84;
+  /* boxes measured in Chrome: html 90 to 310 × 95 to 205; body 165 to 315 with margin:15 0, 145 to 295 with 15-20 */
+  html.style.cssText = 'transform:translate(90px,95px);width:220px;height:110px';
+  body.style.cssText = `width:150px;height:40px;border-width:20px 75px;border-radius:${R}px`;
+  const W = { h1: [2, 8], w1: [3, 8], y1: [3, 8], l2: [11.6, 17], r2: [11.6, 17], t2: [11.6, 17], c2: [12.6, 17], o3: [20, 26], i3: [21, 26], b4: [28.4, 37], w4: [29.4, 37], s4: [31, 37], b5: [40.6, 46], m5: [40.6, 46], x6: [47, 54], z6: [48, 54], t7: [55, 61], m7: [55.6, 61], u7: [55, 61] };
+  return (t) => {
+    const end = pr(t, 61.4, 62.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const b = pr(t, 9, 11.2), dx = 20 * pr(t, 38, 40.2);
+    html.style.borderWidth = `${20 * b}px ${75 * b}px`;
+    html.style.borderColor = mix(teach, GREEN, INK);
+    html.style.borderRadius = R * pr(t, 17.8, 19.6) + 'px';
+    html.style.opacity = pr(t, 0.4, 1.4);
+    html.style.outlineColor = body.style.outlineColor = `rgb(255 255 255 / ${(1 - end).toFixed(3)})`;
+    body.style.transform = `translate(${165 - dx}px,130px)`;
+    body.style.borderColor = mix(teach, LILAC, INK);
+    body.style.opacity = pr(t, 27, 28.2);
+    /* in the final colors, body is cut to a bit more than the hole: no trace of its corners on html */
+    body.style.clipPath = t >= 62.6 ? 'inset(0 50px 0 15px)' : 'none';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    guides.forEach((g) => { g.style.opacity = win(t, ...W[g.dataset.g]); });
+    live.textContent = t < 8 ? '400 − 2 × 90 = 220px · 300 − 2 × 95 = 110px'
+      : t < 17 ? '220 − 2 × 75 = 70px · 110 − 2 × 20 = 70px'
+      : t < 26 ? n('21q = 19.84px < 20px')
+      : t < 37 ? '2 × 75 = 150px · 165 + 150 = 315'
+      : t < 46 ? '165 − 20 = 145 · 145 + 150 = 295'
+      : t < 54 ? n('145 + 19.84 = 164.84 < 165')
+      : t < 61 ? '70 − 2 × 20 = 30px · 30 ÷ 2 = 15px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
