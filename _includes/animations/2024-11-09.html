@@ -1,0 +1,120 @@
+<figure class="anim t1109" data-duration="66" data-scene="t1109" data-wide="-90 -85 580 470" data-off-label="-86 -81" style="--bg:#aa445f">
+<style>
+.t1109 .scene [data-b]{position:absolute;box-sizing:border-box}
+.t1109 .scene [data-b="page"]{left:-900px;top:-900px;width:2200px;height:2100px;background:#fff}
+.t1109 .scene [data-b="canvas"]{left:0;top:0;width:400px;height:300px}
+.t1109 .scene [data-b="html"]{left:60px;top:40px;width:280px;height:220px}
+.t1109 .scene [data-b="body"]{left:120px;top:80px;width:160px;height:140px}
+.t1109 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0;left:0;top:0}
+.t1109 .scene [data-d="html"]{left:60px;top:40px;width:280px;height:220px;border-color:#101528}
+.t1109 .scene [data-d="body"]{left:120px;top:80px;width:160px;height:140px;border-color:#101528;border-style:solid}
+.t1109 .scene [data-d="over"]{left:180px;top:130px;width:40px;height:40px;border-color:#fff}
+.t1109 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1109 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1109 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un rectangle orange au centre, sur deux grands rectangles violets dans deux angles opposés, sur un fond rouge rosé{% else %}An orange rectangle in the center, over two large purple rectangles in opposite corners, on a pinkish red background{% endif %}"><div class="scene">
+<div data-b="page"></div><div data-b="canvas"></div><div data-b="html"></div><div data-b="body"></div>
+<div data-d="html"></div><div data-d="body"></div><div data-d="s1"></div><div data-d="s2"></div><div data-d="over"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:60px">{% if include.lang == "fr" %}html&nbsp;: 280 × 220px{% else %}html: 280 × 220px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:150px">{% if include.lang == "fr" %}body&nbsp;: 160 × 140px{% else %}body: 160 × 140px{% endif %}</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:20px">{% if include.lang == "fr" %}le fond de html{% else %}the background of html{% endif %}</span>
+<span class="zlab" data-l="h3" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:150px">body</span>
+<span class="zlab" data-l="r4" style="--x:200px;--y:30px">9in = 864px</span>
+<span class="zlab" data-l="x5" style="--x:220px;--y:36px">{% if include.lang == "fr" %}x = 220,47{% else %}x = 220.47{% endif %}</span>
+<span class="zlab" data-l="y5" style="--x:60px;--y:170px">{% if include.lang == "fr" %}y = 169,92{% else %}y = 169.92{% endif %}</span>
+<span class="zlab" data-l="x6" style="--x:180px;--y:240px">{% if include.lang == "fr" %}x = 179,53{% else %}x = 179.53{% endif %}</span>
+<span class="zlab" data-l="y6" style="--x:340px;--y:130px">{% if include.lang == "fr" %}y = 130,08{% else %}y = 130.08{% endif %}</span>
+<span class="zlab" data-l="o7" style="--x:200px;--y:195px">{% if include.lang == "fr" %}jamais peint{% else %}never painted{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#2c7d68"></i>{% if include.lang == "fr" %}ombres de html{% else %}shadows of html{% endif %}</span><span><i style="--c:#ffd45e"></i>body</span><span><i style="--c:#6061b0"></i>{% if include.lang == "fr" %}ombre 1 de body{% else %}body, shadow 1{% endif %}</span><span><i style="--c:#a8439e"></i>{% if include.lang == "fr" %}ombre 2{% else %}shadow 2{% endif %}</span><span><i style="--c:#f08a9b"></i>{% if include.lang == "fr" %}ombre 3{% else %}shadow 3{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:40 60</span>;<span data-on="2 4" data-tone="2">background:#E38F66</span>;box-shadow:<span data-on="3 5 7">-97q -87q 0 34q#3279</span>,<span data-on="3 6 7">97q 87q 0 34q#3279</span>,<span data-on="3 4">0 0 0 9in#AA445F</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une marge, deux boîtes"><h3>1. Une marge, deux boîtes</h3><p><code>*</code> vise html et body. html perd 60px de chaque côté, 40px en haut et en bas. body, à l'intérieur, perd la même chose une deuxième fois.</p></div>
+<div class="cap" data-t="9" data-step="Le fond va au canevas"><h3>2. Le fond va au canevas</h3><p>Le fond de html ne reste pas dans sa boîte. Il remplit les 400&nbsp;×&nbsp;300px du canevas.</p></div>
+<div class="cap" data-t="16" data-step="Les ombres de html"><h3>3. Les ombres de html</h3><p>La troisième couvre tout, sauf la boîte de html. Les deux autres passent par-dessus. Une ombre n'est jamais peinte sous sa propre boîte.</p></div>
+<div class="cap" data-t="26" data-step="body recouvre tout"><h3>4. body recouvre tout</h3><p>body est peint après html. Il remplit sa boîte, et sa troisième ombre, opaque, couvre tout le reste. Les ombres de html ont disparu.</p></div>
+<div class="cap" data-t="35" data-step="Ombre 1, en haut à gauche"><h3>5. Ombre 1, en haut à gauche</h3><p>Une copie de body part vers la gauche et vers le haut, puis grandit de <code>34q</code> de chaque côté. La cible a ses bords à x&nbsp;=&nbsp;220 et y&nbsp;=&nbsp;170.</p></div>
+<div class="cap" data-t="45" data-step="Ombre 2, en bas à droite"><h3>6. Ombre 2, en bas à droite</h3><p>Les mêmes nombres, sans les signes moins. La cible a ses bords à x&nbsp;=&nbsp;180 et y&nbsp;=&nbsp;130.</p></div>
+<div class="cap" data-t="53" data-step="Le chevauchement"><h3>7. Le chevauchement</h3><p>Les deux copies se croisent au centre. Deux couches de violet transparent y seraient plus sombres. Mais ce carré est sous body, où ses ombres ne sont pas peintes.</p></div>
+<div class="cap" data-t="61" data-step="Résultat" data-live="108 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 108 caractères</h3><p>Le rectangle, les deux violets et le rouge viennent tous de body.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="One margin, two boxes"><h3>1. One margin, two boxes</h3><p><code>*</code> matches html and body. html loses 60px on each side, and 40px at the top and at the bottom. body, inside it, loses the same a second time.</p></div>
+<div class="cap" data-t="9" data-step="The background goes to the canvas"><h3>2. The background goes to the canvas</h3><p>The background of html doesn't stay in its box. It fills the 400&nbsp;×&nbsp;300px of the canvas.</p></div>
+<div class="cap" data-t="16" data-step="The shadows of html"><h3>3. The shadows of html</h3><p>The third one covers everything except the box of html. The two others go on top. A shadow is never painted under its own box.</p></div>
+<div class="cap" data-t="26" data-step="body covers it all"><h3>4. body covers it all</h3><p>body is painted after html. It fills its box, and its third shadow, opaque, covers everything else. The shadows of html are gone.</p></div>
+<div class="cap" data-t="35" data-step="Shadow 1, top left"><h3>5. Shadow 1, top left</h3><p>A copy of body moves left and up, then grows by <code>34q</code> on each side. The target has its edges at x&nbsp;=&nbsp;220 and y&nbsp;=&nbsp;170.</p></div>
+<div class="cap" data-t="45" data-step="Shadow 2, bottom right"><h3>6. Shadow 2, bottom right</h3><p>The same numbers, without the minus signs. The target has its edges at x&nbsp;=&nbsp;180 and y&nbsp;=&nbsp;130.</p></div>
+<div class="cap" data-t="53" data-step="The overlap"><h3>7. The overlap</h3><p>The two copies cross in the center. Two layers of see-through purple would be darker there. But this square is under body, where its shadows are not painted.</p></div>
+<div class="cap" data-t="61" data-step="Result" data-live="108 characters · 100% match"><h3>8. Result: 108 characters</h3><p>The rectangle, the two purples and the red all come from body.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1109 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const Q = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  /* colors as [r, g, b]: teaching color, real color */
+  const mix = (k, a, b) => a.map((v, i) => (v * k + b[i] * (1 - k)).toFixed(1)).join(' ');
+  const ORANGE = [227, 143, 102], RED = [170, 68, 95], NAVY = [51, 34, 119];
+  const T = { html: [69, 196, 134], hred: [44, 125, 104], hnavy: [10, 40, 60], body: [255, 212, 94], s1: [0, 70, 190], s2: [120, 20, 160], s3: [240, 138, 155] };
+  /* offsets and spread rounded to the pixels of the target: 97q → 92px, 87q → 82px, 34q → 32px */
+  const DX = 92, DY = 82, SP = 32;
+  const put = (e, x, y, w, h, o) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.opacity = o; };
+  const W = { h1: [2, 9], b1: [5, 9], h2: [11, 16], h3: [17, 26], b4: [28, 35], r4: [31.4, 35], x5: [41, 45], y5: [41, 45], x6: [49.4, 53], y6: [49.4, 53], o7: [55.6, 61] };
+  return (t) => {
+    const k = fig.dataset.teach === '1' ? 1 - pr(t, 61.4, 62.6) : 0;
+    const line = 1 - pr(t, 61.4, 62.4);
+    const { canvas, html, body } = E;
+    canvas.style.background = `rgb(${mix(k, T.html, ORANGE)} / ${pr(t, 9.6, 11)})`;
+    /* html: red first, then the second purple, then the first one, as Chrome paints them */
+    const hr = pr(t, 16.8, 19.2), h2 = pr(t, 20, 22), h1 = pr(t, 22.4, 24.4);
+    html.style.boxShadow = [
+      `${-DX * h1}px ${-DY * h1}px 0 ${SP * h1}px rgb(${mix(k, T.hnavy, NAVY)} / .6)`,
+      `${DX * h2}px ${DY * h2}px 0 ${SP * h2}px rgb(${mix(k, T.hnavy, NAVY)} / .6)`,
+      `0 0 0 ${864 * hr}px rgb(${mix(k, T.hred, RED)})`].join(',');
+    const m1 = pr(t, 35.8, 38), g1 = pr(t, 38.6, 40.6), m2 = pr(t, 45.6, 47.4), g2 = pr(t, 47.6, 49.2), br = pr(t, 29, 31.4);
+    body.style.background = `rgb(${mix(k, T.body, ORANGE)} / ${pr(t, 26.8, 28)})`;
+    body.style.boxShadow = [
+      `${-DX * m1}px ${-DY * m1}px 0 ${SP * g1}px rgb(${mix(k, T.s1, NAVY)} / .6)`,
+      `${DX * m2}px ${DY * m2}px 0 ${SP * g2}px rgb(${mix(k, T.s2, NAVY)} / .6)`,
+      `0 0 0 ${864 * br}px rgb(${mix(k, T.s3, RED)})`].join(',');
+    Q.html.style.opacity = Math.min(pr(t, 0.4, 1.4), 1 - pr(t, 29, 30));
+    Q.body.style.opacity = Math.min(pr(t, 3.4, 4.4), line);
+    const see = win(t, 53.6, 61.6);
+    const box = (e, s, m, g, o) => put(e, 120 + s * DX * m - SP * g, 80 + s * DY * m - SP * g, 160 + 2 * SP * g, 140 + 2 * SP * g, o);
+    box(Q.s1, -1, m1, g1, Math.max(win(t, 35.4, 45), see));
+    box(Q.s2, 1, m2, g2, Math.max(win(t, 45.2, 53.6), see));
+    const o = win(t, 54.6, 61.6);
+    Q.over.style.opacity = o;
+    Q.over.style.background = k > 0.5 ? '#4345b1' : '#462672';
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 60 = 280 · 280 − 2 × 60 = 160px'
+      : t < 16 ? 'html' + c + '#E38F66 → 400 × 300px'
+      : t < 26 ? '#3279 = #332277, ' + (fr ? '60\u00a0%' : '60%')
+      : t < 35 ? '9in = 9 × 96 = 864px'
+      : t < 45 ? n('280 − 59.53 = 220.47 · 220 − 50.08 = 169.92')
+      : t < 53 ? n('120 + 59.53 = 179.53 · 80 + 50.08 = 130.08')
+      : t < 61 ? (fr ? 'une couche' : 'one layer') + c + '#632f6d · ' + (fr ? 'deux' : 'two') + c + '#462672'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
