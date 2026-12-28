@@ -1,0 +1,110 @@
+<figure class="anim t1019" data-duration="72" data-scene="t1019" data-wide="-50 -40 500 380" data-off-label="-46 304" style="--bg:#62306d">
+<style>
+.t1019 .scene [data-b],.t1019 .scene [data-f]{position:absolute;box-sizing:border-box;left:0;top:0}
+.t1019 .scene [data-f]{border:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t1019 .scene [data-f="old"]{border-style:dashed}
+.t1019 .scene [data-r]{position:absolute;box-sizing:border-box;opacity:0;border:0 dashed #fff}
+.t1019 .scene [data-o]{position:absolute;left:200px;top:0;width:calc(9px * var(--k, 1));height:calc(9px * var(--k, 1));margin:calc(-4.5px * var(--k, 1)) 0 0 calc(-4.5px * var(--k, 1));border-radius:50%;background:#fff;opacity:0}
+.t1019 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1019 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1019 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, un anneau jaune pâle au centre du canevas, avec un morceau orange en haut, aux côtés droits et verticaux{% else %}On a purple background, a pale yellow ring at the center of the canvas, with an orange piece at the top, whose sides are straight and vertical{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-f="old" style="left:175px;top:0;width:50px;height:201px"></div><div data-f="body"></div>
+<div data-r="h1" style="left:200px;top:150px;width:60px;border-top-width:calc(1.5px * var(--k, 1))"></div><div data-r="v1" style="left:200px;top:150px;height:100px;border-left-width:calc(1.5px * var(--k, 1))"></div>
+<div data-r="a6" style="left:165px;top:95px;width:105px;border-top-width:calc(1.5px * var(--k, 1))"></div><div data-r="b6" style="left:165px;top:205px;width:105px;border-top-width:calc(1.5px * var(--k, 1))"></div>
+<div data-o></div>
+<span class="zlab" data-l="a1" style="--x:232px;--y:136px">60px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:268px">100px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:28px">body{% if include.lang == "fr" %}&nbsp;:{% else %}:{% endif %} 384 × 284px</span>
+<span class="zlab" data-l="a3" style="--x:282px;--y:26px">50 × 300px</span>
+<span class="zlab" data-l="a4" style="--x:282px;--y:26px">50 × 201px</span>
+<span class="zlab" data-l="b4" style="--x:266px;--y:100px">{% if include.lang == "fr" %}y = 100,5{% else %}y = 100.5{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:262px;--y:150px">y = 150</span>
+<span class="zlab" data-l="a6" style="--x:298px;--y:95px">y = 95</span>
+<span class="zlab" data-l="b6" style="--x:298px;--y:205px">y = 205</span>
+<span class="zlab" data-l="c6" style="--x:200px;--y:180px">y = 201</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:268px">html</span>
+<span class="zlab" data-l="b7" style="--x:35px;--y:218px">body</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:color-mix(in srgb,#3ecf8e 55%,#62306d)"></i>{% if include.lang == "fr" %}violet de html{% else %}purple of html{% endif %}</span><span><i style="--c:color-mix(in srgb,#3fb3ff 50%,#62306d)"></i>{% if include.lang == "fr" %}violet de body{% else %}purple of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{background:<span data-on="1">radial-gradient(1q,#62306D 60px,</span><span data-on="1 2" data-tone="2">var(--c,#F7EC7D)</span><span data-on="1">0 25vw,#62306D)</span><span data-on="5">fixed</span>;*{<span data-on="2 7">--c:#E38F66</span>;<span data-on="3">margin:0 175</span> <span data-on="4 6">99</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un anneau sur html"><h3>1. Un anneau sur html</h3><p>Le dégradé est violet jusqu'à 60px, jaune jusqu'à <code>25vw</code>, puis encore violet. html n'a pas de <code>--c</code>, il prend donc le jaune écrit après la virgule.</p></div>
+<div class="cap" data-t="9" data-step="Le même, en orange, sur body"><h3>2. Le même, en orange, sur body</h3><p>body reçoit le même dégradé, mais il a un <code>--c</code> orange. Avec ses marges par défaut de 8px, il couvre tout l'anneau jaune.</p></div>
+<div class="cap" data-t="18" data-step="50px de large"><h3>3. 50px de large</h3><p>175px de marge de chaque côté laissent une bande de 50px. body coupe l'anneau orange tout droit, à x = 175 et x = 225. Il reste deux morceaux, en haut et en bas.</p></div>
+<div class="cap" data-t="27" data-step="99px de moins en bas"><h3>4. 99px de moins en bas</h3><p>body s'arrête à y&nbsp;=&nbsp;201. Mais sans <code>fixed</code>, son dégradé est centré dans sa boîte. Le centre monte avec elle, et les deux anneaux ne coïncident plus.</p></div>
+<div class="cap" data-t="37" data-step="fixed remet le centre"><h3>5. <code>fixed</code> remet le centre</h3><p>Le dégradé se place maintenant par rapport à la fenêtre de la page, comme celui de html. Les deux anneaux ont le même centre et les mêmes rayons.</p></div>
+<div class="cap" data-t="46" data-step="La fin de body, dans le trou"><h3>6. La fin de body, dans le trou</h3><p>body finit dans le trou, violet sur violet&nbsp;: son bord du bas ne se voit pas. Il peut s'arrêter n'importe où de y&nbsp;=&nbsp;95 à y&nbsp;=&nbsp;205, l'image reste la même.</p></div>
+<div class="cap" data-t="57" data-step="Ce que body cache"><h3>7. Ce que body cache</h3><p>Ici, je décale body vers la gauche. Dessous, l'anneau jaune de html est entier. L'orange en couvre 2&nbsp;036 pixels, sans déborder.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="118 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 118 caractères</h3><p>Un dégradé peint deux fois, une variable pour changer une couleur, et une boîte qui finit dans le trou.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A ring on html"><h3>1. A ring on html</h3><p>The gradient is purple up to 60px, yellow up to <code>25vw</code>, then purple again. html has no <code>--c</code>, so it takes the yellow written after the comma.</p></div>
+<div class="cap" data-t="9" data-step="The same one, in orange, on body"><h3>2. The same one, in orange, on body</h3><p>body gets the same gradient, but it has an orange <code>--c</code>. With its default margins of 8px, it covers the whole yellow ring.</p></div>
+<div class="cap" data-t="18" data-step="50px wide"><h3>3. 50px wide</h3><p>A margin of 175px on each side leaves a strip of 50px. body cuts the orange ring straight, at x = 175 and x = 225. Two pieces are left, at the top and at the bottom.</p></div>
+<div class="cap" data-t="27" data-step="99px less at the bottom"><h3>4. 99px less at the bottom</h3><p>body stops at y&nbsp;=&nbsp;201. But without <code>fixed</code>, its gradient is centered in its box. The center goes up with it, and the two rings no longer line up.</p></div>
+<div class="cap" data-t="37" data-step="fixed puts the center back"><h3>5. <code>fixed</code> puts the center back</h3><p>The gradient is now placed in the window of the page, like the one of html. The two rings have the same center and the same radii.</p></div>
+<div class="cap" data-t="46" data-step="The end of body, in the hole"><h3>6. The end of body, in the hole</h3><p>body ends in the hole, purple on purple: its bottom edge does not show. It can stop anywhere from y&nbsp;=&nbsp;95 to y&nbsp;=&nbsp;205, the picture stays the same.</p></div>
+<div class="cap" data-t="57" data-step="What body hides"><h3>7. What body hides</h3><p>Here, I move body to the left. Under it, the yellow ring of html is whole. The orange covers 2,036 of its pixels, and nothing else.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="118 characters · 100% match"><h3>8. Result: 118 characters</h3><p>One gradient painted twice, one variable to change a color, and one box that ends in the hole.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1019 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const by = (k) => Object.fromEntries($$(`.scene [data-${k}]`).map((e) => [e.dataset[k], e]));
+  const B = by('b'), F = by('f'), R = by('r'), dot = fig.querySelector('.scene [data-o]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PURPLE = '#62306d', YELLOW = '#f7ec7d', ORANGE = '#e38f66';
+  const ring = (y, x, ink, back) => `radial-gradient(circle at ${x}px ${y}px, ${back} 60px, ${ink} 0 100px, ${back} 0)`;
+  const put = (e, x, y, w, h) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = w + 'px'; e.style.height = h + 'px'; };
+  const W = { a1: [2, 9], b1: [3.4, 9], a2: [11, 18], a3: [21.4, 27], a4: [30.4, 37], b4: [31.4, 37], a5: [40.2, 46], a6: [48.6, 57], b6: [48.6, 57], c6: [46.6, 49.6], a7: [60.4, 67], b7: [60.4, 67] };
+  const L = { h1: [1.6, 9], v1: [3, 9], a6: [48.2, 57], b6: [48.2, 57] };
+  return (t) => {
+    const end = pr(t, 67.4, 68.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    /* boxes measured in Chrome: body is 8,8 384x284 with its default margins, 175,0 50x300 with margin:0 175, and 50x201 with the 99 */
+    const s = pr(t, 19, 21), m = pr(t, 28, 30);
+    const x = 8 + 167 * s, y = 8 - 8 * s, w = 384 - 334 * s;
+    const stop = 201 - 106 * pr(t, 49.8, 51.6) + 110 * pr(t, 52, 54) - 4 * pr(t, 54.8, 55.6);
+    const h = t < 47 ? 284 + 16 * s - 99 * m : stop;
+    /* without fixed, the center is the one of the box; with it, the one of the window */
+    const cy = t < 37 ? y + h / 2 : 100.5 + 49.5 * pr(t, 37.8, 39.8);
+    const away = pr(t, 58, 60.2) * (1 - pr(t, 64.6, 66.6)), dx = -165 * away;
+    put(B.html, 0, 0, 400, 300); put(B.body, x + dx, y, w, h); put(F.body, x + dx, y, w, h);
+    B.html.style.background = ring(150, 200, YELLOW, mix(teach * 0.55, '#3ecf8e', PURPLE));
+    B.body.style.background = ring(cy - y, 200 - x, ORANGE, mix(teach * 0.5, '#3fb3ff', PURPLE));
+    B.html.style.opacity = pr(t, 0.2, 1.2);
+    B.body.style.opacity = pr(t, 9.4, 10.6);
+    F.body.style.opacity = pr(t, 9.4, 10.6) * (1 - end);
+    F.old.style.opacity = away;
+    dot.style.top = cy + 'px';
+    dot.style.opacity = Math.max(win(t, 1.4, 9), win(t, 27.4, 46));
+    for (const n in R) R[n].style.opacity = win(t, ...L[n]);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '25vw = ' + (fr ? '25\u00a0%' : '25%') + ' × 400 = 100px'
+      : t < 18 ? '--c' + c + '#F7EC7D → #E38F66'
+      : t < 27 ? '400 − 2 × 175 = 50px'
+      : t < 37 ? (fr ? '300 − 99 = 201 · 201 / 2 = 100,5' : '300 − 99 = 201 · 201 / 2 = 100.5')
+      : t < 46 ? '400 / 2 = 200 · 300 / 2 = 150'
+      : t < 57 ? '300 − 205 = 95 · 300 − 95 = 205'
+      : t < 67 ? 'orange' + c + (fr ? '2\u00a0036 pixels' : '2,036 pixels')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
