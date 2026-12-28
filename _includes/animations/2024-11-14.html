@@ -1,0 +1,128 @@
+<figure class="anim t1114" data-duration="70" data-scene="t1114" data-wide="-440 -145 1280 590" data-off-label="-434 -139" style="--bg:#243d83">
+<style>
+.t1114 .scene [data-b]{box-sizing:border-box}
+.t1114 .scene .t1114-page{left:-700px;top:-400px;width:1800px;height:1100px;background:#fff}
+.t1114 .scene .t1114-fill{background:#243d83}
+.t1114 .scene .t1114-html{left:90px;top:60px;width:220px;height:180px}
+.t1114 .scene .t1114-body{left:-410px;top:90px;width:1220px;height:120px}
+.t1114 .scene .t1114-end{left:690px;top:90px;width:120px;height:120px;border-radius:0 60px 60px 0}
+.t1114 .scene .t1114-line{outline:calc(2px * var(--k, 1)) dashed;z-index:52;pointer-events:none}
+.t1114 .scene .t1114-html.t1114-line{outline-color:#ff4f9a}
+.t1114 .scene .t1114-body.t1114-line{outline-color:#12a8c4}
+.t1114 .scene .t1114-disc{left:90px;top:60px;width:180px;height:180px;border-radius:50%;outline:calc(2px * var(--k, 1)) dashed #fff;outline-offset:calc(-2px * var(--k, 1));z-index:52}
+.t1114 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1114 .legend .t1114-dash{background:none;border:2px dashed var(--c);box-shadow:none;box-sizing:border-box}
+.t1114 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1114 .scene .zlab{font-size:9.5px;padding:0 3px}}
+@media (min-width:701px){.t1114{container-type:inline-size}.t1114 .anim-col{grid-template-columns:minmax(0,1fr)}.t1114[data-view="wide"] .stage{width:100cqw}.t1114[data-view="wide"] .anim-side{margin-top:calc(100cqw * 590 / 1280 + 14px)}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond jaune pâle, une pilule coupée à plat en haut et en bas, bleu marine à gauche et verte à droite{% else %}On a pale yellow background, a pill cut flat at the top and at the bottom, navy blue on the left and green on the right{% endif %}"><div class="scene">
+<div class="t1114-page"></div><div class="t1114-fill"></div>
+<div class="t1114-html" data-b="html"></div><div class="t1114-body" data-b="body"></div><div class="t1114-end"></div>
+<div class="t1114-html t1114-line" data-o="html"></div><div class="t1114-body t1114-line" data-o="body"></div>
+<div class="t1114-disc"></div>
+<span class="zlab" data-l="html">html 220 × 180</span>
+<span class="zlab" data-l="body">body 1220 × 120</span>
+<span class="zlab" data-l="r1">90px</span>
+<span class="zlab" data-l="r2">60px</span>
+<span class="zlab" data-l="page">{% if include.lang == "fr" %}la page{% else %}the page{% endif %}</span>
+<span class="zlab" data-l="see">{% if include.lang == "fr" %}body, transparent{% else %}body, see-through{% endif %}</span>
+<span class="zlab" data-l="hole">{% if include.lang == "fr" %}le trou{% else %}the hole{% endif %}</span>
+<span class="zlab" data-l="g">40px</span>
+<span class="zlab" data-l="d">{% if include.lang == "fr" %}disque 180px{% else %}180px disc{% endif %}</span>
+<span class="zlab" data-l="cut1">y = 90</span>
+<span class="zlab" data-l="cut2">y = 210</span>
+<span class="zlab" data-l="e1">x = -410</span>
+<span class="zlab" data-l="e2">x = 810</span>
+</div>
+</div>
+<div class="legend"><span><i class="t1114-dash" style="--c:#ff4f9a"></i>html</span><span><i class="t1114-dash" style="--c:#12a8c4"></i>body</span>
+{%- if include.lang == "fr" %}<span><i style="--c:#ff9d4d"></i>ombre jaune de html</span><span><i style="--c:#c39bff"></i>ombre jaune de body</span><span><i style="--c:#61a74e"></i>ombre verte de html</span><span><i style="--c:#ff6f61"></i>ombre verte de body</span>
+{%- else %}<span><i style="--c:#ff9d4d"></i>html's yellow shadow</span><span><i style="--c:#c39bff"></i>body's yellow shadow</span><span><i style="--c:#61a74e"></i>html's green shadow</span><span><i style="--c:#ff6f61"></i>body's green shadow</span>
+{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{box-shadow:<span data-on="4 6">0 0 0 2in#FADE8B</span>,<span data-on="5 7">inset -5ch 0#61A74E</span>;<span data-on="2">border-radius:2in</span>;<span data-on="1">margin:60 90</span>;*{<span data-on="3" data-tone="2">background:#243D83</span>;<span data-on="1 7">margin:30-500</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html fait 220 × 180px, au centre. body est dedans, mais ses marges de -500px le font dépasser des deux côtés. Il fait 1220px de large et 120px de haut.</p></div>
+<div class="cap" data-t="9" data-step="Des bouts ronds"><h3>2. Des bouts ronds</h3><p>Un rayon de <code>2in</code>, soit 192px, est trop grand pour ces boîtes. Le navigateur le réduit à la moitié de leur hauteur&nbsp;: 90px pour html, 60px pour body. Ce sont deux pilules.</p></div>
+<div class="cap" data-t="18" data-step="La couleur passe au fond"><h3>3. La couleur passe au fond</h3><p>html n'a pas de fond. Celui de body va donc à toute la page, derrière tout le reste. body lui-même reste transparent.</p></div>
+<div class="cap" data-t="28" data-step="L'ombre jaune de html"><h3>4. L'ombre jaune de html</h3><p>Elle dépasse de 192px de chaque côté et couvre tout le canevas. Il n'y a pas d'ombre sous la boîte elle-même&nbsp;: la page se voit dans ce trou.</p></div>
+<div class="cap" data-t="37" data-step="L'ombre verte de html"><h3>5. L'ombre verte de html</h3><p>Une ombre <code>inset</code> se peint dans la boîte. Décalée de 40px vers la gauche, elle laisse une bande verte à droite. Le bleu qui reste est un disque de 180px.</p></div>
+<div class="cap" data-t="47" data-step="L'ombre jaune de body"><h3>6. L'ombre jaune de body</h3><p>body a la même ombre, peinte par-dessus html. Elle couvre tout au-dessus de y&nbsp;=&nbsp;90 et au-dessous de y&nbsp;=&nbsp;210. La pilule est coupée à plat.</p></div>
+<div class="cap" data-t="56" data-step="Les bouts de body"><h3>7. Les bouts de body</h3><p>body a aussi une bande verte et des bouts ronds. Avec les -500px, ils sont loin du canevas. On n'y voit que son milieu, transparent.</p></div>
+<div class="cap" data-t="64" data-step="Résultat" data-live="122 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 122 caractères</h3><p>La couleur de body est derrière html, son ombre est devant.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html is 220 × 180px, in the center. body is inside it, but its margins of -500px make it stick out on both sides. It is 1220px wide and 120px high.</p></div>
+<div class="cap" data-t="9" data-step="Round ends"><h3>2. Round ends</h3><p>A radius of <code>2in</code>, 192px, is too big for these boxes. The browser cuts it down to half their height: 90px for html, 60px for body. They are two pills.</p></div>
+<div class="cap" data-t="18" data-step="The color goes to the back"><h3>3. The color goes to the back</h3><p>html has no background. So the one of body goes to the whole page, behind everything else. body itself stays see-through.</p></div>
+<div class="cap" data-t="28" data-step="The yellow shadow of html"><h3>4. The yellow shadow of html</h3><p>It sticks out by 192px on every side and covers the whole canvas. There is no shadow under the box itself: the page shows in this hole.</p></div>
+<div class="cap" data-t="37" data-step="The green shadow of html"><h3>5. The green shadow of html</h3><p>An <code>inset</code> shadow is painted inside the box. Moved 40px to the left, it leaves a green band on the right. The blue that is left is a 180px disc.</p></div>
+<div class="cap" data-t="47" data-step="The yellow shadow of body"><h3>6. The yellow shadow of body</h3><p>body has the same shadow, painted over html. It covers everything above y&nbsp;=&nbsp;90 and below y&nbsp;=&nbsp;210. The pill is cut flat.</p></div>
+<div class="cap" data-t="56" data-step="The ends of body"><h3>7. The ends of body</h3><p>body has a green band and round ends too. With the -500px, they are far from the canvas. Only its see-through middle is there.</p></div>
+<div class="cap" data-t="64" data-step="Result" data-live="122 characters · 100% match"><h3>8. Result: 122 characters</h3><p>The color of body is behind html, its shadow is in front.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1114 = (fig) => {
+  const q = (s) => fig.querySelector(s), live = q('.live'), fill = q('.t1114-fill'), disc = q('.t1114-disc'), end = q('.t1114-end');
+  const all = (s, k) => Object.fromEntries([...fig.querySelectorAll(s)].map((e) => [e.dataset[k], e]));
+  const B = all('.scene [data-b]', 'b'), O = all('.scene [data-o]', 'o'), Z = all('.scene [data-l]', 'l');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const lerp = (a, b, k) => a + (b - a) * k;
+  return (t) => {
+    const wide = fig.dataset.view === 'wide';
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 64.4, 66) : 0;
+    const rd = pr(t, 9.8, 12), sh = pr(t, 28.8, 31.4), gh = pr(t, 37.8, 40), sb = pr(t, 47.8, 50.4), gb = pr(t, 56.8, 59);
+    const line = 1 - pr(t, 64.4, 65.4);
+    B.html.style.borderRadius = O.html.style.borderRadius = 90 * rd + 'px';
+    B.body.style.borderRadius = O.body.style.borderRadius = 60 * rd + 'px';
+    B.html.style.boxShadow = `0 0 0 ${192 * sh}px ${mix(teach, '#ff9d4d', '#fade8b')},inset ${-40 * gh}px 0 #61a74e`;
+    B.body.style.boxShadow = `0 0 0 ${192 * sb}px ${mix(teach, '#c39bff', '#fade8b')}`;
+    /* the green of body only shows at its right end: a box of its own keeps it from tinting the edges of body */
+    end.style.boxShadow = gb > 0 ? `inset ${-40 * gb}px 0 ${mix(teach, '#ff6f61', '#61a74e')}` : 'none';
+    B.html.style.opacity = sh > 0 ? 1 : 0; B.body.style.opacity = sb > 0 ? 1 : 0;
+    /* the color of body: first in its box, then behind everything */
+    const go = pr(t, 20.6, 23.4);
+    fill.style.opacity = pr(t, 18.6, 19.6);
+    fill.style.left = lerp(-410, -700, go) + 'px'; fill.style.top = lerp(90, -400, go) + 'px';
+    fill.style.width = lerp(1220, 1800, go) + 'px'; fill.style.height = lerp(120, 1100, go) + 'px';
+    fill.style.borderRadius = 60 * (1 - go) + 'px';
+    O.html.style.opacity = pr(t, 0.3, 1.2) * line; O.body.style.opacity = pr(t, 3, 4) * line;
+    disc.style.opacity = win(t, 41.4, 47);
+    const put = (l, x, y, v) => { Z[l].style.setProperty('--x', x + 'px'); Z[l].style.setProperty('--y', y + 'px'); Z[l].style.opacity = v; };
+    put('html', 200, wide ? 30 : 42, win(t, 1, 9));
+    put('body', wide ? 580 : 200, 150, win(t, 4, 9));
+    put('r1', 118, wide ? 40 : 52, win(t, 12, 18));
+    put('r2', wide ? 776 : 345, wide ? 64 : 150, wide ? win(t, 12.4, 18) : 0);
+    put('page', wide ? 590 : 200, wide ? 340 : 268, win(t, 23.4, 28));
+    put('see', wide ? 590 : 200, 150, win(t, 23.8, 28));
+    put('hole', 200, 150, win(t, 31.4, 37));
+    put('g', wide ? 356 : 290, 150, win(t, 40, 47));
+    put('d', wide ? 170 : 180, wide ? 30 : 150, win(t, 41.4, 47));
+    put('cut1', wide ? 480 : 200, wide ? 62 : 74, win(t, 50.4, 56));
+    put('cut2', wide ? 480 : 200, wide ? 238 : 226, win(t, 50.4, 56));
+    put('e1', -330, 64, wide ? win(t, 57, 64.3) : 0);
+    put('e2', 740, 64, wide ? win(t, 59, 64.3) : 0);
+    live.textContent = t < 9 ? (t < 4 ? '400 − 2 × 90 = 220px · 300 − 2 × 60 = 180px' : '220 + 2 × 500 = 1220px · 180 − 2 × 30 = 120px')
+      : t < 18 ? '180 / 2 = 90px · 120 / 2 = 60px'
+      : t < 28 ? (fr ? 'fond de body → page' : 'background of body → page')
+      : t < 37 ? '2in = 2 × 96 = 192px'
+      : t < 47 ? '5ch = 5 × 8 = 40px · 220 − 40 = 180px'
+      : t < 56 ? '60 + 30 = 90 · 240 − 30 = 210'
+      : t < 64 ? '90 − 500 = -410 · 310 + 500 = 810'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
