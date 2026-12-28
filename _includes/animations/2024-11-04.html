@@ -1,0 +1,112 @@
+<figure class="anim t1104" data-duration="77" data-scene="t1104" data-wide="-60 -75 520 585" data-off-label="-56 487" style="--bg:#2f5a76">
+<style>
+.t1104 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;height:40px;border:0 solid #f5bb60;border-width:0 40px;outline-style:solid;outline-width:calc(1.5px * var(--k, 1));outline-offset:calc(-1.5px * var(--k, 1))}
+.t1104 .scene [data-h]{position:absolute;box-sizing:border-box;left:0;top:0;width:400px;height:300px;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1104 .scene [data-m]{position:absolute;box-sizing:border-box;left:290px;width:0;border-left:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1104:is([data-step="4"],[data-step="5"],[data-step="6"]) .scene .off-lab.in-canvas{left:0!important;top:0!important;transform:scale(var(--k, 1))}
+.t1104:is([data-step="7"],[data-step="8"]) .scene .off-lab.in-canvas{left:120px!important}
+.t1104[data-view="canvas"] .scene [data-l="c1"]{--x:300px!important}
+.t1104[data-view="canvas"] .scene [data-l="c2"]{--x:290px!important;--y:200px!important}
+.t1104 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1104 .scene .zlab{left:0;top:0;transform:translate(var(--x),var(--y)) scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:0 4px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1104 .scene .zlab{font-size:9.5px;padding:0 2px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu foncé, un escalier jaune orangé monte depuis les deux coins du bas et se rejoint en haut au centre, comme une pyramide creuse{% else %}On a dark blue background, orange-yellow stairs go up from both bottom corners and meet at the top center, like a hollow pyramid{% endif %}"><div class="scene">
+<div data-h></div><div data-m style="top:0;height:170px"></div><div data-m style="top:170px;height:170px"></div>
+<div data-b></div><div data-b></div><div data-b></div><div data-b></div><div data-b></div><div data-b></div><div data-b></div>
+<span class="zlab" data-n>body</span><span class="zlab" data-n>p</span><span class="zlab" data-n>dt</span><span class="zlab" data-n>dl</span><span class="zlab" data-n>p</span><span class="zlab" data-n>dt</span><span class="zlab" data-n>p</span>
+<span class="zlab" data-l="html" style="--x:200px;--y:190px">html</span>
+<span class="zlab" data-l="m1" style="--x:290px;--y:100px">170px</span>
+<span class="zlab" data-l="m2" style="--x:290px;--y:255px">170px</span>
+<span class="zlab" data-l="c1" style="--x:424px;--y:280px">-80px</span>
+<span class="zlab" data-l="c2" style="--x:396px;--y:220px">-160px</span>
+<span class="zlab" data-l="c3" style="--x:356px;--y:160px">-240px</span>
+<span class="zlab" data-l="c4" style="--x:316px;--y:100px">-320px</span>
+<span class="zlab" data-l="c5" style="--x:276px;--y:40px">-400px</span>
+</div>
+</div>
+<div class="legend">{% if include.lang == "fr" %}<span><i style="--c:#45c486"></i>body, dl, dernier p</span><span><i style="--c:#a99bff"></i>p vide</span><span><i style="--c:#ff7a66"></i>dt</span>{% else %}<span><i style="--c:#45c486"></i>body, dl, last p</span><span><i style="--c:#a99bff"></i>empty p</span><span><i style="--c:#ff7a66"></i>dt</span>{% endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1 7">&lt;p></span><span data-on="1">&lt;dt></span><span data-on="2">&lt;dl></span><span data-on="2 7">&lt;p></span><span data-on="2">&lt;dt>&lt;p></span>&lt;style>*{background:#2f5a76;<span data-on="3">margin:170 0-170</span>;*{<span data-on="2" data-tone="2">border-inline:10vw solid#f5bb60</span>;<span data-on="1" data-tone="2">height:40</span>;<span data-on="4 5 6">translate:0-5pc</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un p, puis un dt"><h3>1. Un p, puis un dt</h3><p>Un p ne peut pas contenir de dt. <code>&lt;dt></code> ferme donc le p, qui reste vide. body a deux enfants, l'un sous l'autre. Chaque boîte fait 40px de haut. Ici, toutes les marges sont encore à 0.</p></div>
+<div class="cap" data-t="9" data-step="Pareil dans le dt"><h3>2. Pareil dans le dt</h3><p>Le dt contient un dl. Dans le dl, encore un p vide et un dt. Dans ce dt, le dernier p. Chaque niveau est entre les bordures du précédent, et perd 80px de large.</p></div>
+<div class="cap" data-t="19" data-step="170px, deux fois"><h3>3. 170px, deux fois</h3><p>La marge de html descend tout de 170px. Celles des boîtes imbriquées fusionnent, et ne comptent qu'une fois&nbsp;: encore 170px. Entre un p et son dt, -170 et 170 s'annulent.</p></div>
+<div class="cap" data-t="30" data-step="body monte"><h3>4. body monte</h3><p><code>5pc</code> fait 80px. body monte de 80px, avec tout son contenu. Ses deux bordures arrivent en bas du canevas.</p></div>
+<div class="cap" data-t="38" data-step="p et dt montent encore"><h3>5. p et dt montent encore</h3><p>Ils ont suivi body, puis ils montent eux aussi de 80px. p se place deux rangées au-dessus de body. dt, une rangée plus bas, remplit le trou.</p></div>
+<div class="cap" data-t="48" data-step="Et ainsi de suite"><h3>6. Et ainsi de suite</h3><p>Chaque niveau ajoute ses 80px à ceux de ses parents. Le dl monte en tout de 240px, le p et le dt suivants de 320px, le dernier p de 400px.</p></div>
+<div class="cap" data-t="60" data-step="Sans les p vides"><h3>7. Sans les p vides</h3><p>Sans eux, une rangée sur deux est vide, et le dernier p sort du canevas. Chaque p vide ajoute une rangée, et fait descendre son dt de 40px.</p></div>
+<div class="cap" data-t="72" data-step="Résultat" data-live="125 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 125 caractères</h3><p>Sept boîtes de même hauteur, sur cinq niveaux. Les marches hautes sont faites d'un p et d'un dt.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A p, then a dt"><h3>1. A p, then a dt</h3><p>A p can't hold a dt. So <code>&lt;dt></code> closes the p, which stays empty. body has two children, one below the other. Each box is 40px high. Here, all the margins are still 0.</p></div>
+<div class="cap" data-t="9" data-step="The same inside the dt"><h3>2. The same inside the dt</h3><p>The dt holds a dl. In the dl, an empty p and a dt again. In that dt, the last p. Each level sits between the borders of the one before, and loses 80px of width.</p></div>
+<div class="cap" data-t="19" data-step="170px, twice"><h3>3. 170px, twice</h3><p>The margin of html moves everything down by 170px. Those of the nested boxes merge, and count only once: 170px more. Between a p and its dt, -170 and 170 cancel out.</p></div>
+<div class="cap" data-t="30" data-step="body goes up"><h3>4. body goes up</h3><p><code>5pc</code> is 80px. body goes up by 80px, with everything inside it. Its two borders land at the bottom of the canvas.</p></div>
+<div class="cap" data-t="38" data-step="p and dt go up again"><h3>5. p and dt go up again</h3><p>They followed body, then they go up by 80px too. p lands two rows above body. dt, one row lower, fills the gap.</p></div>
+<div class="cap" data-t="48" data-step="And so on"><h3>6. And so on</h3><p>Each level adds its 80px to those of its parents. The dl goes up by 240px in all, the next p and dt by 320px, the last p by 400px.</p></div>
+<div class="cap" data-t="60" data-step="Without the empty p"><h3>7. Without the empty p</h3><p>Without them, every other row is empty, and the last p leaves the canvas. Each empty p adds a row, and pushes its dt down by 40px.</p></div>
+<div class="cap" data-t="72" data-step="Result" data-live="125 characters · 100% match"><h3>8. Result: 125 characters</h3><p>Seven boxes of the same height, on five levels. The tall steps are made of a p and a dt.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1104 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const boxes = $$('.scene [data-b]'), names = $$('.scene [data-n]'), labels = $$('.scene [data-l]'), bars = $$('.scene [data-m]'), html = fig.querySelector('.scene [data-h]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f5bb60', GREEN = '#45c486', RED = '#ff7a66', LILAC = '#a99bff';
+  /* level, row in the flow, color, time it appears, rows lost without the empty p; measured in Chrome */
+  const B = [[1, 0, GREEN, 0.4, 0], [2, 0, LILAC, 2.2, 0], [2, 1, RED, 4, 1], [3, 1, GREEN, 10, 1], [4, 1, LILAC, 11.6, 1], [4, 2, RED, 13.2, 2], [5, 2, GREEN, 14.8, 2]];
+  const UP = [[31, 33], [39, 41], [49, 50.6], [51.8, 53.4], [54.6, 56.2]];
+  const W = { html: [21, 30], m1: [21, 30], m2: [25.6, 30], c1: [32.8, 48], c2: [40.8, 60], c3: [50.4, 60], c4: [53.2, 60], c5: [56, 60] };
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 72.4, 73.6) : 0;
+    const line = (fig.dataset.teach === '1' ? 0.9 : 0.4) * (1 - pr(t, 72.4, 73.6));
+    const down = 170 * pr(t, 20, 22) + 170 * pr(t, 24, 26);
+    const gone = pr(t, 61, 62) * (1 - pr(t, 68.8, 69.8)), drop = pr(t, 62.2, 64) * (1 - pr(t, 67, 68.8));
+    const done = t >= 73.6;
+    boxes.forEach((e, i) => {
+      const [level, row, color, start, lost] = B[i], empty = color === LILAC;
+      let y = row * 40 + down - lost * 40 * drop;
+      for (let n = 0; n < level; n++) y -= 80 * pr(t, ...UP[n]);
+      const x = (level - 1) * 40, on = pr(t, start, start + 1) * (empty ? 1 - gone : 1);
+      e.style.transform = `translate(${x}px,${y}px)`;
+      e.style.width = 400 - 2 * x + 'px';
+      /* in the final colors, the empty p is drawn over its dt, in one piece: no seam */
+      e.style.height = (empty && done ? 80 : 40) + 'px';
+      e.style.backgroundColor = level === 5 && !teach ? INK : 'transparent';
+      e.style.borderColor = done && color === RED ? 'transparent' : mix(teach, color, INK);
+      e.style.outlineColor = `rgb(255 255 255 / ${line.toFixed(3)})`;
+      e.style.opacity = on;
+      const l = names[i];
+      l.style.setProperty('--x', (level === 1 ? (fig.dataset.view === 'canvas' ? 20 : -26) : level === 5 ? 200 : x + 20) + 'px');
+      l.style.setProperty('--y', y + 20 + 'px');
+      l.style.opacity = Math.min(on, 1 - pr(t, 71.6, 72));
+    });
+    html.style.transform = `translateY(${170 * pr(t, 20, 22)}px)`;
+    html.style.opacity = win(t, 19.2, 30);
+    bars[0].style.opacity = win(t, 21, 30); bars[1].style.opacity = win(t, 25.6, 30);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? 'body › p, dt'
+      : t < 19 ? '400 → 320 → 240 → 160 → 80px'
+      : t < 30 ? '170 + 170 = 340 · -170 + 170 = 0'
+      : t < 38 ? 'body' + c + 'y = 340 − 80 = 260'
+      : t < 48 ? 'p' + c + '260 − 80 = 180 · dt' + c + '180 + 40 = 220'
+      : t < 60 ? '3, 4, 5 × -80 = -240, -320, -400px'
+      : t < 72 ? (fr ? 'hauteurs' : 'heights') + c + '40, 80, 40, 80, 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
