@@ -1,0 +1,131 @@
+<figure class="anim t1021" data-duration="75" data-scene="t1021" data-wide="-50 -40 500 380" data-off-label="-47 -37" style="--bg:#f0f0f0">
+<style>
+.t1021 .scene [data-b],.t1021 .scene [data-o]{position:absolute;box-sizing:border-box}
+.t1021 .scene [data-b=canvas]{left:0;top:0;width:400px;height:300px;background:#f0f0f0}
+.t1021 .scene [data-b=html]{left:100px;top:110px;width:200px;height:80px;border:40px solid #e05947;opacity:0}
+.t1021 .scene [data-b=body]{left:165px;top:50.40625px;width:70px;height:199.1875px;border:15px solid #e05947;opacity:0}
+.t1021 .scene [data-o]{border:calc(2px * var(--k, 1)) solid #0d5c36;opacity:0}
+.t1021 .scene [data-o=html]{left:100px;top:110px;width:200px;height:80px}
+.t1021 .scene [data-o=body]{left:165px;top:50.4px;width:70px;height:199.2px;border-color:#4b1fa6}
+.t1021 .scene [data-o=mid]{left:140px;top:150px;width:120px;height:0;border:0;border-top:calc(1.5px * var(--k, 1)) dashed #fff}
+.t1021 .scene svg{position:absolute;left:0;top:0;width:400px;height:300px;overflow:visible;fill:none;stroke:#101528;stroke-width:1.5}
+.t1021 .scene svg *{vector-effect:non-scaling-stroke}
+.t1021 .scene svg g{opacity:0}
+.t1021 .scene svg ellipse{stroke-dasharray:5 4}
+.t1021 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1021 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1021 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond gris très clair, une ellipse rouge corail couchée, traversée par un anneau debout en forme de pilule, de la même couleur{% else %}On a very light gray background, a coral red ellipse lying down, crossed by an upright pill-shaped ring in the same color{% endif %}"><div class="scene">
+<div data-b="canvas"></div><div data-b="html"></div><div data-b="body"></div><div data-o="html"></div><div data-o="body"></div><div data-o="mid"></div>
+<svg viewBox="0 0 400 300" aria-hidden="true">
+<g data-g="corners"><ellipse/><ellipse/><ellipse/><ellipse/></g>
+<g data-g="html"><path d="M100 102H196M100 98V106M196 98V106M204 102H300M204 98V106M300 98V106M92 110V150M88 110H96M88 150H96"/></g>
+<g data-g="body"><path d="M165 44H200M165 40V48M200 40V48M243 50.4V86.7M239 50.4H247M239 86.7H247"/></g>
+</svg>
+<span class="zlab" data-l="a1" style="--x:81px;--y:205px">{% if include.lang == "fr" %}html&nbsp;: 200 × 80px{% else %}html: 200 × 80px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:292px;--y:267px">{% if include.lang == "fr" %}body&nbsp;: 70 × 199,2px{% else %}body: 70 × 199.2px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:129px">40px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:171px">40px</span>
+<span class="zlab" data-l="c1" style="--x:140px;--y:75px">15px</span>
+<span class="zlab" data-l="c2" style="--x:260px;--y:75px">15px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:75px">40px</span>
+<span class="zlab" data-l="d1" style="--x:148px;--y:86px">96px</span>
+<span class="zlab" data-l="d2" style="--x:252px;--y:86px">96px</span>
+<span class="zlab" data-l="d3" style="--x:200px;--y:86px">8px</span>
+<span class="zlab" data-l="d4" style="--x:66px;--y:130px">40px</span>
+<span class="zlab" data-l="e1" style="--x:200px;--y:31px">{% if include.lang == "fr" %}body&nbsp;: 70px de large{% else %}body: 70px wide{% endif %}</span>
+<span class="zlab" data-l="e2" style="--x:300px;--y:269px">2 × 96 = 192px</span>
+<span class="zlab" data-l="f1" style="--x:182px;--y:29px">35px</span>
+<span class="zlab" data-l="f2" style="--x:276px;--y:68px">{% if include.lang == "fr" %}36,3px{% else %}36.3px{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:31px">{% if include.lang == "fr" %}sans le fond de body{% else %}without the background of body{% endif %}</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:31px">{% if include.lang == "fr" %}avec le fond de body{% else %}with the background of body{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e6e"></i>{% if include.lang == "fr" %}bordure de html{% else %}border of html{% endif %}</span><span><i style="--c:#7a52cc"></i>{% if include.lang == "fr" %}bordure de body{% else %}border of body{% endif %}</span><span><i style="--c:#e0d4fa"></i>{% if include.lang == "fr" %}fond de body{% else %}background of body{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{*{<span data-on="3" data-tone="2">font:38%a</span>;<span data-on="1">margin:-83%25</span>}<span data-on="7">background:#f0f0f0</span>;<span data-on="2 3">border:5ch solid#e05947</span>;<span data-on="1">margin:110 100</span>;<span data-on="4 5 6">border-radius:1in/50%</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes, un centre"><h3>1. Deux boîtes, un centre</h3><p>html est une boîte couchée. Dans html, body perd 25px de chaque côté, et sa marge de <code>-83%</code> le fait dépasser de 99,6px en haut et en bas. Il est debout.</p></div>
+<div class="cap" data-t="11" data-step="La bordure de html"><h3>2. La bordure de html</h3><p><code>5ch</code>, c'est cinq fois la largeur d'un 0&nbsp;: 40px ici. html fait 80px de haut, ses bordures du haut et du bas se touchent. Il est plein.</p></div>
+<div class="cap" data-t="20" data-step="La même sur body"><h3>3. La même sur body</h3><p>La police de body est réduite à 38&nbsp;%, et le <code>ch</code> aussi. La même bordure ne fait plus que 15px. Il reste 40px de vide au milieu.</p></div>
+<div class="cap" data-t="30" data-step="Le rayon sur html"><h3>4. Le rayon sur html</h3><p><code>1in</code> fait 96px en largeur, <code>50%</code> fait 40px en hauteur. Deux rayons de 96px tiennent dans 200px. C'est presque une ellipse, à 8px près.</p></div>
+<div class="cap" data-t="41" data-step="Trop large pour body"><h3>5. Trop large pour body</h3><p>Sur body, chaque angle demande un quart d'ellipse de 96 × 99,6px. Deux angles prennent 192px, et body n'en a que 70.</p></div>
+<div class="cap" data-t="50" data-step="Tous les rayons rétrécissent"><h3>6. Tous les rayons rétrécissent</h3><p>Le navigateur les réduit tous dans le même rapport, 70&nbsp;/&nbsp;192, en largeur et en hauteur. Il reste 35 × 36,3px, presque des demi-cercles. C'est une pilule.</p></div>
+<div class="cap" data-t="60" data-step="Le trou"><h3>7. Le trou</h3><p>html est plein, même au milieu. C'est le fond de body, gris clair, qui cache l'ellipse dans l'anneau.</p></div>
+<div class="cap" data-t="69" data-step="Résultat" data-live="114 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 114 caractères</h3><p>Une bordure et un rayon, écrits une fois, pour deux formes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes, one center"><h3>1. Two boxes, one center</h3><p>html is a box lying down. Inside html, body loses 25px on each side, and its margin of <code>-83%</code> makes it stick out by 99.6px at the top and at the bottom. It stands up.</p></div>
+<div class="cap" data-t="11" data-step="The border of html"><h3>2. The border of html</h3><p><code>5ch</code> is five times the width of a 0: 40px here. html is 80px high, so its top and bottom borders touch. It is solid.</p></div>
+<div class="cap" data-t="20" data-step="The same one on body"><h3>3. The same one on body</h3><p>The font of body is reduced to 38%, and so is the <code>ch</code>. The same border is only 15px here. 40px are left empty in the middle.</p></div>
+<div class="cap" data-t="30" data-step="The radius on html"><h3>4. The radius on html</h3><p><code>1in</code> is 96px across, <code>50%</code> is 40px down. Two radii of 96px fit in 200px. It is almost an ellipse, with 8px to spare.</p></div>
+<div class="cap" data-t="41" data-step="Too wide for body"><h3>5. Too wide for body</h3><p>On body, each corner asks for a quarter of an ellipse of 96 × 99.6px. Two corners take 192px, and body only has 70.</p></div>
+<div class="cap" data-t="50" data-step="Every radius shrinks"><h3>6. Every radius shrinks</h3><p>The browser reduces them all by the same ratio, 70&nbsp;/&nbsp;192, across and down. 35 × 36.3px are left, almost half circles. It is a pill.</p></div>
+<div class="cap" data-t="60" data-step="The hole"><h3>7. The hole</h3><p>html is solid, even in the middle. The background of body, light gray, hides the ellipse inside the ring.</p></div>
+<div class="cap" data-t="69" data-step="Result" data-live="114 characters · 100% match"><h3>8. Result: 114 characters</h3><p>One border and one radius, written once, for two shapes.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1021 = (fig) => {
+  const by = (k) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${k}]`)].map((e) => [e.dataset[k], e]));
+  const B = by('b'), O = by('o'), G = by('g'), L = by('l'), live = fig.querySelector('.live'), corners = [...G.corners.children];
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const RED = '#e05947', GRAY = '#f0f0f0', TOP = 50.4, H = 199.2, RY = 99.6;
+  const box = (e, w, h) => { e.style.left = 200 - w + 'px'; e.style.width = 2 * w + 'px'; e.style.top = 150 - h + 'px'; e.style.height = 2 * h + 'px'; };
+  const W = { a1: [2, 11], a2: [7, 11], b1: [13.6, 20], b2: [13.6, 20], c1: [23.6, 30], c2: [23.6, 30], c3: [25, 30], d1: [34.6, 41], d2: [34.6, 41], d3: [35.6, 41], d4: [34.6, 41], e1: [42.6, 50], e2: [45.4, 50], f1: [54, 60], f2: [54.6, 60], g1: [61.6, 64.6], g2: [66, 69] };
+  return (t) => {
+    const out = 1 - pr(t, 69.3, 70.4), teach = fig.dataset.teach === '1' ? out : 0;
+    /* step 1: the outlines, from the canvas to html, then from html to body */
+    const h = pr(t, 0.8, 2), a = pr(t, 4, 5.2), b = pr(t, 5.6, 7);
+    box(O.html, 200 - 100 * h, 150 - 110 * h); O.html.style.opacity = win(t, 0.1, 13);
+    box(O.body, 60 - 25 * a, RY * b); O.body.style.opacity = Math.max(win(t, 3.4, 11.6), win(t, 20.2, 22.4), win(t, 41.6, 53.4));
+    /* html: its border grows to 40px, then its corners get round */
+    const bh = pr(t, 11.6, 13.4), rh = pr(t, 31.6, 34.4);
+    B.html.style.opacity = bh > 0 ? 1 : 0; B.html.style.borderWidth = 40 * bh + 'px';
+    B.html.style.borderColor = mix(teach, '#2f9e6e', RED);
+    B.html.style.borderRadius = rh >= 1 ? '96px / 50%' : `${96 * rh}px / ${40 * rh}px`;
+    O.mid.style.opacity = win(t, 13.4, 20);
+    /* body: 15px of border; it steps aside while html gets round */
+    const bb = pr(t, 21.4, 23.4), cut = pr(t, 53, 55);
+    B.body.style.opacity = pr(t, 21, 21.6) * (1 - pr(t, 30.3, 31.3) + pr(t, 41.2, 42.2));
+    B.body.style.borderWidth = 15 * bb + 'px';
+    B.body.style.borderColor = mix(teach, '#7a52cc', RED);
+    B.body.style.borderRadius = cut >= 1 ? '96px / 50%' : `${35 * cut}px / ${36.3125 * cut}px`;
+    const back = mix(teach, '#e0d4fa', GRAY), hole = pr(t, 60.8, 61.8) - pr(t, 64.8, 65.8);
+    B.body.style.backgroundColor = hole > 0 ? `color-mix(in srgb, ${back} ${(100 - 100 * hole).toFixed(1)}%, transparent)` : back;
+    /* the four ellipses that the corners of body ask for, then what is left of them */
+    const k = 1 - (1 - 70 / 192) * pr(t, 50.8, 53);
+    [[1, 1], [-1, 1], [1, -1], [-1, -1]].forEach(([x, y], i) => {
+      const e = corners[i], rx = 96 * k, ry = RY * k;
+      e.setAttribute('rx', rx); e.setAttribute('ry', ry);
+      e.setAttribute('cx', (x > 0 ? 165 : 235) + x * rx); e.setAttribute('cy', (y > 0 ? TOP : TOP + H) + y * ry);
+    });
+    G.corners.style.opacity = win(t, 43.4, 60);
+    G.html.style.opacity = win(t, 34.4, 41); G.body.style.opacity = win(t, 53.8, 60);
+    for (const n in L) L[n].style.opacity = win(t, ...W[n]);
+    const text = t < 11 ? '120 − 2 × 25 = 70px · 83% × 120 = 99.6px · 2 × 99.6 = 199.2px'
+      : t < 20 ? '5ch = 5 × 8 = 40px · 80 − 2 × 40 = 0px'
+      : t < 30 ? '38% × 16 = 6.08px · 5ch → 15px · 70 − 2 × 15 = 40px'
+      : t < 41 ? '2 × 96 = 192px < 200px · 2 × 40 = 80px'
+      : t < 50 ? '2 × 96 = 192px > 70px'
+      : t < 60 ? '96 × 70 / 192 = 35px · 99.6 × 70 / 192 = 36.3px'
+      : t < 69 ? '70 − 2 × 15 = 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    const loc = fr ? text.replace(/(\d)\.(\d)/g, '$1,$2').replace(/(\d)%/g, '$1\u00a0%') : text;
+    /* a line break may only fall after a dot */
+    live.textContent = loc.split(' · ').map((v) => v.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
