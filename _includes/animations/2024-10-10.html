@@ -1,0 +1,113 @@
+<figure class="anim t1010" data-duration="64" data-scene="t1010" data-wide="-60 -35 520 400" data-off-label="-56 -31" style="--bg:#62306d">
+<style>
+.t1010 .scene [data-b]{position:absolute;left:0;top:0;width:70px;height:245px;outline-style:dashed;outline-width:calc(1.5px * var(--k, 1));outline-color:transparent}
+.t1010 .scene [data-r]{position:absolute;left:0;top:0;width:70px;height:110px}
+.t1010 .scene [data-o]{position:absolute;left:0;bottom:0;width:70px;height:70px;border-radius:50%}
+.t1010 .scene [data-a]{position:absolute;left:24px;top:128px;width:22px;height:29px;background:#fff;clip-path:polygon(50% 0,100% 45%,66% 45%,66% 100%,34% 100%,34% 45%,0 45%)}
+.t1010 .scene [data-d]{position:absolute;box-sizing:border-box;top:10px;width:5px;height:280px;border:0 dashed #fff;border-width:0 calc(1px * var(--k, 1));opacity:0}
+.t1010 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1010 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t1010 .scene .off-lab.in-canvas{top:25px!important;font-size:8.5px}
+@media (max-width:700px){.t1010 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, deux rangées de trois formes. En haut, un rectangle framboise entre deux disques orange. En bas, un disque orange entre deux rectangles framboise{% else %}On a purple background, two rows of three shapes. At the top, a crimson rectangle between two orange discs. At the bottom, an orange disc between two crimson rectangles{% endif %}"><div class="scene">
+<div data-b="html"><div data-r></div><div data-o></div><div data-a></div><div data-b="body"><div data-r></div><div data-o></div><div data-a></div><div data-b="p"><div data-r></div><div data-o></div><div data-a></div></div></div></div>
+<div data-d style="left:165px"></div><div data-d style="left:230px"></div>
+<span class="zlab" data-l="t1" style="--x:222px;--y:92px">70 × 110px</span>
+<span class="zlab" data-l="g1" style="--x:206px;--y:179.5px">65px</span>
+<span class="zlab" data-l="o1" style="--x:219px;--y:247px">70 × 70px</span>
+<span class="zlab" data-n="html">html</span><span class="zlab" data-n="body">body</span><span class="zlab" data-n="p">p</span>
+<span class="zlab" data-c="html"></span><span class="zlab" data-c="body"></span><span class="zlab" data-c="p"></span>
+<span class="zlab" data-l="a6" style="--x:167.5px;--y:150px">5px</span>
+<span class="zlab" data-l="b6" style="--x:232.5px;--y:150px">5px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f9e6b"></i>html</span><span><i style="--c:#f2c230"></i>body</span><span><i style="--c:#3f8df5"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2">&lt;p></span>&lt;style>&amp;{<span data-on="1" data-tone="2">translate:25vw 40q</span>;<span data-on="7">background:#62306D</span>}*{<span data-on="3 4 5">scale:1-1</span>;<span data-on="1">border-block:dotted 75q#E38F66;border-top:solid 110px#AA445F;height:65;width:70</span>;*{<span data-on="2 6">margin:-90 65</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un rectangle, un vide, un disque"><h3>1. Un rectangle, un vide, un disque</h3><p>Voici html seul. <code>border-block</code> met un gros point en haut et un autre en bas. <code>border-top</code> remplace ensuite celui du haut par un rectangle. La flèche montre le haut de la boîte.</p></div>
+<div class="cap" data-t="12" data-step="Un escalier"><h3>2. Un escalier</h3><p>Je retire les retournements. body commence sous le rectangle de html, à 110px. Sa marge le remonte de 90px et le pousse de 65px à droite. p fait pareil dans body. Chaque boîte descend de 20px.</p></div>
+<div class="cap" data-t="24" data-step="html se retourne"><h3>3. html se retourne</h3><p><code>scale:1-1</code> garde la largeur et retourne la hauteur, autour du centre de html. body et p sont dedans, ils se retournent avec lui. L'escalier monte.</p></div>
+<div class="cap" data-t="33" data-step="body se redresse"><h3>4. body se redresse</h3><p>body se retourne autour de son propre centre, et il est de nouveau à l'endroit. p revient à la hauteur de html.</p></div>
+<div class="cap" data-t="42" data-step="p se retourne aussi"><h3>5. p se retourne aussi</h3><p>C'est son troisième retournement&nbsp;: il est à l'envers, comme html. Une boîte sur deux a son disque en haut.</p></div>
+<div class="cap" data-t="50" data-step="5px en commun"><h3>6. 5px en commun</h3><p>Les boîtes font 70px de large et avancent de 65px. body est peint sur html, et p sur body. Je les montre un peu transparents&nbsp;: la forme de droite est toujours devant.</p></div>
+<div class="cap" data-t="58" data-step="Résultat" data-live="157 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 157 caractères</h3><p>Trois boîtes, les deux mêmes bordures, et un retournement de plus à chaque niveau.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A rectangle, a gap, a disc"><h3>1. A rectangle, a gap, a disc</h3><p>This is html alone. <code>border-block</code> puts a big dot at the top and another one at the bottom. Then <code>border-top</code> replaces the top one with a rectangle. The arrow shows the top of the box.</p></div>
+<div class="cap" data-t="12" data-step="A staircase"><h3>2. A staircase</h3><p>I leave the flips out. body starts under the rectangle of html, at 110px. Its margin lifts it by 90px and pushes it 65px to the right. p does the same in body. Each box is 20px lower.</p></div>
+<div class="cap" data-t="24" data-step="html flips"><h3>3. html flips</h3><p><code>scale:1-1</code> keeps the width and flips the height, around the center of html. body and p are inside, so they flip with it. The staircase goes up.</p></div>
+<div class="cap" data-t="33" data-step="body flips back"><h3>4. body flips back</h3><p>body flips around its own center, so it is upright again. p comes back to the height of html.</p></div>
+<div class="cap" data-t="42" data-step="p flips too"><h3>5. p flips too</h3><p>This is its third flip: it is upside down, like html. Every other box has its disc at the top.</p></div>
+<div class="cap" data-t="50" data-step="5px in common"><h3>6. 5px in common</h3><p>The boxes are 70px wide and move by 65px. body is painted over html, and p over body. I show them slightly see-through: the shape on the right is always in front.</p></div>
+<div class="cap" data-t="58" data-step="Result" data-live="157 characters · 100% match"><h3>7. Result: 157 characters</h3><p>Three boxes, the same two borders, and one more flip at each level.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1010 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const names = ['html', 'body', 'p'];
+  const B = names.map((n) => { const e = fig.querySelector(`.scene [data-b="${n}"]`); return { e, r: e.querySelector(':scope > [data-r]'), o: e.querySelector(':scope > [data-o]'), a: e.querySelector(':scope > [data-a]'), n: fig.querySelector(`[data-n="${n}"]`), c: fig.querySelector(`[data-c="${n}"]`) }; });
+  const bands = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const RED = '#aa445f', ORANGE = '#e38f66';
+  const TEACH = [['#2f9e6b', '#a5e3c1'], ['#f2c230', '#ffeba6'], ['#3f8df5', '#b9d8ff']];
+  const TOP = 37; /* where the target puts it; 40q is 37.8px */
+  const W = { t1: [7.6, 12], g1: [8.2, 12], o1: [8.8, 12], a6: [52, 58], b6: [52, 58] };
+  const flips = [[25, 28], [34.4, 37.4], [43.2, 46.2]];
+  return (t) => {
+    const s = flips.map(([a, b]) => 1 - 2 * pr(t, a, b)); /* 1 upright, -1 upside down */
+    const show = [pr(t, 0.4, 1.4), pr(t, 12.8, 13.6), pr(t, 17.4, 18.2)];
+    const move = [0, pr(t, 14.4, 16.6), pr(t, 19, 21.2)];
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 58.4, 59.6) : 0;
+    const marks = 1 - pr(t, 57.6, 58.2), see = win(t, 50.8, 58);
+    /* the top border: first a dot of 70px, then the rectangle of 110px */
+    const k = pr(t, 4.6, 6.6), h = 205 + 40 * k;
+    const pos = [[100, TOP], [65 * move[1], 110 - 90 * move[1]], [65 * move[2], 110 - 90 * move[2]]];
+    const map = [];
+    B.forEach((b, i) => {
+      const H = i ? 245 : h;
+      b.e.style.height = H + 'px';
+      b.e.style.transform = `translate(${pos[i][0]}px,${pos[i][1]}px) scale(1,${s[i]})`;
+      b.e.style.opacity = i ? show[i] : show[0];
+      const up = map[i - 1] || ((x, y) => [x, y]);
+      map[i] = (x, y) => up(pos[i][0] + x, pos[i][1] + H / 2 + s[i] * (y - H / 2));
+      if (!i) { b.r.style.height = 70 + 40 * k + 'px'; b.r.style.borderRadius = 35 * (1 - k) + 'px'; b.a.style.top = 88 + 40 * k + 'px'; }
+      const alpha = (col) => (i && see > 0 ? `color-mix(in srgb, ${col} ${(100 - 38 * see).toFixed(1)}%, transparent)` : col);
+      b.r.style.background = alpha(mix(teach, TEACH[i][0], i ? RED : k < 1 ? `color-mix(in srgb, ${RED} ${(k * 100).toFixed(1)}%, ${ORANGE})` : RED));
+      b.o.style.background = alpha(mix(teach, TEACH[i][1], ORANGE));
+      b.e.style.outlineColor = `rgb(255 255 255 / ${(0.75 * marks * (1 - see)).toFixed(3)})`;
+      b.a.style.opacity = marks * (1 - see);
+      const nm = map[i](35, 55), ct = map[i](35, H - 35);
+      b.n.style.setProperty('--x', nm[0] + 'px'); b.n.style.setProperty('--y', nm[1] + 'px');
+      b.c.style.setProperty('--x', ct[0] + 'px'); b.c.style.setProperty('--y', ct[1] + 'px');
+      b.n.style.opacity = Math.min(win(t, [13, 13.2, 17.8][i], 50.6), show[i]);
+      b.c.style.opacity = win(t, 28, 50.6);
+      b.c.textContent = flips.filter(([a, z], j) => j <= i && t > (a + z) / 2).length + '×';
+    });
+    bands.forEach((d) => { d.style.opacity = see * marks; });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 12 ? num('75q → 70px · 110 + 65 + 70 = 245px')
+      : t < 24 ? '110 − 90 = 20px · 70 − 5 = 65px'
+      : t < 33 ? 'body' + c + num('57.8 → 17.8px') + ' · p' + c + num('77.8 → -2.2px')
+      : t < 42 ? 'p' + c + num('-2.2 → 37.8px')
+      : t < 50 ? 'html 1× · body 2× · p 3×'
+      : t < 58 ? '70 − 65 = 5px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
