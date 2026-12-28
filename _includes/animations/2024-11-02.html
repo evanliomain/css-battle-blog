@@ -1,0 +1,112 @@
+<figure class="anim t1102" data-duration="67" data-scene="t1102" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#9d92c8">
+<style>
+.t1102 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #f9ddc6;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1102 .scene [data-d]{position:absolute;box-sizing:border-box;border:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1102 .scene [data-g]{position:absolute;left:272px;width:0;border-left:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1102 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1102 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1102 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond lavande, une grande lettre f couleur pêche pâle, au trait épais, dont le haut tourne vers la droite{% else %}On a lavender background, a big pale peach letter f with thick strokes, whose top bends to the right{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d="inside" style="left:180px;top:215px;width:80px;height:0;border-width:0;border-top-width:calc(2px * var(--k, 1))"></div><div data-d="hidden" style="left:220px;top:175px;width:40px;height:40px"></div>
+<div data-g="up" style="top:52px;height:163px"></div><div data-g="down" style="top:215px;height:43px"></div>
+<span class="zlab" data-l="a1" style="--x:70px;--y:195px">140px</span>
+<span class="zlab" data-l="b1" style="--x:330px;--y:195px">140px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:160px">{% if include.lang == "fr" %}html&nbsp;: 120 × 40px{% else %}html: 120 × 40px{% endif %}</span>
+<span class="zlab" data-l="a2" style="--x:104px;--y:203px">{% if include.lang == "fr" %}gauche{% else %}left{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:220px;--y:162px">{% if include.lang == "fr" %}haut{% else %}top{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:220px;--y:229px">80 × 0px</span>
+<span class="zlab" data-l="a3" style="--x:290px;--y:270px">{% if include.lang == "fr" %}body&nbsp;: 80 × 40px{% else %}body: 80 × 40px{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:160px;--y:160px">40px</span>
+<span class="zlab" data-l="a4" style="--x:302px;--y:133px">163px</span>
+<span class="zlab" data-l="a5" style="--x:298px;--y:237px">43px</span>
+<span class="zlab" data-l="b5" style="--x:150px;--y:120px">206px</span>
+<span class="zlab" data-l="a6" style="--x:176px;--y:64px">80px</span>
+<span class="zlab" data-l="b6" style="--x:290px;--y:112px">40px</span>
+<span class="zlab" data-l="a7" style="--x:240px;--y:140px">body</span>
+<span class="zlab" data-l="b7" style="--x:318px;--y:195px">40 × 40px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1d7f68"></i>{% if include.lang == "fr" %}html, bordure du haut{% else %}html, top border{% endif %}</span><span><i style="--c:#ffd84d"></i>{% if include.lang == "fr" %}html, bordure gauche{% else %}html, left border{% endif %}</span><span><i style="--c:#e8573f"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1">margin:175 35%</span>;<span data-on="1 2 3">border:solid#F9DDC6;border-width:40 0 0 40</span>;*{<span data-on="7">background:#9D92C8</span>;<span data-on="4 5">margin:-163 0-43</span>;<span data-on="6">border-radius:1in 0 0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html, une barre"><h3>1. html, une barre</h3><p>35&nbsp;% de chaque côté laissent 120px de large. En hauteur, les marges prennent plus que les 300px du canevas. Il ne reste que la bordure du haut&nbsp;: une barre de 40px.</p></div>
+<div class="cap" data-t="9" data-step="La bordure gauche"><h3>2. La bordure gauche</h3><p>L'intérieur de html fait 0px de haut. La bordure gauche n'a donc que son coin&nbsp;: un triangle, dans la barre. Mais elle prend quand même 40px en largeur.</p></div>
+<div class="cap" data-t="18" data-step="body est décalé"><h3>3. body est décalé</h3><p>body reçoit la même bordure. Il est dans html, à droite de la bordure gauche&nbsp;: il commence à x&nbsp;=&nbsp;180, pas à 140. Ici, ses marges sont encore à 0, et html grandit pour lui faire de la place.</p></div>
+<div class="cap" data-t="27" data-step="163px vers le haut"><h3>4. 163px vers le haut</h3><p>La marge négative du haut fait monter body jusqu'à y&nbsp;=&nbsp;52. Le bas de html remonte aussi, puis s'arrête à y&nbsp;=&nbsp;215. À partir de là, c'est body qui s'étire.</p></div>
+<div class="cap" data-t="37" data-step="43px vers le bas"><h3>5. 43px vers le bas</h3><p>La marge négative du bas étire body jusqu'à y&nbsp;=&nbsp;258. Il fait maintenant 206px de haut, dans un parent où il n'y a pas de place.</p></div>
+<div class="cap" data-t="45" data-step="Un coin arrondi"><h3>6. Un coin arrondi</h3><p><code>1in</code> fait 96px, mais body ne fait que 80px de large. Le rayon est réduit à 80px. À l'intérieur de la bordure, il reste 40px.</p></div>
+<div class="cap" data-t="53" data-step="Le fond quitte body"><h3>7. Le fond quitte body</h3><p>Peint dans body, le fond cacherait le bout de la barre, à droite (en pointillés). Mais html n'a pas de fond&nbsp;: celui de body va au canevas, et body reste transparent.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="126 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 126 caractères</h3><p>html fait la barre, body fait la hampe et sa courbe, avec une seule bordure écrite.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html, a bar"><h3>1. html, a bar</h3><p>35% on each side leave a width of 120px. In height, the margins take more than the 300px of the canvas. Only the top border is left: a bar of 40px.</p></div>
+<div class="cap" data-t="9" data-step="The left border"><h3>2. The left border</h3><p>The inside of html is 0px high. So the left border only has its corner: a triangle, in the bar. But it still takes 40px of the width.</p></div>
+<div class="cap" data-t="18" data-step="body is pushed"><h3>3. body is pushed</h3><p>body gets the same border. It is inside html, to the right of the left border: it starts at x&nbsp;=&nbsp;180, not at 140. Here, its margins are still 0, and html grows to make room.</p></div>
+<div class="cap" data-t="27" data-step="163px up"><h3>4. 163px up</h3><p>The negative top margin moves body up to y&nbsp;=&nbsp;52. The bottom of html goes up too, then stops at y&nbsp;=&nbsp;215. From there on, body stretches.</p></div>
+<div class="cap" data-t="37" data-step="43px down"><h3>5. 43px down</h3><p>The negative bottom margin stretches body down to y&nbsp;=&nbsp;258. It is now 206px high, in a parent that has no room.</p></div>
+<div class="cap" data-t="45" data-step="A round corner"><h3>6. A round corner</h3><p><code>1in</code> is 96px, but body is only 80px wide. The radius is cut down to 80px. Inside the border, 40px are left.</p></div>
+<div class="cap" data-t="53" data-step="The background leaves body"><h3>7. The background leaves body</h3><p>Painted in body, the background would hide the right end of the bar (dashed). But html has no background: the one of body goes to the canvas, and body stays see-through.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="126 characters · 100% match"><h3>8. Result: 126 characters</h3><p>html makes the bar, body makes the stem and its bend, with one border written once.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1102 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#9d92c8', INK = '#f9ddc6', GREEN = '#1d7f68', GOLD = '#ffd84d', RED = '#e8573f';
+  const put = (e, x, y, x2, y2) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { a1: [2, 9], b1: [2, 9], c1: [3.4, 9], a2: [11.4, 18], b2: [11.4, 18], c2: [13.4, 18], a3: [21, 27], b3: [22, 27], a4: [31.4, 37], a5: [39.6, 45], b5: [40.6, 45], a6: [48, 53], b6: [48.6, 53], a7: [54.8, 57.6], b7: [54.8, 62] };
+  return (t) => {
+    /* the layout measured in Chrome with top margins of 0, -20, -40, -100 and -163px, then bottom margins of 0, -20 and -43px */
+    const inBody = pr(t, 19, 20.4), up = 163 * pr(t, 28.2, 31.2), down = 43 * pr(t, 38, 39.6);
+    const room = 40 * inBody * (1 - Math.min(1, up / 40));
+    const top = 215 - up, bottom = 215 + down + (inBody > 0 ? Math.max(0, 40 - up) : 40);
+    const k = 1 - pr(t, 62.4, 63.6), teach = fig.dataset.teach === '1' ? k : 0;
+    const { html, body } = E;
+    put(html, 140, 175, 260, 215 + room);
+    html.style.borderWidth = '40px 0 0 40px';
+    html.style.borderTopColor = mix(teach, GREEN, INK);
+    html.style.borderLeftColor = mix(teach, mix(pr(t, 9.8, 11), GOLD, GREEN), INK);
+    put(body, 180, top, 260, bottom);
+    body.style.borderWidth = '40px 0 0 40px';
+    body.style.borderColor = mix(teach, RED, INK);
+    body.style.borderRadius = `${(80 * pr(t, 46, 48)).toFixed(2)}px 0 0`;
+    const fill = win(t, 54, 58);
+    body.style.backgroundColor = fill > 0 ? `color-mix(in srgb, ${mix(teach * 0.3, RED, BG)} ${(100 * fill).toFixed(1)}%, transparent)` : 'transparent';
+    html.style.opacity = pr(t, 0.4, 1.4); body.style.opacity = inBody;
+    html.style.outlineColor = body.style.outlineColor = `rgb(255 255 255 / ${k.toFixed(3)})`;
+    /* the sides without a border leave a hairline next to the corner on a scaled stage: cut it off at the end */
+    body.style.clipPath = t >= 63.6 ? 'polygon(-1px -1px,81px -1px,81px 40px,70px 60px,40.4px 90px,40.4px 207px,-1px 207px)' : 'none';
+    D.inside.style.opacity = win(t, 13, 18); D.hidden.style.opacity = win(t, 54.6, 62);
+    G.up.style.opacity = win(t, 31, 37); G.down.style.opacity = win(t, 39.4, 45);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? (fr ? '35\u00a0%' : '35%') + ' × 400 = 140px · 400 − 2 × 140 = 120px'
+      : t < 18 ? '120 − 40 = 80px'
+      : t < 27 ? '140 + 40 = 180 · 180 + 80 = 260'
+      : t < 37 ? '215 − 163 = 52'
+      : t < 45 ? '215 + 43 = 258 · 163 + 43 = 206px'
+      : t < 53 ? '96px → 80px · 80 − 40 = 40px'
+      : t < 62 ? '40 × 40 = ' + (fr ? '1\u00a0600' : '1,600') + ' pixels'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
