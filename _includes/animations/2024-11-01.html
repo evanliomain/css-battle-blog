@@ -1,0 +1,108 @@
+<figure class="anim t1101" data-duration="62" data-scene="t1101" data-wide="-300 -308 1000 1132" data-off-label="-292 -300" style="--bg:#e38f66">
+<style>
+.t1101 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 double #515697;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1101 .scene [data-d]{position:absolute;box-sizing:border-box;opacity:0}
+.t1101 .scene [data-d=dome]{left:20px;top:12px;width:360px;height:288px;border:calc(2px * var(--k, 1)) dashed #101528;border-bottom:0;border-radius:180px 180px 0 0}
+.t1101 .scene [data-d=drop]{left:200px;top:12px;width:0;height:216px;border-left:calc(2px * var(--k, 1)) solid #101528}
+/* the canvas label sits above the canvas: it would hide body */
+.t1101 .scene .off-lab.in-canvas{left:0!important;top:-4px!important}
+.t1101 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1101 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1101 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu-violet, un grand dôme orange qui descend jusqu'en bas du canevas, avec quatre fentes verticales bleu-violet en bas{% else %}On a blue purple background, a large orange dome that goes down to the bottom of the canvas, with four vertical blue purple slots at the bottom{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="body"></div>
+<div data-d="dome"></div><div data-d="drop"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="w1" style="--x:200px;--y:-228px">936px</span>
+<span class="zlab" data-l="v1" style="--x:-200px;--y:150px">852px</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:528px">{% if include.lang == "fr" %}ligne&nbsp;: 96px{% else %}line: 96px{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:432px">{% if include.lang == "fr" %}vide&nbsp;: 96px{% else %}gap: 96px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:336px">{% if include.lang == "fr" %}ligne&nbsp;: 96px{% else %}line: 96px{% endif %}</span>
+<span class="zlab" data-l="r3" style="--x:200px;--y:120px">{% if include.lang == "fr" %}rayon&nbsp;: 138px{% else %}radius: 138px{% endif %}</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:258px">body</span>
+<span class="zlab" data-l="m4" style="--x:200px;--y:120px">216px</span>
+<span class="zlab" data-l="g4" style="--x:200px;--y:684px">+ 216px</span>
+<span class="zlab" data-l="r4" style="--x:200px;--y:120px">{% if include.lang == "fr" %}rayon&nbsp;: 180px{% else %}radius: 180px{% endif %}</span>
+<span class="zlab" data-l="t5" style="--x:110px;--y:196px">3 × 36px</span>
+<span class="zlab" data-l="m5" style="--x:200px;--y:260px">72px</span>
+<span class="zlab" data-l="y6" style="--x:200px;--y:190px">y = 288</span>
+<span class="zlab" data-l="z6" style="--x:200px;--y:350px">y = 308</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#1f9e8a"></i>html</span><span><i style="--c:#ffe27a"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{<span data-on="3 4">border-radius:9in</span>}*{<span data-on="1" data-tone="2">background:#E38F66</span>;<span data-on="2 5">border:double 3in#515697</span>;<span data-on="1">margin:-276-268</span>;*{<span data-on="5">border-width:0 108</span>;margin:<span data-on="4">60%36</span><span data-on="6">-20</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte plus grande que le canevas"><h3>1. Une boîte plus grande que le canevas</h3><p>Le fond orange de html va à tout le canevas. Les marges négatives font dépasser sa boîte de 276px en haut et en bas, et de 268px sur les côtés. body n'est pas encore montré.</p></div>
+<div class="cap" data-t="9" data-step="Une bordure double"><h3>2. Une bordure double</h3><p><code>3in</code> fait 288px. <code>double</code> les partage en trois&nbsp;: une ligne, un vide, une ligne. Autour du dôme, le canevas ne montre que la ligne intérieure.</p></div>
+<div class="cap" data-t="18" data-step="Un dôme trop plat"><h3>3. Un dôme trop plat</h3><p><code>9in</code> est réduit à la moitié du plus petit côté&nbsp;: 426px. Moins la bordure, il reste 138px à l'intérieur. En pointillés, le dôme de la cible.</p></div>
+<div class="cap" data-t="27" data-step="La marge de body arrondit le dôme"><h3>4. La marge de body arrondit le dôme</h3><p>La marge du haut place body à <span style="white-space:nowrap">y = 228</span>. body est vide, et html gagne la même hauteur. C'est maintenant la largeur qui limite le rayon.</p></div>
+<div class="cap" data-t="39" data-step="La même bordure fait les fentes"><h3>5. La même bordure fait les fentes</h3><p>body garde la bordure, mais avec 108px sur les côtés et rien en haut ni en bas. Chaque côté donne deux lignes de 36px.</p></div>
+<div class="cap" data-t="48" data-step="Jusqu'en bas"><h3>6. Jusqu'en bas</h3><p>Avec 0 en bas, body s'arrêterait à <span style="white-space:nowrap">y = 288</span>, 12px trop haut. <code>-20</code> le fait descendre sous le bord du canevas.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="125 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 125 caractères</h3><p>La bordure de html fait le tour du dôme, celle de body fait les fentes.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box bigger than the canvas"><h3>1. A box bigger than the canvas</h3><p>The orange background of html goes to the whole canvas. The negative margins make its box stick out by 276px at the top and at the bottom, and by 268px on the sides. body isn't shown yet.</p></div>
+<div class="cap" data-t="9" data-step="A double border"><h3>2. A double border</h3><p><code>3in</code> is 288px. <code>double</code> splits it in three: a line, a gap, a line. Around the dome, the canvas only shows the inner line.</p></div>
+<div class="cap" data-t="18" data-step="A dome that is too flat"><h3>3. A dome that is too flat</h3><p><code>9in</code> is cut down to half of the smaller side: 426px. Minus the border, 138px are left on the inside. The dashes show the dome of the target.</p></div>
+<div class="cap" data-t="27" data-step="The margin of body rounds the dome"><h3>4. The margin of body rounds the dome</h3><p>The top margin puts body at <span style="white-space:nowrap">y = 228</span>. body is empty, and html grows by the same height. Now the width is what limits the radius.</p></div>
+<div class="cap" data-t="39" data-step="The same border makes the slots"><h3>5. The same border makes the slots</h3><p>body keeps the border, but with 108px on the sides and nothing at the top and at the bottom. Each side gives two lines of 36px.</p></div>
+<div class="cap" data-t="48" data-step="Down to the bottom"><h3>6. Down to the bottom</h3><p>With 0 at the bottom, body would stop at <span style="white-space:nowrap">y = 288</span>, 12px too high. <code>-20</code> takes it below the edge of the canvas.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="125 characters · 100% match"><h3>7. Result: 125 characters</h3><p>The border of html goes around the dome, the one of body makes the slots.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1101 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const D = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const labels = $$('.scene [data-l]');
+  const pct = document.documentElement.lang === 'fr' ? '60\u00a0%' : '60%';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#e38f66', INK = '#515697', TEAL = '#1f9e8a', PALE = '#ffe27a';
+  /* boxes [left, top, right, bottom], measured in Chrome (html without and with the top margin of body) */
+  const put = (e, x, y, x2, y2) => { e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [2.6, 9], w1: [3.2, 9], v1: [3.8, 9], a2: [12.2, 18], b2: [12.8, 18], c2: [13.4, 18], r3: [21.4, 27], b4: [28.6, 39], m4: [32.6, 35.6], g4: [33, 39], r4: [36, 39], t5: [42, 48], m5: [42.6, 48], y6: [48.4, 50.6], z6: [52.6, 56] };
+  return (t) => {
+    const { html, body } = E;
+    const end = pr(t, 56.4, 57.6), teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const k = pr(t, 0.6, 2.4), drop = pr(t, 29.6, 32.4), low = pr(t, 50.6, 52.2);
+    /* html: from the size of the canvas to its negative margins, then 216px higher */
+    const bottom = 300 + 276 * k + 216 * drop, h = bottom + 276 * k;
+    put(html, -268 * k, -276 * k, 400 + 268 * k, bottom);
+    html.style.borderWidth = 288 * pr(t, 9.6, 11.8) + 'px';
+    html.style.borderColor = mix(teach, TEAL, INK);
+    html.style.borderRadius = t < 35 ? Math.min(936, h) / 2 * pr(t, 18.8, 21) + 'px' : '9in'; /* then the browser cuts it down itself */
+    /* body: its top margin, its sides, then its bottom margin */
+    put(body, 56, 12 + 216 * drop, 344, 288 + 20 * low);
+    body.style.borderWidth = `0 ${108 * pr(t, 39.8, 41.6)}px`;
+    body.style.borderColor = mix(teach, PALE, INK);
+    body.style.backgroundColor = end >= 1 ? 'transparent' : mix(teach * 0.35, PALE, BG);
+    body.style.opacity = pr(t, 27.4, 28.4);
+    html.style.outlineColor = body.style.outlineColor = `rgb(255 255 255 / ${(1 - end).toFixed(3)})`;
+    D.dome.style.opacity = win(t, 19.6, 36);
+    D.drop.style.opacity = win(t, 32.4, 35.6);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 + 2 × 268 = 936px · 300 + 2 × 276 = 852px'
+      : t < 18 ? '3 × 96 = 288px · 288 ÷ 3 = 96px'
+      : t < 27 ? '852 ÷ 2 = 426px · 426 − 288 = 138px'
+      : t < 33 ? pct + ' × 360 = 216px · 852 + 216 = 1068px'
+      : t < 39 ? '936 ÷ 2 = 468px · 468 − 288 = 180px'
+      : t < 48 ? '108 ÷ 3 = 36px · 360 − 2 × 36 − 2 × 108 = 72px'
+      : t < 56 ? '288 + 20 = 308'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
