@@ -1,0 +1,108 @@
+<figure class="anim t1125" data-duration="62" data-scene="t1125" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#e8ad6d">
+<style>
+.t1125 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:0 solid #7e6293;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1125 .scene [data-m]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) solid #fff;background:rgb(255 255 255 / .3);opacity:0}
+.t1125 .scene [data-d]{position:absolute;width:0;border-left:calc(2px * var(--k, 1)) dashed #101528;opacity:0}
+.t1125 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1125 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1125 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange clair, une grande lettre F violette aux bouts arrondis{% else %}On a light orange background, a big purple letter F with round ends{% endif %}"><div class="scene">
+<div data-b="body"></div><div data-b="h3"></div><div data-b="h6"></div>
+<div data-m="0"></div><div data-m="1"></div><div data-m="2"></div><div data-m="3"></div><div data-m="4"></div>
+<div data-m="5"></div><div data-m="6"></div><div data-m="7"></div><div data-m="8"></div><div data-m="9"></div>
+<div data-d style="left:239.6px;top:98px;height:128px"></div><div data-d style="left:279.6px;top:98px;height:128px"></div>
+<span class="zlab" data-l="b1" style="--x:85px;--y:150px">body</span>
+<span class="zlab" data-l="w1" style="--x:264px;--y:150px">30 + 30 = 60px</span>
+<span class="zlab" data-l="r2" style="--x:262px;--y:240px">{% if include.lang == "fr" %}rayon&nbsp;: 30px{% else %}radius: 30px{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:232px;--y:90px">h3</span>
+<span class="zlab" data-l="c3" style="--x:232px;--y:150px">h6</span>
+<span class="zlab" data-l="a4" style="--x:208px;--y:60px">h3</span>
+<span class="zlab" data-l="g4" style="--x:213px;--y:105px">30px</span>
+<span class="zlab" data-l="c4" style="--x:208px;--y:150px">h6</span>
+<span class="zlab" data-l="a5" style="--x:203px;--y:16px">h3{% if include.lang == "fr" %}&nbsp;: 5 × 18,72px{% else %}: 5 × 18.72px{% endif %}</span>
+<span class="zlab" data-l="c5" style="--x:266px;--y:196px">h6{% if include.lang == "fr" %}&nbsp;: 5 × 10,72px{% else %}: 5 × 10.72px{% endif %}</span>
+<span class="zlab" data-l="d6" style="--x:259.6px;--y:240px">5 × 8 = 40px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f8f5b"></i>body</span><span><i style="--c:#3f63d6"></i>h3</span><span><i style="--c:#cf2f6b"></i>h6</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="3 5 6">&lt;h3>&lt;h6></span>&lt;style>*{background:#E8AD6D;*{<span data-on="1 3">border:32q solid#7E6293</span>;<span data-on="2 3">border-radius:32q</span>;<span data-on="1" data-tone="2">margin:30 55%30 120</span>;*{<span data-on="4">margin:-30-24 60</span>;<span data-on="5 6">width:5em</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une tige sans intérieur"><h3>1. Une tige sans intérieur</h3><p>Les marges de body lui laissent 60px de large. Ses bordures de gauche et de droite font 30px chacune&nbsp;: elles prennent toute la place.</p></div>
+<div class="cap" data-t="9" data-step="Des bouts ronds"><h3>2. Des bouts ronds</h3><p><code>32q</code> font 30,24px. Le navigateur ramène le rayon à 30px, la moitié de la largeur. Les deux bouts de body deviennent des demi-disques.</p></div>
+<div class="cap" data-t="17" data-step="Deux titres vides"><h3>3. Deux titres vides</h3><p>Le h3 et le h6 ont la même bordure et le même rayon. Sans contenu, chacun est un disque de 60px. Ici, leurs marges sont encore à 0, et ils n'ont pas de largeur.</p></div>
+<div class="cap" data-t="27" data-step="Les marges des titres"><h3>4. Les marges des titres</h3><p>-30px font monter le h3 au niveau du haut de body. Entre les deux titres, il reste 60 − 30 = 30px. Les -24px les décalent vers la gauche, à 6px du bord gauche de la tige.</p></div>
+<div class="cap" data-t="37" data-step="Le même 5em, deux fois"><h3>5. Le même 5em, deux fois</h3><p>Chaque carré clair fait <code>1em</code> de côté. Le texte du h3 fait 18,72px et celui du h6 10,72px. Cinq carrés d'un côté, cinq de l'autre&nbsp;: les bras n'ont pas la même longueur.</p></div>
+<div class="cap" data-t="48" data-step="40px d'écart"><h3>6. 40px d'écart</h3><p>Entre les deux textes, il y a 8px d'écart. Multipliés par cinq, ils font 40px&nbsp;: c'est la différence de longueur entre les deux bras de la cible.</p></div>
+<div class="cap" data-t="56" data-step="Résultat" data-live="128 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 128 caractères</h3><p>body fait la tige, le h3 le grand bras et le h6 le petit. Toute la lettre est faite de bordures.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A stem with no inside"><h3>1. A stem with no inside</h3><p>The margins of body leave it 60px wide. Its left and right borders are 30px each: they take all the room.</p></div>
+<div class="cap" data-t="9" data-step="Round ends"><h3>2. Round ends</h3><p><code>32q</code> is 30.24px. The browser reduces the radius to 30px, half the width. Both ends of body become half discs.</p></div>
+<div class="cap" data-t="17" data-step="Two empty headings"><h3>3. Two empty headings</h3><p>The h3 and the h6 have the same border and the same radius. With no content, each one is a 60px disc. Here, their margins are still 0, and they have no width.</p></div>
+<div class="cap" data-t="27" data-step="The margins of the headings"><h3>4. The margins of the headings</h3><p>-30px lift the h3 level with the top of body. Between the two headings, 60 − 30 = 30px are left. The -24px move them to the left, 6px away from the left edge of the stem.</p></div>
+<div class="cap" data-t="37" data-step="The same 5em, twice"><h3>5. The same 5em, twice</h3><p>Each light square is <code>1em</code> wide and high. The text of the h3 is 18.72px, the one of the h6 is 10.72px. Five squares on one side, five on the other: the arms don't have the same length.</p></div>
+<div class="cap" data-t="48" data-step="40px apart"><h3>6. 40px apart</h3><p>The two text sizes are 8px apart. Times five, that is 40px: the difference in length between the two arms of the target.</p></div>
+<div class="cap" data-t="56" data-step="Result" data-live="128 characters · 100% match"><h3>7. Result: 128 characters</h3><p>body makes the stem, the h3 the long arm and the h6 the short one. The whole letter is made of borders.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1125 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const ems = $$('.scene [data-m]'), dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#7e6293', GREEN = '#2f8f5b', BLUE = '#3f63d6', PINK = '#cf2f6b';
+  const W = { b1: [1.6, 9], w1: [5, 9], r2: [11.4, 17], a3: [19, 27], c3: [21, 27], a4: [32.4, 37], g4: [33, 37], c4: [32.4, 37], a5: [38, 48], c5: [42.6, 48], d6: [50, 56] };
+  /* boxes measured in Chrome: headings at (150, 60) and (150, 120) with margin:0, then at x = 126, y = 30 and 120 */
+  return (t) => {
+    const end = pr(t, 56.4, 57.6), done = t >= 57.6;
+    const teach = fig.dataset.teach === '1' ? 1 - end : 0;
+    const white = `rgb(255 255 255 / ${(1 - end).toFixed(3)})`;
+    const up = pr(t, 28.2, 29.8), left = pr(t, 30.4, 31.8);
+    const grow = 30 * pr(t, 2.6, 4.6);
+    const put = (e, x, y, w, h, b, r, c) => {
+      Object.assign(e.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', borderWidth: b + 'px', borderRadius: r + 'px' });
+      e.style.borderColor = mix(teach, c, INK);
+      e.style.backgroundColor = b >= 30 ? e.style.borderColor : 'transparent'; /* no hairline where the two borders meet */
+      e.style.outlineColor = done ? 'transparent' : white;
+    };
+    const w3 = 93.594 * pr(t, 39, 41.4), w6 = 53.594 * pr(t, 43.4, 45.4), x = 150 - 24 * left;
+    put(E.body, 120, 30, 60, 240, grow, 30 * pr(t, 9.8, 11.2), GREEN);
+    put(E.h3, x, 60 - 30 * up, 60 + w3, 60, 30, 30, BLUE);
+    put(E.h6, x, 120, 60 + w6, 60, 30, 30, PINK);
+    /* at the end, whole pixels, as Chrome paints them; the left ends, hidden in the stem, are cut: no faint line there */
+    if (done) [[E.h3, 130], [E.h6, 90]].forEach(([e, w]) => Object.assign(e.style, { left: '150px', width: w + 'px', borderRadius: '0 30px 30px 0' }));
+    E.body.style.opacity = pr(t, 0.4, 1.4);
+    E.h3.style.opacity = pr(t, 17.8, 18.8); E.h6.style.opacity = pr(t, 19.8, 20.8);
+    ems.forEach((e, i) => {
+      const j = i % 5, s = i < 5 ? 18.72 : 10.72, y = i < 5 ? 60 : 150, a = (i < 5 ? 39.3 : 43.6) + j * 0.36;
+      Object.assign(e.style, { left: x + 30 + j * s + 'px', top: y - s / 2 + 'px', width: s + 'px', height: s + 'px' });
+      e.style.opacity = Math.min(pr(t, a, a + 0.5), 1 - pr(t, 55.4, 56));
+    });
+    dash.forEach((d) => { d.style.opacity = win(t, 49, 56); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 120 − 220 = 60px'
+      : t < 17 ? n('32q = 30.24px → 30px')
+      : t < 27 ? '30 + 0 + 30 = 60px'
+      : t < 37 ? '60 − 30 = 30 · 150 − 24 = 126'
+      : t < 48 ? n('5 × 18.72 = 93.6px · 5 × 10.72 = 53.6px')
+      : t < 56 ? n('18.72 − 10.72 = 8px · 5 × 8 = 40px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
