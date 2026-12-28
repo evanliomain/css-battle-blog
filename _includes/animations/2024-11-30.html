@@ -1,0 +1,117 @@
+<figure class="anim t1130" data-duration="66" data-scene="t1130" data-wide="-80 -45 560 390" data-off-label="-76 -41" style="--bg:#f5ebd3">
+<style>
+.t1130 .scene [data-b]{position:absolute;left:-600px;top:-300px;width:1600px;height:900px;opacity:0}
+.t1130 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1130 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1130 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, un V fait de deux bras penchés, bordeaux à gauche et rose à droite, coupé par une barre horizontale bordeaux qui traverse tout le canevas{% else %}On a cream background, a V made of two slanted arms, burgundy on the left and pink on the right, crossed by a burgundy horizontal bar as wide as the canvas{% endif %}"><div class="scene">
+<div data-b="h1"></div><div data-b="h2"></div><div data-b="b1"></div><div data-b="b2"></div><div data-b="p"></div>
+<span class="zlab" data-l="a1" style="--x:230px;--y:64px">html</span>
+<span class="zlab" data-l="a2" style="--x:284px;--y:112px">65px</span>
+<span class="zlab" data-l="a3" style="--x:284px;--y:150px">10px</span>
+<span class="zlab" data-l="a4" style="--x:284px;--y:188px">65px</span>
+<span class="zlab" data-l="c1" style="--x:332px;--y:112px">html&nbsp;20°</span>
+<span class="zlab" data-l="d1" style="--x:332px;--y:112px">html&nbsp;20°</span>
+<span class="zlab" data-l="d2" style="--x:104px;--y:112px">body&nbsp;20°</span>
+<span class="zlab" data-l="d3" style="--x:104px;--y:112px">body&nbsp;36°</span>
+<span class="zlab" data-l="e1" style="--x:92px;--y:112px">scale&nbsp;-1&nbsp;1</span>
+<span class="zlab" data-l="e2" style="--x:62px;--y:112px">scale&nbsp;-2&nbsp;1</span>
+<span class="zlab" data-l="f1" style="--x:46px;--y:170px">p</span>
+<span class="zlab" data-l="f2" style="--x:72px;--y:140px">p&nbsp;× {% if include.lang == "fr" %}0,35{% else %}0.35{% endif %}</span>
+<span class="zlab" data-l="g1" style="--x:46px;--y:108px">p</span>
+<span class="zlab" data-l="g2" style="--x:350px;--y:162px">20px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2c9f6b"></i>html</span><span><i style="--c:#e0702f"></i>body</span><span><i style="--c:#6f5fd6"></i>p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="5">&lt;p></span>&lt;stylE>*{*{*{<span data-on="5 6">scale:9e6.35</span>;<span data-on="5">margin:-75 0</span>}<span data-on="7">background:#C923</span>;<span data-on="4">scale:-2 1</span>;<span data-on="3">margin:-65 70.9-65-50;color:8F3F4A</span>}<span data-on="1">border-block:solid 69q</span>;<span data-on="1">color:D96C7B;margin:80 149 80 209</span>;<span data-on="2 3 5" data-tone="2">transform:skew(-20deg</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux bordures sur html"><h3>1. Deux bordures sur html</h3><p>Les marges laissent à html une boîte de 42 × 140px. <code>border-block</code> peint 65px en haut et 65px en bas. Il reste un vide de 10px entre les deux.</p></div>
+<div class="cap" data-t="8" data-step="html penche"><h3>2. html penche</h3><p><code>skew(-20deg)</code> fait glisser chaque ligne sur le côté. Pour chaque pixel plus bas, la ligne part de 0,364px vers la gauche.</p></div>
+<div class="cap" data-t="16" data-step="body penche deux fois"><h3>3. body penche deux fois</h3><p>body est dans html, il penche donc déjà avec lui. Il a aussi son propre <code>skew</code>. Les deux glissements s'ajoutent&nbsp;: 0,728px par pixel, soit 36°.</p></div>
+<div class="cap" data-t="27" data-step="Un miroir qui double"><h3>4. Un miroir qui double</h3><p>À -1, le glissement de body se retourne et annule celui de html&nbsp;: body est droit. À -2, il est retourné et doublé. Il reste 0,364px vers la droite&nbsp;: l'exact opposé de html.</p></div>
+<div class="cap" data-t="39" data-step="Une troisième boîte"><h3>5. Une troisième boîte</h3><p>p est dans body. Il n'a rien dedans, ses deux bordures se touchent. Il penche aussi, puis <code>.35</code> réduit sa hauteur.</p></div>
+<div class="cap" data-t="49" data-step="Neuf millions de fois plus large"><h3>6. Neuf millions de fois plus large</h3><p>Le canevas ne montre plus qu'une tranche verticale minuscule de p. Comme p penche, cette tranche n'a que 20px de haut&nbsp;: c'est la barre.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="183 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 183 caractères</h3><p>html fait le bras rose, body le bras bordeaux, p la barre. Le fond de body, transparent à 80&nbsp;%, donne le crème du canevas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two borders on html"><h3>1. Two borders on html</h3><p>The margins leave html a box of 42 × 140px. <code>border-block</code> paints 65px at the top and 65px at the bottom. A gap of 10px is left between the two.</p></div>
+<div class="cap" data-t="8" data-step="html leans"><h3>2. html leans</h3><p><code>skew(-20deg)</code> slides each row sideways. For each pixel further down, the row goes 0.364px to the left.</p></div>
+<div class="cap" data-t="16" data-step="body leans twice"><h3>3. body leans twice</h3><p>body is inside html, so it already leans with it. It also has its own <code>skew</code>. The two slides add up: 0.728px per pixel, or 36°.</p></div>
+<div class="cap" data-t="27" data-step="A mirror that doubles"><h3>4. A mirror that doubles</h3><p>At -1, the slide of body is flipped and cancels the one of html: body is upright. At -2, it is flipped and doubled. 0.364px to the right are left: the exact opposite of html.</p></div>
+<div class="cap" data-t="39" data-step="A third box"><h3>5. A third box</h3><p>p is inside body. It has nothing inside, so its two borders touch. It leans too, then <code>.35</code> makes it less tall.</p></div>
+<div class="cap" data-t="49" data-step="Nine million times wider"><h3>6. Nine million times wider</h3><p>The canvas now shows only a tiny upright slice of p. As p leans, this slice is only 20px high: this is the bar.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="183 characters · 100% match"><h3>7. Result: 183 characters</h3><p>html makes the pink arm, body the burgundy arm, p the bar. The background of body, 80% see-through, gives the cream of the canvas.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1130 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const num = (v, d) => { const s = v.toFixed(d); return fr ? s.replace('.', ',') : s; };
+  const big = (v) => Math.round(v).toString().replace(/\B(?=(\d{3})+$)/g, fr ? '\u00a0' : ',');
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const PINK = '#d96c7b', WINE = '#8f3f4a', GREEN = '#2c9f6b', ORANGE = '#e0702f', VIOLET = '#6f5fd6';
+  const T = Math.tan(Math.PI / 9); /* tan 20° */
+  /* a transform [a, c, e, d, f]: x' = a·x + c·y + e, y' = d·y + f (nothing here moves y with x) */
+  const mul = (m, n) => [m[0] * n[0], m[0] * n[1] + m[1] * n[3], m[0] * n[2] + m[1] * n[4] + m[2], m[3] * n[3], m[3] * n[4] + m[4]];
+  /* scale, then skew inside it, around the center (cx, cy) of the box */
+  const tf = (cx, cy, sx, sy, k) => mul([1, 0, cx, 1, cy], mul([sx, 0, 0, sy, 0], mul([1, -k, 0, 1, 0], [1, 0, -cx, 1, -cy])));
+  /* the corners of a box, then cut to the drawing area, so that no corner is millions of pixels away */
+  const L = -590, R = 990;
+  const quad = (m, x, y, x2, y2) => [[x, y], [x2, y], [x2, y2], [x, y2]].map(([u, v]) => [m[0] * u + m[1] * v + m[2], m[3] * v + m[4]]);
+  const cut = (pts, inside, at) => pts.flatMap((p, i) => {
+    const q = pts[(i + 1) % pts.length], a = inside(p), b = inside(q), out = a ? [p] : [];
+    if (a !== b) { const f = (at - p[0]) / (q[0] - p[0]); out.push([at, p[1] + (q[1] - p[1]) * f]); }
+    return out;
+  });
+  const put = (e, pts) => {
+    const c = cut(cut(pts, (p) => p[0] >= L, L), (p) => p[0] <= R, R);
+    e.style.clipPath = `polygon(${(c.length ? c : [[0, 0]]).map(([x, y]) => `${(x + 600).toFixed(3)}px ${(y + 300).toFixed(3)}px`).join(',')})`;
+  };
+  /* boxes measured in Chrome, before any transform: html 209 to 251, body and p 159 to 180.11 */
+  const X = 159, X2 = 180.1094, CX = (X + X2) / 2;
+  const W = { a1: [1, 8], a2: [2.4, 8], a3: [3.6, 8], a4: [2.4, 8], c1: [11, 16], d1: [17, 27], d2: [18, 21], d3: [23.6, 27], e1: [31, 33.6], e2: [35.8, 39], f1: [41.6, 44.6], f2: [46.6, 49], g1: [56.4, 60], g2: [56.4, 60] };
+  return (t) => {
+    const k1 = T * pr(t, 8.8, 10.8), k2 = T * pr(t, 21, 23.4), k3 = T;
+    const sx = 1 - 2 * pr(t, 28, 30.8) - pr(t, 33.6, 35.6);
+    const sy = 1 - 0.65 * pr(t, 44.6, 46.4), go = pr(t, 50, 56.4), px = Math.exp(go * Math.log(9e6));
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 60.4, 61.8) : 0;
+    const H = tf(230, 150, 1, 1, k1), B = mul(H, tf(CX, 150, sx, 1, k2)), P = mul(B, tf(CX, 135, px, sy, k3));
+    /* in the real colors, the upper pieces end just under the bar: no fringe along its bottom edge */
+    const end = go >= 1 && teach === 0 ? 143 : 145;
+    put(E.h1, quad(H, 209, 80, 251, end)); put(E.h2, quad(H, 209, 155, 251, 220));
+    put(E.b1, quad(B, X, 80, X2, end)); put(E.b2, quad(B, X, 155, X2, 220));
+    /* once p is fully stretched, the rows that Chrome paints: 125 to 145 */
+    put(E.p, go >= 1 ? [[L, 125], [R, 125], [R, 145], [L, 145]] : quad(P, X, 70, X2, 200));
+    E.h1.style.background = E.h2.style.background = mix(teach, GREEN, PINK);
+    E.b1.style.background = E.b2.style.background = mix(teach, ORANGE, WINE);
+    E.p.style.background = mix(teach, VIOLET, WINE);
+    E.h1.style.opacity = E.h2.style.opacity = pr(t, 0.3, 1.2);
+    E.b1.style.opacity = E.b2.style.opacity = pr(t, 16.8, 17.8);
+    E.p.style.opacity = pr(t, 40.2, 41.4) * (1 - 0.15 * teach);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '65 + 10 + 65 = 140px'
+      : t < 16 ? 'tan 20° = ' + num(T, 3)
+      : t < 27 ? num(T, 3) + ' + ' + num(T, 3) + ' = ' + num(2 * T, 3)
+      : t < 39 ? (fr ? 'largeur' : 'width') + ' × ' + num(sx, 1) + (t > 35.6 ? ' · -2 × -' + num(T, 3) + ' − ' + num(T, 3) + ' = ' + num(T, 3) : '')
+      : t < 49 ? (fr ? 'hauteur\u00a0: ' : 'height: ') + '130 × ' + num(sy, 2) + ' = ' + num(130 * sy, 1) + 'px'
+      : t < 60 ? '× ' + big(px) + (go >= 1 ? ' · ' + num(21.11, 1) + ' / ' + num(T, 3) + ' × ' + num(0.35, 2) + ' = ' + num(20.3, 1) + 'px' : '')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
