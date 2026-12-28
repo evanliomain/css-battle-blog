@@ -1,0 +1,115 @@
+<figure class="anim t1206" data-duration="66" data-scene="t1206" data-wide="-20 -10 440 760" data-off-label="-14 728" style="--bg:#0b2429">
+<style>
+.t1206 .scene [data-page]{left:-20px;top:-10px;width:440px;height:760px;background:#fff}
+.t1206 .scene [data-b]{box-sizing:border-box;left:110px;width:180px;height:60px;background:#f3ac3c;outline:calc(1.5px * var(--k, 1)) solid #101528}
+.t1206 .scene [data-u]{background:#f3ac3c;opacity:0}
+.t1206 .scene [data-c]{box-sizing:border-box;width:120px;height:120px;border:calc(2px * var(--k, 1)) dashed #101528;border-radius:50%;opacity:0}
+.t1206 .scene [data-g]{background:#101528;opacity:0}
+.t1206 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1206 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1206 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu très sombre, un grand 2 orange fait de trois bandes, avec deux pointes sombres qui entrent à gauche et à droite{% else %}On a very dark blue background, a big orange 2 made of three bands, with two dark points cutting in from the left and from the right{% endif %}"><div class="scene">
+<div data-page></div>
+<div data-u style="left:111px;top:178px;width:119px;height:4px"></div><div data-u style="left:170px;top:118px;width:119px;height:4px"></div>
+<div data-b="1"></div><div data-b="2"></div><div data-b="3"></div>
+<div data-c="l" style="left:110px;top:120px"></div><div data-c="r" style="left:170px;top:60px"></div>
+<div data-g="s" style="left:0;top:210px;width:110px;height:calc(1.5px * var(--k, 1))"></div><div data-g="s" style="left:290px;top:210px;width:110px;height:calc(1.5px * var(--k, 1))"></div>
+<div data-g="d" style="left:270px;top:0;height:180px;width:calc(1.5px * var(--k, 1))"></div><div data-g="d" style="left:270px;top:240px;height:180px;width:calc(1.5px * var(--k, 1))"></div><div data-g="d" style="left:270px;top:480px;height:180px;width:calc(1.5px * var(--k, 1))"></div>
+<span class="zlab" data-n="1" style="--x:200px;--y:210px">p 1</span>
+<span class="zlab" data-n="2" style="--x:200px;--y:450px">p 2</span>
+<span class="zlab" data-n="3" style="--x:200px;--y:690px">p 3</span>
+<span class="zlab" data-l="a1" style="--x:55px;--y:210px">110px</span>
+<span class="zlab" data-l="a1" style="--x:345px;--y:210px">110px</span>
+<span class="zlab" data-l="b1" style="--x:160px;--y:260px">180 × 60px</span>
+<span class="zlab" data-l="c1" style="--x:270px;--y:90px">180px</span>
+<span class="zlab" data-l="c1" style="--x:270px;--y:330px">180px</span>
+<span class="zlab" data-l="c1" style="--x:270px;--y:570px">180px</span>
+<span class="zlab" data-l="a2" style="--x:340px;--y:180px">y = 180</span>
+<span class="zlab" data-l="b2" style="--x:340px;--y:120px">y = 120</span>
+<span class="zlab" data-l="b2" style="--x:340px;--y:60px">y = 60</span>
+<span class="zlab" data-l="a3" style="--x:345px;--y:90px">{% if include.lang == "fr" %}après un p{% else %}after a p{% endif %}</span>
+<span class="zlab" data-l="a3" style="--x:345px;--y:150px">{% if include.lang == "fr" %}après un p{% else %}after a p{% endif %}</span>
+<span class="zlab" data-l="b3" style="--x:345px;--y:210px">{% if include.lang == "fr" %}sauté{% else %}skipped{% endif %}</span>
+<span class="zlab" data-l="a4" style="--x:62px;--y:136px">1in → 60px</span>
+<span class="zlab" data-l="a4" style="--x:340px;--y:166px">1in → 60px</span>
+<span class="zlab" data-l="a5" style="--x:318px;--y:62px">1in</span>
+<span class="zlab" data-l="b5" style="--x:344px;--y:120px">{% if include.lang == "fr" %}demi-cercle{% else %}half circle{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:62px;--y:122px">y = 120</span>
+<span class="zlab" data-l="a6" style="--x:340px;--y:166px">y = 180</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2fb586"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#ff7a66"></i>{% if include.lang == "fr" %}deuxième p{% else %}second p{% endif %}</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}troisième p{% else %}third p{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;p>&lt;p></span>&lt;style>p{<span data-on="1 2">margin:180 102</span><span data-on="2" data-tone="2">-300</span>;<span data-on="1">border:32q solid#F3AC3C</span>}<span data-on="3">*+*</span>{<span data-on="5">+p{--r:1in 0 0}</span><span data-on="6">background:#0B2429</span>;<span data-on="4">border-radius:1in </span><span data-on="4 5" data-tone="2">var(--r,0</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois bordures sans contenu"><h3>1. Trois bordures sans contenu</h3><p>Les trois p sont vides. Leur bordure de 30px se touche elle-même&nbsp;: chacun est une bande pleine de 180&nbsp;×&nbsp;60px. Ici, sans le <code>-300</code>, 180px les séparent.</p></div>
+<div class="cap" data-t="11" data-step="Le -300 les fait remonter"><h3>2. Le -300 les fait remonter</h3><p>Entre deux p, les marges de -300px et de 180px s'additionnent&nbsp;: -120px. Une bande fait 60px de haut. Chaque p finit donc juste au-dessus du précédent.</p></div>
+<div class="cap" data-t="22" data-step="Le premier p est sauté"><h3>3. Le premier p est sauté</h3><p><code>*+*</code> vise un élément qui en suit un autre. Le premier p ne suit rien&nbsp;: il garde ses coins carrés. C'est la base du 2.</p></div>
+<div class="cap" data-t="31" data-step="Sans variable, une diagonale"><h3>4. Sans variable, une diagonale</h3><p>Sans <code>--r</code>, le rayon vaut <code>1in 0</code>&nbsp;: seuls les coins en haut à gauche et en bas à droite sont ronds. Les 96px sont réduits à 60px, la hauteur de la bande.</p></div>
+<div class="cap" data-t="42" data-step="Le troisième p a la variable"><h3>5. Le troisième p a la variable</h3><p>Avec <code>--r</code>, le rayon devient <code>1in 1in 0 0</code>&nbsp;: les deux coins du haut. À droite, les arrondis des deux bandes ont le même centre, ils font un demi-cercle.</p></div>
+<div class="cap" data-t="52" data-step="Le fond"><h3>6. Le fond</h3><p><code>*+*</code> vise aussi body, qui donne son fond à tout le canevas. Ce fond entre dans le 2 par deux pointes, une de chaque côté.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="126 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 126 caractères</h3><p>Trois bandes empilées, et une variable qui choisit leurs coins ronds.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three borders, no content"><h3>1. Three borders, no content</h3><p>The three p are empty. Their 30px border touches itself: each one is a solid band of 180&nbsp;×&nbsp;60px. Here, without the <code>-300</code>, they are 180px apart.</p></div>
+<div class="cap" data-t="11" data-step="The -300 pulls them up"><h3>2. The -300 pulls them up</h3><p>Between two p, the margins of -300px and 180px add up: -120px. A band is 60px high. So each p lands right on top of the one before.</p></div>
+<div class="cap" data-t="22" data-step="The first p is skipped"><h3>3. The first p is skipped</h3><p><code>*+*</code> matches an element that comes after another one. The first p comes after nothing: it keeps its square corners. It is the base of the 2.</p></div>
+<div class="cap" data-t="31" data-step="No variable, a diagonal"><h3>4. No variable, a diagonal</h3><p>Without <code>--r</code>, the radius is <code>1in 0</code>: only the top left and bottom right corners are round. The 96px are reduced to 60px, the height of the band.</p></div>
+<div class="cap" data-t="42" data-step="The third p has the variable"><h3>5. The third p has the variable</h3><p>With <code>--r</code>, the radius becomes <code>1in 1in 0 0</code>: the two top corners. On the right, the curves of the two bands have the same center, and make a half circle.</p></div>
+<div class="cap" data-t="52" data-step="The background"><h3>6. The background</h3><p><code>*+*</code> also matches body, which gives its background to the whole canvas. This background cuts into the 2 with two points, one on each side.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="126 characters · 100% match"><h3>7. Result: 126 characters</h3><p>Three stacked bands, and a variable that picks their round corners.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1206 = (fig) => {
+  const all = (s) => [...fig.querySelectorAll('.scene ' + s)], live = fig.querySelector('.live');
+  const B = all('[data-b]'), N = all('[data-n]'), under = all('[data-u]'), page = all('[data-page]')[0], cl = all('[data-c="l"]')[0], cr = all('[data-c="r"]')[0], gaps = all('[data-g]'), labels = all('[data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f3ac3c', T = ['#2fb586', '#ff7a66', '#a99bff'];
+  const W = { a1: [4, 11], b1: [3.2, 11], c1: [6, 11], a2: [12, 22], b2: [16.6, 22], a3: [23, 31], b3: [24, 31], a4: [35, 42], a5: [45.6, 52], b5: [47, 52], a6: [55, 60] };
+  return (t) => {
+    /* bottom margin from 0 to -300: the second p moves up by the same amount, the third one by twice as much */
+    const m = -300 * pr(t, 12.4, 16), top = [180, 420 + m, 660 + 2 * m];
+    const end = 1 - pr(t, 60.4, 61.8), teach = fig.dataset.teach === '1' ? end : 0;
+    const r = 60 * pr(t, 32, 34.6), v = pr(t, 43.2, 45.4);
+    const dim = win(t, 23.4, 31);
+    B.forEach((e, i) => {
+      e.style.top = top[i] + 'px';
+      e.style.backgroundColor = mix(teach, T[i], INK);
+      e.style.outlineColor = `rgb(16 21 40 / ${end.toFixed(3)})`;
+      e.style.opacity = pr(t, 0.3 + i * 0.7, 1.2 + i * 0.7) * (i ? 1 : 1 - 0.6 * dim);
+      N[i].style.setProperty('--y', top[i] + 30 + 'px');
+      N[i].style.opacity = Math.min(pr(t, 1 + i * 0.7, 1.6 + i * 0.7), end);
+    });
+    B[1].style.borderRadius = `${r}px 0 ${r}px 0`;
+    B[2].style.borderRadius = `${r}px ${60 * v}px ${r * (1 - v)}px 0`;
+    /* in the final colors, two small bars under the bands: no seam where they touch */
+    under.forEach((e) => { e.style.opacity = t >= 61.8 ? 1 : 0; });
+    cl.style.opacity = win(t, 34.4, 42); cr.style.opacity = win(t, 34.4, 52);
+    gaps.forEach((e) => { e.style.opacity = e.dataset.g === 's' ? win(t, 3.6, 11) : win(t, 5.6, 11); });
+    page.style.opacity = 1 - pr(t, 52.6, 54.6);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    const text = t < 11 ? '400 − 2 × (8 + 102) = 180px · 30 + 30 = 60px'
+      : t < 22 ? '180 − 300 = -120px · 60 − 120 = -60px'
+      : t < 31 ? (fr ? '*+*\u00a0: body, p 2, p 3' : '*+*: body, p 2, p 3')
+      : t < 42 ? '1in = 96px → 60px'
+      : t < 52 ? '--r: 1in 0 0 → 1in 1in 0 0'
+      : t < 60 ? (fr ? 'fond de body → canevas' : 'background of body → canvas')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+    /* a line break may only fall after a dot */
+    live.textContent = text.split(' · ').map((x) => x.replace(/ /g, '\u00a0')).join(' · ');
+  };
+};
+</script>
+</figure>
