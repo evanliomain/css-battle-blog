@@ -1,0 +1,113 @@
+<figure class="anim t1124" data-duration="60" data-scene="t1124" data-wide="-50 -40 500 380" data-off-label="-46 -35" style="--bg:#328fc0">
+<style>
+.t1124 .scene [data-w]{position:absolute;left:0;top:0;width:400px;height:300px;background:#fff}
+.t1124 .scene [data-c]{position:absolute;left:0;top:0;width:400px;height:300px;background:#328fc0}
+.t1124 .scene [data-s]{position:absolute;left:0;top:0;width:400px;height:300px;clip-path:polygon(evenodd,0 0,400px 0,400px 300px,0 300px,0 0,150px 118px,250px 118px,250px 138px,150px 138px,150px 118px)}
+.t1124 .scene [data-s] i{position:absolute;left:150px;top:118px;width:100px;height:20px;background:#eeb850}
+.t1124 .scene [data-g]{position:absolute;box-sizing:border-box;left:150px;top:118px;width:100px;height:20px;border:calc(1.5px * var(--k, 1)) dashed #101528;opacity:0}
+.t1124 .scene [data-b]{position:absolute;box-sizing:border-box;left:150px;top:118px;width:100px;height:20px;border:calc(1.5px * var(--k, 1)) solid #fff}
+.t1124 .scene [data-m]{position:absolute;background:#1b2036;opacity:0}
+.t1124 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1124 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1124 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, cinq barres jaune orangé de même taille : deux à gauche, une au centre, deux à droite{% else %}On a blue background, five yellow-orange bars of the same size: two on the left, one in the center, two on the right{% endif %}"><div class="scene">
+<div data-w></div><div data-c></div>
+<div data-s><i data-i="l0"></i><i data-i="r0"></i><i data-i="m3"></i><i data-i="l6"></i><i data-i="r6"></i></div>
+<div data-g="l0"></div><div data-g="r0"></div><div data-g="m3"></div><div data-g="l6"></div><div data-g="r6"></div>
+<div data-b></div>
+<div data-m style="left:199.25px;top:0;width:1.5px;height:118px"></div><div data-m style="left:199.25px;top:138px;width:1.5px;height:162px"></div><div data-m style="left:0;top:127.25px;width:150px;height:1.5px"></div><div data-m style="left:250px;top:127.25px;width:150px;height:1.5px"></div>
+<span class="zlab" data-l="t1" style="--x:200px;--y:56px">118px</span>
+<span class="zlab" data-l="l1" style="--x:75px;--y:128px">150px</span>
+<span class="zlab" data-l="r1" style="--x:325px;--y:128px">150px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:228px">162px</span>
+<span class="zlab" data-l="z1" style="--x:200px;--y:158px">100 × 20px</span>
+<span class="zlab" data-l="b2" style="--x:200px;--y:104px">body</span>
+<span class="zlab" data-l="b3" style="--x:200px;--y:104px">body</span>
+<span class="zlab" data-l="l3" style="--x:76px;--y:104px">-131q</span>
+<span class="zlab" data-l="r3" style="--x:324px;--y:104px">131q</span>
+<span class="zlab" data-l="b4" style="--x:200px;--y:104px">body</span>
+<span class="zlab" data-l="h4" style="--x:200px;--y:163px">{% if include.lang == "fr" %}moitié cachée{% else %}half hidden{% endif %}</span>
+<span class="zlab" data-l="m4" style="--x:200px;--y:175px">3ex</span>
+<span class="zlab" data-l="l5" style="--x:76px;--y:198px">-131q, 6ex</span>
+<span class="zlab" data-l="r5" style="--x:324px;--y:198px">131q, 6ex</span>
+<span class="zlab" data-l="b6" style="--x:200px;--y:104px">body</span>
+<span class="zlab" data-l="a6" style="--x:76px;--y:104px">+0</span><span class="zlab" data-l="c6" style="--x:324px;--y:104px">+0</span>
+<span class="zlab" data-l="d6" style="--x:200px;--y:175px">+3ex</span>
+<span class="zlab" data-l="e6" style="--x:76px;--y:198px">+6ex</span><span class="zlab" data-l="f6" style="--x:324px;--y:198px">+6ex</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:transparent"></i>body</span><span><i style="--c:#ff8a75"></i>+0</span><span><i style="--c:#cdbdff"></i>+3ex</span><span><i style="--c:#7ee2ae"></i>+6ex</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;body <span data-on="2">bgcolor=328FC</span> <span data-on="3">text=EEB85</span> style=<span data-on="1">margin:118+150+162</span>;box-shadow:<span data-on="3 6" data-tone="2">-131q+0</span>,<span data-on="5 6">-131q+6ex</span>,<span data-on="4 6" data-tone="2">0+3ex</span>,<span data-on="3 6" data-tone="2">131q+0</span>,<span data-on="5 6">131q+6ex</span>></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une boîte de 100 × 20px"><h3>1. Une boîte de 100 × 20px</h3><p>Trois marges placent body&nbsp;: 118px en haut, 150px de chaque côté, 162px en bas. Les <code>+</code> séparent les nombres, sans aucun espace. Il reste 100 × 20px, la taille d'une barre.</p></div>
+<div class="cap" data-t="10" data-step="Le bleu quitte la boîte"><h3>2. Le bleu quitte la boîte</h3><p>Le bleu est le fond de body. html n'en a pas, le bleu va donc à tout le canevas. On ne voit plus la boîte.</p></div>
+<div class="cap" data-t="19" data-step="Une copie de chaque côté"><h3>3. Une copie de chaque côté</h3><p>Une ombre sans flou est une copie de la boîte. Elle prend la couleur du texte, donnée par <code>text</code>. Deux ombres se décalent de 131q sur les côtés, à la même hauteur que body.</p></div>
+<div class="cap" data-t="28" data-step="Une copie sous la boîte"><h3>4. Une copie sous la boîte</h3><p>Une ombre n'est jamais peinte sous sa propre boîte. Celle du milieu doit donc en sortir. À 10px, on n'en voit que la moitié. À <code>3ex</code>, elle est dehors en entier.</p></div>
+<div class="cap" data-t="39" data-step="Deux copies plus bas"><h3>5. Deux copies plus bas</h3><p>Les deux dernières vont sur les côtés et descendent de <code>6ex</code>, le double du pas du milieu.</p></div>
+<div class="cap" data-t="47" data-step="Trois rangées, un vide"><h3>6. Trois rangées, un vide</h3><p>Les barres descendent de 0, <code>3ex</code> ou <code>6ex</code>. body est dans la rangée du haut, entre deux barres&nbsp;: aucune ombre ne doit monter.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="107 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 107 caractères</h3><p>Une balise, cinq ombres, et une boîte qu'on ne voit pas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A box of 100 × 20px"><h3>1. A box of 100 × 20px</h3><p>Three margins place body: 118px at the top, 150px on each side, 162px at the bottom. The <code>+</code> signs separate the numbers, with no space. 100 × 20px are left, the size of one bar.</p></div>
+<div class="cap" data-t="10" data-step="The blue leaves the box"><h3>2. The blue leaves the box</h3><p>The blue is the background of body. html has none, so the blue goes to the whole canvas. The box can't be seen anymore.</p></div>
+<div class="cap" data-t="19" data-step="A copy on each side"><h3>3. A copy on each side</h3><p>A shadow with no blur is a copy of the box. It takes the color of the text, set by <code>text</code>. Two shadows move 131q sideways, at the same height as body.</p></div>
+<div class="cap" data-t="28" data-step="A copy under the box"><h3>4. A copy under the box</h3><p>A shadow is never painted under its own box. So the one in the middle has to get out. At 10px, only half of it shows. At <code>3ex</code>, all of it is out.</p></div>
+<div class="cap" data-t="39" data-step="Two copies lower down"><h3>5. Two copies lower down</h3><p>The last two go sideways and move down by <code>6ex</code>, twice the step of the middle one.</p></div>
+<div class="cap" data-t="47" data-step="Three rows, one blank"><h3>6. Three rows, one blank</h3><p>The bars move down by 0, <code>3ex</code> or <code>6ex</code>. body is in the top row, between two bars: no shadow has to go up.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="107 characters · 100% match"><h3>7. Result: 107 characters</h3><p>One tag, five shadows, and a box that can't be seen.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1124 = (fig) => {
+  const $ = (s) => fig.querySelector(s), $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = $('.live'), blue = $('.scene [data-c]'), white = $('.scene [data-w]'), body = $('.scene [data-b]');
+  const I = Object.fromEntries($$('.scene [data-i]').map((e) => [e.dataset.i, e]));
+  const G = Object.fromEntries($$('.scene [data-g]').map((e) => [e.dataset.g, e]));
+  const lines = $$('.scene [data-m]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', dec = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#eeb850', C = { l0: '#ff8a75', r0: '#ff8a75', m3: '#cdbdff', l6: '#7ee2ae', r6: '#7ee2ae' };
+  const W = { t1: [1.6, 10], l1: [2.4, 10], r1: [2.4, 10], b1: [3.2, 10], z1: [4.2, 10], b2: [10.6, 19], b3: [19.4, 28], l3: [22.4, 28], r3: [22.4, 28], b4: [28.4, 39], h4: [30.6, 33.6], m4: [35.6, 39], l5: [42, 47], r5: [42, 47], b6: [47.6, 55], a6: [48.4, 55], c6: [48.4, 55], d6: [49.2, 55], e6: [50, 55], f6: [50, 55] };
+  /* the shapes stop where the target has them: 124px sideways, 22px and 44px down */
+  return (t) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 55.4, 56.6) : 0;
+    const side = pr(t, 20.4, 22.2), last = pr(t, 40, 41.8);
+    const down = 10 * pr(t, 28.8, 30.4) + 12 * pr(t, 33.8, 35.4);
+    const P = { l0: [-124 * side, 0], r0: [124 * side, 0], m3: [0, down], l6: [-124 * last, 44 * last], r6: [124 * last, 44 * last] };
+    const see = { l0: win(t, 20, 23), r0: win(t, 20, 23), m3: win(t, 28.4, 36), l6: win(t, 39.6, 42.4), r6: win(t, 39.6, 42.4) };
+    for (const n in P) {
+      I[n].style.transform = G[n].style.transform = `translate(${P[n][0]}px,${P[n][1]}px)`;
+      I[n].style.backgroundColor = mix(teach, C[n], INK);
+      G[n].style.opacity = see[n];
+    }
+    /* the blue starts as the box, then takes the whole canvas */
+    const b = pr(t, 13, 15.6), q = 1 - b;
+    blue.style.opacity = pr(t, 10.6, 11.6);
+    blue.style.clipPath = b >= 1 ? 'none' : `inset(${118 * q}px ${150 * q}px ${162 * q}px ${150 * q}px)`;
+    white.style.opacity = b >= 1 ? 0 : 1;
+    body.style.borderColor = mix(pr(t, 13, 13.8), '#ffffff', '#1b2036');
+    body.style.opacity = Math.min(pr(t, 3.4, 4.2), 1 - pr(t, 55.4, 56.6));
+    lines.forEach((l) => { l.style.opacity = win(t, 0.8, 10); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 10 ? '400 − 2 × 150 = 100px · 300 − 118 − 162 = 20px'
+      : t < 19 ? '328FC → #328fc0'
+      : t < 28 ? 'EEB85 → #eeb850 · 131q = ' + dec('123.78px')
+      : t < 39 ? '3ex = ' + dec('21.54px')
+      : t < 47 ? '6ex = ' + dec('43.08px')
+      : t < 55 ? '0 · 3ex · 6ex'
+      : ($('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
