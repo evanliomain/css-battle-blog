@@ -1,0 +1,127 @@
+<figure class="anim t1022" data-duration="67" data-scene="t1022" data-wide="-60 -85 520 485" data-off-label="-56 -81" style="--bg:#434b92">
+<style>
+.t1022 .scene [data-b],.t1022 .scene [data-u]{position:absolute;box-sizing:border-box;left:0;top:0;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1022 .scene [data-u]{outline:0;background:#f3ac3c;left:105px;top:-25px;width:190px;height:350px;opacity:0}
+.t1022 .scene [data-b] i{position:absolute;left:0;right:0;height:50px}
+.t1022 .scene [data-b] i:nth-child(1){top:0}
+.t1022 .scene [data-b] i:nth-child(2){top:100px}
+.t1022 .scene [data-b] i:nth-child(3){bottom:100px}
+.t1022 .scene [data-b] i:nth-child(4){bottom:0}
+.t1022 .scene [data-d]{position:absolute;box-sizing:border-box;left:105px;width:190px;height:50px;border:calc(2px * var(--k, 1)) dashed #fff;opacity:0}
+.t1022 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1022 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+.t1022[data-view="canvas"] .scene [data-edge]{display:none}
+@media (max-width:700px){.t1022 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu foncé, une large colonne jaune orangé qui traverse le canevas de haut en bas, avec trois dents carrées de chaque côté{% else %}On a dark blue background, a wide orange-yellow column that crosses the canvas from top to bottom, with three square teeth on each side{% endif %}"><div class="scene">
+<div data-u></div>
+<div data-b="html"><i></i><i></i><i></i><i></i></div>
+<div data-b="body"><i></i><i></i><i></i><i></i></div>
+<div data-d style="top:25px"></div><div data-d style="top:125px"></div><div data-d style="top:225px"></div>
+<span class="zlab" data-l="a1" style="--x:200px;--y:150px">html</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:30px">190px</span>
+<span class="zlab" data-l="a3" style="--x:332px;--y:150px">350px</span>
+<span class="zlab" data-l="b1" data-edge style="--x:200px;--y:0px">50px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:100px">50px</span>
+<span class="zlab" data-l="b1" style="--x:200px;--y:200px">50px</span>
+<span class="zlab" data-l="b1" data-edge style="--x:200px;--y:300px">50px</span>
+<span class="zlab" data-l="b2" style="--x:332px;--y:50px">150px</span>
+<span class="zlab" data-l="b2" style="--x:332px;--y:250px">150px</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:50px">{% if include.lang == "fr" %}vide{% else %}gap{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:150px">{% if include.lang == "fr" %}milieu{% else %}middle{% endif %}</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:250px">{% if include.lang == "fr" %}vide{% else %}gap{% endif %}</span>
+<span class="zlab" data-l="d1" style="--x:68px;--y:100px">html</span>
+<span class="zlab" data-l="d2" style="--x:334px;--y:150px">body</span>
+<span class="zlab" data-l="e1" style="--x:54px;--y:150px">20px</span>
+<span class="zlab" data-l="e1" style="--x:346px;--y:150px">20px</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:100px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="f1" style="--x:200px;--y:200px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:100px">html</span>
+<span class="zlab" data-l="f2" style="--x:200px;--y:200px">html</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:-13px">25px</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:313px">25px</span>
+<span class="zlab" data-l="g1" style="--x:200px;--y:350px">50px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#ff7a66"></i>body</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="1 3 7">margin:-25 105</span>;<span data-on="2 4">border-block:50vh double#F3AC3C</span>;*{<span data-on="4 5">margin:-100-20-200</span>;<span data-on="6" data-tone="2">background:#434B92</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html dépasse"><h3>1. html dépasse</h3><p>105px de chaque côté laissent 190px de large. Les -25px font dépasser html en haut et en bas&nbsp;: 350px de haut, pour un canevas de 300px.</p></div>
+<div class="cap" data-t="9" data-step="Une bordure coupée en trois"><h3>2. Une bordure coupée en trois</h3><p>En haut et en bas, une bordure de 150px. Elle est <code>double</code>&nbsp;: une ligne, un vide, une ligne, de 50px chacun. html dessine quatre lignes.</p></div>
+<div class="cap" data-t="18" data-step="Trois vides égaux"><h3>3. Trois vides égaux</h3><p>Il reste 50px entre les deux bordures, autant que dans les vides (en pointillés). Lignes et vides se suivent, tous de la même hauteur.</p></div>
+<div class="cap" data-t="26" data-step="La même boîte, plus bas"><h3>4. La même boîte, plus bas</h3><p>body a la même bordure. Avec -100px en haut et -200px en bas, il fait aussi 350px de haut, mais il commence 50px plus bas. Ses lignes tombent dans les vides de html.</p></div>
+<div class="cap" data-t="38" data-step="Les dents"><h3>5. Les dents</h3><p>Le <code>-20</code> élargit body de 20px de chaque côté. Ses lignes dépassent de celles de html&nbsp;: ce sont les dents.</p></div>
+<div class="cap" data-t="45" data-step="Un fond qui s'en va"><h3>6. Un fond qui s'en va</h3><p>Si body peignait son fond, il cacherait les lignes de html. Mais html n'a pas de fond&nbsp;: celui de body va à tout le canevas, et body reste transparent.</p></div>
+<div class="cap" data-t="55" data-step="Ce que le canevas coupe"><h3>7. Ce que le canevas coupe</h3><p>La moitié de la première ligne de html, la moitié de sa dernière, et toute la dernière ligne de body sont en dehors du canevas.</p></div>
+<div class="cap" data-t="62" data-step="Résultat" data-live="95 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 95 caractères</h3><p>Une seule bordure, deux boîtes décalées de 50px, et une colonne sans aucun vide.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html sticks out"><h3>1. html sticks out</h3><p>105px on each side leave a width of 190px. The -25px make html stick out at the top and at the bottom: 350px high, for a canvas of 300px.</p></div>
+<div class="cap" data-t="9" data-step="A border cut in three"><h3>2. A border cut in three</h3><p>At the top and at the bottom, a border of 150px. It is <code>double</code>: a line, a gap, a line, 50px each. html draws four lines.</p></div>
+<div class="cap" data-t="18" data-step="Three equal blanks"><h3>3. Three equal blanks</h3><p>50px are left between the two borders, as much as in the gaps (dashed). Lines and blanks follow each other, all of the same height.</p></div>
+<div class="cap" data-t="26" data-step="The same box, lower"><h3>4. The same box, lower</h3><p>body has the same border. With -100px at the top and -200px at the bottom, it is 350px high too, but it starts 50px lower. Its lines land in the blanks of html.</p></div>
+<div class="cap" data-t="38" data-step="The teeth"><h3>5. The teeth</h3><p>The <code>-20</code> makes body 20px wider on each side. Its lines stick out of the ones of html: these are the teeth.</p></div>
+<div class="cap" data-t="45" data-step="A background that leaves"><h3>6. A background that leaves</h3><p>If body painted its background, it would hide the lines of html. But html has no background: the one of body goes to the whole canvas, and body stays see-through.</p></div>
+<div class="cap" data-t="55" data-step="What the canvas cuts"><h3>7. What the canvas cuts</h3><p>Half of the first line of html, half of its last one, and the whole last line of body are outside the canvas.</p></div>
+<div class="cap" data-t="62" data-step="Result" data-live="95 characters · 100% match"><h3>8. Result: 95 characters</h3><p>One border, two boxes 50px apart, and a column with no blank left.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1022 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live'), under = fig.querySelector('.scene [data-u]');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BG = '#434b92', INK = '#f3ac3c', GREEN = '#45c486', RED = '#ff7a66';
+  /* boxes [left, top, right, bottom], measured in Chrome with the declarations added one at a time */
+  const S = {
+    html: [[0, 0, 400, 300], [105, -25, 295, 325]],
+    body: [[105, 125, 295, 175], [105, 25, 295, 375], [85, 25, 315, 375]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { a1: [1, 9], a2: [4.6, 9], a3: [5.2, 9], b1: [12, 18], b2: [13.4, 18], c1: [19.6, 26], c2: [20.4, 26], c3: [21.2, 26], d1: [33.4, 38], d2: [33.4, 38], e1: [41, 45], f1: [47.4, 50.4], f2: [51.8, 55], g1: [56.4, 62] };
+  return (t) => {
+    const end = 1 - pr(t, 62.2, 63.4);
+    const teach = fig.dataset.teach === '1' ? end : 0;
+    const { html, body } = E;
+    put(html, at(S.html, [pr(t, 2, 4.4)]));
+    put(body, at(S.body, [pr(t, 28.2, 30.4), pr(t, 39, 40.8)]));
+    const hl = pr(t, 9.8, 11.4), bl = pr(t, 31.2, 32.6), bin = pr(t, 26.8, 27.6);
+    const fill = win(t, 46, 51.6); /* what the background of body would hide */
+    [...html.children].forEach((e) => { e.style.background = mix(teach, GREEN, INK); e.style.opacity = hl; });
+    [...body.children].forEach((e) => { e.style.background = mix(teach, RED, INK); e.style.opacity = bl; });
+    const tint = 0.22 * (1 - hl);
+    html.style.background = `rgb(255 255 255 / ${tint.toFixed(3)})`;
+    body.style.background = `color-mix(in srgb, ${mix(teach * 0.3, RED, BG)} ${(100 * Math.max(fill, 0.55 * (1 - bl))).toFixed(1)}%, transparent)`;
+    html.style.outlineColor = `rgb(255 255 255 / ${(end * pr(t, 0.3, 1)).toFixed(3)})`;
+    body.style.outlineColor = `rgb(255 255 255 / ${end.toFixed(3)})`;
+    body.style.opacity = bin;
+    /* in the final colors, one plain column lies under the lines: no seam between them */
+    under.style.opacity = t >= 63.4 ? 1 : 0;
+    dash.forEach((d, n) => { d.style.opacity = win(t, 18.8 + 0.8 * n, 27); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 105 = 190px · 300 + 2 × 25 = 350px'
+      : t < 18 ? '50vh = 150px = 3 × 50px'
+      : t < 26 ? '350 − 2 × 150 = 50px'
+      : t < 38 ? '-25 + 150 − 100 = 25 · 50 + 100 + 200 = 350px'
+      : t < 45 ? '190 + 2 × 20 = 230px'
+      : t < 55 ? (fr ? 'fond de body' : 'background of body') + c + (t < 51 ? (fr ? 's\'il restait sur body' : 'if it stayed on body') : (fr ? 'sur tout le canevas' : 'on the whole canvas'))
+      : t < 62 ? '25 + 5 × 50 + 25 = 300px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
