@@ -1,0 +1,106 @@
+<figure class="anim t1030" data-duration="74" data-scene="t1030" data-wide="-50 -25 500 680" data-off-label="-46 624" style="--bg:#aa445f">
+<style>
+.t1030 .scene [data-b]{position:absolute;box-sizing:border-box;left:0;top:0;border:40px solid #eeb850;outline-style:solid;outline-width:calc(1.5px * var(--k, 1))}
+.t1030 .scene [data-d]{position:absolute;height:0;border-top:calc(2px * var(--k, 1)) dashed #101528;opacity:0;z-index:50}
+.t1030 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1030 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1030 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Un bloc rose foncé dans un épais cadre jaune, avec deux encoches jaunes aux coins arrondis au milieu du bord du haut et du bord du bas{% else %}A dark pink block in a thick yellow frame, with two yellow notches with round corners in the middle of its top edge and of its bottom edge{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-b="p1"></div><div data-b="p2"></div>
+<div data-d="2" style="left:88px;top:88px;width:224px"></div><div data-d="2" style="left:88px;top:168px;width:224px"></div>
+<div data-d="7" style="left:130px;top:40px;width:140px"></div><div data-d="7" style="left:130px;top:260px;width:140px"></div>
+<span class="zlab" data-l="h1" style="--x:200px;--y:20px">{% if include.lang == "fr" %}html&nbsp;: 40px{% else %}html: 40px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:150px">320 × 220px</span>
+<span class="zlab" data-l="p2" style="--x:200px;--y:68px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="q2" style="--x:200px;--y:148px">second p</span>
+<span class="zlab" data-l="p3" style="--x:200px;--y:88px">140px</span>
+<span class="zlab" data-l="q3" style="--x:200px;--y:168px">140px</span>
+<span class="zlab" data-l="p4" style="--x:200px;--y:260px">y&nbsp;=&nbsp;220</span>
+<span class="zlab" data-l="q4" style="--x:200px;--y:520px">y&nbsp;=&nbsp;480</span>
+<span class="zlab" data-l="q5" style="--x:200px;--y:40px">{% if include.lang == "fr" %}second p&nbsp;: y&nbsp;=&nbsp;0{% else %}second p: y&nbsp;=&nbsp;0{% endif %}</span>
+<span class="zlab" data-l="p5" style="--x:200px;--y:260px">{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span>
+<span class="zlab" data-l="r6" style="--x:200px;--y:150px">{% if include.lang == "fr" %}rayon&nbsp;: 40px{% else %}radius: 40px{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:200px;--y:18px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+<span class="zlab" data-l="b7" style="--x:200px;--y:61px">{% if include.lang == "fr" %}encoche{% else %}notch{% endif %}</span>
+<span class="zlab" data-l="c7" style="--x:200px;--y:239px">{% if include.lang == "fr" %}encoche{% else %}notch{% endif %}</span>
+<span class="zlab" data-l="d7" style="--x:200px;--y:282px">{% if include.lang == "fr" %}caché{% else %}hidden{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#45c486"></i>html</span><span><i style="--c:#a99bff"></i>{% if include.lang == "fr" %}premier p{% else %}first p{% endif %}</span><span><i style="--c:#4fb4f0"></i>second p</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="2">&lt;p>&lt;p></span>&lt;style><span data-on="1 2">&amp;,p{border:5ch solid#EEB850</span>;<span data-on="1" data-tone="2">background:#AA445F</span>}p{margin:<span data-on="4">180</span> <span data-on="3">82</span><span data-on="5">-480</span>;<span data-on="6">border-radius:1in</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="html fait le cadre"><h3>1. html fait le cadre</h3><p>html remplit le canevas. Sa bordure de <code>5ch</code>, 40px dans mon Chrome, fait le cadre jaune. Son fond rose foncé remplit le reste.</p></div>
+<div class="cap" data-t="9" data-step="La même bordure sur les p"><h3>2. La même bordure sur les p</h3><p>Les deux p sont vides&nbsp;: leur contenu fait 0px de haut (en pointillés). Leurs bordures du haut et du bas se touchent. Chaque p est un bloc jaune de 80px de haut. Ici, leurs marges sont encore à 0.</p></div>
+<div class="cap" data-t="20" data-step="140px de large"><h3>3. 140px de large</h3><p>Le cadre et la marge de body laissent 304px de large. Avec <code>82</code> de chaque côté, les p font 140px de large.</p></div>
+<div class="cap" data-t="29" data-step="180px plus bas"><h3>4. 180px plus bas</h3><p>Le premier p est à sa place, en bas du canevas. Le second est trop loin, à y&nbsp;=&nbsp;480, et il étire html vers le bas.</p></div>
+<div class="cap" data-t="39" data-step="Le second p remonte"><h3>5. Le second p remonte</h3><p>Entre les deux p, <code>-480</code> et <code>180</code> s'additionnent&nbsp;: -300px. Le second p part de y&nbsp;=&nbsp;300 et arrive à y&nbsp;=&nbsp;0. html retrouve ses 300px de haut.</p></div>
+<div class="cap" data-t="50" data-step="Des bouts ronds"><h3>6. Des bouts ronds</h3><p><code>1in</code>, soit 96px, est trop grand pour un bloc de 80px de haut. Le navigateur réduit le rayon à 40px. Les p deviennent des pilules.</p></div>
+<div class="cap" data-t="58" data-step="À moitié dans le cadre"><h3>7. À moitié dans le cadre</h3><p>Chaque pilule fait deux fois l'épaisseur du cadre. Une moitié est posée sur le cadre, du même jaune&nbsp;: elle ne se voit pas. L'autre moitié est l'encoche.</p></div>
+<div class="cap" data-t="68" data-step="Résultat" data-live="97 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 97 caractères</h3><p>Un cadre, deux pilules, une seule bordure.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="html makes the frame"><h3>1. html makes the frame</h3><p>html fills the canvas. Its <code>5ch</code> border, 40px in my Chrome, makes the yellow frame. Its dark pink background fills the rest.</p></div>
+<div class="cap" data-t="9" data-step="The same border on the p"><h3>2. The same border on the p</h3><p>The two p are empty: their content is 0px high (dashed). Their top and bottom borders touch. Each p is a yellow block, 80px high. Here, their margins are still 0.</p></div>
+<div class="cap" data-t="20" data-step="140px wide"><h3>3. 140px wide</h3><p>The frame and the margin of body leave a width of 304px. With <code>82</code> on each side, the p are 140px wide.</p></div>
+<div class="cap" data-t="29" data-step="180px lower"><h3>4. 180px lower</h3><p>The first p is in place, at the bottom of the canvas. The second one is too far, at y&nbsp;=&nbsp;480, and it stretches html downwards.</p></div>
+<div class="cap" data-t="39" data-step="The second p goes back up"><h3>5. The second p goes back up</h3><p>Between the two p, <code>-480</code> and <code>180</code> add up to -300px. The second p starts from y&nbsp;=&nbsp;300 and lands at y&nbsp;=&nbsp;0. html is 300px high again.</p></div>
+<div class="cap" data-t="50" data-step="Round ends"><h3>6. Round ends</h3><p><code>1in</code>, which is 96px, is too much for a block that is 80px high. The browser cuts the radius down to 40px. The p become pills.</p></div>
+<div class="cap" data-t="58" data-step="Half in the frame"><h3>7. Half in the frame</h3><p>Each pill is twice as thick as the frame. One half lies on the frame, in the same yellow, so it can't be seen. The other half is the notch.</p></div>
+<div class="cap" data-t="68" data-step="Result" data-live="97 characters · 100% match"><h3>8. Result: 97 characters</h3><p>One frame, two pills, a single border.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1030 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = $$('.scene [data-d]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#eeb850', TONE = { html: '#45c486', p1: '#a99bff', p2: '#4fb4f0' };
+  /* boxes [left, top, right, bottom], measured in Chrome with margin: 0, 0 82, 180 82 0, then 180 82-480 */
+  const S = {
+    html: [[0, 0, 400, 300], [0, 0, 400, 300], [0, 0, 400, 608], [0, 0, 400, 300]],
+    p1: [[48, 48, 352, 128], [130, 48, 270, 128], [130, 220, 270, 300], [130, 220, 270, 300]],
+    p2: [[48, 128, 352, 208], [130, 128, 270, 208], [130, 480, 270, 560], [130, 0, 270, 80]],
+  };
+  const at = (list, k) => list[0].map((v, j) => { let x = v; k.forEach((q, n) => { x += (list[n + 1][j] - list[n][j]) * q; }); return x; });
+  const put = (e, [x, y, x2, y2]) => { e.style.transform = `translate(${x}px,${y}px)`; e.style.width = x2 - x + 'px'; e.style.height = y2 - y + 'px'; };
+  const W = { h1: [1.4, 9], c1: [3, 9], p2: [11, 20], q2: [12.4, 20], p3: [23, 29], q3: [23, 29], p4: [32.8, 39], q4: [32.8, 39], q5: [43.8, 50], p5: [43.8, 50], r6: [53, 58], a7: [60.6, 68], b7: [59.4, 68], c7: [59.4, 68], d7: [60.6, 68] };
+  const D = { 2: [13.4, 20], 7: [59, 68] };
+  const start = { html: 0.4, p1: 9.8, p2: 11.2 };
+  return (t) => {
+    const k = [pr(t, 20.8, 22.8), pr(t, 29.8, 32.6), pr(t, 40, 43.6)];
+    const back = 1 - pr(t, 68.4, 69.6), teach = fig.dataset.teach === '1' ? back : 0;
+    Object.entries(E).forEach(([n, e]) => {
+      put(e, at(S[n], k));
+      e.style.borderColor = mix(teach, TONE[n], INK);
+      e.style.outlineColor = `rgb(255 255 255 / ${back.toFixed(3)})`;
+      e.style.opacity = pr(t, start[n], start[n] + 0.8);
+      if (n !== 'html') e.style.borderRadius = 40 * pr(t, 50.8, 52.8) + 'px';
+    });
+    dash.forEach((d) => { d.style.opacity = win(t, ...D[d.dataset.d]); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 9 ? '400 − 2 × 40 = 320 · 300 − 2 × 40 = 220'
+      : t < 20 ? '40 + 0 + 40 = 80px'
+      : t < 29 ? '320 − 2 × 8 = 304 · 304 − 2 × 82 = 140px'
+      : t < 39 ? '40 + 180 = 220 · 300 + 180 = 480'
+      : t < 50 ? '180 − 480 = -300 · 300 − 300 = 0'
+      : t < 58 ? (fr ? 'rayon' : 'radius') + c + '96px → 80 / 2 = 40px'
+      : t < 68 ? '80 − 40 = 40px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
