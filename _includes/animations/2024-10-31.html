@@ -1,0 +1,122 @@
+<figure class="anim t1031" data-duration="70" data-scene="t1031" data-wide="-70 -45 540 475" data-off-label="-64 -40" style="--bg:#f3ead2">
+<style>
+.t1031 .scene [data-b],.t1031 .scene [data-p],.t1031 .scene [data-o]{position:absolute;box-sizing:border-box;margin:0}
+.t1031 .scene [data-b="html"],.t1031 .scene [data-o="html"]{left:146px;top:228px;width:108px;height:72px}
+.t1031 .scene [data-b="body"],.t1031 .scene [data-o="body"]{left:182px;top:228px;width:36px;height:72px}
+.t1031 .scene [data-p]{left:182px;width:36px;height:8px;background:#d96c7b;opacity:0}
+.t1031 .scene [data-p="up"]{top:80px}
+.t1031 .scene [data-p="down"]{top:224px}
+.t1031 .scene [data-o]{outline:calc(2px * var(--k, 1)) dashed var(--t1031-c);z-index:52;pointer-events:none;opacity:0}
+.t1031 .scene [data-o="html"]{--t1031-c:#0b4f9e}
+.t1031 .scene [data-o="body"]{--t1031-c:#c2185b}
+.t1031 .scene [data-o="copy"]{--t1031-c:#101528;left:146px;top:120px;width:108px;height:72px}
+.t1031 .scene .off-lab.in-canvas{top:30px!important}
+.t1031 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1031 .legend .t1031-dash{background:none;border:2px dashed currentColor;box-shadow:none;box-sizing:border-box}
+.t1031 .legend .t1031-dash.t1031-h{border-color:#3f8ae0}
+.t1031 .legend .t1031-dash.t1031-b{border-color:#e0457f}
+.t1031 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1031 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond crème, une tour rouge rosé&nbsp;: un mât, une arche, puis une base plus large sur trois pieds{% else %}On a cream background, a pinkish red tower: a mast, an arch, then a wider base on three legs{% endif %}"><div class="scene">
+<div data-b="html"></div><div data-p="up"></div><div data-p="down"></div><div data-b="body"></div>
+<div data-o="html"></div><div data-o="body"></div><div data-o="copy"></div>
+<span class="zlab" data-l="html">html 108 × 72</span>
+<span class="zlab" data-l="body">body 36 × 72</span>
+<span class="zlab" data-l="up">↑ 108px</span>
+<span class="zlab" data-l="f1">36px</span>
+<span class="zlab" data-l="h3">html</span>
+<span class="zlab" data-l="f2">36px</span>
+<span class="zlab" data-l="b4">body</span>
+<span class="zlab" data-l="cu">↑ 108px</span>
+<span class="zlab" data-l="hu">{% if include.lang == "fr" %}copie de html{% else %}html's copy{% endif %}</span>
+<span class="zlab" data-l="cd">↓ 108px</span>
+<span class="zlab" data-l="hd">{% if include.lang == "fr" %}copie de html{% else %}html's copy{% endif %}</span>
+<span class="zlab" data-l="b7">{% if include.lang == "fr" %}fond de body{% else %}body's background{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i class="t1031-dash t1031-h"></i>html</span><span><i class="t1031-dash t1031-b"></i>body</span>
+{%- if include.lang == "fr" %}<span><i style="--c:#4a8fd8"></i>cadre de html</span><span><i style="--c:#f08a3c"></i>copies de html</span><span><i style="--c:#8a5fc7"></i>cadre de body</span><span><i style="--c:#3fa873"></i>copies de body</span>
+{%- else %}<span><i style="--c:#4a8fd8"></i>html's frame</span><span><i style="--c:#f08a3c"></i>html's copies</span><span><i style="--c:#8a5fc7"></i>body's frame</span><span><i style="--c:#3fa873"></i>body's copies</span>
+{%- endif %}</div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>*{<span data-on="7" data-tone="2">background:#F3EAD2</span>;<span data-on="1">margin:57%146 0</span>;color:D96C7B;box-shadow:<span data-on="3 4">0 0 0 9vw</span>,<span data-on="5 7">0-36vh</span>,<span data-on="6">0 36vh</span>;*{<span data-on="2">margin:-108 36 108</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Deux boîtes"><h3>1. Deux boîtes</h3><p>html est posé en bas du canevas. Il fait 108&nbsp;×&nbsp;72px. body est dedans. Ici, je ne lui laisse que ses marges de 36px sur les côtés&nbsp;: il fait 36&nbsp;×&nbsp;72px.</p></div>
+<div class="cap" data-t="9" data-step="body monte"><h3>2. body monte</h3><p>La marge de -108px fait monter body, qui sort de html. Celle de 108px, en bas, lui garde ses 72px de haut.</p></div>
+<div class="cap" data-t="18" data-step="Le cadre de html"><h3>3. Le cadre de html</h3><p>La première ombre dépasse de 36px tout autour de la boîte. Rien n'est peint sous html. Dans le canevas, il reste une barre et deux pieds.</p></div>
+<div class="cap" data-t="27" data-step="Le cadre de body"><h3>4. Le cadre de body</h3><p>body a la même ombre. Son cadre va de y&nbsp;=&nbsp;84 à y&nbsp;=&nbsp;228, et passe par-dessus la barre de html. C'est l'arche.</p></div>
+<div class="cap" data-t="36" data-step="Les copies du haut"><h3>5. Les copies du haut</h3><p>La deuxième ombre est une copie de la boîte, 108px plus haut. Celle de body fait le mât. Celle de html arrive derrière body et son cadre (en pointillés).</p></div>
+<div class="cap" data-t="46" data-step="Les copies du bas"><h3>6. Les copies du bas</h3><p>La troisième descend de 108px. Celle de body arrive dans html, là où body se trouvait avant de monter. C'est le pied du milieu. Celle de html sort du canevas.</p></div>
+<div class="cap" data-t="56" data-step="L'ouverture de l'arche"><h3>7. L'ouverture de l'arche</h3><p>Quand le fond de body s'efface, on voit la copie de html derrière. Ce fond crème la cache, et l'arche reste ouverte.</p></div>
+<div class="cap" data-t="65" data-step="Résultat" data-live="112 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 112 caractères</h3><p>html ne montre que son cadre. body montre le sien et ses deux copies.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Two boxes"><h3>1. Two boxes</h3><p>html stands at the bottom of the canvas. It is 108&nbsp;×&nbsp;72px. body is inside it. Here, I only leave its margins of 36px on the sides: it is 36&nbsp;×&nbsp;72px.</p></div>
+<div class="cap" data-t="9" data-step="body goes up"><h3>2. body goes up</h3><p>The margin of -108px moves body up, out of html. The one of 108px, at the bottom, keeps it 72px high.</p></div>
+<div class="cap" data-t="18" data-step="The frame of html"><h3>3. The frame of html</h3><p>The first shadow sticks out by 36px all around the box. Nothing is painted under html. On the canvas, a bar and two legs are left.</p></div>
+<div class="cap" data-t="27" data-step="The frame of body"><h3>4. The frame of body</h3><p>body has the same shadow. Its frame goes from y&nbsp;=&nbsp;84 to y&nbsp;=&nbsp;228, over the bar of html. This is the arch.</p></div>
+<div class="cap" data-t="36" data-step="The copies above"><h3>5. The copies above</h3><p>The second shadow is a copy of the box, 108px higher. The one of body makes the mast. The one of html lands behind body and its frame (dashed).</p></div>
+<div class="cap" data-t="46" data-step="The copies below"><h3>6. The copies below</h3><p>The third one goes down by 108px. The one of body lands in html, where body was before it went up. This is the middle leg. The one of html leaves the canvas.</p></div>
+<div class="cap" data-t="56" data-step="The opening of the arch"><h3>7. The opening of the arch</h3><p>When the background of body fades out, the copy of html shows behind it. This cream background hides it, and the arch stays open.</p></div>
+<div class="cap" data-t="65" data-step="Result" data-live="112 characters · 100% match"><h3>8. Result: 112 characters</h3><p>html only shows its frame. body shows its own frame and its two copies.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1031 = (fig) => {
+  const live = fig.querySelector('.live');
+  const all = (k) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${k}]`)].map((e) => [e.dataset[k], e]));
+  const B = all('b'), P = all('p'), O = all('o'), Z = all('l');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.4), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#d96c7b', BG = '#f3ead2';
+  /* the real shadows of the two boxes: Chrome cuts them under their own box, like in the solution */
+  const list = (f, u, d, cf, cc) => `0 0 0 ${36 * f}px ${f > 0 ? cf : 'transparent'},0 ${-108 * u}px ${u > 0 ? cc : 'transparent'},0 ${108 * d}px ${d > 0 ? cc : 'transparent'}`;
+  return (t) => {
+    const wide = fig.dataset.view === 'wide';
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 65.3, 66.6) : 0;
+    const line = 1 - pr(t, 65.3, 66.3);
+    const up = pr(t, 10.4, 13.4), fh = pr(t, 19, 21.6), fb = pr(t, 28, 30.6);
+    const ub = pr(t, 37, 39.6), uh = pr(t, 41, 43.4), db = pr(t, 47, 49.6), dh = pr(t, 51, 53.4);
+    const see = Math.min(pr(t, 57.4, 58.6), 1 - pr(t, 62, 63.2));
+    B.html.style.boxShadow = list(fh, uh, dh, mix(teach, '#4a8fd8', INK), mix(teach, '#f08a3c', INK));
+    B.body.style.boxShadow = list(fb, ub, db, mix(teach, '#8a5fc7', INK), mix(teach, '#3fa873', INK));
+    B.body.style.transform = O.body.style.transform = `translateY(${-108 * up}px)`;
+    B.body.style.background = `color-mix(in srgb, ${BG} ${(100 - 100 * see).toFixed(1)}%, transparent)`;
+    /* same color on both sides of a joint: a strip underneath, so that no seam shows */
+    P.up.style.opacity = teach === 0 && ub === 1 ? 1 : 0;
+    P.down.style.opacity = teach === 0 && db === 1 ? 1 : 0;
+    O.html.style.opacity = pr(t, 0.4, 1.2) * line;
+    O.body.style.opacity = pr(t, 3.4, 4.2) * line;
+    O.copy.style.opacity = Math.max(win(t, 43.2, 46), win(t, 57, 65));
+    const put = (l, x, y, v) => { const s = Z[l].style; s.setProperty('--x', x + 'px'); s.setProperty('--y', y + 'px'); s.opacity = v; };
+    put('html', wide ? 200 : 78, wide ? 322 : 264, win(t, 1, 9));
+    put('body', 200, 206, win(t, 4, 9));
+    put('up', 268, 156, win(t, 13, 18));
+    put('f1', 82, 264, win(t, 21.4, 27)); put('h3', 200, 264, win(t, 21.4, 27));
+    put('f2', 118, 156, win(t, 30.4, 36)); put('b4', 200, 156, win(t, 30.4, 36));
+    put('cu', 262, 48, win(t, 39.4, 46)); put('hu', wide ? (fr ? 334 : 326) : (fr ? 322 : 316), 156, Math.max(win(t, 43.4, 46), win(t, 58.6, 62)));
+    put('cd', wide ? 344 : 340, 264, win(t, 49.4, 56)); put('hd', 200, 372, wide ? win(t, 53.2, 56) : 0);
+    put('b7', wide ? 344 : 326, 156, win(t, 63, 65));
+    live.textContent = t < 3.4 ? (fr ? '57\u00a0%' : '57%') + ' × 400 = 228px · 400 − 2 × 146 = 108px'
+      : t < 9 ? '108 − 2 × 36 = 36px'
+      : t < 18 ? '228 − 108 = 120 · 72 + 108 − 108 = 72px'
+      : t < 27 ? '9vw = 36px · 228 − 36 = 192'
+      : t < 36 ? '120 − 36 = 84 · 192 + 36 = 228'
+      : t < 46 ? '36vh = 108px · ' + (t < 41 ? 'body' + c + '120 − 108 = 12' : 'html' + c + '228 − 108 = 120')
+      : t < 56 ? (t < 51 ? 'body' + c + '120 + 108 = 228' : 'html' + c + '228 + 108 = 336')
+      : t < 65 ? (fr ? 'ouverture' : 'opening') + c + '36 × 72px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
