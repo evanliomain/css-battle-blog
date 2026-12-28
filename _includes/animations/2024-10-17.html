@@ -1,0 +1,112 @@
+<figure class="anim t1017" data-duration="60" data-scene="t1017" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#e38f66">
+<style>
+.t1017 .scene [data-r]{position:absolute;left:0;top:0;height:40px;opacity:0}
+.t1017 .scene [data-r] u{position:absolute;top:0;left:0;height:40px;width:40px;display:none}
+.t1017 .scene [data-r] s{position:absolute;top:0;width:20px;height:40px}
+.t1017 .scene [data-r] s:nth-last-child(2){left:0;clip-path:polygon(0 0,100% 50%,0 100%)}
+.t1017 .scene [data-r] s:last-child{right:0;clip-path:polygon(100% 0,0 50%,100% 100%)}
+.t1017 .scene [data-g]{position:absolute;box-sizing:border-box;width:100px;height:40px;border:calc(1.5px * var(--k, 1)) dashed #2b1408;opacity:0}
+.t1017 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1017 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1017 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond orange, neuf rectangles crème en trois rangées de trois, comme un mur de briques{% else %}On an orange background, nine cream rectangles in three rows of three, like a brick wall{% endif %}"><div class="scene">
+<div data-r="0"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><s></s><s></s></div>
+<div data-r="1"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><s></s><s></s></div>
+<div data-r="2"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><s></s><s></s></div>
+<div data-g style="left:40px;top:80px"></div><div data-g style="left:150px;top:80px"></div><div data-g style="left:260px;top:80px"></div>
+<div data-g style="left:40px;top:130px"></div><div data-g style="left:150px;top:130px"></div><div data-g style="left:260px;top:130px"></div>
+<div data-g style="left:40px;top:180px"></div><div data-g style="left:150px;top:180px"></div><div data-g style="left:260px;top:180px"></div>
+<span class="zlab" data-l="p1" style="--x:200px;--y:180px">{% if include.lang == "fr" %}chaque p&nbsp;: 384 × 40px{% else %}each p: 384 × 40px{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:200px;--y:40px">80px</span>
+<span class="zlab" data-l="g2" style="--x:200px;--y:125px">10px</span>
+<span class="zlab" data-l="h2" style="--x:200px;--y:175px">10px</span>
+<span class="zlab" data-l="w3" style="--x:200px;--y:62px">6 × 40 + 5 × 16 = 320px</span>
+<span class="zlab" data-l="c3" style="--x:200px;--y:240px">{% if include.lang == "fr" %}pointillés&nbsp;: la cible{% else %}dashed lines: the target{% endif %}</span>
+<span class="zlab" data-l="w4" style="--x:200px;--y:62px">3 × 40 + 2 × 4 = 128px</span>
+<span class="zlab" data-l="a4" style="--x:72px;--y:150px">128px</span>
+<span class="zlab" data-l="b4" style="--x:328px;--y:150px">128px</span>
+<span class="zlab" data-l="a5" style="--x:108px;--y:62px">{% if include.lang == "fr" %}bordure gauche{% else %}left border{% endif %}</span>
+<span class="zlab" data-l="b5" style="--x:292px;--y:62px">{% if include.lang == "fr" %}bordure droite{% else %}right border{% endif %}</span>
+<span class="zlab" data-l="x6" style="--x:200px;--y:240px">{% if include.lang == "fr" %}× 2,5 en largeur{% else %}× 2.5 in width{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:310px;--y:62px">100px</span>
+<span class="zlab" data-l="g6" style="--x:145px;--y:62px">10px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#2f62d9"></i>{% if include.lang == "fr" %}bordure du haut{% else %}top border{% endif %}</span><span><i style="--c:#0f8f7e"></i>{% if include.lang == "fr" %}bordure du bas{% else %}bottom border{% endif %}</span><span><i style="--c:#7a2fc0"></i>{% if include.lang == "fr" %}bordures gauche et droite{% else %}left and right borders{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">&lt;p>&lt;p>&lt;p></span>&lt;style>*{background:#E38F66}p{<span data-on="1 3 5">border:dashed+5vw#F7F3D7</span>;margin:<span data-on="2">80</span> <span data-on="4">128</span><span data-on="2">-70</span>;<span data-on="6">scale:250%1</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Trois p vides"><h3>1. Trois p vides</h3><p>Chaque p a une bordure de 20px, en tirets. Il n'a rien à l'intérieur&nbsp;: la bordure du haut et celle du bas se touchent. Leurs tirets sont alignés, et font ensemble 40px de haut.</p></div>
+<div class="cap" data-t="8" data-step="Les rangées"><h3>2. Les rangées</h3><p>Le premier p commence à 80px. Entre deux p, la marge du bas et celle du haut fusionnent&nbsp;: 80 − 70 = 10px.</p></div>
+<div class="cap" data-t="17" data-step="À la taille finale, ça ne va pas"><h3>3. À la taille finale, ça ne va pas</h3><p>Le mur fait 320px de large. Dans un p de cette largeur, mon Chrome dessine six tirets de 40px. Il en faudrait trois de 100px.</p></div>
+<div class="cap" data-t="27" data-step="128px, trois tirets"><h3>4. 128px, trois tirets</h3><p>Avec 128px de marge de chaque côté, il reste 128px. Les tirets font toujours 40px. Il n'y en a plus que trois, avec deux écarts de 4px.</p></div>
+<div class="cap" data-t="38" data-step="Les côtés ne se voient pas"><h3>5. Les côtés ne se voient pas</h3><p>Les bordures gauche et droite font 40px de haut&nbsp;: juste un tiret. Elles se fondent dans le premier et le dernier tiret de chaque rangée.</p></div>
+<div class="cap" data-t="46" data-step="Étirer en largeur"><h3>6. Étirer en largeur</h3><p><code>scale:250%1</code> multiplie la largeur par 2,5 et ne touche pas à la hauteur. 40px deviennent 100px, et 4px deviennent 10px. Le milieu de chaque p reste à <span style="white-space:nowrap">x = 200</span>.</p></div>
+<div class="cap" data-t="55" data-step="Résultat" data-live="92 caractères · 100&nbsp;% identique"><h3>7. Résultat&nbsp;: 92 caractères</h3><p>Neuf briques, trois p, une seule bordure.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="Three empty p"><h3>1. Three empty p</h3><p>Each p has a dashed border of 20px. There is nothing inside, so the top border and the bottom border touch. Their dashes line up, and together they are 40px high.</p></div>
+<div class="cap" data-t="8" data-step="The rows"><h3>2. The rows</h3><p>The first p starts at 80px. Between two p, the bottom margin and the top margin merge: 80 − 70 = 10px.</p></div>
+<div class="cap" data-t="17" data-step="At full size, it doesn't fit"><h3>3. At full size, it doesn't fit</h3><p>The wall is 320px wide. In a p of that width, my Chrome draws six dashes of 40px. The wall needs three of 100px.</p></div>
+<div class="cap" data-t="27" data-step="128px, three dashes"><h3>4. 128px, three dashes</h3><p>With a margin of 128px on each side, 128px are left. The dashes are still 40px long. There are only three of them, with two gaps of 4px.</p></div>
+<div class="cap" data-t="38" data-step="The sides don't show"><h3>5. The sides don't show</h3><p>The left and right borders are 40px high: just one dash. They blend into the first and the last dash of each row.</p></div>
+<div class="cap" data-t="46" data-step="Stretch the width"><h3>6. Stretch the width</h3><p><code>scale:250%1</code> multiplies the width by 2.5 and leaves the height alone. 40px become 100px, and 4px become 10px. The middle of each p stays at <span style="white-space:nowrap">x = 200</span>.</p></div>
+<div class="cap" data-t="55" data-step="Result" data-live="92 characters · 100% match"><h3>7. Result: 92 characters</h3><p>Nine bricks, three p, one border.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1017 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const rows = $$('.scene [data-r]').map((e) => ({ e, u: [...e.querySelectorAll('u')], s: [...e.querySelectorAll('s')] }));
+  const ghosts = $$('.scene [data-g]'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr', c = fr ? '\u00a0: ' : ': ';
+  const num = (v) => { const s = String(Math.round(v * 10) / 10); return fr ? s.replace('.', ',') : s; };
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const INK = '#f7f3d7', BG = '#e38f66', TOP = '#2f62d9', BOTTOM = '#0f8f7e', SIDE = '#7a2fc0';
+  /* dashes of a 20px border, as measured in Chrome for widths of 100 to 400px: 40px long, gaps as close to 20px as possible */
+  const dashes = (w) => {
+    const a = Math.floor((w + 20) / 60), b = a + 1, ga = (w - a * 40) / (a - 1), gb = (w - b * 40) / (b - 1);
+    return gb > 0 && Math.abs(gb - 20) <= Math.abs(ga - 20) ? [b, gb] : [a, ga];
+  };
+  const Y0 = [8, 64, 120], Y1 = [80, 130, 180]; /* measured: border alone, then with the margins */
+  const W = { p1: [2, 8], t2: [11, 17], g2: [11.6, 17], h2: [11.6, 17], w3: [20.4, 27], c3: [21.4, 27], w4: [32.4, 38], a4: [31.6, 38], b4: [31.6, 38], a5: [40, 46], b5: [40, 46], x6: [47, 55], a6: [50, 55], g6: [50.4, 55] };
+  return (t) => {
+    const ky = pr(t, 8.6, 10.8), w = 384 - 64 * pr(t, 18, 19.8) - 192 * pr(t, 28, 31.4), sx = 1 + 1.5 * pr(t, 47.2, 49.8);
+    const real = pr(t, 55.4, 56.6), teach = fig.dataset.teach === '1' ? 1 - real : 0;
+    const dim = 0.6 * win(t, 38.6, 46);
+    const [n, g] = dashes(w);
+    const top = mix(dim, BG, mix(teach, TOP, INK)), bottom = mix(dim, BG, mix(teach, BOTTOM, INK)), side = mix(teach, SIDE, INK);
+    rows.forEach(({ e, u, s }, r) => {
+      e.style.opacity = pr(t, 0.3 + r * 0.4, 1.1 + r * 0.4);
+      e.style.width = w + 'px';
+      e.style.transform = `translate(${200 - w / 2}px,${Y0[r] + (Y1[r] - Y0[r]) * ky}px) scale(${sx},1)`;
+      u.forEach((d, j) => {
+        d.style.display = j < n ? 'block' : 'none';
+        d.style.left = j * (40 + g) + 'px';
+        d.style.background = teach || dim ? `linear-gradient(${top} 50%,${bottom} 50%)` : INK;
+      });
+      s.forEach((d) => { d.style.background = side; d.style.opacity = teach || dim ? 1 : 0; });
+    });
+    ghosts.forEach((d) => { d.style.opacity = Math.max(win(t, 20.4, 38.6), win(t, 45.8, 55.4)); });
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? '20 + 0 + 20 = 40px'
+      : t < 17 ? '80 − 70 = 10px'
+      : t < 38 ? num(w) + 'px' + c + n + (fr ? ' tirets, écarts de ' : ' dashes, gaps of ') + num(g) + 'px'
+      : t < 46 ? '20 + 20 = 40px'
+      : t < 55 ? (fr ? '40 × 2,5 = 100px · 4 × 2,5 = 10px' : '40 × 2.5 = 100px · 4 × 2.5 = 10px')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
