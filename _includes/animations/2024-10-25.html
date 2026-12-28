@@ -1,0 +1,101 @@
+<figure class="anim t1025" data-duration="66" data-scene="t1025" data-wide="-50 -40 500 380" data-off-label="-46 -36" style="--bg:#623070">
+<style>
+.t1025 .scene [data-b],.t1025 .scene [data-d]{position:absolute;box-sizing:border-box;left:0;top:0;border-radius:50%;opacity:0}
+.t1025 .scene [data-d]{width:100px;height:80px;top:110px;overflow:hidden}
+.t1025 .scene [data-d] i{position:absolute;box-sizing:border-box;top:0;width:100px;height:80px;border-radius:50%;border:calc(2px * var(--k, 1)) dashed #101528}
+.t1025 .scene .t1025-ring{position:absolute;box-sizing:border-box;left:189.36px;top:191.7px;width:24px;height:24px;border-radius:50%;border:calc(1.5px * var(--k, 1)) solid #fff;opacity:0}
+.t1025 .scene .t1025-lens{position:absolute;box-sizing:border-box;left:270px;top:88px;width:60px;height:60px;border-radius:50%;border:calc(1.5px * var(--k, 1)) solid #fff;background:radial-gradient(9.4px,var(--t1025-dot) 97%,#623070);opacity:0}
+.t1025 .scene .t1025-mid{position:absolute;left:194px;top:199px;width:12px;height:12px;opacity:0;background:linear-gradient(#fff,#fff) 50%/calc(1.5px * var(--k, 1)) 100% no-repeat,linear-gradient(#fff,#fff) 50%/100% calc(1.5px * var(--k, 1)) no-repeat}
+.t1025 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1025 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#1b2036;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 25 45 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1025 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond violet, deux ellipses jaune pâle côte à côte : il manque une bouchée à droite de celle de gauche, celle de droite est entière{% else %}On a purple background, two pale yellow ellipses side by side: the left one has a bite missing on its right, the right one is whole{% endif %}"><div class="scene">
+<div data-b="far"></div><div data-b="mid"></div><div data-b="dot"></div>
+<div data-d="moon" style="left:150px"><i style="left:-72px"></i></div><div data-d="egg" style="left:222px"><i style="left:-72px"></i></div>
+<div class="t1025-ring"></div><div class="t1025-lens"></div><div class="t1025-mid"></div>
+<span class="zlab" data-l="a1" style="--x:201.4px;--y:176px">{% if include.lang == "fr" %}un point de 1,9px{% else %}a dot of 1.9px{% endif %}</span>
+<span class="zlab" data-l="b1" style="--x:300px;--y:76px">× 10</span>
+<span class="zlab" data-l="a2" style="--x:200px;--y:228px">{% if include.lang == "fr" %}centre de body{% else %}center of body{% endif %}</span>
+<span class="zlab" data-l="b2" style="--x:272px;--y:184px">100px</span>
+<span class="zlab" data-l="a3" style="--x:272px;--y:150px">100 × 80px</span>
+<span class="zlab" data-l="a4" style="--x:200px;--y:92px">{% if include.lang == "fr" %}143px vers la gauche{% else %}143px to the left{% endif %}</span>
+<span class="zlab" data-l="a5" style="--x:200px;--y:92px">{% if include.lang == "fr" %}72px vers la gauche{% else %}72px to the left{% endif %}</span>
+<span class="zlab" data-l="a6" style="--x:128px;--y:92px">{% if include.lang == "fr" %}violet dessus{% else %}purple on top{% endif %}</span>
+<span class="zlab" data-l="a7" style="--x:272px;--y:92px">{% if include.lang == "fr" %}violet dessous{% else %}purple behind{% endif %}</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#ff7a66"></i>{% if include.lang == "fr" %}le point{% else %}the dot{% endif %}</span><span><i style="--c:#c3b8ff"></i>{% if include.lang == "fr" %}ombre jaune{% else %}yellow shadow{% endif %}</span><span><i style="--c:#56c4ff"></i>{% if include.lang == "fr" %}ombre violette{% else %}purple shadow{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true"><span data-on="1">·</span>&lt;body bgcolor=62307 <span data-on="7" data-tone="2">text=F7EC8</span> style=<span data-on="1">margin:49%211q</span>;scale:<span data-on="2">53</span>+<span data-on="3">42.4</span>;text-shadow:<span data-on="5 6 7">-1.44q+0#62306D</span>,<span data-on="4">-.9vh+0</span>></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Un point minuscule"><h3>1. Un point minuscule</h3><p>Le code commence par un point médian. Avec la police par défaut, à 16px, il fait à peine 2px de large. Les marges de body l'amènent près du centre.</p></div>
+<div class="cap" data-t="8" data-step="53 fois plus large"><h3>2. 53 fois plus large</h3><p><code>scale</code> étire body autour de son centre, la croix. Pour tomber juste, le point doit être 1,36px à droite de la croix&nbsp;: l'étirement l'emmène alors 72px à droite.</p></div>
+<div class="cap" data-t="18" data-step="42,4 fois plus haut"><h3>3. 42,4 fois plus haut</h3><p>Le point doit aussi être 1,3px au-dessus de la croix&nbsp;: son centre finit 55px plus haut qu'elle. Il est devenu une ellipse de 100 × 80px.</p></div>
+<div class="cap" data-t="27" data-step="Une ombre jaune"><h3>4. Une ombre jaune</h3><p>Une ombre sans couleur prend celle du texte. Elle est à 2,7px du point. Mais elle est étirée avec lui, et ces 2,7px deviennent 143px.</p></div>
+<div class="cap" data-t="36" data-step="Une ombre violette"><h3>5. Une ombre violette</h3><p>L'autre ombre a la couleur du fond, à trois niveaux de bleu près. Elle s'arrête à mi-chemin, et chevauche les deux ellipses jaunes.</p></div>
+<div class="cap" data-t="45" data-step="Sur la lune"><h3>6. Sur la lune</h3><p>Dans une liste d'ombres, la première est peinte au-dessus des autres. La violette est écrite avant la jaune&nbsp;: elle en cache un bout, en pointillés.</p></div>
+<div class="cap" data-t="53" data-step="Sous l'œuf"><h3>7. Sous l'œuf</h3><p>Le texte est peint par-dessus toutes ses ombres. Le point cache donc le bout de l'ombre violette qui passe derrière lui.</p></div>
+<div class="cap" data-t="60" data-step="Résultat" data-live="103 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 103 caractères</h3><p>Un seul point, et deux ombres. L'ombre du milieu a la couleur du fond.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A tiny dot"><h3>1. A tiny dot</h3><p>The code starts with a middle dot. In the default font, at 16px, it is barely 2px wide. The margins of body bring it near the center.</p></div>
+<div class="cap" data-t="8" data-step="53 times wider"><h3>2. 53 times wider</h3><p><code>scale</code> stretches body around its center, the cross. To match the target, the dot has to be 1.36px to the right of the cross: the stretch then takes it 72px to the right.</p></div>
+<div class="cap" data-t="18" data-step="42.4 times taller"><h3>3. 42.4 times taller</h3><p>The dot also has to be 1.3px above the cross: its center ends up 55px above it. It is now an ellipse of 100 × 80px.</p></div>
+<div class="cap" data-t="27" data-step="A yellow shadow"><h3>4. A yellow shadow</h3><p>A shadow without a color takes the one of the text. It is 2.7px away from the dot. But it is stretched with it, and these 2.7px become 143px.</p></div>
+<div class="cap" data-t="36" data-step="A purple shadow"><h3>5. A purple shadow</h3><p>The other shadow has the color of the background, within three levels of blue. It stops halfway, and overlaps both yellow ellipses.</p></div>
+<div class="cap" data-t="45" data-step="Over the moon"><h3>6. Over the moon</h3><p>In a list of shadows, the first one is painted on top of the others. The purple one is written before the yellow one: it hides a piece of it (dashed).</p></div>
+<div class="cap" data-t="53" data-step="Under the egg"><h3>7. Under the egg</h3><p>The text is painted over all its shadows. So the dot hides the piece of the purple shadow that goes behind it.</p></div>
+<div class="cap" data-t="60" data-step="Result" data-live="103 characters · 100% match"><h3>8. Result: 103 characters</h3><p>A single dot, and two shadows. The one in the middle has the color of the background.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1025 = (fig) => {
+  const $$ = (s) => [...fig.querySelectorAll(s)];
+  const live = fig.querySelector('.live');
+  const E = Object.fromEntries($$('.scene [data-b]').map((e) => [e.dataset.b, e]));
+  const dash = Object.fromEntries($$('.scene [data-d]').map((e) => [e.dataset.d, e]));
+  const ring = fig.querySelector('.t1025-ring'), lens = fig.querySelector('.t1025-lens'), mid = fig.querySelector('.t1025-mid'), labels = $$('.scene [data-l]');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.3, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const Y = '#f7ec80';
+  const W = { a1: [1.6, 8], b1: [3, 8], a2: [8.4, 18], b2: [12.8, 18], a3: [22.4, 27], a4: [31.4, 36], a5: [40.4, 45], a6: [46.4, 53], a7: [54.4, 60] };
+  const put = (e, cx, cy, w, h) => { e.style.width = w + 'px'; e.style.height = h + 'px'; e.style.transform = `translate(${cx - w / 2}px,${cy - h / 2}px)`; };
+  return (t) => {
+    /* the ellipses are where the target has them; the scale runs around the center of body, (200, 205) */
+    const sx = 1 + 52 * pr(t, 9.4, 12.6), sy = 1 + 41.4 * pr(t, 18.8, 22);
+    const cx = 200 + (72 / 53) * sx, cy = 205 - (55 / 42.4) * sy, w = (100 / 53) * sx, h = (80 / 42.4) * sy;
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 60.4, 61.8) : 0;
+    put(E.dot, cx, cy, w, h);
+    put(E.far, 272 - 144 * pr(t, 28, 31.2), 150, 100, 80);
+    put(E.mid, 272 - 72 * pr(t, 37, 40.2), 150, 100, 80);
+    E.dot.style.opacity = pr(t, 0.3, 1);
+    E.far.style.opacity = t < 28 ? 0 : 1; E.mid.style.opacity = t < 37 ? 0 : 1;
+    E.dot.style.background = mix(teach, '#ff7a66', Y);
+    E.far.style.background = mix(teach, '#c3b8ff', Y);
+    E.mid.style.background = mix(teach, '#56c4ff', '#62306d');
+    ring.style.opacity = win(t, 1, 8); lens.style.opacity = win(t, 2.6, 8); lens.style.setProperty('--t1025-dot', mix(teach, '#ff7a66', Y)); mid.style.opacity = win(t, 8.4, 27);
+    dash.moon.style.opacity = win(t, 45.8, 60); dash.egg.style.opacity = win(t, 53.8, 60);
+    labels.forEach((l) => { l.style.opacity = win(t, ...W[l.dataset.l]); });
+    live.textContent = t < 8 ? n('16px · 1.9 × 1.9px')
+      : t < 18 ? n('53 × 1.89 = 100px')
+      : t < 27 ? n('42.4 × 1.89 = 80px · 53 / 42.4 = 1.25')
+      : t < 36 ? '-.9vh = ' + n('-2.7px · 53 × 2.7 = 143.1px')
+      : t < 45 ? '-1.44q = ' + n('-1.36px · 53 × 1.36 = 72.1px')
+      : t < 53 ? (fr ? 'violet, puis jaune' : 'purple, then yellow')
+      : t < 60 ? (fr ? 'texte > ombre 1 > ombre 2' : 'text > shadow 1 > shadow 2')
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
