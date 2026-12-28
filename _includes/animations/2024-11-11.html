@@ -1,0 +1,132 @@
+<figure class="anim t1111" data-duration="72" data-scene="t1111" data-wide="-60 -50 520 400" data-off-label="-55 326" style="--bg:#fff">
+<style>
+.t1111 .scene [data-p]{position:absolute;overflow:hidden;opacity:0;outline:calc(1px * var(--k, 1)) dashed #ffb13d;outline-offset:calc(-.5px * var(--k, 1))}
+.t1111 .scene [data-p] i{position:absolute;left:0;top:0;width:400px;height:300px;transform-origin:0 0}
+.t1111 .scene [data-u]{position:absolute;top:0;height:300px;opacity:0}
+.t1111 .scene [data-g]{position:absolute;box-sizing:border-box;border:calc(1.5px * var(--k, 1)) dashed #ffb13d;opacity:0;z-index:20}
+.t1111 .scene [data-b]{position:absolute;left:0;top:0;width:400px;height:300px;opacity:0}
+.t1111 .scene [data-b="under"]{background:linear-gradient(90deg,#328fc1 144.5px,#fff 0 255.5px,#328fc1 0)}
+.t1111 .scene [data-b="real"]{border-image:radial-gradient(7% 8%,#fff 104%,#328FC1)42.15% 198/0 42% repeat}
+.t1111 .scene [data-b="join"]{left:164px;width:72px;background:#fff}
+.t1111 .legend i{box-shadow:0 0 0 1px currentColor}
+.t1111 .scene .zlab{left:var(--x);top:var(--y);transform:scale(var(--k, 1)) translate(-50%,-50%);transform-origin:0 0;color:#20282c;background:rgb(255 255 255 / .95);box-shadow:0 0 0 1px rgb(20 40 42 / .3);padding:1px 5px;border-radius:3px;opacity:0;z-index:60;text-align:center;white-space:nowrap}
+@media (max-width:700px){.t1111 .scene .zlab{font-size:9.5px;padding:0 3px}}
+</style>
+<div class="anim-col">
+<div class="stage" role="img" aria-label="{% if include.lang == "fr" %}Sur un fond bleu, une colonne blanche verticale au centre, de haut en bas, avec une rangée de bosses arrondies de chaque côté{% else %}On a blue background, a vertical white column in the center, from top to bottom, with a row of rounded bumps on each side{% endif %}"><div class="scene">
+<div data-u="m"></div>
+<div data-p="all"><i></i></div>
+<div data-b="under"></div><div data-b="real"></div><div data-b="join"></div>
+<div data-g="h"></div><div data-g="v"></div>
+<div data-g="wl"></div><div data-g="wm"></div><div data-g="wr"></div>
+<span class="zlab" data-l="can" style="--x:200px;--y:-24px">{% if include.lang == "fr" %}html&nbsp;: 400 × 300px{% else %}html: 400 × 300px{% endif %}</span>
+<span class="zlab" data-l="el" style="--x:200px;--y:194px">{% if include.lang == "fr" %}58,2 × 49,9px{% else %}58.2 × 49.9px{% endif %}</span>
+<span class="zlab" data-l="c1" style="--x:200px;--y:63px">{% if include.lang == "fr" %}126,45px{% else %}126.45px{% endif %}</span>
+<span class="zlab" data-l="c2" style="--x:200px;--y:237px">{% if include.lang == "fr" %}126,45px{% else %}126.45px{% endif %}</span>
+<span class="zlab" data-l="p1" style="--x:84px;--y:150px">{% if include.lang == "fr" %}198 × 47,1px{% else %}198 × 47.1px{% endif %}</span>
+<span class="zlab" data-l="p2" style="--x:316px;--y:150px">{% if include.lang == "fr" %}198 × 47,1px{% else %}198 × 47.1px{% endif %}</span>
+<span class="zlab" data-l="w1" style="--x:84px;--y:20px">168px</span>
+<span class="zlab" data-l="w2" style="--x:200px;--y:20px">64px</span>
+<span class="zlab" data-l="w3" style="--x:316px;--y:20px">168px</span>
+<span class="zlab" data-l="q1" style="--x:84px;--y:112px">{% if include.lang == "fr" %}168 × 39,96px{% else %}168 × 39.96px{% endif %}</span>
+<span class="zlab" data-l="q2" style="--x:316px;--y:112px">{% if include.lang == "fr" %}168 × 39,96px{% else %}168 × 39.96px{% endif %}</span>
+<span class="zlab" data-l="t1" style="--x:72px;--y:-10px">{% if include.lang == "fr" %}coupée{% else %}cut{% endif %}</span>
+<span class="zlab" data-l="t2" style="--x:72px;--y:310px">{% if include.lang == "fr" %}coupée{% else %}cut{% endif %}</span>
+<span class="zlab" data-l="s1" style="--x:72px;--y:24px">168px</span>
+<span class="zlab" data-l="s2" style="--x:72px;--y:150px">40px</span>
+<span class="zlab" data-l="m" style="--x:200px;--y:150px">64px</span>
+</div>
+</div>
+<div class="legend"><span><i style="--c:#6a4fc0"></i>{% if include.lang == "fr" %}morceau de gauche{% else %}left piece{% endif %}</span><span><i style="--c:#b5483f"></i>{% if include.lang == "fr" %}morceau de droite{% else %}right piece{% endif %}</span><span><i style="--c:#ffe08a"></i>{% if include.lang == "fr" %}rien de peint{% else %}nothing painted{% endif %}</span></div>
+</div>
+<div class="anim-side">
+<pre class="code" aria-hidden="true">&lt;style>&amp;{border-image:<span data-on="1">radial-gradient(7%8%,#fff 104%,#328FC1)</span><span data-on="2 4">42.15%198</span>/<span data-on="3 7" data-tone="2">0 </span><span data-on="3 4 6 7" data-tone="2">42%</span><span data-on="5">repeat</span></pre>
+<div class="now" aria-live="polite">
+<div class="caps">
+{%- if include.lang == "fr" %}
+<div class="cap" data-t="0" data-step="Une seule ellipse"><h3>1. Une seule ellipse</h3><p>Le dégradé a la taille de html. Il dessine une petite ellipse blanche au centre, sur du bleu. C'est la seule forme du code.</p></div>
+<div class="cap" data-t="10" data-step="La découpe"><h3>2. La découpe</h3><p>Le haut et le bas sont coupés à 126,45px. Il reste une bande de 47,1px de haut. Chaque côté en prend 198px, et s'arrête 2px avant le centre de l'ellipse.</p></div>
+<div class="cap" data-t="21" data-step="Deux places sur la page"><h3>3. Deux places sur la page</h3><p>Les épaisseurs sont de 0 en haut et en bas, et de 42&nbsp;% sur les côtés. Chaque côté a une place de 168px de large et de 300px de haut. Il reste 64px entre les deux.</p></div>
+<div class="cap" data-t="31" data-step="Le morceau rétrécit"><h3>4. Le morceau rétrécit</h3><p>198px doivent tenir dans 168px. Avec <code>repeat</code>, le morceau garde ses proportions&nbsp;: sa hauteur passe de 47,1 à 39,96px.</p></div>
+<div class="cap" data-t="41" data-step="Il se répète"><h3>5. Il se répète</h3><p>Une copie est au milieu, les autres suivent vers le haut et vers le bas. Il y en a sept entières, et une coupée à chaque bout.</p></div>
+<div class="cap" data-t="51" data-step="La largeur règle le pas"><h3>6. La largeur règle le pas</h3><p>Essai avec <code>50%</code>&nbsp;: chaque côté fait 200px de large, et une bosse revient tous les 47,6px. Avec <code>42%</code>, c'est tous les 40px.</p></div>
+<div class="cap" data-t="60" data-step="Le milieu reste vide"><h3>7. Le milieu reste vide</h3><p>Le morceau central n'est pas peint. De x&nbsp;=&nbsp;168 à x&nbsp;=&nbsp;232, on voit le blanc de la page. Les demi-ellipses, blanches elles aussi, s'y raccordent.</p></div>
+<div class="cap" data-t="67" data-step="Résultat" data-live="82 caractères · 100&nbsp;% identique"><h3>8. Résultat&nbsp;: 82 caractères</h3><p>Une ellipse, coupée en deux moitiés, répétée de haut en bas.</p></div>
+{%- else %}
+<div class="cap" data-t="0" data-step="A single ellipse"><h3>1. A single ellipse</h3><p>The gradient has the size of html. It draws a small white ellipse in the center, on blue. It is the only shape in the code.</p></div>
+<div class="cap" data-t="10" data-step="The cuts"><h3>2. The cuts</h3><p>The top and the bottom are cut at 126.45px. A strip 47.1px high is left. Each side takes 198px of it, and stops 2px before the center of the ellipse.</p></div>
+<div class="cap" data-t="21" data-step="Two places on the page"><h3>3. Two places on the page</h3><p>The widths are 0 at the top and at the bottom, and 42% on the sides. Each side has a place 168px wide and 300px high. 64px are left between them.</p></div>
+<div class="cap" data-t="31" data-step="The piece shrinks"><h3>4. The piece shrinks</h3><p>198px have to fit in 168px. With <code>repeat</code>, the piece keeps its proportions: its height goes from 47.1 to 39.96px.</p></div>
+<div class="cap" data-t="41" data-step="It repeats"><h3>5. It repeats</h3><p>One copy is in the middle, the others follow upward and downward. There are seven whole ones, and a cut one at each end.</p></div>
+<div class="cap" data-t="51" data-step="The width sets the step"><h3>6. The width sets the step</h3><p>A test with <code>50%</code>: each side is 200px wide, and a bump comes back every 47.6px. With <code>42%</code>, it is every 40px.</p></div>
+<div class="cap" data-t="60" data-step="The middle stays empty"><h3>7. The middle stays empty</h3><p>The middle piece is not painted. From x&nbsp;=&nbsp;168 to x&nbsp;=&nbsp;232, you see the white of the page. The half ellipses are white too, and join it.</p></div>
+<div class="cap" data-t="67" data-step="Result" data-live="82 characters · 100% match"><h3>8. Result: 82 characters</h3><p>One ellipse, cut into two halves, repeated from top to bottom.</p></div>
+{%- endif %}
+</div>
+<div class="live"></div>
+</div>
+</div>
+<script>
+(window.AnimScenes = window.AnimScenes || {}).t1111 = (fig) => {
+  const by = (a) => Object.fromEntries([...fig.querySelectorAll(`.scene [data-${a}]`)].map((e) => [e.dataset[a], e]));
+  const scene = fig.querySelector('.scene'), first = fig.querySelector('.scene [data-b]');
+  const add = (html) => { const d = document.createElement('div'); d.innerHTML = html; return scene.insertBefore(d.firstChild, first); };
+  /* a plain strip under the copies hides the thin lines between them (join does it along the middle), then nine copies on each side */
+  const UL = add('<div data-u="l"></div>'), UR = add('<div data-u="r"></div>'), UM = fig.querySelector('.scene [data-u="m"]');
+  const order = [-4, 4, -3, 3, -2, 2, -1, 1, 0];
+  const LE = order.map(() => add('<div data-p="c"><i></i></div>')), RI = order.map(() => add('<div data-p="c"><i></i></div>'));
+  const G = by('g'), B = by('b'), L = by('l'), ALL = fig.querySelector('.scene [data-p="all"]'), live = fig.querySelector('.live');
+  const fr = document.documentElement.lang === 'fr';
+  const n = (s) => (fr ? s.replace(/\./g, ',').replace(/%/g, '\u00a0%') : s);
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const pr = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const win = (t, a, b) => Math.min(pr(t, a, a + 0.5), 1 - pr(t, b - 0.4, b));
+  const mix = (k, a, b) => (k <= 0 ? b : k >= 1 ? a : `color-mix(in srgb, ${a} ${(k * 100).toFixed(1)}%, ${b})`);
+  const BLUE = '#328fc1', CUT = 126.45, H = 47.1;
+  const W = { can: [1, 10], el: [4, 10], c1: [13.2, 21], c2: [13.2, 21], p1: [15.4, 21], p2: [15.4, 21], w1: [24, 31], w2: [24.6, 31], w3: [24, 31], q1: [35.4, 41], q2: [35.4, 41], t1: [46.4, 51], t2: [46.4, 51], s1: [51.6, 60], s2: [51.6, 60], m: [62.4, 67] };
+  const put = (e, x, y, w, h, o) => { Object.assign(e.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', opacity: o }); };
+  /* the part (sx, sy, sw, sh) of the image, scaled into the box (x, y, w, h) */
+  const piece = (e, sky, [sx, sy, sw, sh], [x, y, w, h], o, line) => {
+    put(e, x, y, w, h, o);
+    e.style.outlineColor = `rgb(255 177 61 / ${line.toFixed(3)})`;
+    e.firstChild.style.background = `radial-gradient(29.12px 24.96px at 200px 150px,#fff 100%,${sky} 0)`;
+    e.firstChild.style.transform = `translate(${-sx * w / sw}px, ${-sy * h / sh}px) scale(${w / sw}, ${h / sh})`;
+  };
+  return (t, step) => {
+    const teach = fig.dataset.teach === '1' ? 1 - pr(t, 67.3, 68.6) : 0, done = t >= 68.6;
+    const tint = teach * pr(t, 14, 15.2), left = mix(tint, '#6a4fc0', BLUE), right = mix(tint, '#b5483f', BLUE);
+    piece(ALL, BLUE, [0, 0, 400, 300], [0, 0, 400, 300], pr(t, 1, 2.2) * (1 - 0.65 * pr(t, 14, 15.2)) * (1 - pr(t, 22, 23.4)), 0);
+    /* s: from the size in the image to the size on the page; w: width of a side, tried at 200px in step 6 */
+    const s = pr(t, 32.4, 34.8), wide = pr(t, 52.6, 54.4) - pr(t, 56.8, 58.6), w = (198 - 30 * s) + 32 * wide, h = H * w / 198;
+    const on = done ? 0 : pr(t, 14, 15.2), line = 1 - pr(t, 67, 67.8);
+    order.forEach((k, i) => {
+      const o = k ? (done ? 0 : pr(t, 41.6 + 1.1 * (Math.abs(k) - 1), 42.5 + 1.1 * (Math.abs(k) - 1))) : on;
+      const y = 150 - h / 2 + k * h;
+      piece(LE[i], left, [0, CUT, 198, H], [0, y, w, h], o, line);
+      piece(RI[i], right, [202, CUT, 198, H], [400 - w, y, w, h], o, line);
+    });
+    const u = done ? 0 : pr(t, 45.8, 46.4) * (1 - pr(t, 52, 52.5)) + pr(t, 58.6, 59);
+    put(UL, 0, 0, 144.5, 300, u); put(UR, 255.5, 0, 144.5, 300, u);
+    UL.style.background = left; UR.style.background = right;
+    put(UM, w, 0, Math.max(0, 400 - 2 * w), 300, pr(t, 33.2, 34.8));
+    UM.style.background = mix(teach, '#ffe08a', '#fff');
+    /* cuts, then places */
+    put(G.h, -6, CUT, 412, H, win(t, 11, 22.4)); put(G.v, 198, -6, 4, 312, win(t, 12, 22.4));
+    const g = win(t, 23, 41.6);
+    put(G.wl, 0, 0, 168, 300, g); put(G.wm, 168, 0, 64, 300, Math.max(g, win(t, 61.4, 67))); put(G.wr, 232, 0, 168, 300, g);
+    B.real.style.opacity = B.under.style.opacity = B.join.style.opacity = done ? 1 : 0;
+    for (const k in L) L[k].style.opacity = win(t, ...W[k]);
+    const wt = Math.round(w) + 'px', ht = n(h.toFixed(1)).replace(/[.,]0$/, '') + 'px';
+    L.s1.textContent = wt; L.s2.textContent = ht;
+    live.textContent = step === 0 ? n('2 × 1.04 × 28 = 58.2px · 2 × 1.04 × 24 = 49.9px')
+      : step === 1 ? n('42.15% × 300 = 126.45px · 300 − 2 × 126.45 = 47.1px')
+      : step === 2 ? n('42% × 400 = 168px · 400 − 2 × 168 = 64px')
+      : step === 3 ? n('168 ÷ 198 = 0.848 · 47.1 × 168 ÷ 198 = 39.96px')
+      : step === 4 ? n('300 ÷ 39.96 = 7.5')
+      : step === 5 ? `${wt} ÷ 198px × ${n('47.1')}px = ${ht}`
+      : step === 6 ? '400 − 2 × 168 = 64px'
+      : (fig.querySelector('.caps .cap:last-child').dataset.live || '');
+  };
+};
+</script>
+</figure>
